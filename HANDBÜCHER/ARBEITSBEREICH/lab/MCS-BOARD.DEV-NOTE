@@ -89,21 +89,6 @@
  # ¡ LEERRAUM
  ¡ ¡ ISTGLEICH
 
- # ALU EBENE 
-
- ×× ¡ MAL 
- ÷÷ ¡ GETEILT 
- ++ ¡ PLUS 
- -- ¡ MINUS
- == ¡ ISTGLEICH
- ------------------
-# %% ¡ PROZENTUAL
-# =< ¡ KLEINER ALS
-# => ¡ GRÖẞER ALS
-# =/ ¡ DIFFERENZ
-# (UND BLOCKVERSCHIEBUNG)
- ------------------
-
  # KOMPONENTEN EBENE 
 
  — ¡ PIPE CONNECTOR 
@@ -134,6 +119,17 @@
 ###====================================|====================================###
 ## 2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
 
+ # ALU EBENE 
+
+ ×× ¡ MAL 
+ ÷÷ ¡ GETEILT 
+ ++ ¡ PLUS 
+ -- ¡ MINUS
+ == ¡ ISTGLEICH
+
+
+ # KOMPONENTEN EBENE 
+
  —[ ¡ CONNECTOR + PROTEIN KLAMMER ANFANG
 
  ÷ Ø( ¡ NITROX EXTRAKTOR + FF RAM NR ANFANG
@@ -144,6 +140,9 @@
    
  :Ø   ¡
  ± Ø: ¡ NITROX INJEKTOR + FT ABLAGE AKTUALISIERUNG
+
+ £›   ¡ ZYTRON + OUTPUT
+ £‹   ¡ ZYTRON + INPUT
 
 ###====================================|====================================###
 ## 3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 

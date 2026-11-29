@@ -251,6 +251,14 @@ $	Variablen-Präfix
 [	Glob
 ]	Glob
 
+ ------------------
+# %% ¡ PROZENTUAL
+# =< ¡ KLEINER ALS
+# => ¡ GRÖẞER ALS
+# =/ ¡ DIFFERENZ
+# (UND BLOCKVERSCHIEBUNG)
+ ------------------
+
  SENTIATOREN ERWEITERUNG :
 
  ¶  # WENN-PROZESSE-AUSWAHL
