@@ -111,13 +111,24 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
 
  (OPCODE)
 
- Die ISA-Befehlsebene (x86_64, ARM64, RISC-V inkl. Register-/Befehlszuordnung).
+ - Die ISA-Befehlsebene (x86_64, ARM64, RISC-V inkl. Register-/Befehlszuordnung).
+ - bzw. Hex-/Bytewerte
 
  in dem satz den bereich : Register-/Befehlszuordnung) 
  konkretter              : Befehlszuordnung
 
  frage zurück            : zeige eine befehls zurodnung und in wie weit 
                            gibt es register überschneidungen zur abi ?
+
+
+ - bzw. Hex-/Bytewerte
+
+ in dem satz den bereich : bzw. Hex-/Bytewerte
+ konkretter              : Hex
+
+ frage zurück            : bezieht sich das auf mein beispiel oder 
+                           werden hex zahlen mit ausgegeben und 
+                           maschinencode ?
 
  ------------------------------------------------------------------------------
 
