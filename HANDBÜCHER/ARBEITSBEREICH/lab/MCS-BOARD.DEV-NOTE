@@ -76,12 +76,22 @@
 ## 1. TASTATUR SYMBOLE ENTWICKLUNG | UTF EBENE
 ## 1.1 EINZELZEICHEN
 
+ # GENERAL EBENE 
+ 
+ - ¡ PRÄFIX
+ + ¡ PLUS
+ # ¡ LEERRAUM
  ¡ ¡ ISTGLEICH
+
+ # ALU EBENE 
 
  ×× ¡ MAL 
  ÷÷ ¡ GETEILT 
  ++ ¡ PLUS 
  -- ¡ MINUS
+ == ¡ ISTGLEICH
+
+ # KOMPONENTEN EBENE 
 
  — ¡ PIPE CONNECTOR 
  [ ¡ PROTEIN KLAMMER ANFANG
@@ -104,9 +114,7 @@
  : ¡ PLASK BSK-ID
  = ¡ PLASK EINHEITEN
 
- - ¡ PRÄFIX
- + ¡ PLUS
- # ¡ LEERRAUM
+
 
 ###====================================|====================================###
 ## 2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
