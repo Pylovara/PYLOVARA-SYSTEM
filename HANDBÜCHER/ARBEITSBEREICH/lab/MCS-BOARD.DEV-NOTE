@@ -96,6 +96,13 @@
  ++ ¡ PLUS 
  -- ¡ MINUS
  == ¡ ISTGLEICH
+ ------------------
+# %% ¡ PROZENTUAL
+# =< ¡ KLEINER ALS
+# => ¡ GRÖ0ER ALS
+# =/ ¡ DIFFERENZ
+# (UND BLOCKVERSCHIEBUNG)
+ ------------------
 
  # KOMPONENTEN EBENE 
 
