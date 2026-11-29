@@ -30,6 +30,18 @@ Kernel-/Treiber-Anbindungen.
 hat eigene Schnittstellen-Verträge (ABI/Protokolle), während 
 Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
 
+###############################################################################
+
+ spezalisierungs fragen : 
+
+ Die ISA-Befehlsebene (x86_64, ARM64, RISC-V inkl. Register-/Befehlszuordnung).
+
+ in dem satz den bereich :  Register-/Befehlszuordnung) 
+ konkretter              :  Befehlszuordnung
+
+
+
+
 
 ###############################################################################
 
