@@ -1,7 +1,5 @@
-################### TASTATUR SYMBOLE ENTWICKLUNG | UTF EBENE ###################
-
-1. EINZELZEICHEN
-
+###=================TASTATUR SYMBOLE ENTWICKLUNG | UTF EBENE================###
+## 1. EINZELZEICHEN
 
 ¡ ¡ ISTGLEICH
 
@@ -31,29 +29,26 @@
 : ¡ PLASK BSK-ID
 = ¡ PLASK EINHEITEN
 
-################################################################################
+###====================================|====================================###
+## 2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
 
-2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
+ —[ ¡ CONNECTOR + PROTEIN KLAMMER ANFANG
 
+ Ø( ¡
+ )Ø ¡
 
- —[ = CONNECTOR + PROTEIN KLAMMER ANFANG
-
- Ø(  
- )Ø  
-
- ):  
- :(  
+ ): ¡
+ :( ¡
    
- :Ø  
- Ø:   
+ :Ø ¡
+ Ø: ¡
 
-################################################################################
+###====================================|====================================###
+## 3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 
+## 3.1 COURSER UND ODER PLATZIERUNG ^ 
 
-3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 
-3.1 COURSER UND ODER PLATZIERUNG ^ 
 
+ —[^]         ¡ CONNECTOR + PROTEIN KLAMMER ANFANG + PROTEIN KLAMMER ENDE
 
- —[^]       = CONNECTOR + PROTEIN KLAMMER ANFANG + PROTEIN KLAMMER ENDE
-
- ÷ Ø(^): ^ :Ø = 
- ± Ø: ^ :(^)Ø = 
+ ÷ Ø(^): ^ :Ø ¡ NITROX EXTRAKTOR + 
+ ± Ø: ^ :(^)Ø ¡ NITROX INJEKTOR
