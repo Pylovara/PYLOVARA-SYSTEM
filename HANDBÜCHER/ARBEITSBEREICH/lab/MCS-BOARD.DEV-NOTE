@@ -6,8 +6,17 @@
 [ = PROTEIN KLAMMER ANFANG
 ] = PROTEIN KLAMMER ENDE
 
+< = NECTAR RETRON
+> = NECTRA PATRON
 
+· = ICTUS 
 
+÷ = NITROX EXTRAKTOR
+± = NITROX INJEKTOR
+
+Ø = FEED
+( = RAM KLAMMER ANFANG
+) = RAM KLAMMER ENDE
 
 
 ################################################################################
@@ -31,7 +40,7 @@
 
 3.1 COURSER PLATZIERUNG ^ 
 
-—[^]
+—[^] = CONNECTOR + PROTEIN KLAMMER ANFANG + PROTEIN KLAMMER ENDE
 
 
 
