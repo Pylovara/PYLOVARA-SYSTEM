@@ -40,7 +40,8 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
  in dem satz den bereich : Register-/Befehlszuordnung) 
  konkretter              : Befehlszuordnung
 
- frage zurück            : 
+ frage zurück            : zeige eine befehls zurodnung und in wie weit 
+                           gibt es register überschneidungen zur abi ?
 
  ------------------------------------------------------------------------------
 
@@ -53,7 +54,9 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
  in dem satz den bereich : Registerzuordnung, Datenlayout, Firmware-/UEFI-/
  konkretter              : Registerzuordnung, Datenlayout
 
- frage zurück            : 
+ frage zurück            : zeige ein datenlayou und in wie weit 
+                           Registerzuordnung ? gibt es da überschneidungen 
+                           mit dem opcode register ? 
 
  ------------------------------------------------------------------------------
 
