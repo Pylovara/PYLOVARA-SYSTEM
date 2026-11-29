@@ -68,14 +68,79 @@
  MAL WEG , SONNST VERDISKUITIERE ICH MICH IM RAHM BEREICH, DER 
  IN DEM ASPEKT SCHON LANGE GEKLÄRT IST . 
 
+ so ... der erste durchgang wäre damit erstmal klar ... nächste ki ... 
+
+ so wie sich die sache aber entwickelt , wird opcode nicht zwangs bedingt 
+ benötigt ... ist nur ein weitere assembly tooling auf anderer ebene .. 
+ ich such den sinn der opcodes noch raus , scheint aber nur einen zugeben 
+ der benötigt wird = isa bindung 
+
+ ram abruf und speicher erledigt der tws kernel selber also naturell 
+ die mutter sprache mcs ... dazu brauchs kein tooling set .. 
+
+ das was wiederum noch explizit heraus gefragt werden muss sind die speicher 
+ zuweisungen innerhalb der isa ... 
+
+ ich sehe das aber eher so das das teils mathematische zuweisungen sind 
+ und sprung befehle ... beides kommen in die alu ... also ist das thema 
+ quasi obsolet ... 
+
+ ABER !!! 
+
+ da kommt mir ein gedanke 
+
+ alu programmierung 
+
+ es wäre gar nicht mal so dumm PROTEINE 
+ ZU VERBINDEN ... 
+
+ für alu programmierungen 
 
 
+ <· »—[×:   :×]«
+    »—[×:   :×]«
+    »—[×:   :×]«
+    »—[×:   :×]«
+
+    und damit das als ein workspave gilt und alle proteine 
+    als eine einzige gezählt werden benötigt es einen 
+
+    protein direkte bindungs komponente ! 
+
+    ich nehme erstmalö stern , den das zeichen muss noch gewählt werden 
+
+ <· »—[×:   :×]«
+     *
+    »—[×:   :×]«
+     *
+    »—[×:   :×]«
+     *
+    »—[×:   :×]«
+
+somit gilt sie als ein protein und ich kann nahtlis daran das übliche 
+setup schließen 
+
+ <· »—[×: ^ :×]«
+     *
+    »—[×: ^ :×]«
+     *
+    »—[×: ^ :×]«
+     *
+    »—[×: ^ :×]«
+     <·¤ »—[{BXMK}]« 
+
+ somit wäre die alu programmierungs eben dann vollständig nutzbar . 
 
 
+würde zum jetzigen stand der dinge heißen : 
 
+ such einen verwendungs zweck für die opcode sektion, den sonnst darfste 
+ löschen und die verbundungen umtragen ... 
 
+ dann erstell die neue komponente im lexikon als name und lass die seite 
+ noch leer bzw erstell sie erst noch nicht ... 
 
-
+ die komponente ist so extrem klein das sie schnell geschrieben wäre . 
 
 
 
