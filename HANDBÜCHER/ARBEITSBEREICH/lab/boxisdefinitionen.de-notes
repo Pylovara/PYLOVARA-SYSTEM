@@ -112,23 +112,23 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
  (OPCODE)
 
  - Die ISA-Befehlsebene (x86_64, ARM64, RISC-V inkl. Register-/Befehlszuordnung).
- - bzw. Hex-/Bytewerte
 
  in dem satz den bereich : Register-/Befehlszuordnung) 
- konkretter              : Befehlszuordnung
+ konkreter               : Befehlszuordnung
 
  frage zurück            : zeige eine befehls zurodnung und in wie weit 
                            gibt es register überschneidungen zur abi ?
 
 
- - bzw. Hex-/Bytewerte
+ - Maschinenbefehls (Operation Code), der der CPU sagt, welche Operation 
+   ausgeführt werden soll (z. B. Addition, Sprung, Laden, Speichern, 
+   Systemaufruf-Instruktion)
 
- in dem satz den bereich : bzw. Hex-/Bytewerte
- konkretter              : Hex
+ in dem satz den bereich : 
+ konkreter               : 
 
- frage zurück            : bezieht sich das auf mein beispiel oder 
-                           werden hex zahlen mit ausgegeben und 
-                           maschinencode ?
+ frage zurück            : 
+
 
  ------------------------------------------------------------------------------
 
@@ -139,7 +139,7 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
  – nicht pauschal „alle Geräteadressen“).
 
  in dem satz den bereich : Registerzuordnung, Datenlayout, Firmware-/UEFI-/
- konkretter              : Registerzuordnung, Datenlayout
+ konkreter              : Registerzuordnung, Datenlayout
 
  frage zurück            : zeige ein datenlayout und in wie weit 
                            Registerzuordnung ? gibt es da überschneidungen 
@@ -149,12 +149,22 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
 
  (MACODE)
 
- Die rohe Bit-/Byte-Repräsentation im Speicher
+ - Die rohe Bit-/Byte-Repräsentation im Speicher
 
  in dem satz den bereich : rohe Bit-/Byte-Repräsentation im Speicher
- konkretter              : rohe Bit-/Byte-Repräsentation
+ konkreter              : rohe Bit-/Byte-Repräsentation
 
  frage zurück            : geht das in beide richtungen ? 
+
+
+ - bzw. Hex-/Bytewerte
+
+ in dem satz den bereich : bzw. Hex-/Bytewerte
+ konkreter               : Hex
+
+ frage zurück            : bezieht sich das auf mein beispiel oder 
+                           werden hex zahlen mit ausgegeben und 
+                           maschinencode ?
 
 ###############################################################################
 
