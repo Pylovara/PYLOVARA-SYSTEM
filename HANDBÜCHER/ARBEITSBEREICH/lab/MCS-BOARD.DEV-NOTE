@@ -77,7 +77,7 @@
 ## 1.1 EINZELZEICHEN
 
  # GENERAL EBENE 
- 
+
  - ¡ PRÄFIX
  + ¡ PLUS
  # ¡ LEERRAUM
@@ -114,7 +114,9 @@
  : ¡ PLASK BSK-ID
  = ¡ PLASK EINHEITEN
 
-
+ £ ¡ ZYTRON 
+ › ¡ OUTPUT
+ ‹ ¡ INPUT
 
 ###====================================|====================================###
 ## 2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
