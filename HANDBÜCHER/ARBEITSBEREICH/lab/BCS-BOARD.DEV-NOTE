@@ -1,0 +1,40 @@
+################### TASTATUR SYMBOLE ENTWICKLUNG | UTF EBENE ###################
+
+1. EINZELZEICHEN
+
+— = PIPE CONNECTOR 
+[ = PROTEIN KLAMMER ANFANG
+] = PROTEIN KLAMMER ENDE
+
+
+
+
+
+################################################################################
+
+2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
+
+—[ = CONNECTOR + PROTEIN KLAMMER ANFANG
+
+
+
+
+
+
+
+
+
+
+################################################################################
+
+3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 
+
+3.1 COURSER PLATZIERUNG ^ 
+
+—[^]
+
+
+
+
+
+
