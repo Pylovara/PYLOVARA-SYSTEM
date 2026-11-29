@@ -50,7 +50,7 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
 
  ------------------------------------------------------------------------------
 
- 
+
 
 
 
@@ -62,3 +62,15 @@ berücksichtigung bei proteine :
    - boxi bereiche explizit für einzel boxi schreibweisen bedenken 
 
  - boxis tabellen explizit nur für einen zweck zuweise 
+
+###############################################################################
+
+ zurdnung festlegen : 
+
+ - syscall 
+   = nur anruf + übergabe 
+   
+   - rückgabe 
+     = nectar-ictus-kern-nr-interne-ausgabe zu protein + boxi text 
+
+
