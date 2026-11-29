@@ -17,4 +17,6 @@ Der konkrete Kernel-Aufruf-Mechanismus (Aufrufnummer
 
 berücksichtigung bei proteine : 
 
- 
+ - analyse der konflikte 
+   - boxi bereiche explizit für einzel boxi schreibweisen bedenken 
+
