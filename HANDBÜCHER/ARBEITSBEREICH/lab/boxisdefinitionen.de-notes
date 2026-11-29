@@ -1,0 +1,20 @@
+ſ (MACODE): 
+Die rohe Bit-/Byte-Repräsentation im Speicher.
+
+º (OPCODE): 
+Die ISA-Befehlsebene (x86_64, ARM64, RISC-V inkl. Register-/Befehlszuordnung).
+
+Ħ (ABI): 
+Übergabe-/Layout- und Schnittstellen-Vertrag (Registerzuordnung, 
+Datenlayout, Firmware-/UEFI-/Schnittstellen-Konventionen 
+– nicht pauschal „alle Geräteadressen“).
+
+, (SYSCALL): 
+Der konkrete Kernel-Aufruf-Mechanismus (Aufrufnummer 
++ Übergabe an den Kernel und Rückgabe).
+
+###############################################################################
+
+berücksichtigung bei proteine : 
+
+ 
