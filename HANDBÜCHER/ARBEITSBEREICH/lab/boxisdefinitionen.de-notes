@@ -39,7 +39,18 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
  in dem satz den bereich :  Register-/Befehlszuordnung) 
  konkretter              :  Befehlszuordnung
 
+ ------------------------------------------------------------------------------
 
+ Übergabe-/Layout- und Schnittstellen-Vertrag (Registerzuordnung, 
+ Datenlayout, Firmware-/UEFI-/Schnittstellen-Konventionen 
+ – nicht pauschal „alle Geräteadressen“).
+
+ in dem satz den bereich : Registerzuordnung, Datenlayout, Firmware-/UEFI-/
+ konkretter              : Registerzuordnung, Datenlayout
+
+ ------------------------------------------------------------------------------
+
+ 
 
 
 
