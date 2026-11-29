@@ -142,17 +142,26 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
 
  (ABI)
 
- Übergabe-/Layout- und Schnittstellen-Vertrag (Registerzuordnung, 
- Datenlayout, Firmware-/UEFI-/Schnittstellen-Konventionen 
- – nicht pauschal „alle Geräteadressen“).
+ - Übergabe-/Layout- und Schnittstellen-Vertrag: Registerzuordnung, Datenlayout,
+   Firmware-/UEFI-/Schnittstellen-Konventionen 
+   (nicht pauschal „alle Geräteadressen“).
 
  in dem satz den bereich : Registerzuordnung, Datenlayout, Firmware-/UEFI-/
- konkreter              : Registerzuordnung, Datenlayout
+ konkreter               : Registerzuordnung, Datenlayout
 
  frage zurück            : zeige ein datenlayout und in wie weit 
                            Registerzuordnung ? gibt es da überschneidungen 
                            mit dem opcode register ? 
 
+ - die feste Vereinbarung, wie zwei Seiten miteinander reden, 
+   ohne neu kompilieren zu müssen
+
+ in dem satz den bereich : wie zwei Seiten miteinander reden, 
+                           ohne neu kompilieren zu müssen
+ konkreter               : ohne neu kompilieren
+
+ frage zurück            : kann man den bereich eingrenzen ? 
+                           
  ------------------------------------------------------------------------------
 
  (MACODE)
