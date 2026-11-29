@@ -1,3 +1,7 @@
+################################################################################
+## ki hinweise : 
+
+
 ſ (MACODE): 
 Die rohe Bit-/Byte-Repräsentation im Speicher.
 
@@ -12,6 +16,20 @@ Datenlayout, Firmware-/UEFI-/Schnittstellen-Konventionen
 , (SYSCALL): 
 Der konkrete Kernel-Aufruf-Mechanismus (Aufrufnummer 
 + Übergabe an den Kernel und Rückgabe).
+
+Von den Begriffen her brauchst du keine fünfte Kunst-Schublade, 
+weil MACODE, OPCODE, ABI und SYSCALL bereits vier echte, 
+unterschiedliche Ebenen treffen. Wohl aber musst du in deiner 
+Zuordnung sauber trennen, was bisher gemischt war:
+
+„Treiber-Zuordnungen“ gehören nicht einfach als pauschales Etikett 
+an OPCODE, sondern hängen an Hardware-/Geräte-/Schnittstellen- und 
+Kernel-/Treiber-Anbindungen.
+
+„Geräteadressen“ und „UEFI“ sind keine identischen Dinge: Firmware/UEFI 
+hat eigene Schnittstellen-Verträge (ABI/Protokolle), während 
+Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
+
 
 ###############################################################################
 
