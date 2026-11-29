@@ -463,7 +463,7 @@ Code.
 ###############################################################################
 ## ZUORDNUNG FESTLEGEN VORLÄUFIG !
 
- - syscall 
+ - SYSCALL 
    = nur anruf + übergabe 
    
    - kern bereich anruf + übergabe
@@ -474,7 +474,7 @@ Code.
        = nectar-ictus-kern-nr-interne-ausgabe zu protein + boxi text 
          oder wenn gebraucht andere boxi für weiterführende schreibweisen
 
-
+ ------------------------------------------------------------------------------
 
  - OPCODE 
    =  KOMBINIERTER PROGRAMMIERUNGS BEREICH, NUTZT PRÄFIX ANKER VON SYSTEMEN 
@@ -500,11 +500,15 @@ Code.
      UND NUR EINEN VERWENDUNGSZWECK FREISCHALTEN 
      = ISA BINDUNGSBEFEHL 
 
+ ------------------------------------------------------------------------------
+
  - ABI 
    = FUNKTIONSAUFRUFE DER ISA INSTRUKTIONEN
      = ALLEINIGES MERKMAL 
 
+ ------------------------------------------------------------------------------
 
-
+ - MACODE
+   = ALLEINIGES MERKMAL MASCHINENCODE | KEIN HEX 
 
 ###############################################################################
