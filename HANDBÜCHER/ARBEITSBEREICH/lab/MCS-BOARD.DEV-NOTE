@@ -93,19 +93,23 @@
 : ¡ PLASK BSK-ID
 = ¡ PLASK EINHEITEN
 
+
+
+
+
 ###====================================|====================================###
 ## 2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
 
  —[ ¡ CONNECTOR + PROTEIN KLAMMER ANFANG
 
- Ø( ¡
+ ÷ Ø( ¡ NITRO EXTRAKTOR + FF RAM NR ANFANG
  )Ø ¡
 
  ): ¡
  :( ¡
    
  :Ø ¡
- Ø: ¡
+ ± Ø: ¡
 
 ###====================================|====================================###
 ## 3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 
