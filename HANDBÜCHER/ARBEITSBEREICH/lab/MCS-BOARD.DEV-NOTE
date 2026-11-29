@@ -57,59 +57,62 @@
          QUALITÄT WIRD GEZEICHNET ¡ THOMAS ZIMMERMANN URHEBER UND VATER
 
 ###====================================|====================================###
-## 0. LAYOUT PROTOTYP ( KOMMT NACHTRÄGLICH )
+## LAYOUT PROTOTYP ( KOMMT NACHTRÄGLICH )
 
  ( BILD EINBAUEN )
 
 ###====================================|====================================###
+## 0. DIESE EBENE BETRIFFT NICHT DIE STANDART UTF EBENE UND BESITZT NUR MCS 
+## DEUTUNGEN.
+###====================================|====================================###
 ## 1. TASTATUR SYMBOLE ENTWICKLUNG | UTF EBENE
 ## 1.1 EINZELZEICHEN
 
-¡ ¡ ISTGLEICH
+ ¡ ¡ ISTGLEICH
 
-×× ¡ MAL 
-÷÷ ¡ GETEILT 
-++ ¡ PLUS 
--- ¡ MINUS
+ ×× ¡ MAL 
+ ÷÷ ¡ GETEILT 
+ ++ ¡ PLUS 
+ -- ¡ MINUS
 
-— ¡ PIPE CONNECTOR 
-[ ¡ PROTEIN KLAMMER ANFANG
-] ¡ PROTEIN KLAMMER ENDE
+ — ¡ PIPE CONNECTOR 
+ [ ¡ PROTEIN KLAMMER ANFANG
+ ] ¡ PROTEIN KLAMMER ENDE
 
-< ¡ NECTAR RETRON
-> ¡ NECTAR PATRON
+ < ¡ NECTAR RETRON
+ > ¡ NECTAR PATRON
 
-· ¡ ICTUS 
+ · ¡ ICTUS 
 
-÷ ¡ NITROX EXTRAKTOR
-± ¡ NITROX INJEKTOR
+ ÷ ¡ NITROX EXTRAKTOR
+ ± ¡ NITROX INJEKTOR
 
-Ø ¡ FEED
-( ¡ RAM KLAMMER ANFANG
-) ¡ RAM KLAMMER ENDE
+ Ø ¡ FEED
+ ( ¡ RAM KLAMMER ANFANG
+ ) ¡ RAM KLAMMER ENDE
 
-{ ¡ PLASK KLAMMER ANFANG
-} ¡ PLASK KLAMMER ENDE
-: ¡ PLASK BSK-ID
-= ¡ PLASK EINHEITEN
+ { ¡ PLASK KLAMMER ANFANG
+ } ¡ PLASK KLAMMER ENDE
+ : ¡ PLASK BSK-ID
+ = ¡ PLASK EINHEITEN
 
-
-
-
+ - ¡ PRÄFIX
+ + ¡ PLUS
+ # ¡ LEERRAUM
 
 ###====================================|====================================###
 ## 2. HALBZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE
 
  —[ ¡ CONNECTOR + PROTEIN KLAMMER ANFANG
 
- ÷ Ø( ¡ NITRO EXTRAKTOR + FF RAM NR ANFANG
- )Ø ¡
+ ÷ Ø( ¡ NITROX EXTRAKTOR + FF RAM NR ANFANG
+ )Ø   ¡ 
 
- ): ¡
- :( ¡
+ ):   ¡
+ :(   ¡
    
- :Ø ¡
- ± Ø: ¡
+ :Ø   ¡
+ ± Ø: ¡ NITROX INJEKTOR + FT ABLAGE AKTUALISIERUNG
 
 ###====================================|====================================###
 ## 3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 
