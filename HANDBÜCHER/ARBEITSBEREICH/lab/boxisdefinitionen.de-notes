@@ -54,7 +54,7 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
  in dem satz den bereich : Registerzuordnung, Datenlayout, Firmware-/UEFI-/
  konkretter              : Registerzuordnung, Datenlayout
 
- frage zurück            : zeige ein datenlayou und in wie weit 
+ frage zurück            : zeige ein datenlayout und in wie weit 
                            Registerzuordnung ? gibt es da überschneidungen 
                            mit dem opcode register ? 
 
