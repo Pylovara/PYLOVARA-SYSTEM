@@ -187,7 +187,71 @@ PONTIFEX (PONTIS) UND DIES IST ELEMENTAR WICHTIG FÜR DIE RICHTIGKEIT DER PAPIER
 
  DIE BOXIS HIER SIND SCHON SPEZIFIZIERT : 
 
- 
+ Æ: {TWS} :Æ
+ &: {EINGABE} :&
+ #: {RAM} :#
+ ĸ: {KOORDI} :ĸ
+ Ŧ: {UTF} :Ŧ
+ ¿: {UEFI} :¿
+ Ŋ: {STROM} :Ŋ
+ $: {PFAD} :$
+ §: {NET} :§ 
+ ¥: {FUNKTION} :¥
+ ': {SHELL}: ' 
+ ": {TEXT} :"
+ ×: {ALU} :×
+ ~: {MCD} :~
+
+ DIESE WIEDERUM HABEN NOCH EIN PROBLEM : 
+
+ ,: {SYSCALL} :,
+ º: {OPCODE} :
+ ſ: {MACODE} :ſ
+ Ħ: {ABI} :Ħ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
