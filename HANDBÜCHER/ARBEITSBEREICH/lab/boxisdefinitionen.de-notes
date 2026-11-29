@@ -124,11 +124,19 @@ Geräteadressen/MMIO/Ports Speicher-/Bus-Adressierungen sind.
    ausgeführt werden soll (z. B. Addition, Sprung, Laden, Speichern, 
    Systemaufruf-Instruktion)
 
- in dem satz den bereich : 
- konkreter               : 
+ in dem satz den bereich : (z. B. Addition, Sprung, Laden, Speichern, 
+                           Systemaufruf-Instruktion)
 
- frage zurück            : 
+ konkreter               : Addition, Sprung, Laden, Speichern, 
+                           Systemaufruf-Instruktion 
 
+ frage zurück            : das heißt wie sprechen hier von eine, sektor 
+                           der schon eine programmiersprachen selbst ist ?
+                           den wenn ich höre das man in opcode gleich alu 
+                           plus laden und speichern von ram adressierungen 
+                           plus systemaufrufe quasi zusammen stellt, dann 
+                           sprechen wir bei opcode von einer eigenständigen 
+                           programmierungs ebene . richtig ? 
 
  ------------------------------------------------------------------------------
 
