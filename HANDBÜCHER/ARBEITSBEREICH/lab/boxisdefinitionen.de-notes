@@ -199,8 +199,21 @@ berücksichtigung bei proteine :
  - syscall 
    = nur anruf + übergabe 
    
-   - rückgabe 
-     = nectar-ictus-kern-nr-interne-ausgabe zu protein + boxi text 
-       oder wenn gebraucht andere boxi für weiterführende schreibweisen
+   - kern bereich anruf + übergabe
+     = Programm/Kontext | Dienste des Kernels 
+       (Speicher, Datei/Gerät, Prozess, Zeit, Netzwerk)
+
+     - rückgabe 
+       = nectar-ictus-kern-nr-interne-ausgabe zu protein + boxi text 
+         oder wenn gebraucht andere boxi für weiterführende schreibweisen
+
+
+
+
+
+
+
+
+
 
 ###############################################################################
