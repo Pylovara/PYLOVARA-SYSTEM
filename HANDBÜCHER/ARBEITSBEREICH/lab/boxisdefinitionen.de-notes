@@ -343,10 +343,18 @@ Code.
 ################################################################################
 ## SPEZIALISIERUNGSFRAGEN 2 
 
- - 
+ - Dass OPCODE Addition, Sprünge, Laden/Speichern und Systemaufruf-Befehle 
+   umfasst, liegt daran, dass eine CPU überhaupt nur diese Grundklassen von 
+   Befehlen ausführen kann. Eine Programmiersprache (wie MCS oder C) abstrahiert 
+   darüber, strukturiert Abläufe und übersetzt sie letztlich auf die konkreten 
+   Befehle und Opcodes der Ziel-ISA.
 
- in dem satz den bereich : 
- konkreter               : 
+ in dem satz den bereich : Eine Programmiersprache (wie MCS oder C) abstrahiert 
+                           darüber, strukturiert Abläufe und übersetzt sie 
+                           letztlich auf die konkreten Befehle und Opcodes der 
+                           Ziel-ISA.
+
+ konkreter               : letztlich auf die konkreten Befehle
 
  frage zurück            : 
 
@@ -452,7 +460,7 @@ Code.
  - boxis tabellen explizit nur für einen zweck zuweise 
 
 ###############################################################################
-## ZUORDNUNG FESTLEGEN 
+## ZUORDNUNG FESTLEGEN VORLÄUFIG !
 
  - syscall 
    = nur anruf + übergabe 
@@ -486,6 +494,10 @@ Code.
    ISA ANSTEUERUNG BEFEHSL PRÄFIXES  = ALU 
    = COMBINATION VON BEIDEN = OPCODE PROGRAMMIERUNGS EBENE 
    !- BEI BENÖTIGUNG DIREKTE ANBIENDUNG ZU MACODE BOXI 
+
+   - ALTERNATIV = OPCODE LEDIGLICH AN DIE ISA BINDUNG DES DATENSATZES BINDEN 
+     UND NUR EINEN VERWENDUNGSZWECK FREISCHALTEN 
+     = ISA BINDUNGS BEFEHL 
 
 
 
