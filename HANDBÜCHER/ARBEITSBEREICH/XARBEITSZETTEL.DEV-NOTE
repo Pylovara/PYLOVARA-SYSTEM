@@ -72,14 +72,14 @@
 
  eher mit dem ram klammern zusammen scheißen 
 
- Ø(  führend
- )Ø  tragend
+ Ø(  führend ram klammer anfang
+ )Ø  tragend ram klammer ende
 
- ):  führend
- :(  tragend
+ ):  führend ram klammer ende ablage anfang
+ :(  tragend aktualisierend ende ram klammer anfang
    
- :Ø  führend
- Ø:  tragend
+ :Ø  führend ablage ende
+ Ø:  tragend aktualisierend anfang 
 
  Ø(nr): ablage :Ø
  Ø: aktualisierend :(nr)Ø
