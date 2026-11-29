@@ -138,7 +138,7 @@
 
  ¤¤   ¡ AUSGABE + AUSGABE IST EXTERNE AUSGABE
 
- ««   ¡ PLUS IMPULS ZUSATZ ANFANG
+ ««   ¡ PLUSIMPULS ZUSATZ ANFANG
 
  ÷ Ø( ¡ NITROX EXTRAKTOR + FF RAM NR ANFANG
  )Ø   ¡ 
@@ -154,15 +154,17 @@
 
 ###====================================|====================================###
 ## 3. VOLLZEICHEN DIE UNTER EINEM TASTENDRUCK ENTSTEHEN | UTF EBENE 
-## 3.1 COURSER UND ODER PLATZIERUNG ^ 
+## 3.1 COURSER UND ODER PLATZIERUNG ^ | LINKS NACH RECHTS BEI MEHRFACH 
 
 
- —[^]         ¡ CONNECTOR + PROTEIN KLAMMER ANFANG + PROTEIN KLAMMER ENDE
+  —[^]           ¡ CONNECTOR + PROTEIN 
+ »—[^]«««~:^:~ «   PLUSIMPULS + PROTEIN + BXHT-ALU
 
- ÷ Ø(^): ^ :Ø ¡ NITROX EXTRAKTOR + 
- ± Ø: ^ :(^)Ø ¡ NITROX INJEKTOR
 
- {^}          ¡ PLASK 
+  ÷ Ø(^): ^ :Ø   ¡ NITROX EXTRAKTOR + FF FÜHRENDER FEED
+  ± Ø: ^ :(^)Ø   ¡ NITROX INJEKTOR + FT TRAGEND FEED
+
+  {^}            ¡ PLASK 
  
 
 ###====================================|====================================###
