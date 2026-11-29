@@ -42,159 +42,34 @@
  SPÄTER WEITER .... JETZT ERSTMAL SACHEN VON A NACH B BRINGEN.                                                          
 --------------------------------------------------------------------------------
 
- SO ... SCHEIẞ DRAUF ... ICH SCHREIB ES ONLINE ... 
+ so ... ich hätte nicht gedacht das dass so den kopf zu macht .. 
 
- BEI MIR WIRD NICHT GELOGEN AUCH WENN ICH WEIS DAS KONZERNE SICH 
- DIE INFOS ZUSPIELEN LASSEN ... 
+ aber ich lass die zusammen tragungen mal auf mich wirken ... 
+ außerdem haben wir sonnstag ... ich gehe das nach dem schlafen durch .. 
 
- IST ABER MIR GERADE SCHEIẞ EGAL , DEN KEINER WIRD DAS SYSTEM STOPEN ! 
+ ich schein doch nicht so fitt zu sein wie ich dachte ... 
+ aber es kristalisiert sich immer mehr heraus ... 
 
- ICH LASS MIR ZEIT UND MUSS NOCH PAAR ASPEKTE EINBRINGEN .. 
+ opcode spezialiseren .... abi geräte adressierungen ... 
 
- DA ICH NICHT WIE DIE GELDER HABE UND MITARBEITE UM DAS ORDENTLICH 
- IN EINEM EIGENEN MEETING MIT MEINEN JUNGS UND MÄDELS DURCH ZU ARBEITEN 
+ pfad boxi plus eingabe öffnungs zustände 
+ oder net plus eingabe ... usw 
 
- MUSS ICH ZWANG BEDIONGT AUF KI SYSTEME ZURÜCK GREIFEN ... WAS JETZT ANSICH KEINE 
- GROẞE PROBLEMATIK DARSTELLT . 
+ macode explizit macode 
 
- ABER ES IST WIE ES IST UND DA BEIST DIE MAUS KEIN FADEN HAB .. 
+ und abi als hub adressierung nutzen ... 
 
- ANSONNSTEN FOREN DURCHSUCHEN ... WÜRDE JETZT WEGEN EINE ZORDNUNGS FRAGE 
- ABER IMENZ VIEL ZEIT KOSTEN UND DIE INFOS SIND TRIVIAL ... 
+ der rest wöäre dann alu programmierung 
+ und nitrox feed nutzung plus nectar ausgabe intern allgemein 
+ und extern wenn funktionen aufgerufen und abgerufen werden .. 
 
- ABER ERST MAL EIN KAFFE .... ICH BRAUCH BENZIN IM BLUT ... 
-
- ICH WÜRDE SAGEN ICH LASS NITROX UND FEED WIE DIE SETZUNG BOXIS RAM 
- MAL WEG , SONNST VERDISKUITIERE ICH MICH IM RAHM BEREICH, DER 
- IN DEM ASPEKT SCHON LANGE GEKLÄRT IST . 
-
- so ... der erste durchgang wäre damit erstmal klar ... nächste ki ... 
-
- so wie sich die sache aber entwickelt , wird opcode nicht zwangs bedingt 
- benötigt ... ist nur ein weitere assembly tooling auf anderer ebene .. 
- ich such den sinn der opcodes noch raus , scheint aber nur einen zugeben 
- der benötigt wird = isa bindung 
-
- ram abruf und speicher erledigt der tws kernel selber also naturell 
- die mutter sprache mcs ... dazu brauchs kein tooling set .. 
-
- das was wiederum noch explizit heraus gefragt werden muss sind die speicher 
- zuweisungen innerhalb der isa ... 
-
- ich sehe das aber eher so das das teils mathematische zuweisungen sind 
- und sprung befehle ... beides kommen in die alu ... also ist das thema 
- quasi obsolet ... 
-
- ABER !!! 
-
- da kommt mir ein gedanke 
-
- alu programmierung 
-
- es wäre gar nicht mal so dumm PROTEINE 
- ZU VERBINDEN ... 
-
- für alu programmierungen 
+ ... das klingt alles sehr gut zur zeit ... 
 
 
- <· »—[×:   :×]«
-    »—[×:   :×]«
-    »—[×:   :×]«
-    »—[×:   :×]«
+ aber ich muss das jetzt erstmal verarbeiten im kopf .. 
+ vor allem mit allem durchgehen in gedanken ... 
 
-    und damit das als ein workspave gilt und alle proteine 
-    als eine einzige gezählt werden benötigt es einen 
-
-    protein direkte bindungs komponente ! 
-
-    ich nehme erstmalö stern , den das zeichen muss noch gewählt werden 
-
- <· »—[×:   :×]«
-     *
-    »—[×:   :×]«
-     *
-    »—[×:   :×]«
-     *
-    »—[×:   :×]«
-
-somit gilt sie als ein protein und ich kann nahtlis daran das übliche 
-setup schließen 
-
- <· »—[×: ^ :×]«
-     *
-    »—[×: ^ :×]«
-     *
-    »—[×: ^ :×]«
-     *
-    »—[×: ^ :×]«
-     <·¤ »—[{BXMK}]« 
-
- somit wäre die alu programmierungs eben dann vollständig nutzbar . 
-
-
-würde zum jetzigen stand der dinge heißen : 
-
- such einen verwendungs zweck für die opcode sektion, den sonnst darfste 
- löschen und die verbundungen umtragen ... 
-
- dann erstell die neue komponente im lexikon als name und lass die seite 
- noch leer bzw erstell sie erst noch nicht ... 
-
- die komponente ist so extrem klein das sie schnell geschrieben wäre . 
-
-
- da es ja grundsätzlich nicht möglich sein soll das der kopf bereich 
- und der fußbereich miteinander connectet , gerade wegen den anschlüssen der 
- komponenten ... brauch dafür die schnittstelle extra .. 
-
- wäre aber sinnvoll ... 
-
- ich dulde keine leeraum geschrieben sektionen ... 
- zucht und ordnung .. 
-
-
- so jetzt kurz den kopf frei blasen und das gerade gelesene verarbeiten 
- und im gehirn schonmal etwas neu sortieren ... 
-
- danach nochmal durch lesen , die gegenfragen aufsetzen . 
- nochmal den output gegenprüfen ... 
-
- danach die vorläugen endergebnise für mich unterhalb notieren .. 
-
- danach das selbe spiel nochmal mit den anderen ki instanzen .. 
-
- das wird auf jedenfall eine laaaaaange nacht ... 
-
- und das muss sein , das ist wichtig ... 
-
- jeder bereich hat seine aufgabe und keine der bereiche hat zwei ... 
-
-
- und ich bin da extrem streng ... ich muss die fehl entwicklungen 
- der vergangenheit aussortieren und sie geordnet einbringen . 
-
- mcs wird die mutter aller programmiersprachen und wird low wie high 
- level ineinander vereinen ... 
-
- und von wegen high level sprache * lach* 
-
- aber gut ... ich hab jetzt auch extrem viel außen vor gelassen ... 
- das wird der grund sein ... 
-
- by to way : 
-
- das wäre jetzt mit der neuen komponente eine sache für die nächste 
- version *lach* 
-
- ich komm von dem version problem einfach ums verrecken nicht raus .. 
-
-
- also wer sich den scheiß je ausgedacht hat gehört erschossen XD 
-
- das ist wie ein backstein am fuß ... ohne witz *lach*
-
-
-
+ aber das wird gut .... sogar extrem gut ... 
 
 
 
