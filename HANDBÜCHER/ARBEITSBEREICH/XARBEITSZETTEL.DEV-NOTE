@@ -59,17 +59,30 @@
  GANZ GEMÜTLICH ... KEIN STRESS ... DAS WIRD EIN LANGE GEMÜTLICHE ARBEITSTATG 
  BIS SPÄT IN DEN MONTAG MORGEN REIN ... 
 
+ ICH WERDE WARSCHEINLICH DIE FEED ETWAS UMÄNDERN ... 
 
+ DA DER CONNECTOR DARIN IST UND DAS WÄRE ZWAR MÖGLICH DIREKT IN DEN RAM 
+ REIN ZU PROGRAMMIEREN ABER DIE OPTION SOLLTE GUT ÜBERLEGT SEIN UND AUF JEDENFALL 
+ EINE MICRO PROGRAMMIERUNGSSCHICHT MIT SICH ZIEHEN ... 
 
+ DAHER WERDE ICH WARSCHEINS 
 
+ Ø— feed führen anfang 
+ und —Ø feed tragen ende 
 
+ eher mit dem ram klammern zusammen scheißen 
 
+ Ø(  führend
+ )Ø  tragend
 
+ ):  führend
+ :(  tragend
+   
+ :Ø  führend
+ Ø:  tragend
 
-
-
-
-
+ Ø(nr): ablage :Ø
+ Ø: aktualisierend :(nr)Ø
 
 
 
