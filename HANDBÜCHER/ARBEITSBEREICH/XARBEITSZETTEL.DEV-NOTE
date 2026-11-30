@@ -106,6 +106,38 @@
 
  das wird extrem gut 
 
+ gut ... ich hab beschlossen das thema opcodes noch mehr zu beleuchten 
+ und den einsatz gebiet der abi einzukreisen ... 
+
+ macode ist schon definiert ... ich wschreib die seite bei zeit gemütlich . 
+
+
+ was wichtiger ist ist das opcodes auch beim assembly genutzt werden 
+ und teils dezimal zahlen aus hex zahlen generieren ... 
+
+ das problem dahinter ist das es mathematisch eine fehler problematik gibt 
+ und das liegt bei der umrechnungs methode .... 
+
+ das heißt ich muss dezimal selbst nur für die alu möglich machen 
+ damit ich den selben effeckt hin bekomme wie die assembly programmierung .. 
+
+ das ganze kann sich jetzt gut und gern noch eins zwei wochen ziehen 
+ den das ist keine leichte lektüre ... 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #==================# ZWISCHEN-SPEICHER
 /	Pfad-Trennzeichen (Unix/Linux)
