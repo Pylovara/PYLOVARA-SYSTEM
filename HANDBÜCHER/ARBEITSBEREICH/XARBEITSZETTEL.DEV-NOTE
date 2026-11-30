@@ -159,6 +159,89 @@
  wo er hin gehört ! 
 
 
+ klar ist das die mcs-bibliothek dann schluss endlich 
+ ein alu update bekommt und das im aspekt 
+
+ mathe 
+ sprung 
+ bit tausch 
+
+ der rest ist vorhanden und muss jetzt lediglich nur geschrieben werden 
+ und zwar mit den verbesserten waben aus der gesamten vor entwicklung . 
+
+ ich bin mir extrem sicher mittlerweile , das der tws eine bombe wird ! 
+
+ und er wird ausnahmlos nur MCS unterstützen , weil mcs durch den tws 
+ jede verdammte driver art und isa bindung garantieren kann und dadurch 
+ jede form von egal was an emulatoren , erzeuegen . 
+
+ es gibt schlicht und ergreifend keinen einzigen grund mehr 
+ auch nur im entferntesten darüber nach zu denken , irgend welche 
+ andere sprachen nativ mit zu implementieren ... 
+
+ den es lassen sich transaktionsraghmen schreiben die grundsätzlich 
+ alles haben .... 
+
+ und das schönste an der sache ist, das sie funktion für funktion 
+ in 4 stufen geschrieben werden können . 
+
+ inklusive nativ .... keine indirekte abstraktionen mehr .. 
+
+ kein assembly zu c compiler , von dort aus für pythion 
+ einen c interpreter ... oder ähnliche geschichten .. 
+
+ grundsätzlich basiert 90% der welt auf C fork sprachen mit der C block 
+ logik und der C präfix nutzung wie auch der C operanden und operatoren 
+ erklärung , wie auch die schreibweise . 
+
+ zigs und rust sind C pflaster ! 
+
+ Python ist ein C interpreter oder vielleicht sogar mittlerweile C compiler unterlegter 
+ bullshit . 
+
+ html ist nicht mal eine Sprache sondern nur ein interpreter 
+ Pearl ist C# basiert und nur ein Plaster 
+
+ und alle 3 kernel = Minix|Linux|BSD(unix selbst wird ja nicht mehr verwendet)
+
+ sind Frankenstein Kernel .... bischen davon ... bischen hier von .. 
+
+ das sind Topd Geburten seid dem sie existieren ! 
+
+ ich werde den ersten sauberen kernel abliefern der je designed und geschrieben wurden ! 
+
+ Unix alleine wäre in dem fall der würde Vorfolgende Kernel überhaupt 
+ auf elektronischer basis ! 
+
+ DAs wars ..... und ich bin dem ziel näher als jemals zuvor ... 
+
+ ich kümmere mich jetzt um diese wichtigen aspekte und dann ist schicht im schacht ! 
+
+ ich verlängere die ausgabe auf Februar ende ! 
+
+ ich werde kein zeitdruck dulden und ein unordentliches Datenblatt führen , ums verrecken nicht ! 
+
+ lieber mehr zeit für das was zählt , statts zeitdruck geschichten hinterher zu jammern . 
+
+
+ diese ausgabe wird die beste und mathematisch beweisbarste die ich abliefere 
+ und sie ist mit nichts zu vergleichen sondern eine unciat arbeit ! 
+
+ ich arbeite nicht an einer sprache , sondern an zwei 
+ und die eine trägt die andere und das muss so sein ! 
+
+ und ich arbeite modular um spätere kundenwünschen für 
+ andere zwecke im tws , anbieten zu können . 
+
+ und ich gehe den richtigen weg , nicht den falschen . 
+
+ ich weis es einfache ... wen john von neumann das hier sehen könnte , 
+ würde er nicken und mit einem strahlen sagen : JA , verdammt nochmal JA !
+
+
+
+
+
 
 
 
