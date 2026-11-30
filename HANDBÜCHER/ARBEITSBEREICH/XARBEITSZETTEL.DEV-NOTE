@@ -124,7 +124,39 @@
  das ganze kann sich jetzt gut und gern noch eins zwei wochen ziehen 
  den das ist keine leichte lektüre ... 
 
- 
+ durch das zuordnen der opcode syscalls macodes und abis 
+
+ ist jetzt ein aspekt klar geworden , den ich extremst sauber 
+ in die mcs syntax einarbeiten kann ! 
+
+ damit wäre low level programmierung grundsätzlich möglich 
+ und das in kombination mit compositoreen , driver , engines 
+ etc ... 
+
+ dadurch wären dann auch emulatoren aller art möglich ... 
+
+ ALL IN ONE .... MCS ! und ja der tws wird es tragen ... 
+
+ vielleicht nicht vollständig in der 00-83 aber ich bin sicher 
+ das ich es in den kommenden versionen dann vollständig hinbekomme 
+ den tws selbst tragend bis zu bare metal ebene zu etablieren . 
+
+ was jetzt extrem wichtig ist ist das heraus arbeiten der komponenten 
+
+ pontifex und molekulator 
+
+ die frage ist jetzt nur ob ich die proteine dann 
+ mit connector und molekulator baue 
+ oder die proteine nur mit connector , ohne molekulator 
+
+ das ganze wäre eine designe frage die sich lediglich auf die spalten 
+ auswirkt aber nicht in der nutzung selbst ... 
+
+ ich werde mich in dem aspekt die nächsten 14 tage extrem rein arbeiten 
+ den das kann der schlüssel werden den ich brauche um den verdammten 
+ assembler vollständig und ausnahmlos auf die mülltonne zu jagen !!! 
+
+ wo er hin gehört ! 
 
 
 
