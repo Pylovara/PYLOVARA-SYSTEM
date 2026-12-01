@@ -1,0 +1,210 @@
+@kernel-nr: 12 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###= SEITEN-SYSTEM-ID : #### ===PYLOVARA-SYSTEM=============================###
+ #      MOLEKULATOR = THE PROTEIN MOLEKULATION HANDLER                       #
+###===========================WICHTIGER-HINWEIS=============================###
+ # DER MOLEULATOR VERBINDET CONNECTOR DER PROTEINE UND SCHLIEẞT SIE ZUSAMMEN #
+ #      ALS EINEN PROTEIN BLOCK DER INNERHALB DESSEN AM FUẞBEREICH ZUM       #
+ #                       KOPFBEREICH ANGESCHLOẞEN WIRD.                      #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡠⢄ KOPFWABE
+
+ KOMPONENTE ⠆⡐⢁⠘ MOLEKULATOR
+
+ KOMPONENTEN-ID ⠆⡐⡠⢈ MO
+
+ BION-NR ⠆⡐⡠⢐ 012
+
+ BION-ID ⠆⡐⡠⣀ MO012
+
+ MASTER-ID ⠆⡐⢁⡄ MA046SU012
+
+ BSK-ID ⠆⡐⡠⢠ MO
+
+ BION ⠆⡐⡠⠘ MO012
+
+ BSK ⠆⡐⡠⠡ MO
+
+ # AXIOM | KEID GLEICH BSK-ID
+ AXIOM ¡ ⠆⡐⡠⢈ Ξ ⠆⡐⡠⢠
+
+ # AXIOM | KOMPONENTE
+ AXIOM ¡ ⠆⡐⢁⠘ ⏍ ⠆⡐⢁⠘
+
+ # AXIOM | MASTER
+ AXIOM ¡ ⠆⡐⢁⡄ ⧑ ⠆⡐⡠⣀
+
+ # AXIOM | KEID + NR = BION-ID
+ AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡠⢐ Ξ ⠆⡐⡠⣀
+
+ # AXIOM | WEITERVERBINDEN
+ AXIOM ¡ ⠆⡐⡠⣀ ⧑ ⠆⡐⢁⠃
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢁⠅ MASTERKERNWABE
+
+ WABEN-ID ⠆⡐⢁⠉ MK
+
+ BION-NR ⠆⡐⢁⠊ 012
+
+ BION-ID ⠆⡐⢁⠃ MK012
+
+ BSK-ID ⠆⡐⢁⠌ MOMK
+
+ BION ⠆⡐⡠⠒ MO012MK012
+
+ BSK ⠆⡐⡠⠔ MOMK
+
+ # AXIOM | KEID + WAID 
+ AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⢁⠉ Ξ ⠆⡐⢁⠌
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⡐⢁⠉ ⧓ ⠆⡐⢁⠊ Ξ ⠆⡐⢁⠃
+
+ # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ AXIOM ¡ ⠆⡐⢁⠃ ⧖⧖ ⠆⡐⡈⢠ ͽ
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡈⣀ HAUPTWABE 
+
+ PROGRAMM-KERN ⠆⡐⡠⠃ ADD
+
+ WABEN-ID ⠆⡐⡠⠅ HT
+
+ BION-NR ⠆⡐⡠⠉ 028
+
+ BION-ID ⠆⡐⡈⢠ HT028
+
+ BSK-KN ⠆⡐⡠⠊ ADD
+
+ BSK-ID ⠆⡐⡠⠌ MOHT-ADD
+
+ BION ⠆⡐⡠⠑ MO012MK012HT028
+
+ BSK ⠆⡐⡈⠔ MOMK+MOHT-ADD
+
+ # AXIOM | KEID + WAID + BSKN
+ AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡠⠅ ⫯ ⠆⡐⡠⠊ Ξ ⠆⡐⡠⠌
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⡐⡠⠅ ⧓ ⠆⡐⡠⠉ Ξ ⠆⡐⡈⢠
+
+ # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ AXIOM ¡ ⠆⡐⡈⢠ ⦳ ⠆⡐⡈⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡈⠢ STARTWABE 
+
+ PROGRAMM-KERN ⠆⡐⡈⠤ ADD
+
+ WABEN-ID ⠆⡐⡈⠰ ST
+
+ BION-NR ⠆⡐⡈⡁ 028
+
+ BION-ID ⠆⡐⡈⠡ ST028
+
+ BSK-KN ⠆⡐⡈⠨ ADD
+
+ BSK-ID ⠆⡐⡈⡂ MOST-ADD
+
+ BION ⠆⡐⡈⡄ MO012MK012HT028ST028
+
+ BSK ⠆⡐⡈⡠ MOMK+MOHT-ADD+MOST-ADD
+
+ # AXIOM | KEID + WAID + BSKN
+ AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡈⠰ ⫯ ⠆⡐⡈⠨ Ξ ⠆⡐⡈⡂
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⡐⡈⠰ ⧓ ⠆⡐⡈⡁ Ξ ⠆⡐⡈⠡
+
+ # TASTEN
+ TASTENCODE ⠆⡐⡈⢁ ALTGR
+ TASTENCODE ⠆⡐⡄⢄ Q
+
+ # AXIOM | SYMBOL BAUEN
+ AXIOM ¡ ⠆⡐⡈⢁ ⦻ ⠆⡐⡄⢄ Ξ ⠆⡐⡄⢈
+
+ # SYMBOLE FERTIG
+ SYMBOLE ⠆⡐⡄⢈ @
+
+ # AXIOM | PRODUKT BAUEN
+ AXIOM ¡ ⠆⡐⡄⢈ Ξ ⠆⡐⡄⢐
+
+ # PRODUKT
+ PRODUKT ⠆⡐⡄⢐ @
+
+ # PRÄFIX 
+ PRÄFIX ⠆⡐⡄⢠ ADDS
+
+ # AXIOM | BSK | KEID + WAID + PR
+ AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡈⠰ ⫯ ⠆⡐⡄⢠ Ξ ⠆⡐⡄⣀
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ BSK-PF ⠆⡐⡄⣀ MOST-ADDS
+
+ # AXIOM | PRÄFIX TAGGEN UND RAM  
+ AXIOM ¡ ⠆⡐⡄⢐ ⥗ ⠆⡐⡄⣀ ⍠ ⠆⡐⡈⠃
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡈⠃ @ MOST-ADDS
+
+ # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ AXIOM ¡ ⠆⡐⡈⠡ ⦳ BIID
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE # BAUWABE 
+
+ PROGRAMM-KERN # NA
+
+ WABEN-ID # BA
+
+ BION-NR # NR
+
+ BION-ID # BIID
+
+ BSK-KN # BSKN
+
+ BSK-ID # BSID
+
+ BION # BION
+
+ BSK # BSK
+
+ # AXIOM | KEID + WAID + BSKN
+ AXIOM ¡ ⠆⡐⡠⢈ ⧓ WAID ⫯ BSKN Ξ BSID
+
+ # AXIOM | BION-ID
+ AXIOM ¡ WAID ⧓ NR Ξ BIID
+
+TOCHTERWABEN-KATEGORIE # MOLEKULATORWABE
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ RA ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT RA 
+
+
+
+
+###====================================|====================================###
+
+
+###====================================|====================================###
+
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM = {NAME}
+ PFAD-BION-ID  = {SYSTEM-ID}
+ PFAD-BION     = {WABEN-PFAD}
+ PFAD-BSK      = {BAUSTEINSCHALTUNGS-PFAD}
+ PLASK-KOMPAKT = {PLASK-SCHALTUNG}
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================### 
+###================================ENDPUNKT=================================###

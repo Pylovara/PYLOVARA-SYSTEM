@@ -44,6 +44,8 @@ MUTTERMODUL # HAUPTWABE
  PS052 = HT003 | 
  PA030 = HT004 |
  PO003 = HT023 - HT027
+ MO012 = HT028 |
+
 
 ###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

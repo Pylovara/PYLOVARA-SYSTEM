@@ -42,315 +42,98 @@
  SPÄTER WEITER .... JETZT ERSTMAL SACHEN VON A NACH B BRINGEN.                                                          
 --------------------------------------------------------------------------------
 
- so ... ich hätte nicht gedacht das dass so den kopf zu macht .. 
+ ALU =
 
- aber ich lass die zusammen tragungen mal auf mich wirken ... 
- außerdem haben wir sonnstag ... ich gehe das nach dem schlafen durch .. 
+ MATHE 
+ SPRUNG 
+ BIT TAUSCH 
 
- ich schein doch nicht so fitt zu sein wie ich dachte ... 
- aber es kristalisiert sich immer mehr heraus ... 
+ OPCODES =
 
- opcode spezialiseren .... abi geräte adressierungen ... 
+ DEZIMAL NICHT VERFÜGBAR MACHEN WEIL FEHLER ANFÄLLIG 
+ UND ES SIND NUR HEX VERKNÜPFTE OPERANTOREN, ÄHNLICH WIE BEI ASSEMBLY . 
 
- pfad boxi plus eingabe öffnungs zustände 
- oder net plus eingabe ... usw 
+ BEIDES WANDERT IN DIE ALU , BESSER ! 
 
- macode explizit macode 
+ OPCODES NUR ALS ISA ADRESSIERUNG NUTZEN, IM TRANSAKTIONSRAHMEN 
+ DANN DIE VERWENDETEN COMPOSITOREN VERSCHALTEN, NACH VERSCHALTUNG 
+ IN DER ALU SELBST DIE PRÄFIXES DERER OPERATOREN VERWNDEN , FÜR DIE 
+ WO EMULATOREN BAUEN WOLLEN ... 
 
- und abi als hub adressierung nutzen ... 
+ SYSCALLS = 
 
- der rest wöäre dann alu programmierung 
- und nitrox feed nutzung plus nectar ausgabe intern allgemein 
- und extern wenn funktionen aufgerufen und abgerufen werden .. 
+ ANRUFE REIN ABER KEINE RAUS .. 
+ RAUS ÜBER AUSGABE NECTAR WO ES HIN GEHÖRT . 
 
- ... das klingt alles sehr gut zur zeit ... 
+ MACODES = 
 
+ IN UND OUT ... WENN MAN ÜBER DIE ALU DANN DEN HEX 
+ ODER DEZ BERECHNEN WILL UM DEN MASCHINENCODE ZU WISSEN 
+ ODER DEN MASCHINEN CODE SELBST IM RAM SPEICHERN WILL .. 
 
- aber ich muss das jetzt erstmal verarbeiten im kopf .. 
- vor allem mit allem durchgehen in gedanken ... 
+ SOLCHE SPIELCHEN ... SPEICHER NATÜRLICH ÜBER NITROX FEED 
 
- aber das wird gut .... sogar extrem gut ... 
+ ABI = 
+ GENMERALISIERTE SCHNITTSTELLEN NUTZUNGEN ERMÖGLICHEN .. 
+ VIEL MEHR KANN MAN DAMIT NICHT ANSTELLEN ... 
 
- das hieße ich kann proteine ohne ohne boxis auch 
- als programmierungs eben betrachten ... native  
+ DAS MEISTE DAVON IST BLENDWERKZEUG VON INTELMICROSOFT UND DEREN 
+ LAKAKEIEN ... DAHER NUR DEN SCHNITTSTELLEN MÜLL AKTZEPTIEREN ... 
 
- und mit boxis und pontis als koordinations eben 
- mit variablen ansatz ... 
+ ALLES ANDERE WÄRE SINNLOS ... 
 
- alus als mathe und block verschiebungslogik 
- und zusätzlich für isas adressierungsram 
- das in die eigene nitrox rein fließt .. 
+ PONTIFEX = 
 
- und dann wäre noch die koordinaten boxi übrig 
- die ich für die gui und web wie programm darstellungen 
- durch denken müsste .. 
+ NOCH IN ARBEIOT , DENKE ICH BRAUCH NOCH EIN PAAR .. 
 
- das ganze wird jetzt die tage extrem gute form annehmen 
- aber die pontifex müssen nochmal auf den prüfstand .. 
+ MOLEKULATOR = 
 
- wenn überhaupt fehlen zwei drei operatoren zusätzlich 
- aber mehr auch nicht .. 
+ WIRD CONNECTOR BRÜCKE UND VERBAUT WIRD ES IN DEN PROTEINEN 
+ BZW AN DER KOMPONENTE SELBST , DAMIT MAN PROTEIN BLÖCKE ALS GANZES 
+ NUTZEN KANN UND KOPF WIE FUẞBEREICH , UNBERÜHRT IN DER ENTWICKELTEN LOGIK 
+ BLEIBEN . 
 
- den in der alu ist natives blech angesagt mit symbol änderungen .. 
- und dann durch diesen hirnfick den MOLEKULATOR als protein direkt 
- verbinder , quasi erweiterer ... das wird ein hohes niveau an 
- gute arbeit ergeben ... ich habs im urin ... 
+ PLASK = 
 
- und ich freu mich schon darauf sobald ich den 00-83 kernel 
- fertig habe mit allen seiten : 
+ FERTIG STELLUNG NACH IN RUHE SORTIEREN DES ABSCHNITTS SUCHWABE .. 
+ WIRD EIN MCS PLATZHALTER ... 
 
- in mcs das neue spielzeug zu testen .. 
+ HEIẞT ABER AUCH ICH MUSS AUF LÄNGERE SICH AUCH DINGE WIE 
+ NR ETC MIT EINARBEITEN IN DEN TWS KERNEL .. 
 
- chill erstmal .... kopf vor voreilige schlüsse .. 
- nach dem schlaf ist auch noch zeit ... 
+ POSIFIX = 
 
- das wird extrem gut 
+ KANN SO BLEIBEN ERSTMAL 
 
- gut ... ich hab beschlossen das thema opcodes noch mehr zu beleuchten 
- und den einsatz gebiet der abi einzukreisen ... 
+ ALLGEMEINE ÜBERARBEITUNGEN = 
 
- macode ist schon definiert ... ich wschreib die seite bei zeit gemütlich . 
+ ZUVIEL , FEHLER HIER FEHLER DA , FEHLER ÜBERALL .. 
+ AUF JEDENFALL FEHLER BESEITIGT , LISTE ICH JETZT NICHT AUF .. 
+ MACHT KEIN SINN , DAS MEISTE WAREN KLEINERE DREHER , FALSCHE KOMMENTAR ANKER .. 
+ UND ODER SEMANTISCHES IM TWS ... OBSOLETE SEITEN .. 
 
+ WAR EINE AUFRÄUM AKTION ... 
 
- was wichtiger ist ist das opcodes auch beim assembly genutzt werden 
- und teils dezimal zahlen aus hex zahlen generieren ... 
+ ------------------------------------------------------------------------------ 
 
- das problem dahinter ist das es mathematisch eine fehler problematik gibt 
- und das liegt bei der umrechnungs methode .... 
+ NACH MEINER GEHIRN AUSZEIT = 
 
- das heißt ich muss dezimal selbst nur für die alu möglich machen 
- damit ich den selben effeckt hin bekomme wie die assembly programmierung .. 
+ DA OBEN ANKNÜPFEN !   
 
- das ganze kann sich jetzt gut und gern noch eins zwei wochen ziehen 
- den das ist keine leichte lektüre ... 
+ IN DER AUSZEIT = 
 
- durch das zuordnen der opcode syscalls macodes und abis 
+ OPCODE SYSCALL ARRAY OPERATOREN LOGIKEN ... 
 
- ist jetzt ein aspekt klar geworden , den ich extremst sauber 
- in die mcs syntax einarbeiten kann ! 
+ DAS BLOẞE ANSCHAUEN ALS WÄRE ES EIN FILM REICHT VOLL UND GANZ AUS .. 
+ ICH GUCK SO ODER SO KEIN FERNSEHEN ... EHER SOWAS ... GEMÜTLICH .. 
 
- damit wäre low level programmierung grundsätzlich möglich 
- und das in kombination mit compositoreen , driver , engines 
- etc ... 
 
- dadurch wären dann auch emulatoren aller art möglich ... 
+ DAS GANZE WIRD GUT ... MEIN KOPF SORTIERT SCHON VIEL .. 
+ ABER JETZT ERSTMAL GEHIRN AUF 0% RUNTER FAHREN ... 
 
- ALL IN ONE .... MCS ! und ja der tws wird es tragen ... 
+ DEN URLAUB HAB ICH EINGETRAGEN IM README.WIKI-NOTES 
 
- vielleicht nicht vollständig in der 00-83 aber ich bin sicher 
- das ich es in den kommenden versionen dann vollständig hinbekomme 
- den tws selbst tragend bis zu bare metal ebene zu etablieren . 
-
- was jetzt extrem wichtig ist ist das heraus arbeiten der komponenten 
-
- pontifex und molekulator 
-
- die frage ist jetzt nur ob ich die proteine dann 
- mit connector und molekulator baue 
- oder die proteine nur mit connector , ohne molekulator 
-
- das ganze wäre eine designe frage die sich lediglich auf die spalten 
- auswirkt aber nicht in der nutzung selbst ... 
-
- ich werde mich in dem aspekt die nächsten 14 tage extrem rein arbeiten 
- den das kann der schlüssel werden den ich brauche um den verdammten 
- assembler vollständig und ausnahmlos auf die mülltonne zu jagen !!! 
-
- wo er hin gehört ! 
-
-
- klar ist das die mcs-bibliothek dann schluss endlich 
- ein alu update bekommt und das im aspekt 
-
- mathe 
- sprung 
- bit tausch 
-
- der rest ist vorhanden und muss jetzt lediglich nur geschrieben werden 
- und zwar mit den verbesserten waben aus der gesamten vor entwicklung . 
-
- ich bin mir extrem sicher mittlerweile , das der tws eine bombe wird ! 
-
- und er wird ausnahmlos nur MCS unterstützen , weil mcs durch den tws 
- jede verdammte driver art und isa bindung garantieren kann und dadurch 
- jede form von egal was an emulatoren , erzeuegen . 
-
- es gibt schlicht und ergreifend keinen einzigen grund mehr 
- auch nur im entferntesten darüber nach zu denken , irgend welche 
- andere sprachen nativ mit zu implementieren ... 
-
- den es lassen sich transaktionsraghmen schreiben die grundsätzlich 
- alles haben .... 
-
- und das schönste an der sache ist, das sie funktion für funktion 
- in 4 stufen geschrieben werden können . 
-
- inklusive nativ .... keine indirekte abstraktionen mehr .. 
-
- kein assembly zu c compiler , von dort aus für pythion 
- einen c interpreter ... oder ähnliche geschichten .. 
-
- grundsätzlich basiert 90% der welt auf C fork sprachen mit der C block 
- logik und der C präfix nutzung wie auch der C operanden und operatoren 
- erklärung , wie auch die schreibweise . 
-
- zigs und rust sind C pflaster ! 
-
- Python ist ein C interpreter oder vielleicht sogar mittlerweile C compiler unterlegter 
- bullshit . 
-
- html ist nicht mal eine Sprache sondern nur ein interpreter 
- Pearl ist C# basiert und nur ein Plaster 
-
- und alle 3 kernel = Minix|Linux|BSD(unix selbst wird ja nicht mehr verwendet)
-
- sind Frankenstein Kernel .... bischen davon ... bischen hier von .. 
-
- das sind Topd Geburten seid dem sie existieren ! 
-
- ich werde den ersten sauberen kernel abliefern der je designed und geschrieben wurden ! 
-
- Unix alleine wäre in dem fall der würde Vorfolgende Kernel überhaupt 
- auf elektronischer basis ! 
-
- DAs wars ..... und ich bin dem ziel näher als jemals zuvor ... 
-
- ich kümmere mich jetzt um diese wichtigen aspekte und dann ist schicht im schacht ! 
-
- ich verlängere die ausgabe auf Februar ende ! 
-
- ich werde kein zeitdruck dulden und ein unordentliches Datenblatt führen , ums verrecken nicht ! 
-
- lieber mehr zeit für das was zählt , statts zeitdruck geschichten hinterher zu jammern . 
-
-
- diese ausgabe wird die beste und mathematisch beweisbarste die ich abliefere 
- und sie ist mit nichts zu vergleichen sondern eine unciat arbeit ! 
-
- ich arbeite nicht an einer sprache , sondern an zwei 
- und die eine trägt die andere und das muss so sein ! 
-
- und ich arbeite modular um spätere kundenwünschen für 
- andere zwecke im tws , anbieten zu können . 
-
- und ich gehe den richtigen weg , nicht den falschen . 
-
- ich weis es einfache ... wen john von neumann das hier sehen könnte , 
- würde er nicken und mit einem strahlen sagen : JA , verdammt nochmal JA !
-
-
-
- ich kann den kernel schnell schreiben im tws format , das ist nicht 
- das problem .... die komponenten auch nicht ... 
-
-
-
- die wahre problematik ist die alte tastatur logik 
- und die heraus arbeitung der expliziten zustände . 
-
- insbesondere bei den boxis ! 
-
- und jetzt durch die pontifex und molekulator implementierungen 
- ergeben sich variabeln die ich einschätzen muss . 
-
- ich kann den tws erst schreiben wenn ich weis was wo hin verbunden gehört . 
- und die boxis sind in den honigtropfen dann tabellen technisch 
- zugeordnet . 
-
- es geht hier nicht darum wo das lexikon gerade steht , das kann sich innerhalb 
- ein paar tage vollständig ändern ! 
-
-
- es geht darum das ich den bullshit der vergangeheit sauber heraus arbeiten muss 
- um es überhaupt zukunftsfähig zu bekommen . 
-
- und schluss endlich gehts auch nicht darum andere systeme mit zu tragen 
- wobei mein fokus darauf liegt das es technisch möglich wäre und ist . 
-
- es geht darum das mcs in zukunft eine all in one option wird 
- die ein einheitliches lernen in der selben syntax mit allen bausteinen 
- die mann braucht , zu gewährleisten . 
-
- und ich kann ohne wenn und aber das mcs register wie auch sprachliche 
- präfix kommandos , jjeder zeit für jede sprache zur verfügung stellen !
-
- die größte barriere in der it = sprache bzw fremdsprachen ! 
-
- dann die logik brüche innerhalb von allem ! 
-
-
- ich kann das bereinigen und ich hab mich da verdammt snochmal 
- selbst durch gekämpft ! 
-
-
- und ich freuie mich darauf wenn ich die version fertig habe ! 
-
- das wird ein meilenstein meiner arbeit und ich kann sie schluss endlich 
- später jedem schüler lecker und flüssig servieren 
-
- das wird keine andere sprache können ohne die gehirne auf unlogische 
- logik zu prägen ! 
-
- ich werde das nicht brauchen ! und ich beweise es ! 
-
- nur gedult 
-
-
- und ich setz danach die krönung drauf und rufe die hall of blame 
- zurück .... dann stelle ich java gegen mcs über wie c , python , rust , zigs 
- kotlin , grandle , scala und html , wie pytouch usw ... 
-
- man wird mit bloßen auge sehen , welche sprache überlegen ist ... 
- alleine schon in der lesart !
-
-
- ich werde mir heute und morgen eine auszeit gönnen ... 
-
- und den kopf auf regeneration setzen .... 
-
- vielleicht sogar eine woche ... 
-
-
- in dieser woche werde ich nichts anderes tun als notizen 
- für mich in der opcode assembly programmierung zu machen 
- und die nutzung von abis und syscalls im generellen . 
-
- das ist die kern aufgabe ... 
-
- ich hab extra bei amazon express bestellungen für die zündkerze
- aufgegeben ... gewinde schade beim roller ... 
-
- ich bin auf das ding angewiesen , weil ich nur so in den garten kann 
- mit meinen großen powerstadions , weil strom und ruhe das a und das o sind . 
-
- zuhause geht das nicht , hund , mutter , schwester .... nachbarschafft .. 
- autolärm ... triviale gespräche ... 
-
- ablenkungen ohne ende 
-
-
- die hochgelehrten hatten recht : 
-
- „ Der Lärm benebelt den geist und nur die nacht erzeugt klarheit  “
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ PASST ! 
 
 
 #==================# ZWISCHEN-SPEICHER

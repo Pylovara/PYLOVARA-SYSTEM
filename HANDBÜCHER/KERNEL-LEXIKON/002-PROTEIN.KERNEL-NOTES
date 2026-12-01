@@ -17,17 +17,21 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡈ KOPFWABE
 
  BSK-ID ⠆⢄⡠⠅ PI
 
+ BION ⠆⡐⡠⠨ PI002
+
+ BSK ⠆⡐⡠⠰ PI
+
  # AXIOM | KEID GLEICH BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ Ξ ⠆⢄⡠⠅
 
  # AXIOM | KOMPONENTE
  AXIOM ¡ ⠆⢄⢁⡐ ⏍ ⠆⢄⢁⡐
 
- # AXIOM | BION-ID
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⡠⢈ Ξ ⠆⢄⡠⢐
-
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⡠⢁ ⧑ ⠆⢄⡠⢐
+
+ # AXIOM | KEID + NR = BION-ID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⡠⢈ Ξ ⠆⢄⡠⢐
 
  # AXIOM | WEITERVERBINDEN
  AXIOM ¡ ⠆⢄⡠⢐ ⧑ ⠆⢄⢁⠌
@@ -159,7 +163,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠘⢂ STARTWABE
  AXIOM ¡ ⠆⢄⠘⠡ ⦳ ⠆⢄⠔⢐
 
 ###====================================|====================================###
-
+### !!!!! BAUSTELLE | 
 MUTTERWABEN-KATEGORIE ⠆⢄⠅⡈ BAUWABE 
 
  PROGRAMM-KERN ⠆⢄⠅⡐ IN
@@ -188,12 +192,15 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠅⠢ COMBOLINKWABE
 
  # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
  LINK ⠆⢄⡈⡠ PSMK
+ LINK #### MOMK !!!!!!!!
 
  # AXIOM | BEDINGUNGSCHALTUNG
  AXIOM ¡ ⠆⢄⡈⡠ ⧖⧖ ⠆⢄⡈⡐ ⑅ ⠆⢄⡐⠘ ⠆⢄⠨⠡ ⠆⢄⠔⠘ Ξ ⠆⢄⠅⠤  
+ AXIOM ¡ #### ⧖⧖ #### ⑅                Ξ ####
 
  # SCHALTUNG | S-ID
  SCHALTUNG ⠆⢄⠅⠤
+ SCHALTUNG ####
 
  # AXIOM | HOLE RAM EINHEIT 
  AXIOM ¡ ⠆⢄⠘⠒ ⍠ ⠆⢄⠅⠰
@@ -202,10 +209,18 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠅⠢ COMBOLINKWABE
  # EINHEIT | RAM 
  EINHEIT ⠆⢄⠅⠰ [ PIST-S
  EINHEIT ⠆⢄⠅⠨ — POST-O
-
+--------------------------------------------------------------------------------
  # AXIOM | INDIVIDUELLER BAU 
- AXIOM ¡ ⠆⢄⠅⠨ ⧓ ⠆⢄⠅⠨ Ξ ⠆⢄⠅⡁
+ AXIOM ¡ ⠆⢄⠅⠨ ⧓ ⠆⢄⠅⠰ Ξ ⠆⢄⠅⡁
 
+ HIER CONNECTOR PROTEIN 
+
+ UND WENN DAZU GESCHALTET MOLEKULATOR MIT ZWEI CONNECTOREN 
+ ZU EINEM CONNECTOR PROTEIN VERSCHMELZEN 
+
+
+
+--------------------------------------------------------------------------------
  # PRÄFIX 
  PRÄFIX ⠆⢄⠅⡂ OS
 

@@ -15,9 +15,18 @@ TOCHTERMODUL # SUCHWABE
  AWD # 
  AWD # 
  
- # AXIOM | SUCHE
- AXIOM ¡ 
+ # AXIOMOPERATOREN | HOLEN UND ANKERN
+ !!!! # AX
  
+ # AXIOM | VERKNÜPFE AXIOMOPERATOREN MIT EINHEIT 
+ AXIOM ¡ RA Ξ AX 
+ AXIOM ¡ RA Ξ AX 
+ AXIOM ¡ RA Ξ AX 
+ AXIOM ¡ RA Ξ AX 
+
+
+
+
  # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
  AXIOM ¡ BIID ⧖⧖ # ⦳ BIID
 
@@ -42,6 +51,11 @@ TOCHTERMODUL # SUCHWABE
 ###==========================VERWENDETE-WABEN-NR============================###
 
  PA030 = SE004
+
+###======================OPTIONALE-WABEN-ERWEITERUNGEN======================###
+
+ # AXIOMOPERATOREN | HOLEN UND ANKERN
+ !!!!      # AX
 
 ###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

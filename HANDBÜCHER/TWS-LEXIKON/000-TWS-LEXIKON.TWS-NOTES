@@ -11,38 +11,34 @@
  #  NR S-ID NAMEN                    |  NR S-ID NAMEN                        #
  #  01 ⠆⢄⢐⣀ STRUKTUR                 |  02 ⠆⢄⢐⢠ WABENAUFBAU                  #
  #  03 ⠆⢄⢈⠔ AXIOMPROGRAMMIERUNG      |  04 ⠆⢄⢁⡠ SYSTEM-ID                    #
- #  05 ⠆⢄⡠⠑ WABENPLATZHALTER         |  06 ⠆⢄⡂⠊ PIPELINE                     #
- #  07 ⠆⢄⠘⡈ WABEN-ID                 |  08                                   #
+ #  05 ⠆⢄⡠⠑ GENERALPLATZHALTER       |  06 ⠆⢂⠅⠡ HONIGTROPFEN-ADRESSEN        #
 ###=========================GENERALWABEN-KATALOG============================###
  #  10 ⠆⢄⢈⠡ MUTTERWABE               |  11 ⠆⢄⢈⠢ TOCHTERWABE                  #
  #  12 ⠆⢄⢈⠤ KINDERWABEN              |  13 ⠆⢄⢈⠨ HONIGTROPFEN                 #
- #  14 ⠆⢄⢈⠰ WABENHÄRTER              |  15      ENDWABEN                     #
- #  16      ARBEITERBIENEN           |  17      BIENENKÖNIGIN                #
+ #  14      ARBEITERBIENEN           |  15      BIENENKÖNIGIN                #
 ###=========================MUTTERWABEN-MODULE==============================###
  #  20 ⠆⢄⢈⡁ KOPFWABE                 |  21 ⠆⢄⢈⡄ MASTERKERNWABE               #
  #  22 ⠆⢄⢁⢂ HAUPTWABE                |  23 ⠆⢄⡈⢈ STARTWABE                    #
  #  24 ⠆⢄⠨⡈ BAUWABE                  |  25 ⠆⢄⠊⠑ ENDWABE                      #
 ###===================MUTTERWABEN-MODULE-SYSTEM-INTERN======================###
- #  27 ⠆⢄⢈⡈ MASTERLIZENZWABE         |  28      SUPERLIZENZWABE              #
+ #  27 ⠆⢄⢈⡈ MASTERLIZENZWABE         |  28 ⠆⢄⢂⡠ SUPERLIZENZWABE              #
 ###==========================TOCHTERWABEN-MODULE============================###
  #  30 ⠆⢁⡂⠅ COMBOWABE                |  31 ⠆⢄⠡⡁ COMBOLINKWABE                #
  #  32      COMBOPLUSWABE            |  33 ⠆⢂⠉⡁ EINGABEWABE                  #
  #  34      AUSFÜHRUNGSWABE          |  35      AUSFÜHRUNGSLINKWABE          #
  #  36      AUSFÜHRUNGSDIREKTLINKWABE|  37 ⠆⡠⡄⠰ FUNKTIONSWABE                #
- #  38      PROZESSRASTERWABE        |  39      EXTERNWABE                   #
+ #  38      MOLEKULATORWABE          |  39      EXTERNWABE                   #
  #  40      POSITIONSWABE            |  41 ⠆⢄⠉⡂ SUCHWABE                     #
 ###===========================KINDERWABEN-MODULE============================###
  #  60      HARDWAREWABE             |  61      STROMWABE                    #
  #  62 ⠆⢂⠉⡂ SYSTEMWABE               |  63      FREIGABEWABE                 #
  #  64      INTERNWABE               |  65      EXTERNWABE                   #
-###============================SYSTEM-ADRESSEN==============================###
- # 100 ⠆⢂⠅⠡ TROPFEN                  | 101 ⠆⢂⠅⠰ PRÄFIX-LISTE                 #
 ###===============================VERSIONSDATEN=============================###
  # SYSTEM ⠆⢄⢐⡐ PNS 2.6.4 PYLOVARA—NETZWERK—SYSTEM            #   #  #    # # #
  # PROGRAMMIERSPRACHE ⠆⢄⢐⠑ MCS 7.5 | MASCHINEN-CODE-SPEECH   #  #  ⠆⢄⢐⠘    # #
  # KERNELSPRACHE  ⠆⢄⢐⢈ TWS 0.3 | THE-WABE-NEST-SYSTEM        #  #        #   #
  # TASTATURSTANDARD ⠆⢄⢐⠒ UTF -8 | DEUTSCHER-STANDARD         #   #   #   #   #
- # LIZENZEN ⠆⢄⢐⠤ LV 1.6 | LIZENZVERTRAG                      #     #    #  # #
+ # LIZENZEN ⠆⢄⢐⠤ LV 1.6 | LIZENZVERTRAG                      # #   #    #  # #
 ###=================================IMPRESSUM===============================###
  # TWS-LEXIKON VERSION ⠆⢄⢐⠘ 00-03 | THE-WABE-NEST-SYSTEM                     #
  # AUTOR ⠆⢄⢐⡄ OWS-ID-DNA-THOMAS-ZIMMERMANN-þþZRB68                 GITHUB    #

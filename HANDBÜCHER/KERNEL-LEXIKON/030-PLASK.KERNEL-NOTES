@@ -17,17 +17,21 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠑⢁ KOPFWABE
 
  BSK-ID ⠆⢄⠒⠢ PA
 
+ BION ⠆⡐⡈⢂ PA030
+
+ BSK ⠆⡐⡈⢄ PA
+
  # AXIOM | KEID GLEICH BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ Ξ ⠆⢄⠒⠢
 
  # AXIOM | KOMPONENTE
  AXIOM ¡ ⠆⢄⠒⠑ ⏍ ⠆⢄⠒⠑
 
- # AXIOM | BION-ID
- AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠒⠘ Ξ ⠆⢄⠒⠡
-
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⠒⠉ ⧑ ⠆⢄⠒⠡
+
+ # AXIOM | KEID + NR = BION-ID
+ AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠒⠘ Ξ ⠆⢄⠒⠡
 
  # AXIOM | WEITERVERBINDEN
  AXIOM ¡ ⠆⢄⠒⠡ ⧑ ⠆⢄⠌⢐
@@ -114,44 +118,65 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠌⠑ STARTWABE
 
  # TASTEN
  TASTENCODE ⠆⢄⠊⢐ ALTGR
+ TASTENCODE ⠆⡐⡈⠌ SHIFT
  TASTENCODE ⠆⢄⠊⢠ 7
  TASTENCODE ⠆⢄⠊⣀ 9
+ TASTENCODE ⠆⡐⡈⠑ . 
+ TASTENCODE ⠆⡐⡄⠡ 0
 
  # AXIOM | SYMBOL BAUEN
  AXIOM ¡ ⠆⢄⠊⢐ ⦻ ⠆⢄⠊⢠ Ξ ⠆⢄⠌⠃
+ AXIOM ¡ ⠆⡐⡈⠌ ⦻ ⠆⡐⡈⠑ Ξ ⠆⡐⡈⠒
+ AXIOM ¡ ⠆⡐⡈⠌ ⦻ ⠆⡐⡄⠡ Ξ ⠆⡐⡄⠘
  AXIOM ¡ ⠆⢄⠊⢐ ⦻ ⠆⢄⠊⣀ Ξ ⠆⢄⠌⠅
 
  # SYMBOLE FERTIG
  SYMBOLE ⠆⢄⠌⠃ {
+ SYMBOLE ⠆⡐⡈⠒ :
+ SYMBOLE ⠆⡐⡄⠘ =
  SYMBOLE ⠆⢄⠌⠅ }
 
  # AXIOM | PRODUKT BAUEN
  AXIOM ¡ ⠆⢄⠌⠃ Ξ ⠆⢄⠌⠉
+ AXIOM ¡ ⠆⡐⡈⠒ Ξ ⠆⡐⡄⠨
+ AXIOM ¡ ⠆⡐⡄⠘ Ξ ⠆⡐⡄⠢
  AXIOM ¡ ⠆⢄⠌⠅ Ξ ⠆⢄⠌⠊
 
  # PRODUKT
  PRODUKT ⠆⢄⠌⠉ {
+ PRODUKT ⠆⡐⡄⠨ :
+ PRODUKT ⠆⡐⡄⠢ =
  PRODUKT ⠆⢄⠌⠊ }
 
  # PRÄFIX 
- PRÄFIX ⠆⢄⠅⠒ S
- PRÄFIX ⠆⢄⠅⠔ E
+ PRÄFIX ⠆⢄⠅⠒ ASKS
+ PRÄFIX ⠆⡐⡄⠰ ASKB
+ PRÄFIX ⠆⡐⡄⡁ ASKP
+ PRÄFIX ⠆⢄⠅⠔ ASKE
 
  # AXIOM | BSK | KEID + WAID + PR
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⢄⠅⠒ Ξ ⠆⢄⠃⡈
+ AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⡐⡄⠰ Ξ ⠆⡐⡄⡂
+ AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⡐⡄⡁ Ξ ⠆⡐⡄⡈
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⢄⠅⠔ Ξ ⠆⢄⠃⡐
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF ⠆⢄⠃⡈ PAST-S
- BSK-PF ⠆⢄⠃⡐ PAST-E
+ BSK-PF ⠆⢄⠃⡈ PAST-ASKS
+ BSK-PF ⠆⡐⡄⡂ PAST-ASKB
+ BSK-PF ⠆⡐⡄⡈ PAST-ASKP
+ BSK-PF ⠆⢄⠃⡐ PAST-ASKE
 
  # AXIOM | PRÄFIX TAGGEN UND RAM  
  AXIOM ¡ ⠆⢄⠌⠉ ⥗ ⠆⢄⠃⡈ ⍠ ⠆⢄⠊⡄
+ AXIOM ¡ ⠆⡐⡄⠨ ⥗ ⠆⡐⡄⡂ ⍠ ⠆⡐⡄⡠
+ AXIOM ¡ ⠆⡐⡄⠢ ⥗ ⠆⡐⡄⡈ ⍠ ⠆⡐⡄⢁
  AXIOM ¡ ⠆⢄⠌⠊ ⥗ ⠆⢄⠃⡐ ⍠ ⠆⢄⠊⡈
 
  # EINHEIT | RAM
- EINHEIT ⠆⢄⠊⡄ { 
- EINHEIT ⠆⢄⠊⡈ }
+ EINHEIT ⠆⢄⠊⡄ { PAST-ASKS
+ EINHEIT ⠆⡐⡄⡠ : PAST-ASKB
+ EINHEIT ⠆⡐⡄⢁ = PAST-ASKP
+ EINHEIT ⠆⢄⠊⡈ } PAST-ASKE
 
  # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
  AXIOM ¡ ⠆⢄⠌⠡ ⦳ ⠆⢄⠊⠒
@@ -185,28 +210,60 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠊⡐ BAUWABE
 TOCHTERWABEN-KATEGORIE ⠆⢄⠊⠤ SUCHWABE 
 
  # AXIOM | HOLE RAM EINHEIT 
- AXIOM ¡ ⠆⢄⠊⡄ ⍠ ⠆⢄⠊⠰
- AXIOM ¡ ⠆⢄⠊⡈ ⍠ ⠆⢄⠉⢐
+ AXIOM ¡ ⠆⢄⠊⡄ ⍠ ⠆⡐⡄⢂
+ AXIOM ¡ ⠆⡐⡄⡠ ⍠ ⠆⡐⡂⢈
+ AXIOM ¡ ⠆⡐⡄⢁ ⍠ ⠆⡐⡂⢐
+ AXIOM ¡ ⠆⢄⠊⡈ ⍠ ⠆⡐⡂⢠
 
  # EINHEIT | RAM 
- EINHEIT ⠆⢄⠊⠰ { PA-S
- EINHEIT ⠆⢄⠉⢐ } PA-E
+ EINHEIT ⠆⡐⡄⢂ { PAST-ASKS
+ EINHEIT ⠆⡐⡂⢈ : PAST-ASKB
+ EINHEIT ⠆⡐⡂⢐ = PAST-ASKP
+ EINHEIT ⠆⡐⡂⢠ } PAST-ASKE
 
- # !!!!!!! PROTOTYP !!!!!!!!!!!!!!!!!!!!!!
+ # AWD | ALLE WABEN DURCHSUCHEN
+ AWD ⠆⢄⠊⠨ AWD 
+ AWD ⠆⡐⡈⠅ BSK
+ AWD ⠆⡐⡄⠅ BSK-ID
+ AWD ⠆⡐⡈⠉ BSK-PF
+ AWD ⠆⡐⡈⠊ EINHEIT
+--------------------------------------------------------------------------------
+!!!!! BAUSTELLE
 
- # SUCHE | GESCHLOSSENER KREISLAUF 
- AWD ⠆⢄⠊⠨ AWD
- AWD ⠆⢄⠅⠑ BSK-PF
- AWD ⠆⢄⠉⢠ BSK-ID 
- AWD ⠆⢄⠊⠃ EINHEIT
- 
- AXIOM ¡ ⠆⢄⠊⠨ Ξ ⠆⢄⠊⠰
- AXIOM ¡ ⠆⢄⠊⠨ Ξ ⠆⢄⠉⢐
- AXIOM ¡ ⠆⢄⠊⠨ ⟗ ⠆⢄⠅⠑ Ξ ⠆⢄⠊⠅
- AXIOM ¡ ⠆⢄⠊⠨ ⟗ ⠆⢄⠉⢠ Ξ ⠆⢄⠊⠅
- AXIOM ¡ ⎚ ⠆⢄⠊⠅ ⍠ ⠆⢄⠊⠃ Ξ ⠆⢄⠊⠉
- AXIOM ¡ ⠆⢄⠊⠰ ⧓ ⠆⢄⠊⠉ ⧓ ⠆⢄⠉⢐ Ξ ⠆⢄⠊ 
- 
+ # AXIOMOPERATOREN | HOLEN UND ANKERN
+ !!!! # AX
+
+ BITVERGLEICH #### LL
+
+ ERSTMAL DIE AXIOM OPERATOREN SUCHEN 
+ DANN RICHTIG BENENNEN ODER ZUIMDEST STICH HALTIG 
+
+ # AXIOM | VERKNÜPFE AXIOMOPERATOREN MIT EINHEIT 
+ AXIOM ¡ RA Ξ AX 
+ AXIOM ¡ RA Ξ AX 
+ AXIOM ¡ RA Ξ AX 
+ AXIOM ¡ RA Ξ AX 
+
+ DANN ERST DIE EINHEITEN DAMIT VERKNÜPFEN UM DANN SAUBER 
+ DEN SUCH VERLAUF AUFZUBAUEN
+
+ # AXIOM | SUCHVERLAUF 
+ AXIOM ¡ ⠆⡐⡄⠅ KK ⠆⡐⡈⠅ 
+ AXIOM ¡ ⠆⡐⡈⠅ ZZ ⠆⡐⡂⢐
+ AXIOM ¡  
+
+ DIE SUCHE  NACH 4 BIT AUFBAUEN ÜBER BSK , DANACH 
+ JE NACH PLASK INHALT DANN BSK SCHALTEN UND DIE WABE SUCHEN 
+
+ DANACH DING FEST MACHEN WIE DIE EINHEIT LIEGT UND DIE EINHEIT 
+ MIT DEM KOMPLETTEN PLASK ERSETZEN . 
+
+ PLASK SOLLTE IN MCS GENUTZT WERDEN UM ALLES DING FEST ZU MACHEN . 
+
+ SCHLIEẞE DEN PLASK-KOMPAKT PRÄFIX AUS DER IN DEN KOMPAKTEN WABEN PFADE 
+ VERBAUT WURDE . 
+
+--------------------------------------------------------------------------------
  # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
  AXIOM ¡ ⠆⢄⠌⠡ ⧖⧖ ⠆⢄⠊ ⦳ ⠆⢄⠉⢁
 

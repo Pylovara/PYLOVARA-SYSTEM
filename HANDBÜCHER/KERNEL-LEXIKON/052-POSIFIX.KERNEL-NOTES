@@ -17,6 +17,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡁ KOPFWABE
 
  BSK-ID ⠆⢄⡠⠉ PS
 
+ BION ⠆⡐⡈⢈ PS052 
+
+ BSK ⠆⡐⡈⢐ PS
+
  # AXIOM | KEID GLEICH BSK-ID
  AXIOM ¡ ⠆⢄⢁⡄ Ξ ⠆⢄⡠⠉
 
@@ -26,7 +30,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡁ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⡐⡄ ⧓ ⠆⢄⡠⠌
 
- # AXIOM | BION-ID
+ # AXIOM | KEID + NR = BION-ID
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⡠⠊ Ξ ⠆⢄⡠⠌
 
  # AXIOM | WEITERVERBINDEN
@@ -58,7 +62,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡈⡁ MASTERKERNWABE
  AXIOM ¡ ⠆⢄⡈⡐ ⧖⧖ ⠆⢄⡐⠘ ͽ
 
 ###====================================|====================================###
-###===================================PIPE==================================###
+###===============================POSIFIX-FIX===============================###
 ###====================================|====================================###
 
 MUTTERWABEN-KATEGORIE ⠆⢄⡐⠌ HAUPTWABE 
@@ -114,6 +118,23 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡐⠌ HAUPTWABE
  ↑↑↑↑ BINDUNG AN DER ZEILEN POSITION .... MEHR NICHT .... 
       VERBESSERUNGEN WERDEN NACH GELDMITTEL IN DIE WEGE GELEITET 
       IST ABER IN DER FORM SCHON EXTREM EXPLIZIT
+
+
+ !!!!!!!!!!!!!! DER CONNECTOR WIRD ZWISCHEN BEHANDEL WENN MOLEKULATOR 
+ VERWENDET WIRD UND GILT DANN ALS EINS 
+
+ — AUSGANGSPUNKT|FUẞBEREICH
+ @ MOLEKULATOR
+ — AUSGANGSPUNKT|KOPFBREICH
+
+ SCHALTE DEN MOLEKULATOR AUF AXIOMATISCHE PROGRAMMIERUNG :
+
+ WENN CONNECTOR FUẞBEREICH DER MOLEKULATOR EXISTIERT UND 
+ DER CONNECTOR AM KOPFBEREICH ANGESCHLOSSEN WIRD , 
+
+ ZÄHLE DEN CONNECTOR ALS EINS . 
+
+ BAU ES IN DEN PROTEIN ZUSAMMEN , DAMIT HIER NICHTS UMGESTELLT WERDEN MUSS ! 
 
 ###====================================|====================================###
 ###================================POSITION=================================###

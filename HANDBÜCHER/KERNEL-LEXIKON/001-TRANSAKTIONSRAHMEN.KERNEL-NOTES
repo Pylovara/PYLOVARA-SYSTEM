@@ -17,17 +17,21 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢈⠉ KOPFWABE
 
  BSK-ID ⠆⢄⡠⠃ TA
 
+ BION ⠆⡐⡠⠢ TA001
+
+ BSK ⠆⡐⡠⠤ TA
+
  # AXIOM | KEID GLEICH BSK-ID
  AXIOM ¡ ⠆⢄⢈⠌ Ξ ⠆⢄⡠⠃
 
  # AXIOM | KOMPONENTE
  AXIOM ¡ ⠆⢄⢈⠊ ⏍ ⠆⢄⢈⠊
 
- # AXIOM | BION-ID
- AXIOM ¡ ⠆⢄⢈⠌ ⧓ ⠆⢄⢈⠑ Ξ ⠆⢄⢂⠔
-
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⡠⠡ ⧑ ⠆⢄⢂⠔
+
+ # AXIOM | KEID + NR = BION-ID
+ AXIOM ¡ ⠆⢄⢈⠌ ⧓ ⠆⢄⢈⠑ Ξ ⠆⢄⢂⠔
 
  # AXIOM | WEITERVERBINDEN
  AXIOM ¡ ⠆⢄⢂⠔ ⧑ ⠆⢄⢂⠃
@@ -58,7 +62,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⢐ MASTERKERNWABE
  AXIOM ¡ ⠆⢄⢂⠃ ⧖⧖ ⠆⢄⢁⠡ ͽ
 
 ###====================================|====================================###
-###=================================RUNTIME=================================###
+###=========================TRANSAKTIONSRAHMEN-RUN==========================###
 ###====================================|====================================###
 
 MUTTERWABEN-KATEGORIE ⠆⢄⢂⠌ HAUPTWABE 
@@ -202,7 +206,7 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠘⡐ COMBOLINKWABE
  # EINHEIT | RAM 
  EINHEIT # RA
 
- # AXIOM | INDIVIDUELLER BAU 
+ # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
  AXIOM ¡
 
  # PRÄFIX 
@@ -214,8 +218,8 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠘⡐ COMBOLINKWABE
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
  BSK-PF BSFX
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
- AXIOM ¡ PD ⥗ BSFX ⍠ RA
+ # AXIOM | PRÄFIX ERNEUERN UND RAM  
+ AXIOM ¡ ZW ⥗ BSFX ⍠ RA
 
  # EINHEIT | RAM 
  EINHEIT RA

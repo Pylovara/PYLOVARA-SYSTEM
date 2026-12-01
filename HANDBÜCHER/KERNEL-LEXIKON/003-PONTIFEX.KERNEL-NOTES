@@ -17,17 +17,21 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠑⢂ KOPFWABE
 
  BSK-ID ⠆⢄⠑⠨ PO
 
+ BION ⠆⡐⡠⡁ PO003 
+
+ BSK ⠆⡐⡠⡂ PO
+
  # AXIOM | KEID GLEICH BSK-ID
  AXIOM ¡ ⠆⢄⠑⢐ Ξ ⠆⢄⠑⠨
 
  # AXIOM | KOMPONENTE
  AXIOM ¡ ⠆⢄⠑⢈ ⏍ ⠆⢄⠑⢈
 
- # AXIOM | BION-ID
- AXIOM ¡ ⠆⢄⠑⢐ ⧓ ⠆⢄⠑⢠ Ξ ⠆⢄⠒⠃
-
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⠑⠰ ⧑ ⠆⢄⠒⠃
+
+ # AXIOM | KEID + NR = BION-ID
+ AXIOM ¡ ⠆⢄⠑⢐ ⧓ ⠆⢄⠑⢠ Ξ ⠆⢄⠒⠃
 
  # AXIOM | WEITERVERBINDEN
  AXIOM ¡ ⠆⢄⠒⠃ ⧑ ⠆⡠⡐⠑
@@ -214,7 +218,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡠⡂⣀ FUNKTIONSWABE
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
  BSK-PF ⠆⡠⡄⠌ POFK-UNDSE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | PRÄFIX ERNEUERN UND RAM  
  AXIOM ¡ ⠆⡠⡄⠉ ⥓ ⠆⡠⡄⠌ ⍠ ⠆⡠⡄⠑
 
  # EINHEIT | RAM
