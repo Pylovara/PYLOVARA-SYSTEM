@@ -21,7 +21,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠑⢁ KOPFWABE
 
  BSK ⠆⡐⡈⢄ PA
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ Ξ ⠆⢄⠒⠢
 
  # AXIOM | KOMPONENTE
@@ -30,10 +30,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠑⢁ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⠒⠉ ⧑ ⠆⢄⠒⠡
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠒⠘ Ξ ⠆⢄⠒⠡
 
- # AXIOM | WEITERVERBINDEN
+ # AXIOM | WEITER
  AXIOM ¡ ⠆⢄⠒⠡ ⧑ ⠆⢄⠌⢐
 
 ###====================================|====================================###
@@ -52,13 +52,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠑⠤ MASTERKERNWABE
 
  BSK ⠆⢄⠑⠃ PAMK
 
- # AXIOM | KEID + WAID 
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⢂ Ξ ⠆⢄⠌⢠
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⠌⢂ ⧓ ⠆⢄⠌⢈ Ξ ⠆⢄⠌⢐
 
- # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
  AXIOM ¡ ⠆⢄⠌⢐ ⧖⧖ ⠆⢄⠌⡄ ͽ
 
 ###====================================|====================================###
@@ -81,13 +81,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠑⠉ HAUPTWABE
 
  BSK ⠆⢄⠌⢁ PAMK+PAHT-ASK
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⡁ ⫯ ⠆⢄⠌⡈ Ξ ⠆⢄⠌⡐
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⠌⡁ ⧓ ⠆⢄⠌⡂ Ξ ⠆⢄⠌⡄
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⠌⡄ ⦳ ⠆⢄⠌⠡
 
 ###====================================|====================================###
@@ -110,7 +110,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠌⠑ STARTWABE
 
  BSK ⠆⢄⠊⢈ PAMK+PAHT-ASK+PAST-ASK
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⢄⠌⠘ Ξ ⠆⢄⠌⠡
 
  # AXIOM | BION-ID
@@ -148,25 +148,25 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠌⠑ STARTWABE
  PRODUKT ⠆⡐⡄⠢ =
  PRODUKT ⠆⢄⠌⠊ }
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢄⠅⠒ ASKS
  PRÄFIX ⠆⡐⡄⠰ ASKB
  PRÄFIX ⠆⡐⡄⡁ ASKP
  PRÄFIX ⠆⢄⠅⠔ ASKE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⢄⠅⠒ Ξ ⠆⢄⠃⡈
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⡐⡄⠰ Ξ ⠆⡐⡄⡂
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⡐⡄⡁ Ξ ⠆⡐⡄⡈
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠌⠔ ⫯ ⠆⢄⠅⠔ Ξ ⠆⢄⠃⡐
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢄⠃⡈ PAST-ASKS
  BSK-PF ⠆⡐⡄⡂ PAST-ASKB
  BSK-PF ⠆⡐⡄⡈ PAST-ASKP
  BSK-PF ⠆⢄⠃⡐ PAST-ASKE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢄⠌⠉ ⥗ ⠆⢄⠃⡈ ⍠ ⠆⢄⠊⡄
  AXIOM ¡ ⠆⡐⡄⠨ ⥗ ⠆⡐⡄⡂ ⍠ ⠆⡐⡄⡠
  AXIOM ¡ ⠆⡐⡄⠢ ⥗ ⠆⡐⡄⡈ ⍠ ⠆⡐⡄⢁
@@ -178,7 +178,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠌⠑ STARTWABE
  EINHEIT ⠆⡐⡄⢁ = PAST-ASKP
  EINHEIT ⠆⢄⠊⡈ } PAST-ASKE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⠌⠡ ⦳ ⠆⢄⠊⠒
 
 ###====================================|====================================###
@@ -201,7 +201,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠊⡐ BAUWABE
 
  BSK ⠆⢄⠊⠢ PAMK+PAHT-ASK+PAST-ASK+PASE-ASK
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠊⢁ ⫯ BSKN Ξ BAID
 
  # AXIOM | BION-ID
@@ -231,22 +231,18 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠊⠤ SUCHWABE
 !!!!! BAUSTELLE
 
  # AXIOMOPERATOREN | HOLEN UND ANKERN
- !!!! # AX
+ !!!! AX OP
 
- BITVERGLEICH #### LL
+ BITVERGLEICH  AX LL
+ BSKSUCHE      AX ZZ
+ BSKSPRUNG     AX UU
+ WENNGEFUNDEN  AX DD
+ WENNVORHANDEN AX FF
+ PRINT         AX GG
 
- ERSTMAL DIE AXIOM OPERATOREN SUCHEN 
- DANN RICHTIG BENENNEN ODER ZUIMDEST STICH HALTIG 
-
- # AXIOM | VERKNÜPFE AXIOMOPERATOREN MIT EINHEIT 
- AXIOM ¡ RA Ξ AX 
- AXIOM ¡ RA Ξ AX 
- AXIOM ¡ RA Ξ AX 
- AXIOM ¡ RA Ξ AX 
-
- DANN ERST DIE EINHEITEN DAMIT VERKNÜPFEN UM DANN SAUBER 
- DEN SUCH VERLAUF AUFZUBAUEN
-
+ # AXIOMPROGRAMMIERUNG | TWS-LEXIKON 03 BINDUNG
+ AXIOM ¡ RA Ξ AX
+------------------------------------
  # AXIOM | SUCHVERLAUF 
  AXIOM ¡ ⠆⡐⡄⠅ KK ⠆⡐⡈⠅ 
  AXIOM ¡ ⠆⡐⡈⠅ ZZ ⠆⡐⡂⢐
@@ -264,8 +260,21 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠊⠤ SUCHWABE
  VERBAUT WURDE . 
 
 --------------------------------------------------------------------------------
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
- AXIOM ¡ ⠆⢄⠌⠡ ⧖⧖ ⠆⢄⠊ ⦳ ⠆⢄⠉⢁
+
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
+
+ # AXIOM | BSK-PF
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ BSK-PF BSFX #
+
+ # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+
+ # AXIOM | STOP UND WEITER
+ AXIOM ¡ ISBIID ⧖⧖ LIBIID ⦳ NEBIID
 
 ###====================================|====================================###
 
@@ -287,13 +296,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠉⡄ ENDWABE
 
  BSK ⠆⢄⠉⠘ PAMK+PAHT-ASK+PAST-ASK+PASE-ASK+PAED-ASK
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠒⠔ ⧓ ⠆⢄⠉⡐ ⫯ ⠆⢄⠉⢂ Ξ ⠆⢄⠉⢈
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⠉⡐ ⧓ ⠆⢄⠉⡠ Ξ ⠆⢄⠉⢁
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢄⠉⢁ ⦱
 
 ###====================================|====================================###

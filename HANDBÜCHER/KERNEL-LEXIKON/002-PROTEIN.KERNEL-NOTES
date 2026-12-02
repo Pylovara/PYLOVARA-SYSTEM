@@ -21,7 +21,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡈ KOPFWABE
 
  BSK ⠆⡐⡠⠰ PI
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ Ξ ⠆⢄⡠⠅
 
  # AXIOM | KOMPONENTE
@@ -30,10 +30,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡈ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⡠⢁ ⧑ ⠆⢄⡠⢐
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⡠⢈ Ξ ⠆⢄⡠⢐
 
- # AXIOM | WEITERVERBINDEN
+ # AXIOM | WEITER
  AXIOM ¡ ⠆⢄⡠⢐ ⧑ ⠆⢄⢁⠌
 
 ###====================================|====================================###
@@ -52,13 +52,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡠⣀ MASTERKERNWABE
 
  BSK ⠆⢄⢁⠔ PIMK
 
- # AXIOM | KEID + WAID 
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⢁⠅ Ξ ⠆⢄⢁⠑
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⢁⠅ ⧓ ⠆⢄⢁⠉ Ξ ⠆⢄⢁⠌
 
- # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
  AXIOM ¡ ⠆⢄⢁⠌ ⧖⧖ ⠆⢄⡈⣀ ͽ
 
 ###====================================|====================================###
@@ -83,13 +83,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡐⢁ HAUPTWABE
 
  BSK ⠆⢄⡐⠊ PIMK+PIHT-IN
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⡐⢈ ⫯ ⠆⢄⡐⠃ Ξ ⠆⢄⡐⠅
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⡐⢈ ⧓ ⠆⢄⡈⢠ Ξ ⠆⢄⡈⣀
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⡈⣀ ⦳ ⠆⢄⠘⠡
 
 ###====================================|====================================###
@@ -112,7 +112,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠘⢂ STARTWABE
 
  BSK ⠆⢄⠘⠰ PIMK+PIHT-IN+PIST-IN
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠘⢐ ⫯ ⠆⢄⠘⠢ Ξ ⠆⢄⠘⠤
 
  # AXIOM | BION-ID
@@ -139,27 +139,27 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠘⢂ STARTWABE
  PRODUKT ⠆⢄⠘⠉ [
  PRODUKT ⠆⢄⠘⠊ ]
 
- # PRÄFIX 
- PRÄFIX ⠆⢄⠅⣀ S
- PRÄFIX ⠆⢄⠉⠃ E
+ # PRÄFIX | EINZELSTÜCK 
+ PRÄFIX ⠆⢄⠅⣀ INS
+ PRÄFIX ⠆⢄⠉⠃ INE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠘⢐ ⫯ ⠆⢄⠅⣀ Ξ ⠆⢄⠉⠅
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠘⢐ ⫯ ⠆⢄⠉⠃ Ξ ⠆⢄⠉⠊
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF ⠆⢄⠉⠅ PIST-S
- BSK-PF ⠆⢄⠉⠊ PIST-E
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF ⠆⢄⠉⠅ PIST-INS
+ BSK-PF ⠆⢄⠉⠊ PIST-INE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢄⠘⠉ ⥗ ⠆⢄⠉⠅ ⍠ ⠆⢄⠘⠒
  AXIOM ¡ ⠆⢄⠘⠊ ⥗ ⠆⢄⠉⠊ ⍠ ⠆⢄⠘⠔
 
  # EINHEIT | RAM
- EINHEIT ⠆⢄⠘⠒ [ PIST-S
- EINHEIT ⠆⢄⠘⠔ ] PIST-E
+ EINHEIT ⠆⢄⠘⠒ [ PIST-INS
+ EINHEIT ⠆⢄⠘⠔ ] PIST-INE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⠘⠡ ⦳ ⠆⢄⠔⢐
 
 ###====================================|====================================###
@@ -174,15 +174,15 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠅⡈ BAUWABE
 
  BION-ID ⠆⢄⠅⢂ CL002
 
- BSK-KN ⠆⢄⠅⢈ PS
+ BSK-KN ⠆⢄⠅⢈ IN
 
- BSK-ID ⠆⢄⠅⢐ PICL-PS
+ BSK-ID ⠆⢄⠅⢐ PICL-IN
 
  BION ⠆⢄⠅⠘ PI002MK002HT002ST002CL002
 
- BSK ⠆⢄⠅⠡ PIMK+PIHT-IN+PIST-IN+PICL-PS
+ BSK ⠆⢄⠅⠡ PIMK+PIHT-IN+PIST-IN+PICL-IN
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠅⡠ ⫯ ⠆⢄⠅⢈ Ξ ⠆⢄⠅⢂
 
  # AXIOM | BION-ID
@@ -207,8 +207,8 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠅⠢ COMBOLINKWABE
  AXIOM ¡ ⠆⢄⠤⠃ ⍠ ⠆⢄⠅⠨
 
  # EINHEIT | RAM 
- EINHEIT ⠆⢄⠅⠰ [ PIST-S
- EINHEIT ⠆⢄⠅⠨ — POST-O
+ EINHEIT ⠆⢄⠅⠰ [ PIST-INS
+ EINHEIT ⠆⢄⠅⠨ — POST-FIXO
 --------------------------------------------------------------------------------
  # AXIOM | INDIVIDUELLER BAU 
  AXIOM ¡ ⠆⢄⠅⠨ ⧓ ⠆⢄⠅⠰ Ξ ⠆⢄⠅⡁
@@ -221,23 +221,23 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠅⠢ COMBOLINKWABE
 
 
 --------------------------------------------------------------------------------
- # PRÄFIX 
- PRÄFIX ⠆⢄⠅⡂ OS
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX ⠆⢄⠅⡂ INOS
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠅⡠ ⫯ ⠆⢄⠅⡂ Ξ ⠆⢄⠃⣀
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF ⠆⢄⠃⣀ PICL-OS
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF ⠆⢄⠃⣀ PICL-INOS
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢄⠅⡁ ⥓ ⠆⢄⠃⣀ ⍠ ⠆⢄⠅⠃
 
  # EINHEIT | RAM 
- EINHEIT ⠆⢄⠅⠃ —[ PICL-OS
+ EINHEIT ⠆⢄⠅⠃ —[ PICL-INOS
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
- AXIOM ¡ ⠆⢄⠅⢂ ⦳ BIID
+ # AXIOM | STOP UND WEITER  
+ AXIOM ¡ ⠆⢄⠅⢂ ⦳ NEBIID
 
 ###====================================|====================================###
 
@@ -259,7 +259,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠃⡠ BAUWABE
 
  BSK ⠆⢄⠃⠨ BSK
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠃⢂ ⫯ ⠆⢄⠃⠡ Ξ ⠆⢄⠃⠢
 
  # AXIOM | BION-ID
@@ -326,23 +326,23 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠃⠰ COMBOLINKWABE
  # AXIOM | INDIVIDUELLER BAU 
  AXIOM ¡ RA ⧓ RA Ξ ZW
 
- # PRÄFIX 
- PRÄFIX PR
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF BSFX
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF BSFX #
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
 
  # EINHEIT | RAM 
- EINHEIT RA
+ EINHEIT RA #
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
- AXIOM ¡ BIID ⦳ BIID
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
 
 ###====================================|====================================###
 

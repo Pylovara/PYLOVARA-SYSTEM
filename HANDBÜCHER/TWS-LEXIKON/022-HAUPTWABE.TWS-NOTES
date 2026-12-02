@@ -2,32 +2,32 @@
 ###= SEITEN-SYSTEM-ID : ⠆⢄⢁⢂ ===PYLOVARA-SYSTEM=============================###
 ###==============================MUTTERMODUL================================###
 
-MUTTERMODUL # HAUPTWABE 
+MUTTERMODUL MUKA HAUPTWABE 
 
- PROGRAMM-KERN # NA
+ PROGRAMM-KERN NA #
 
- WABEN-ID # HT
+ WABEN-ID WAID HT
 
- BION-NR # NR
+ BION-NR NR #
 
- BION-ID # BIID
+ BION-ID BIID #
 
- BSK-KN # BSKN
+ BSK-KN BSKN #
 
- BSK-ID # BSID
+ BSK-ID BSID #
 
- BION # BION
+ BION ## #
 
- BSK # BSK
+ BSK ## #
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
 
  # AXIOM | BION-ID
  AXIOM ¡ WAID ⧓ NR Ξ BIID
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
- AXIOM ¡ BIID ⦳ BIID
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
 
 ###==============================INFORMATIONEN==============================###
 

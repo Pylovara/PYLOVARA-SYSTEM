@@ -2,25 +2,25 @@
 ###= SEITEN-SYSTEM-ID : ⠆⢄⢈⡁ ===PYLOVARA-SYSTEM=============================###
 ###==============================MUTTERMODUL================================###
 
-MUTTERMODUL # KOPFWABE
+MUTTERMODUL MUKA KOPFWABE
 
- KOMPONENTE # KE
+ KOMPONENTE KE #
 
- KOMPONENTEN-ID # KEID
+ KOMPONENTEN-ID KEID #
 
- BION-NR # NR 
+ BION-NR NR #
 
- BION-ID # BIID
+ BION-ID BIID #
 
- MASTER-ID # MAID
+ MASTER-ID MAID #
 
- BSK-ID # BSID
+ BSK-ID BSID #
 
- BION # BION 
+ BION ## #
 
- BSK # BSK
+ BSK ## #
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ KEID Ξ BSID
 
  # AXIOM | KOMPONENTE
@@ -29,11 +29,11 @@ MUTTERMODUL # KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ MAID ⧑ BIID
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ KEID ⧓ NR Ξ BIID
 
- # AXIOM | WEITERVERBINDEN
- AXIOM ¡ BIID ⧑ BIID
+ # AXIOM | WEITER 
+ AXIOM ¡ ISBIID ⧑ NEBIID
  
 ###==============================INFORMATIONEN==============================###
 

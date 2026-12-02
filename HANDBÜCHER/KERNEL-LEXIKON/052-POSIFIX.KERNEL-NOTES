@@ -21,7 +21,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡁ KOPFWABE
 
  BSK ⠆⡐⡈⢐ PS
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡄ Ξ ⠆⢄⡠⠉
 
  # AXIOM | KOMPONENTE
@@ -30,10 +30,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⡁ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⡐⡄ ⧓ ⠆⢄⡠⠌
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⡠⠊ Ξ ⠆⢄⡠⠌
 
- # AXIOM | WEITERVERBINDEN
+ # AXIOM | WEITER
  AXIOM ¡ ⠆⢄⡠⠌ ⧑ ⠆⢄⡈⡐
 
 ###====================================|====================================###
@@ -52,13 +52,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡈⡁ MASTERKERNWABE
 
  BSK ⠆⢄⡈⢂ PSMK
 
- # AXIOM | KEID + WAID 
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⡈⡂ Ξ ⠆⢄⡈⡠
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⡈⡂ ⧓ ⠆⢄⡈⡄ Ξ ⠆⢄⡈⡐
 
- # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
  AXIOM ¡ ⠆⢄⡈⡐ ⧖⧖ ⠆⢄⡐⠘ ͽ
 
 ###====================================|====================================###
@@ -83,13 +83,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡐⠌ HAUPTWABE
 
  BSK ⠆⢄⡈⠰ PSMK+PSHT-FIX
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⡐⠒ ⫯ ⠆⢄⡐⠡ Ξ ⠆⢄⡈⠤
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⡐⠒ ⧓ ⠆⢄⡐⠔ Ξ ⠆⢄⡐⠘
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⡐⠘ ⦳ ⠆⢄⠨⠡
 
 ###====================================|====================================###
@@ -158,7 +158,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠨⠑ STARTWABE
 
  BSK ⠆⢄⠨⡁ PSMK+PSHT-FIX+PSST-FIX
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⠨⠔ ⫯ ⠆⢄⠨⠢ Ξ ⠆⢄⠨⠤
 
  # AXIOM | BION-ID
@@ -181,22 +181,22 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠨⠑ STARTWABE
  # PRODUKT
  PRODUKT ⠆⢄⠤⠨ —
 
- # PRÄFIX 
- PRÄFIX ⠆⢄⠉⠒ O
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX ⠆⢄⠉⠒ FIXO
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⠨⠔ ⫯ ⠆⢄⠉⠒ Ξ ⠆⢄⠅⡄
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF ⠆⢄⠅⡄ POST-O
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF ⠆⢄⠅⡄ POST-FIXO
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢄⠤⠨ ⥗ ⠆⢄⠅⡄ ⍠ ⠆⢄⠤⠃
 
  # EINHEIT | RAM
- EINHEIT ⠆⢄⠤⠃ — POST-O
+ EINHEIT ⠆⢄⠤⠃ — POST-FIXO
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⠨⠡ ⦳ ⠆⢄⠔⠘
 
 ###====================================|====================================###
@@ -219,7 +219,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠤⠤ BAUWABE
 
  BSK ⠆⢄⠒⢂ PSMK+PSHT-FIX+PSST-FIX+PSPT-FIX
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡄ ⧓ ⠆⢄⠤⠅ ⫯ ⠆⢄⠔⠡ Ξ ⠆⢄⠒⡠
 
  # AXIOM | BION-ID
@@ -231,13 +231,13 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠒⢈ POSITIONSWABE
  AXIOM ¡ ⠆⢄⠅⠃ ⍠ ⠆⢄⠉⠢
 
  # EINHEIT | RAM 
- EINHEIT ⠆⢄⠉⠢ —[ PICL-OS
+ EINHEIT ⠆⢄⠉⠢ —[ PICL-INOS
 
  # SETZUNG | EINHEIT VOR ORT HOLEN FÜR POSITION 
  AXIOM ¡ ⠆⢄⠉⠢ Ξ ⠆⢄⠅⠉
 
  # WABENHÄRTER
- WABENHÄRTER ⠆⢄⠅⠉ —[ PICL-OS
+ WABENHÄRTER ⠆⢄⠅⠉ —[ PICL-INOS
  WABENHÄRTER WH
  WABENHÄRTER WH
  WABENHÄRTER WH

@@ -1,21 +1,22 @@
 @waben-nr: 100 ================== LEXIKON NAVIGATION TERMINAL = waben <NR> =###
 ###= SEITEN-SYSTEM-ID : ⠆⢂⠅⠡ ===PYLOVARA-SYSTEM=============================###
-###=============================TROPFEN-ADRESSEN============================###
+###==========================HONIGTROPFEN-ADRESSEN==========================###
 
- TROPFENADRESSEN
- ———————————————
+ HONIGTROPFEN-ADRESSEN
+ —————————————————————
 
+ DIE TROPFEN-ADRESSEN WERDEN SPÄTER NATIV IN DEN KERNEL EINGEPFLEGT SOBALD 
+ DER BEREICH TWS-KERNEL/ ERSTELLT WIRD UND DIE DOKUMENTE IN DATEIEN ÜBERFÜHRT 
+ WERDEN.
+
+ # BOXIS TABELLEN DER ERLAUBTEN FUNKTION DER BOXI + ISA HARDWARE BINDUNG SUCHE.
  HONIGTROPFEN ⠆⢂⠅⠔ TABELLE
+
+ # BIT BEWUSSTE KONTROLLE ÜBER ECC WENN ZUR VERFÜGUNG
  HONIGTROPFEN ⠆⢂⠅⠘ ECC
 
-
-
-
-
-
-
-
-
+ # LEERER BEREICH
+ HONIGTROPFEN <S-ID> 
 
 ###==============================INFORMATIONEN==============================###
 

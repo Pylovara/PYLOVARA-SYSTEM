@@ -26,7 +26,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠃⡁ KOPFWABE
 
  BSK ⠆⡐⡠⡈ BX
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ Ξ ⠆⢄⠃⠌
 
  # AXIOM | KOMPONENTE
@@ -35,10 +35,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠃⡁ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⠃⠊ ⧑ ⠆⢄⠃⠉
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢄⠃⠅ Ξ ⠆⢄⠃⠉
 
- # AXIOM | WEITERVERBINDEN
+ # AXIOM | WEITER
  AXIOM ¡ ⠆⢄⠃⠉ ⧑ ⠆⢂⣀⠤
 
 ###====================================|====================================###
@@ -57,13 +57,14 @@ MUTTERWABEN-KATEGORIE ⠆⢂⣀⢠ MASTERKERNWABE
 
  BSK ⠆⢂⣀⡁ BXMK
 
- # AXIOM | KEID + WAID 
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⣀⠡ Ξ ⠆⢂⣀⠨
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⣀⠡ ⧓ ⠆⢂⣀⠢ Ξ ⠆⢂⣀⠤
 
- # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
+
  # BXHT-TEXT
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⣀⠊ ͽ
 
@@ -140,13 +141,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⣀⡂ HAUPTWABE
 
  BSK ⠆⢂⣀⠔ BXMK+BXHT-TEXT
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⣀⠅ ⫯ ⠆⢂⣀⠌ Ξ ⠆⢂⣀⠑
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⣀⠅ ⧓ ⠆⢂⣀⠉ Ξ ⠆⢂⣀⠊
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⣀⠊ ⦳ ⠆⢂⢠⢄
 
 ###====================================|====================================###
@@ -169,7 +170,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⣀⠘ STARTWABE
 
  BSK ⠆⢂⣀⠃ BXMK+BXHT-TEXT+BXST-TEXT
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢠⡠ ⫯ ⠆⢂⢠⢈ Ξ ⠆⢂⢠⢐
 
  # AXIOM | BION-ID
@@ -196,19 +197,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⣀⠘ STARTWABE
  PRODUKT ⠆⢂⢠⡂ ":
  PRODUKT ⠆⢂⢠⡄ :"
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⢠⡈ TEXTS
  PRÄFIX ⠆⢂⢠⠉ TEXTE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢠⡠ ⫯ ⠆⢂⢠⡈ Ξ ⠆⢂⢠⠊
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢠⡠ ⫯ ⠆⢂⢠⠉ Ξ ⠆⢂⢠⠌
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⢠⠊ BXST-TEXTS
  BSK-PF ⠆⢂⢠⠌ BXST-TEXTE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⢠⡂ ⥗ ⠆⢂⢠⠊ ⍠ ⠆⢂⢠⠑
  AXIOM ¡ ⠆⢂⢠⡄ ⥗ ⠆⢂⢠⠌ ⍠ ⠆⢂⢠⠒
 
@@ -216,7 +217,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⣀⠘ STARTWABE
  EINHEIT ⠆⢂⢠⠑ ": BXST-TEXTS
  EINHEIT ⠆⢂⢠⠒ :" BXST-TEXTE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢠⢄ ⦳ ⠆⢂⠅⢄
 
 ###====================================|====================================###
@@ -239,7 +240,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠉⡄ BAUWABE
 
  BSK ⠆⢂⠅⣀ BXMK+BXHT-TEXT+BXST-TEXT+BXEG-TEXT
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠅⡠ ⫯ ⠆⢂⠅⢈ Ξ ⠆⢂⠅⢐
 
  # AXIOM | BION-ID
@@ -276,22 +277,22 @@ KINDERWABEN-KATEGORIE ⠆⢂⠅⠒ SYSTEMWABE
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢂⠉⠌ ⎚
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠅⠨ TEXTSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠅⡠ ⫯ ⠆⢂⠅⠨ Ξ ⠆⢂⠅⡁
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠅⡁ BXEG-TEXTSI
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢂⠅⠤ ⥓ ⠆⢂⠅⡁ ⍠ ⠆⢂⠅⡂
 
  # EINHEIT | RAM
  EINHEIT ⠆⢂⠅⡂ ": ^ BXEG-TEXTSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠅⢄ ⦳ ⠆⢁⡁⠔
 
 ###====================================|====================================###
@@ -314,7 +315,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡂⠉ BAUWABE
 
  BSK ⠆⢁⡁⠤ BXMK+BXHT-TEXT+BXST-TEXT+BXEG-TEXT+BXCB-TEXT
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡂⠌ ⫯ ⠆⢁⡁⠘ Ξ ⠆⢁⡁⠡
 
  # AXIOM | BION-ID
@@ -333,22 +334,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⡁⠨ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⡁⡂ ⧓ ⠆⢁⡁⡄ Ξ ⠆⢁⡁⡈
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⡁⡐ TEXTSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡂⠌ ⫯ ⠆⢁⡁⡐ Ξ ⠆⢁⠰⢂
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠰⢂ BXCB-TEXTSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⡁⡈ ⥓ ⠆⢁⠰⢂ ⍠ ⠆⢁⠰⢄
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠰⢄ ": ^ :" BXCB-TEXTSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡁⠔ ⦳ ⠆⢁⠰⢐
 
 ###====================================|====================================###
@@ -371,13 +372,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠰⢠ ENDWABE
 
  BSK ⠆⢁⡁⠑ BXMK+BXHT-TEXT+BXST-TEXT+BXEG-TEXT+BXCB-TEXT+BXED-TEXT
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡁⠃ ⫯ ⠆⢁⡁⠉ Ξ ⠆⢁⡁⠊
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⡁⠃ ⧓ ⠆⢁⡁⠅ Ξ ⠆⢁⠰⢐
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠰⢐ ⦱
 
 ###====================================|====================================###
@@ -402,13 +403,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢠⠔ HAUPTWABE
 
  BSK ⠆⢂⢐⣀ BXMK+BXHT-ALU
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢠⠡ ⫯ ⠆⢂⢐⢄ Ξ ⠆⢂⢐⢈
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⢠⠡ ⧓ ⠆⢂⢐⡠ Ξ ⠆⢂⢐⢁
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢐⢁ ⦳ ⠆⢂⢐⠰
 
 ###====================================|====================================###
@@ -431,7 +432,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢠⠃ STARTWABE
 
  BSK ⠆⢂⢐⡈ BXMK+BXHT-ALU+BXST-ALU
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢐⠤ ⫯ ⠆⢂⢐⡁ Ξ ⠆⢂⢐⡂
 
  # AXIOM | BION-ID
@@ -459,19 +460,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢠⠃ STARTWABE
  PRODUKT ⠆⢂⢐⠔ ×:
  PRODUKT ⠆⢂⢐⠘ :×
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⢐⠡ ALUS
  PRÄFIX ⠆⢂⢐⠢ ALUE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢐⠤ ⫯ ⠆⢂⢐⠡ Ξ ⠆⢂⢈⢁
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢐⠤ ⫯ ⠆⢂⢐⠢ Ξ ⠆⢂⢈⢄
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⢈⢁ BXST-ALUS
  BSK-PF ⠆⢂⢈⢄ BXST-ALUE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⢐⠔ ⥗ ⠆⢂⢐⠡ ⍠ ⠆⢂⢈⢐
  AXIOM ¡ ⠆⢂⢐⠘ ⥗ ⠆⢂⢐⠢ ⍠ ⠆⢂⢈⢠
 
@@ -479,7 +480,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢠⠃ STARTWABE
  EINHEIT ⠆⢂⢈⢐ ×: BXST-ALUS
  EINHEIT ⠆⢂⢈⢠ :× BXST-ALUE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢐⠰ ⦳ ⠆⢂⠅⠊
 
 ###====================================|====================================###
@@ -502,7 +503,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠃⢠ BAUWABE
 
  BSK ⠆⢂⠃⠘ BXMK+BXHT-ALU+BXST-ALU+BXEG-ALU
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠅⠃ ⫯ ⠆⢂⠅⠌ Ξ ⠆⢂⠅⠑
 
  # AXIOM | BION-ID
@@ -542,7 +543,7 @@ KINDERWABEN-KATEGORIE ⠆⢂⠃⠨ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢂⠃⡄ ALUSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠅⠃ ⫯ ⠆⢂⠃⡄ Ξ ⠆⢂⠃⡈
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -554,7 +555,7 @@ KINDERWABEN-KATEGORIE ⠆⢂⠃⠨ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢂⠃⡐ ×: ^ BXEG-ALUSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠅⠊ ⦳ ⠆⢁⠰⠤
 
 ###====================================|====================================###
@@ -577,7 +578,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠰⠔ BAUWABE
 
  BSK ⠆⢁⠰⡄ BXMK+BXHT-ALU+BXST-ALU+BXEG-ALU+BXCB-ALU
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠰⠡ ⫯ ⠆⢁⠰⠨ Ξ ⠆⢁⠰⡁
 
  # AXIOM | BION-ID
@@ -596,22 +597,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠰⡈ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠰⠃ ⧓ ⠆⢁⠨⢈ Ξ ⠆⢁⠨⢐
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠨⢄ ALUSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠰⠡ ⫯ ⠆⢁⠨⢄ Ξ ⠆⢁⠨⢠
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠨⢠ BXCB-ALUSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠨⢐ ⥓ ⠆⢁⠨⢠ ⍠ ⠆⢁⠨⣀
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠨⣀ ×: ^ :× BXCB-ALUSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠰⠤ ⦳ ⠆⢁⠰⠅
 
 ###====================================|====================================###
@@ -634,13 +635,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠰⠉ ENDWABE
 
  BSK ⠆⢁⠨⠤ BXMK+BXHT-ALU+BXST-ALU+BXEG-ALU+BXCB-ALU+BXED-ALU
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠰⠑ ⫯ ⠆⢁⠨⠘ Ξ ⠆⢁⠨⠡
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠰⠑ ⧓ ⠆⢁⠰⠒ Ξ ⠆⢁⠰⠅
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠰⠅ ⦱
 
 ###====================================|====================================###
@@ -665,13 +666,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢈⣀ HAUPTWABE
 
  BSK ⠆⢂⢈⡄ BXMK+BXHT-SYSCALL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢐⠅ ⫯ ⠆⢂⢈⠰ Ξ ⠆⢂⢈⡁
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⢐⠅ ⧓ ⠆⢂⢐⠉ Ξ ⠆⢂⢈⠨
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢈⠨ ⦳ ⠆⢂⢈⠑
 
 ###====================================|====================================###
@@ -694,7 +695,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢈⡈ STARTWABE
 
  BSK ⠆⢂⢈⠡ BXMK+BXHT-SYSCALL+BXST-SYSCALL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢈⡠ ⫯ ⠆⢂⢈⠒ Ξ ⠆⢂⢈⠔
 
  # AXIOM | BION-ID
@@ -721,19 +722,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢈⡈ STARTWABE
  PRODUKT ⠆⢂⢄⣀ ,:
  PRODUKT ⠆⢂⢈⠅ :,
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⢈⠉ SYSCALLS
  PRÄFIX ⠆⢂⢈⠊ SYSCALLE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢈⡠ ⫯ ⠆⢂⢈⠉ Ξ ⠆⢂⢄⠰
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢈⡠ ⫯ ⠆⢂⢈⠊ Ξ ⠆⢂⢄⡁
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⢄⠰ BXST-SYSCALLS
  BSK-PF ⠆⢂⢄⡁ BXST-SYSCALLE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⢄⣀ ⥗ ⠆⢂⢄⠰ ⍠ ⠆⢂⢄⡂
  AXIOM ¡ ⠆⢂⢈⠅ ⥗ ⠆⢂⢄⡁ ⍠ ⠆⢂⢄⡄
 
@@ -741,7 +742,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢈⡈ STARTWABE
  EINHEIT ⠆⢂⢄⡂ ,: BXST-SYSCALLS
  EINHEIT ⠆⢂⢄⡄ :, BXST-SYSCALLE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢈⠑ ⦳ ⠆⢁⣀⢐
 
 ###====================================|====================================###
@@ -764,7 +765,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⣀⡠ BAUWABE
 
  BSK ⠆⢂⠃⠊ BXMK+BXHT-SYSCALL+BXST-SYSCALL+BXEG-SYSCALL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⣀⢄ ⫯ ⠆⢁⣀⢠ Ξ ⠆⢂⠃⠅
 
  # AXIOM | BION-ID
@@ -804,7 +805,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⣀ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⣀⠡ SYSCALLSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⣀⢄ ⫯ ⠆⢁⣀⠡ Ξ ⠆⢁⣀⠢
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -816,7 +817,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⣀ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⣀⠤ ,: ^ BXEG-SYSCALLSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⣀⢐ ⦳ ⠆⢁⠨⡁
 
 ###====================================|====================================###
@@ -839,7 +840,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠨⠰ BAUWABE
 
  BSK ⠆⢁⠤⢈ BXMK+BXHT-SYSCALL+BXST-SYSCALL+BXEG-SYSCALL+BXCB-SYSCALL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠨⡄ ⫯ ⠆⢁⠨⡐ Ξ ⠆⢁⠨⡠
 
  # AXIOM | BION-ID
@@ -858,22 +859,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠤⢐ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠤⢠ ⧓ ⠆⢁⠤⣀ Ξ ⠆⢁⠨⠃
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠨⠅ SYSCALLSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠨⡄ ⫯ ⠆⢁⠨⠅ Ξ ⠆⢁⠨⠉
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠨⠉ BXCB-SYSCALLSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠨⠃ ⥓ ⠆⢁⠨⠉ ⍠ ⠆⢁⠨⠊
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠨⠊ ,: ^ :, BXCB-SYSCALLSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠨⡁ ⦳ ⠆⢁⠨⠌
 
 ###====================================|====================================###
@@ -896,13 +897,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠨⠑ ENDWABE
 
  BSK ⠆⢁⠤⡁ BXMK+BXHT-SYSCALL+BXST-SYSCALL+BXEG-SYSCALL+BXCB-SYSCALL+BXED-SYSCALL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠨⠔ ⫯ ⠆⢁⠤⠢ Ξ ⠆⢁⠤⠨
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠨⠔ ⧓ ⠆⢁⠤⠡ Ξ ⠆⢁⠨⠌
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠨⠌ ⦱
 
 ###====================================|====================================###
@@ -927,13 +928,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢄⡈ HAUPTWABE
 
  BSK ⠆⢂⢄⠡ BXMK+BXHT-ABI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢄⡠ ⫯ ⠆⢂⢄⠒ Ξ ⠆⢂⢄⠔
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⢄⡠ ⧓ ⠆⢂⢄⢁ Ξ ⠆⢂⢄⠑
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢄⠑ ⦳ ⠆⢂⢁⢠
 
 ###====================================|====================================###
@@ -956,7 +957,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢄⠢ STARTWABE
 
  BSK ⠆⢂⢄⠉ BXMK+BXHT-ABI+BXST-ABI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢄⠨ ⫯ ⠆⢂⢁⣀ Ξ ⠆⢂⢄⠃
 
  # AXIOM | BION-ID
@@ -984,19 +985,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢄⠢ STARTWABE
  PRODUKT ⠆⢂⢁⠢ Ħ:
  PRODUKT ⠆⢂⢁⠤ :Ħ
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⢁⠨ ABIS
  PRÄFIX ⠆⢂⢁⠰ ABIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢄⠨ ⫯ ⠆⢂⢁⠨ Ξ ⠆⢂⢁⢄
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢄⠨ ⫯ ⠆⢂⢁⠰ Ξ ⠆⢂⢁⢈
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⢁⢄ BXST-ABIS
  BSK-PF ⠆⢂⢁⢈ BXST-ABIE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⢁⠢ ⥗ ⠆⢂⢁⢄ ⍠ ⠆⢂⢁⡁
  AXIOM ¡ ⠆⢂⢁⠤ ⥗ ⠆⢂⢁⢈ ⍠ ⠆⢂⢁⡂
 
@@ -1004,7 +1005,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢄⠢ STARTWABE
  EINHEIT ⠆⢂⢁⡁ Ħ: BXST-ABIS
  EINHEIT ⠆⢂⢁⡂ :Ħ BXST-ABIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢁⢠ ⦳ ⠆⢂⠃⢄
 
 ###====================================|====================================###
@@ -1027,7 +1028,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠅⡄ BAUWABE
 
  BSK ⠆⢁⣀⠰ BXMK+BXHT-ABI+BXST-ABI+BXEG-ABI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠃⡠ ⫯ ⠆⢂⠃⢈ Ξ ⠆⢂⠃⢐
 
  # AXIOM | BION-ID
@@ -1067,7 +1068,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⢈ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⣀⡐ ABISI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠃⡠ ⫯ ⠆⢁⣀⡐ Ξ ⠆⢁⢠⢂
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -1079,7 +1080,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⢈ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢠⢄ Ħ: ^ BXEG-ABISI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠃⢄ ⦳ ⠆⢁⠤⡠
 
 ###====================================|====================================###
@@ -1102,7 +1103,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠤⡂ BAUWABE
 
  BSK ⠆⢁⠢⢠ BXMK+BXHT-ABI+BXST-ABI+BXEG-ABI+BXCB-ABI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠤⡈ ⫯ ⠆⢁⠤⢂ Ξ ⠆⢁⠤⢄
 
  # AXIOM | BION-ID
@@ -1121,22 +1122,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠢⣀ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠤⠃ ⧓ ⠆⢁⠤⠅ Ξ ⠆⢁⠤⠉
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠤⠊ ABISIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠤⡈ ⫯ ⠆⢁⠤⠊ Ξ ⠆⢁⠤⠌
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠤⠌ BXCB-ABISIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠤⠉ ⥓ ⠆⢁⠤⠌ ⍠ ⠆⢁⠤⠑
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠤⠑ Ħ: ^ :Ħ BXCB-ABISIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠤⡠ ⦳ ⠆⢁⠢⠨
 
 ###====================================|====================================###
@@ -1159,13 +1160,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠤⠒ ENDWABE
 
  BSK ⠆⢁⠢⡄ BXMK+BXHT-ABI+BXST-ABI+BXEG-ABI+BXCB-ABI+BXED-ABI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢂⠅ ⫯ ⠆⢁⠢⠰ Ξ ⠆⢁⠢⡁
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⢂⠅ ⧓ ⠆⢁⠢⠤ Ξ ⠆⢁⠢⠨
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠢⠨ ⦱
 
 ###====================================|====================================###
@@ -1190,13 +1191,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡠⢠ HAUPTWABE
 
  BSK ⠆⢂⢁⠔ BXMK+BXHT-FUNKTION
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⢁⠅ ⫯ ⠆⢂⢁⠌ Ξ ⠆⢂⢁⠑
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⢁⠅ ⧓ ⠆⢂⢁⠉ Ξ ⠆⢂⢁⠊
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⢁⠊ ⦳ ⠆⢂⡠⠰
 
 ###====================================|====================================###
@@ -1219,7 +1220,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢁⠘ STARTWABE
 
  BSK ⠆⢂⡠⡈ BXMK+BXHT-FUNKTION+BXST-FUNKTION
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡠⠤ ⫯ ⠆⢂⡠⡁ Ξ ⠆⢂⡠⡂
 
  # AXIOM | BION-ID
@@ -1247,19 +1248,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢁⠘ STARTWABE
  PRODUKT ⠆⢂⡐⣀ ¥:
  PRODUKT ⠆⢂⡠⠃ :¥
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⡠⠅ FUNKTIONS
  PRÄFIX ⠆⢂⡠⠉ FUNKTIONE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡠⠤ ⫯ ⠆⢂⡠⠅ Ξ ⠆⢂⡠⠊
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡠⠤ ⫯ ⠆⢂⡠⠉ Ξ ⠆⢂⡠⠌
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⡠⠊ BXST-FUNKTIONS
  BSK-PF ⠆⢂⡠⠌ BXST-FUNKTIONE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⡐⣀ ⥗ ⠆⢂⡠⠊ ⍠ ⠆⢂⡠⠑
  AXIOM ¡ ⠆⢂⡠⠃ ⥗ ⠆⢂⡠⠌ ⍠ ⠆⢂⡠⠒
 
@@ -1267,7 +1268,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⢁⠘ STARTWABE
  EINHEIT ⠆⢂⡠⠑ ¥: BXST-FUNKTIONS
  EINHEIT ⠆⢂⡠⠒ :¥ BXST-FUNKTIONE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡠⠰ ⦳ ⠆⢁⣀⠌
 
 ###====================================|====================================###
@@ -1290,7 +1291,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⣀⠃ BAUWABE
 
  BSK ⠆⢁⢠⠡ BXMK+BXHT-FUNKTION+BXST-FUNKTION+BXEG-FUNKTION
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⣀⠉ ⫯ ⠆⢁⣀⠑ Ξ ⠆⢁⣀⠒
 
  # AXIOM | BION-ID
@@ -1330,7 +1331,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⡐ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢠⡈ FUNKTIONSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⣀⠉ ⫯ ⠆⢁⢠⡈ Ξ ⠆⢁⢠⡠
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -1342,7 +1343,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⡐ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢐⢄ ¥: ^ BXEG-FUNKTIONSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⣀⠌ ⦳ ⠆⢁⠢⢄
 
 ###====================================|====================================###
@@ -1365,7 +1366,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠢⡈ BAUWABE
 
  BSK ⠆⢁⠢⠃ BXMK+BXHT-FUNKTION+BXST-FUNKTION+BXEG-FUNKTION+BXCB-FUNKTION
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠢⡠ ⫯ ⠆⢁⠢⢈ Ξ ⠆⢁⠡⢠
 
  # AXIOM | BION-ID
@@ -1384,22 +1385,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠢⠅ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⡐⢁⣀ ⧓ ⠆⡐⢂⠃ Ξ ⠆⢁⠢⠌
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠢⠑ FUNKTIONSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠢⡠ ⫯ ⠆⢁⠢⠑ Ξ ⠆⢁⠢⠒
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠢⠒ BXCB-FUNKTIONSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠢⠌ ⥓ ⠆⢁⠢⠒ ⍠ ⠆⢁⠢⠔
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠢⠔ ¥: ^ :¥ BXCB-FUNKTIONSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠢⢄ ⦳ ⠆⢁⠢⠘
 
 ###====================================|====================================###
@@ -1422,13 +1423,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠢⠡ ENDWABE
 
  BSK ⠆⢁⠡⡐ BXMK+BXHT-FUNKTION+BXST-FUNKTION+BXEG-FUNKTION+BXCB-FUNKTION+BXED-FUNKTION 
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠡⠰ ⫯ ⠆⢁⠡⡂ Ξ ⠆⢁⠡⡄
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠡⠰ ⧓ ⠆⢁⠡⡁ Ξ ⠆⢁⠢⠘
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠢⠘ ⦱
 
 ###====================================|====================================###
@@ -1453,13 +1454,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡠⠔ HAUPTWABE
 
  BSK ⠆⢂⡐⡄ BXMK+BXHT-MCD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡠⠡ ⫯ ⠆⢂⡐⠰ Ξ ⠆⢂⡐⡁
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⡠⠡ ⧓ ⠆⢂⡠⠢ Ξ ⠆⢂⡐⠨
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡐⠨ ⦳ ⠆⢂⡐⢈
 
 ###====================================|====================================###
@@ -1482,7 +1483,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡐⡈ STARTWABE
 
  BSK ⠆⢂⡐⠅ BXMK+BXHT-MCD+BXST-MCD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡐⢁ ⫯ ⠆⢂⡐⢐ Ξ ⠆⢂⡐⢠
 
  # AXIOM | BION-ID
@@ -1510,19 +1511,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡐⡈ STARTWABE
  PRODUKT ⠆⢂⡐⠘ ~:
  PRODUKT ⠆⢂⡐⠡ :~
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⡐⠢ MCDS
  PRÄFIX ⠆⢂⡐⠤ MCDE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡐⢁ ⫯ ⠆⢂⡐⠢ Ξ ⠆⢂⡈⠰
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡐⢁ ⫯ ⠆⢂⡐⠤ Ξ ⠆⢂⡈⡁
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⡈⠰ BXST-MCDS
  BSK-PF ⠆⢂⡈⡁ BXST-MCDE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⡐⠘ ⥗ ⠆⢂⡈⠰ ⍠ ⠆⢂⡈⡂
  AXIOM ¡ ⠆⢂⡐⠡ ⥗ ⠆⢂⡈⡁ ⍠ ⠆⢂⡈⡄
 
@@ -1530,7 +1531,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡐⡈ STARTWABE
  EINHEIT ⠆⢂⡈⡂ ~: BXST-MCDS
  EINHEIT ⠆⢂⡈⡄ :~ BXST-MCDE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡐⢈ ⦳ ⠆⢁⢠⠅
 
 ###====================================|====================================###
@@ -1553,7 +1554,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⢐⢈ BAUWABE
 
  BSK ⠆⢁⢠⠑ BXMK+BXHT-MCD+BXST-MCD+BXEG-MCD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢐⣀ ⫯ ⠆⢁⢠⠉ Ξ ⠆⢁⢠⠊
 
  # AXIOM | BION-ID
@@ -1593,7 +1594,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢐⡂ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢐⠨ MCDSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢐⣀ ⫯ ⠆⢁⢐⠨ Ξ ⠆⢁⢐⠰
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -1605,7 +1606,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢐⡂ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢐⡁ ~: ^ BXEG-MCDSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⢠⠅ ⦳ ⠆⢁⠡⡠
 
 ###====================================|====================================###
@@ -1628,7 +1629,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠡⢂ BAUWABE
 
  BSK ⠆⢁⠡⠉ BXMK+BXHT-MCD+BXST-MCD+BXEG-MCD+BXCB-MCD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠡⢈ ⫯ ⠆⢁⠘⣀ Ξ ⠆⢁⠡⠃
 
  # AXIOM | BION-ID
@@ -1647,22 +1648,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠡⠊ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠡⠌ ⧓ ⠆⢁⠡⠑ Ξ ⠆⢁⠡⠔
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠡⠒ MCDSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠡⢈ ⫯ ⠆⢁⠡⠒ Ξ ⠆⢁⠡⠘
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠡⠘ BXCB-MCDSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠡⠔ ⥓ ⠆⢁⠡⠘ ⍠ ⠆⢁⠡⠢
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠡⠢ ~: ^ :~ BXCB-MCDSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠡⡠ ⦳ ⠆⢁⠡⠤
 
 ###====================================|====================================###
@@ -1685,13 +1686,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠘⠰ ENDWABE
 
  BSK ⠆⢁⠘⢂ BXMK+BXHT-MCD+BXST-MCD+BXEG-MCD+BXCB-MCD+BXED-MCD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠘⡂ ⫯ ⠆⢁⠘⡈ Ξ ⠆⢁⠘⡐
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠘⡂ ⧓ ⠆⢁⠘⡄ Ξ ⠆⢁⠡⠤
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠡⠤ ⦱
 
 ###====================================|====================================###
@@ -1716,13 +1717,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡈⡐ HAUPTWABE
 
  BSK ⠆⢂⡈⠅ BXMK+BXHT-PFAD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡈⢁ ⫯ ⠆⢂⡈⢐ Ξ ⠆⢂⡈⢠
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⡈⢁ ⧓ ⠆⢂⡈⢄ Ξ ⠆⢂⡈⢈
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡈⢈ ⦳ ⠆⢂⡈⠒
 
 ###====================================|====================================###
@@ -1745,7 +1746,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡈⠉ STARTWABE
 
  BSK ⠆⢂⡈⠢ BXMK+BXHT-PFAD+BXST-PFAD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡈⠌ ⫯ ⠆⢂⡈⠔ Ξ ⠆⢂⡈⠘
 
  # AXIOM | BION-ID
@@ -1772,19 +1773,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡈⠉ STARTWABE
  PRODUKT ⠆⢂⡄⡐ $:
  PRODUKT ⠆⢂⡄⡠ :$
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⡄⢁ PFADS
  PRÄFIX ⠆⢂⡄⢄ PFADE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡈⠌ ⫯ ⠆⢂⡄⢁ Ξ ⠆⢂⡄⢈
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡈⠌ ⫯ ⠆⢂⡄⢄ Ξ ⠆⢂⡄⢐
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⡄⢈ BXST-PFADS
  BSK-PF ⠆⢂⡄⢐ BXST-PFADE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⡄⡐ ⥗ ⠆⢂⡄⢈ ⍠ ⠆⢂⡄⢠
  AXIOM ¡ ⠆⢂⡄⡠ ⥗ ⠆⢂⡄⢐ ⍠ ⠆⢂⡄⣀
 
@@ -1792,7 +1793,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡈⠉ STARTWABE
  EINHEIT ⠆⢂⡄⢠ $: BXST-PFADS
  EINHEIT ⠆⢂⡄⣀ :$ BXST-PFADE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡈⠒ ⦳ ⠆⢁⢐⢂
 
 ###====================================|====================================###
@@ -1815,7 +1816,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⢐⡄ BAUWABE
 
  BSK ⠆⢁⢐⠃ BXMK+BXHT-PFAD+BXST-PFAD+BXEG-PFAD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢐⡐ ⫯ ⠆⢁⢈⢐ Ξ ⠆⢁⢈⢠
 
  # AXIOM | BION-ID
@@ -1855,7 +1856,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢈⠢ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢐⠔ PFADSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢐⡐ ⫯ ⠆⢁⢐⠔ Ξ ⠆⢁⢐⠒
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -1867,7 +1868,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢈⠢ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢐⠘ $: ^ BXEG-PFADSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⢐⢂ ⦳ ⠆⢁⠘⢠
 
 ###====================================|====================================###
@@ -1890,7 +1891,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠘⠃ BAUWABE
 
  BSK ⠆⢁⠘⠔ BXMK+BXHT-PFAD+BXST-PFAD+BXEG-PFAD+BXCB-PFAD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠘⠉ ⫯ ⠆⢁⠘⠌ Ξ ⠆⢁⠘⠑
 
  # AXIOM | BION-ID
@@ -1909,22 +1910,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠘⠡ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠘⢄ ⧓ ⠆⢁⠘⢈ Ξ ⠆⢁⠘⢐
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠘⠢ PFADSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠘⠉ ⫯ ⠆⢁⠘⠢ Ξ ⠆⢁⠘⠤
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠘⠤ BXCB-PFADSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠘⢐ ⥓ ⠆⢁⠘⠤ ⍠ ⠆⢁⠘⠨
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠘⠨ $: ^ :$ BXCB-PFADSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠘⢠ ⦳ ⠆⢁⠔⡁
 
 ###====================================|====================================###
@@ -1947,13 +1948,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠔⡂ ENDWABE
 
  BSK ⠆⢁⠔⢈ BXMK+BXHT-PFAD+BXST-PFAD+BXEG-PFAD+BXCB-PFAD+BXED-PFAD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠔⡈ ⫯ ⠆⢁⠔⡠ Ξ ⠆⢁⠔⢂
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠔⡈ ⧓ ⠆⢁⠔⡐ Ξ ⠆⢁⠔⡁
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠔⡁ ⦱
 
 ###====================================|====================================###
@@ -1978,13 +1979,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡈⠃ HAUPTWABE
 
  BSK ⠆⢂⡄⠡ BXMK+BXHT-NET
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡄⠊ ⫯ ⠆⢂⡄⠒ Ξ ⠆⢂⡄⠔
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⡄⠊ ⧓ ⠆⢂⡄⠌ Ξ ⠆⢂⡄⠑
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡄⠑ ⦳ ⠆⢂⡂⡄
 
 ###====================================|====================================###
@@ -2007,7 +2008,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡄⠢ STARTWABE
 
  BSK ⠆⢂⡂⢁ BXMK+BXHT-NET+BXST-NET
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡄⠨ ⫯ ⠆⢂⡂⡈ Ξ ⠆⢂⡂⡐
 
  # AXIOM | BION-ID
@@ -2034,19 +2035,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡄⠢ STARTWABE
  PRODUKT ⠆⢂⡄⠃ §:
  PRODUKT ⠆⢂⡄⠅ :§
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⡂⠊ NETS
  PRÄFIX ⠆⢂⡂⠌ NETE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡄⠨ ⫯ ⠆⢂⡂⠊ Ξ ⠆⢂⡂⠑
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡄⠨ ⫯ ⠆⢂⡂⠌ Ξ ⠆⢂⡂⠒
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⡂⠑ BXST-NETS
  BSK-PF ⠆⢂⡂⠒ BXST-NETE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⡄⠃ ⥗ ⠆⢂⡂⠑ ⍠ ⠆⢂⡂⠔
  AXIOM ¡ ⠆⢂⡄⠅ ⥗ ⠆⢂⡂⠒ ⍠ ⠆⢂⡂⠘
 
@@ -2054,7 +2055,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡄⠢ STARTWABE
  EINHEIT ⠆⢂⡂⠔ §: BXST-NETS
  EINHEIT ⠆⢂⡂⠘ :§ BXST-NETE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡂⡄ ⦳ ⠆⢁⢈⡂
 
 ###====================================|====================================###
@@ -2077,7 +2078,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⢈⠤ BAUWABE
 
  BSK ⠆⢁⢈⡠ BXMK+BXHT-NET+BXST-NET+BXEG-NET
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢈⠰ ⫯ ⠆⢁⢈⡄ Ξ ⠆⢁⢈⡈
 
  # AXIOM | BION-ID
@@ -2117,7 +2118,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢈⠌ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢈⠃ NETSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢈⠰ ⫯ ⠆⢁⢈⠃ Ξ ⠆⢁⢈⠅
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -2129,7 +2130,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢈⠌ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢈⠉ §: ^ BXEG-NETSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⢈⡂ ⦳ ⠆⢁⠔⠒
 
 ###====================================|====================================###
@@ -2152,7 +2153,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠔⠉ BAUWABE
 
  BSK ⠆⢁⠔⠤ BXMK+BXHT-NET+BXST-NET+BXEG-NET+BXCB-NET
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠔⠌ ⫯ ⠆⢁⠔⠘ Ξ ⠆⢁⠔⠡
 
  # AXIOM | BION-ID
@@ -2171,22 +2172,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠔⠨ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠔⢐ ⧓ ⠆⢁⠔⢠ Ξ ⠆⢁⠔⣀
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠔⠅ NETSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠔⠌ ⫯ ⠆⢁⠔⠅ Ξ ⠆⢁⠔⠰
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠔⠰ BXCB-NETSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠔⣀ ⥓ ⠆⢁⠔⠰ ⍠ ⠆⢁⠒⡂
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠒⡂ §: ^ :§ BXCB-NETSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠔⠒ ⦳ ⠆⢁⠒⡄
 
 ###====================================|====================================###
@@ -2209,13 +2210,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠒⡈ ENDWABE
 
  BSK ⠆⢁⠒⢠ BXMK+BXHT-NET+BXST-NET+BXEG-NET+BXCB-NET+BXED-NET
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠒⡠ ⫯ ⠆⢁⠒⢄ Ξ ⠆⢁⠒⢈
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠒⡠ ⧓ ⠆⢁⠒⢂ Ξ ⠆⢁⠒⡄
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠒⡄ ⦱
 
 ###====================================|====================================###
@@ -2240,13 +2241,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡂⠡ HAUPTWABE
 
  BSK ⠆⢂⡁⡠ BXMK+BXHT-OPCODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡂⠤ ⫯ ⠆⢂⡂⡁ Ξ ⠆⢂⡁⡈
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⡂⠤ ⧓ ⠆⢂⡂⠨ Ξ ⠆⢂⡂⠰
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡂⠰ ⦳ ⠆⢂⡁⢠
 
 ###====================================|====================================###
@@ -2269,7 +2270,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡁⢁ STARTWABE
 
  BSK ⠆⢂⡂⠉ BXMK+BXHT-OPCODE+BXST-OPCODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡁⢈ ⫯ ⠆⢂⡁⣀ Ξ ⠆⢂⡂⠃
 
  # AXIOM | BION-ID
@@ -2297,19 +2298,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡁⢁ STARTWABE
  PRODUKT ⠆⢂⡁⠢ º:
  PRODUKT ⠆⢂⡁⠤ :º
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⡁⠨ OPCODES
  PRÄFIX ⠆⢂⡁⠰ OPCODEE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡁⢈ ⫯ ⠆⢂⡁⠨ Ξ ⠆⢂⡁⡂
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⡁⢈ ⫯ ⠆⢂⡁⠰ Ξ ⠆⢂⡁⡄
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⡁⡂ BXST-OPCODES
  BSK-PF ⠆⢂⡁⡄ BXST-OPCODEE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⡁⠢ ⥗ ⠆⢂⡁⡂ ⍠ ⠆⢂⠰⡐
  AXIOM ¡ ⠆⢂⡁⠤ ⥗ ⠆⢂⡁⡄ ⍠ ⠆⢂⠰⡠
 
@@ -2317,7 +2318,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡁⢁ STARTWABE
  EINHEIT ⠆⢂⠰⡐ º: BXST-OPCODES
  EINHEIT ⠆⢂⠰⡠ :º BXST-OPCODEE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⡁⢠ ⦳ ⠆⢁⢈⠡
 
 ###====================================|====================================###
@@ -2340,7 +2341,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⢈⠑ BAUWABE
 
  BSK ⠆⢁⢄⡁ BXMK+BXHT-OPCODE+BXST-OPCODE+BXEG-OPCODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢈⠔ ⫯ ⠆⢁⢄⠤ Ξ ⠆⢁⢄⠨
 
  # AXIOM | BION-ID
@@ -2380,7 +2381,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢄⡐ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢄⢈ OPCODESI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢈⠔ ⫯ ⠆⢁⢄⢈ Ξ ⠆⢁⢄⢐
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -2392,7 +2393,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢄⡐ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢂⣀ º: ^ BXEG-OPCODESI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⢈⠡ ⦳ ⠆⢁⠒⠡
 
 ###====================================|====================================###
@@ -2415,7 +2416,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠒⠌ BAUWABE
 
  BSK ⠆⢁⠒⠰ BXMK+BXHT-OPCODE+BXST-OPCODE+BXEG-OPCODE+BXCB-OPCODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠒⠔ ⫯ ⠆⢁⠒⠢ Ξ ⠆⢁⠒⠤
 
  # AXIOM | BION-ID
@@ -2434,22 +2435,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠒⡁ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠒⣀ ⧓ ⠆⢁⠔⠃ Ξ ⠆⢁⠒⠉
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠒⠊ OPCODESIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠒⠔ ⫯ ⠆⢁⠒⠊ Ξ ⠆⢁⠑⡄
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠑⡄ BXCB-OPCODESIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠒⠉ ⥓ ⠆⢁⠑⡄ ⍠ ⠆⢁⠑⡈
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠑⡈ º: ^ :º BXCB-OPCODESIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠒⠡ ⦳ ⠆⢁⠑⡐
 
 ###====================================|====================================###
@@ -2472,13 +2473,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠑⡠ ENDWABE
 
  BSK ⠆⢁⠒⠃ BXMK+BXHT-OPCODE+BXST-OPCODE+BXEG-OPCODE+BXCB-OPCODE+BXED-OPCODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠑⢄ ⫯ ⠆⢁⠑⢐ Ξ ⠆⢁⠑⢠
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠑⢄ ⧓ ⠆⢁⠑⢈ Ξ ⠆⢁⠑⡐
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠑⡐ ⦱
 
 ###====================================|====================================###
@@ -2503,13 +2504,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠰⢁ HAUPTWABE
 
  BSK ⠆⢂⡁⠉ BXMK+BXHT-MACODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠰⢈ ⫯ ⠆⢂⠰⣀ Ξ ⠆⢂⡁⠃
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠰⢈ ⧓ ⠆⢂⠰⢐ Ξ ⠆⢂⠰⢠
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠰⢠ ⦳ ⠆⢂⠰⠘
 
 ###====================================|====================================###
@@ -2532,7 +2533,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡁⠊ STARTWABE
 
  BSK ⠆⢂⠰⠨ BXMK+BXHT-MACODE+BXST-MACODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠰⠒ ⫯ ⠆⢂⠰⠡ Ξ ⠆⢂⠰⠢
 
  # AXIOM | BION-ID
@@ -2560,19 +2561,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡁⠊ STARTWABE
  PRODUKT ⠆⢂⠨⢄ ſ:
  PRODUKT ⠆⢂⠨⢐ :ſ
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠨⢠ MACODES
  PRÄFIX ⠆⢂⠨⣀ MACODEE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠰⠒ ⫯ ⠆⢂⠨⢠ Ξ ⠆⢂⠰⠃
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠰⠒ ⫯ ⠆⢂⠨⣀ Ξ ⠆⢂⠰⠅
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠰⠃ BXST-MACODES
  BSK-PF ⠆⢂⠰⠅ BXST-MACODEE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠨⢄ ⥗ ⠆⢂⠰⠃ ⍠ ⠆⢂⠰⠉
  AXIOM ¡ ⠆⢂⠨⢐ ⥗ ⠆⢂⠰⠅ ⍠ ⠆⢂⠰⠊
 
@@ -2580,7 +2581,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⡁⠊ STARTWABE
  EINHEIT ⠆⢂⠰⠉ ſ: BXST-MACODES
  EINHEIT ⠆⢂⠰⠊ :ſ BXST-MACODEE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠰⠘ ⦳ ⠆⢁⢂⠰
 
 ###====================================|====================================###
@@ -2603,7 +2604,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⢄⠘ BAUWABE
 
  BSK ⠆⢁⢂⡈ BXMK+BXHT-MACODE+BXST-MACODE+BXEG-MACODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢄⠢ ⫯ ⠆⢁⢂⡁ Ξ ⠆⢁⢂⡂
 
  # AXIOM | BION-ID
@@ -2643,7 +2644,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢂⡐ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢄⠑ MACODESI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢄⠢ ⫯ ⠆⢁⢄⠑ Ξ ⠆⢁⢄⠒
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -2655,7 +2656,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢂⡐ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢄⠔ ſ: ^ BXEG-MACODESI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⢂⠰ ⦳ ⠆⢁⠒⠅
 
 ###====================================|====================================###
@@ -2678,7 +2679,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠑⠢ BAUWABE
 
  BSK ⠆⢁⠑⠡ BXMK+BXHT-MACODE+BXST-MACODE+BXEG-MACODE+BXCB-MACODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠑⠊ ⫯ ⠆⢁⠑⠒ Ξ ⠆⢁⠑⠔
 
  # AXIOM | BION-ID
@@ -2697,22 +2698,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠑⠨ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠑⠰ ⧓ ⠆⢁⠑⡁ Ξ ⠆⢁⠑⡂
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠌⡈ MACODESIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠑⠊ ⫯ ⠆⢁⠌⡈ Ξ ⠆⢁⠌⡐
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠌⡐ BXCB-MACODESIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠑⡂ ⥓ ⠆⢁⠌⡐ ⍠ ⠆⢁⠌⡠
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠌⡠ ſ: ^ :ſ BXCB-MACODESIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠒⠅ ⦳ ⠆⢁⠌⢂
 
 ###====================================|====================================###
@@ -2735,13 +2736,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠌⢄ ENDWABE
 
  BSK ⠆⢁⠑⠉ BXMK+BXHT-MACODE+BXST-MACODE+BXEG-MACODE+BXCB-MACODE+BXED-MACODE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠌⢐ ⫯ ⠆⢁⠌⣀ Ξ ⠆⢁⠑⠃
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠌⢐ ⧓ ⠆⢁⠌⢠ Ξ ⠆⢁⠌⢂
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠌⢂ ⦱
 
 ###====================================|====================================###
@@ -2766,13 +2767,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠰⠌ HAUPTWABE
 
  BSK ⠆⢂⠨⡁ BXMK+BXHT-UEFI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠨⠔ ⫯ ⠆⢂⠨⠢ Ξ ⠆⢂⠨⠤
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠨⠔ ⧓ ⠆⢂⠨⠘ Ξ ⠆⢂⠨⠡
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠨⠡ ⦳ ⠆⢂⠤⢁
 
 ###====================================|====================================###
@@ -2795,7 +2796,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠨⡂ STARTWABE
 
  BSK ⠆⢂⠤⢠ BXMK+BXHT-UEFI+BXST-UEFI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠨⡈ ⫯ ⠆⢂⠤⢄ Ξ ⠆⢂⠤⢈
 
  # AXIOM | BION-ID
@@ -2823,19 +2824,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠨⡂ STARTWABE
  PRODUKT ⠆⢂⠨⠌ ¿:
  PRODUKT ⠆⢂⠨⠑ :¿
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠤⠔ UEFIS
  PRÄFIX ⠆⢂⠤⠘ UEFIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠨⡈ ⫯ ⠆⢂⠤⠔ Ξ ⠆⢂⠤⠡
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠨⡈ ⫯ ⠆⢂⠤⠘ Ξ ⠆⢂⠤⠢
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠤⠡ BXST-UEFIS
  BSK-PF ⠆⢂⠤⠢ BXST-UEFIE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠨⠌ ⥗ ⠆⢂⠤⠡ ⍠ ⠆⢂⠤⠰
  AXIOM ¡ ⠆⢂⠨⠑ ⥗ ⠆⢂⠤⠢ ⍠ ⠆⢂⠤⡁
 
@@ -2843,7 +2844,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠨⡂ STARTWABE
  EINHEIT ⠆⢂⠤⠰ ¿: BXST-UEFIS
  EINHEIT ⠆⢂⠤⡁ :¿ BXST-UEFIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠤⢁ ⦳ ⠆⢁⢂⢠
 
 ###====================================|====================================###
@@ -2866,7 +2867,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⢂⡠ BAUWABE
 
  BSK ⠆⢁⢂⠊ BXMK+BXHT-UEFI+BXST-UEFI+BXEG-UEFI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢂⢈ ⫯ ⠆⢁⢂⠃ Ξ ⠆⢁⢂⠅
 
  # AXIOM | BION-ID
@@ -2906,7 +2907,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡠⠰ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⢂⠘ UEFISI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⢂⢈ ⫯ ⠆⢁⢂⠘ Ξ ⠆⢁⢂⠡
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -2918,7 +2919,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡠⠰ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⢂⠤ ¿: ^ BXEG-UEFISI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⢂⢠ ⦳ ⠆⢁⠌⠡
 
 ###====================================|====================================###
@@ -2941,7 +2942,7 @@ MUTTERWABEN-KATEGORIE ⠆⡠⢈⠅ BAUWABE
  
  BSK ⠆⢁⠌⡄ BXMK+BXHT-UEFI+BXST-UEFI+BXEG-UEFI+BXCB-UEFI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠌⠤ ⫯ ⠆⢁⠌⠰ Ξ ⠆⢁⠌⡁
 
  # AXIOM | BION-ID
@@ -2960,22 +2961,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠊⡐ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠌⠑ ⧓ ⠆⢁⠌⠒ Ξ ⠆⢁⠌⠔
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠌⠘ UEFISIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠌⠤ ⫯ ⠆⢁⠌⠘ Ξ ⠆⢁⠊⡠
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠊⡠ BXCB-UEFISIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠌⠔ ⥓ ⠆⢁⠊⡠ ⍠ ⠆⢁⠊⢂
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠊⢂ ¿: ^ :¿ BXCB-UEFISIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠌⠡ ⦳ ⠆⢁⠊⢄
 
 ###====================================|====================================###
@@ -2998,13 +2999,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠊⢈ ENDWABE
 
  BSK ⠆⢁⠌⠊ BXMK+BXHT-UEFI+BXST-UEFI+BXEG-UEFI+BXCB-UEFI+BXED-UEFI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠊⢠ ⫯ ⠆⢁⠌⠃ Ξ ⠆⢁⠌⠅
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠊⢠ ⧓ ⠆⢁⠊⣀ Ξ ⠆⢁⠊⢄
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠊⢄ ⦱
 
 ###====================================|====================================###
@@ -3029,13 +3030,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠤⡂ HAUPTWABE
 
  BSK ⠆⢂⠢⢠ BXMK+BXHT-UTF
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠤⡈ ⫯ ⠆⢂⠢⢄ Ξ ⠆⢂⠢⢈
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠤⡈ ⧓ ⠆⢂⠤⡐ Ξ ⠆⢂⠤⡠
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠤⡠ ⦳ ⠆⢂⠤⠊
 
 ###====================================|====================================###
@@ -3058,7 +3059,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠢⣀ STARTWABE
 
  BSK ⠆⢂⠢⠘ BXMK+BXHT-UTF+BXST-UTF
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠤⠅ ⫯ ⠆⢂⠤⠌ Ξ ⠆⢂⠤⠑
 
  # AXIOM | BION-ID
@@ -3086,19 +3087,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠢⣀ STARTWABE
  PRODUKT ⠆⢂⠢⡄ Ŧ:
  PRODUKT ⠆⢂⠢⡈ :Ŧ
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠢⡐ UTFS
  PRÄFIX ⠆⢂⠢⡠ UTFE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠤⠅ ⫯ ⠆⢂⠢⡐ Ξ ⠆⢂⠢⢁
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠤⠅ ⫯ ⠆⢂⠢⡠ Ξ ⠆⢂⠡⢈
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠢⢁ BXST-UTFS
  BSK-PF ⠆⢂⠡⢈ BXST-UTFE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠢⡄ ⥗ ⠆⢂⠢⢁ ⍠ ⠆⢂⠡⢐
  AXIOM ¡ ⠆⢂⠢⡈ ⥗ ⠆⢂⠡⢈ ⍠ ⠆⢂⠡⢠
 
@@ -3106,7 +3107,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠢⣀ STARTWABE
  EINHEIT ⠆⢂⠡⢐ Ŧ: BXST-UTFS
  EINHEIT ⠆⢂⠡⢠ :Ŧ BXST-UTFE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠤⠊ ⦳ ⠆⢁⡠⡐
 
 ###====================================|====================================###
@@ -3129,7 +3130,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡠⡁ BAUWABE
 
  BSK ⠆⢁⡠⢐ BXMK+BXHT-UTF+BXST-UTF+BXEG-UTF
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡠⡄ ⫯ ⠆⢁⡠⢂ Ξ ⠆⢁⡠⢄
 
  # AXIOM | BION-ID
@@ -3169,7 +3170,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡠⠌ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡠⠑ UTFSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡠⡄ ⫯ ⠆⢁⡠⠑ Ξ ⠆⢁⡠⠒
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -3181,7 +3182,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡠⠌ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⡠⠔ Ŧ: ^ BXEG-UTFSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡠⡐ ⦳ ⠆⢁⠊⠒
 
 ###====================================|====================================###
@@ -3204,7 +3205,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠊⠔ BAUWABE
 
  BSK ⠆⢁⠊⡁ BXMK+BXHT-UTF+BXST-UTF+BXEG-UTF+BXCB-UTF
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠊⠡ ⫯ ⠆⢁⠊⠤ Ξ ⠆⢁⠊⠨
 
  # AXIOM | BION-ID
@@ -3223,22 +3224,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠊⡂ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠊⡈ ⧓ ⠆⢁⠉⡠ Ξ ⠆⢁⠉⢂
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠉⢄ UTFSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠊⠡ ⫯ ⠆⢁⠉⢄ Ξ ⠆⢁⠉⢈
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠉⢈ BXCB-UTFSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠉⢂ ⥓ ⠆⢁⠉⢈ ⍠ ⠆⢁⠉⢐
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠉⢐ Ŧ: ^ :Ŧ BXCB-UTFSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠊⠒ ⦳ ⠆⢁⠉⢠
 
 ###====================================|====================================###
@@ -3261,13 +3262,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠉⣀ ENDWABE
 
  BSK ⠆⢁⠉⠘ BXMK+BXHT-UTF+BXST-UTF+BXEG-UTF+BXCB-UTF+BXED-UTF
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠊⠅ ⫯ ⠆⢁⠊⠌ Ξ ⠆⢁⠊⠑
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠊⠅ ⧓ ⠆⢁⠊⠉ Ξ ⠆⢁⠉⢠
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠉⢠ ⦱
 
 ###====================================|====================================###
@@ -3292,13 +3293,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠡⣀ HAUPTWABE
 
  BSK ⠆⢂⠢⠔ BXMK+BXHT-STROM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠢⠅ ⫯ ⠆⢂⠢⠌ Ξ ⠆⢂⠢⠑
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠢⠅ ⧓ ⠆⢂⠢⠉ Ξ ⠆⢂⠢⠊
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠢⠊ ⦳ ⠆⢂⠡⡂
 
 ###====================================|====================================###
@@ -3321,7 +3322,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠡⠢ STARTWABE
 
  BSK ⠆⢂⠡⡠ BXMK+BXHT-STROM+BXST-STROM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠡⠰ ⫯ ⠆⢂⠡⡄ Ξ ⠆⢂⠡⡈
 
  # AXIOM | BION-ID
@@ -3349,19 +3350,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠡⠢ STARTWABE
  PRODUKT ⠆⢂⠡⠅ Ŋ:
  PRODUKT ⠆⢂⠡⠉ :Ŋ
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠡⠊ STROMS
  PRÄFIX ⠆⢂⠡⠌ STROME
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠡⠰ ⫯ ⠆⢂⠡⠊ Ξ ⠆⢂⠡⠑
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠡⠰ ⫯ ⠆⢂⠡⠌ Ξ ⠆⢂⠡⠔
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠡⠑ BXST-STROMS
  BSK-PF ⠆⢂⠡⠔ BXST-STROME
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠡⠅ ⥗ ⠆⢂⠡⠑ ⍠ ⠆⢂⠡⠘
  AXIOM ¡ ⠆⢂⠡⠉ ⥗ ⠆⢂⠡⠔ ⍠ ⠆⢂⠘⠤
 
@@ -3369,7 +3370,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠡⠢ STARTWABE
  EINHEIT ⠆⢂⠡⠘ Ŋ: BXST-STROMS
  EINHEIT ⠆⢂⠘⠤ :Ŋ BXST-STROME
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠡⡂ ⦳ ⠆⢁⡠⠨
 
 ###====================================|====================================###
@@ -3392,7 +3393,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡠⠘ BAUWABE
 
  BSK ⠆⢁⡐⡈ BXMK+BXHT-STROM+BXST-STROM+BXEG-STROM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡠⠢ ⫯ ⠆⢁⡐⡁ Ξ ⠆⢁⡐⡂
 
  # AXIOM | BION-ID
@@ -3432,7 +3433,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡐⠉ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡐⢠ STROMSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡠⠢ ⫯ ⠆⢁⡐⢠ Ξ ⠆⢁⡐⣀
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -3444,7 +3445,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡐⠉ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⡠⠃ Ŋ: ^ BXEG-STROMSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡠⠨ ⦳ ⠆⢁⠉⡄
 
 ###====================================|====================================###
@@ -3467,7 +3468,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠉⠨ BAUWABE
 
  BSK ⠆⢁⠅⢄ BXMK+BXHT-STROM+BXST-STROM+BXEG-STROM+BXCB-STROM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠉⡁ ⫯ ⠆⢁⠉⡈ Ξ ⠆⢁⠉⡐
 
  # AXIOM | BION-ID
@@ -3486,22 +3487,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠅⢈ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠉⠡ ⧓ ⠆⢁⠉⠢ Ξ ⠆⢁⠉⠤
 
- # PRÄFIX 
+ # PRÄFIX | EINZESTÜCK
  PRÄFIX ⠆⢁⠅⢐ STROMSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠉⡁ ⫯ ⠆⢁⠅⢐ Ξ ⠆⢁⠅⢠
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠅⢠ BXCB-STROMSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠉⠤ ⥓ ⠆⢁⠅⢠ ⍠ ⠆⢁⠅⣀
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠅⣀ Ŋ: ^ :Ŋ BXCB-STROMSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠉⡄ ⦳ ⠆⢁⠉⠑
 
 ###====================================|====================================###
@@ -3524,13 +3525,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠉⠃ ENDWABE
 
  BSK ⠆⢁⠅⠢ BXMK+BXHT-STROM+BXST-STROM+BXEG-STROM+BXCB-STROM+BXED-STROM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠉⠊ ⫯ ⠆⢁⠉⠒ Ξ ⠆⢁⠅⠘
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠉⠊ ⧓ ⠆⢁⠉⠌ Ξ ⠆⢁⠉⠑
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠉⠑ ⦱
 
 ###====================================|====================================###
@@ -3555,13 +3556,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠘⠰ HAUPTWABE
 
  BSK ⠆⢂⠘⢄ BXMK+BXHT-SHELL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠘⡂ ⫯ ⠆⢂⠘⡐ Ξ ⠆⢂⠘⡠
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠘⡂ ⧓ ⠆⢂⠘⡄ Ξ ⠆⢂⠘⡈
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠘⡈ ⦳ ⠆⢂⠘⠅
 
 ###====================================|====================================###
@@ -3584,7 +3585,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠘⢈ STARTWABE
 
  BSK ⠆⢂⠘⠑ BXMK+BXHT-SHELL+BXST-SHELL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠔⣀ ⫯ ⠆⢂⠘⠉ Ξ ⠆⢂⠘⠊
 
  # AXIOM | BION-ID
@@ -3611,19 +3612,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠘⢈ STARTWABE
  PRODUKT ⠆⢂⠔⠰ ':
  PRODUKT ⠆⢂⠔⡁ :'
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠔⡂ SHELLS
  PRÄFIX ⠆⢂⠔⡄ SHELLE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠔⣀ ⫯ ⠆⢂⠔⡂ Ξ ⠆⢂⠔⡈
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠔⣀ ⫯ ⠆⢂⠔⡄ Ξ ⠆⢂⠔⡐
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠔⡈ BXST-SHELLS
  BSK-PF ⠆⢂⠔⡐ BXST-SHELLE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠔⠰ ⥗ ⠆⢂⠔⡈ ⍠ ⠆⢂⠔⡠
  AXIOM ¡ ⠆⢂⠔⡁ ⥗ ⠆⢂⠔⡐ ⍠ ⠆⢂⠔⢁
 
@@ -3631,7 +3632,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠘⢈ STARTWABE
  EINHEIT ⠆⢂⠔⡠ ': BXST-SHELLS
  EINHEIT ⠆⢂⠔⢁ :' BXST-SHELLE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠘⠅ ⦳ ⠆⢁⡐⠘
 
 ###====================================|====================================###
@@ -3654,7 +3655,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡐⠊ BAUWABE
 
  BSK ⠆⢁⡐⠨ BXMK+BXHT-SHELL+BXST-SHELL+BXEG-SHELL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡐⠑ ⫯ ⠆⢁⡐⠡ Ξ ⠆⢁⡐⠢
 
  # AXIOM | BION-ID
@@ -3694,7 +3695,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡈⢐ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡈⡠ SHELLSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡐⠑ ⫯ ⠆⢁⡈⡠ Ξ ⠆⢁⡈⢂
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -3706,7 +3707,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡈⢐ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⢁⡈⢄ ': ^ BXEG-SHELLSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡐⠘ ⦳ ⠆⢁⠅⡂
 
 ###====================================|====================================###
@@ -3729,7 +3730,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠅⠤ BAUWABE
 
  BSK ⠆⢁⠅⡠ BXMK+BXHT-SHELL+BXST-SHELL+BXEG-SHELL+BXCB-SHELL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠅⠰ ⫯ ⠆⢁⠅⡄ Ξ ⠆⢁⠅⡈
 
  # AXIOM | BION-ID
@@ -3748,22 +3749,22 @@ TOCHTERWABEN-KATEGORIE ⠆⢁⠃⢄ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⢁⠃⢈ ⧓ ⠆⢁⠃⢐ Ξ ⠆⢁⠃⢠
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢁⠅⠉ SHELLSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠅⠰ ⫯ ⠆⢁⠅⠉ Ξ ⠆⢁⠃⣀
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢁⠃⣀ BXCB-SHELLSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⢁⠃⢠ ⥓ ⠆⢁⠃⣀ ⍠ ⠆⢁⠅⠃
 
  # EINHEIT | RAM
  EINHEIT ⠆⢁⠅⠃ ': ^ :' BXCB-SHELLSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⠅⡂ ⦳ ⠆⢁⠅⠊
 
 ###====================================|====================================###
@@ -3786,13 +3787,13 @@ MUTTERWABEN-KATEGORIE ⠆⢁⠅⠌ ENDWABE
 
  BSK ⠆⢁⠃⠨ BXMK+BXHT-SHELL+BXST-SHELL+BXEG-SHELL+BXCB-SHELL+BXED-SHELL
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⠅⠒ ⫯ ⠆⢁⠃⠡ Ξ ⠆⢁⠃⠢
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢁⠅⠒ ⧓ ⠆⢁⠅⠔ Ξ ⠆⢁⠅⠊
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⢁⠅⠊ ⦱
 
 ###====================================|====================================###
@@ -3817,13 +3818,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠔⢄ HAUPTWABE
 
  BSK ⠆⢂⠔⠌ BXMK+BXHT-RAM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠔⢐ ⫯ ⠆⢂⠔⠅ Ξ ⠆⢂⠔⠉
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠔⢐ ⧓ ⠆⢂⠒⣀ Ξ ⠆⢂⠔⠃
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠔⠃ ⦳ ⠆⢂⠑⡐
 
 ###====================================|====================================###
@@ -3846,7 +3847,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠉ STARTWABE
 
  BSK ⠆⢂⠑⢈ BXMK+BXHT-RAM+BXST-RAM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠑⡄ ⫯ ⠆⢂⠑⡠ Ξ ⠆⢂⠑⢁
 
  # AXIOM | BION-ID
@@ -3873,19 +3874,19 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠉ STARTWABE
  PRODUKT ⠆⢂⠑⠊ #:
  PRODUKT ⠆⢂⠑⠌ :#
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠑⠒ RAMS
  PRÄFIX ⠆⢂⠑⠔ RAME
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠑⡄ ⫯ ⠆⢂⠑⠒ Ξ ⠆⢂⠑⠘
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠑⡄ ⫯ ⠆⢂⠑⠔ Ξ ⠆⢂⠑⠡
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠑⠘ BXST-RAMS
  BSK-PF ⠆⢂⠑⠡ BXST-RAME
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠑⠊ ⥗ ⠆⢂⠑⠘ ⍠ ⠆⢂⠑⠢
  AXIOM ¡ ⠆⢂⠑⠌ ⥗ ⠆⢂⠑⠡ ⍠ ⠆⡐⢠⠤
 
@@ -3893,7 +3894,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠉ STARTWABE
  EINHEIT ⠆⢂⠑⠢ #: BXST-RAMS
  EINHEIT ⠆⡐⢠⠤ :# BXST-RAME
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠑⡐ ⦳ ⠆⢁⡈⠊
 
 ###====================================|====================================###
@@ -3916,7 +3917,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡈⢠ BAUWABE
 
  BSK ⠆⢁⡈⠔ BXMK+BXHT-RAM+BXST-RAM+BXEG-RAM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡐⠃ ⫯ ⠆⢁⡈⠌ Ξ ⠆⢁⡈⠑
 
  # AXIOM | BION-ID
@@ -3956,7 +3957,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡁⢠ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡈⠰ RAMSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡐⠃ ⫯ ⠆⢁⡈⠰ Ξ ⠆⢁⡈⡁
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -3968,7 +3969,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡁⢠ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢠⠢ #: ^ BXEG-RAMSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡈⠊ ⦳ ⠆⡐⢐⠰
 
 ###====================================|====================================###
@@ -3991,7 +3992,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢐⡈ BAUWABE
 
  BSK ⠆⡐⢐⣀ BXMK+BXHT-RAM+BXST-RAM+BXEG-RAM+BXCB-RAM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢐⢁ ⫯ ⠆⡐⢐⢄ Ξ ⠆⡐⢐⢈
 
  # AXIOM | BION-ID
@@ -4010,22 +4011,22 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⢐⠅ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⡐⢐⠉ ⧓ ⠆⡐⢐⠊ Ξ ⠆⡐⢐⠒
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⡐⢐⠌ RAMSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢐⢁ ⫯ ⠆⡐⢐⠌ Ξ ⠆⡐⢐⠑
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⡐⢐⠑ BXCB-RAMSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⡐⢐⠒ ⥓ ⠆⡐⢐⠑ ⍠ ⠆⡐⢐⠔
 
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢐⠔ #: ^ :# BXCB-RAMSIE 
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⢐⠰ ⦳ ⠆⡐⢠⠑
 
 ###====================================|====================================###
@@ -4048,13 +4049,13 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢠⠅ ENDWABE
 
  BSK ⠆⡐⢠⠡ BXMK+BXHT-RAM+BXST-RAM+BXEG-RAM+BXCB-RAM+BXED-RAM
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢠⠊ ⫯ ⠆⡐⢠⠒ Ξ ⠆⡐⢠⠔
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⢠⠊ ⧓ ⠆⡐⢠⠌ Ξ ⠆⡐⢠⠑
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⡐⢠⠑ ⦱
 
 ###====================================|====================================###
@@ -4079,13 +4080,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠒⡈ HAUPTWABE
 
  BSK ⠆⢂⠒⠃ BXMK+BXHT-KOORDI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠒⡠ ⫯ ⠆⢂⠒⢈ Ξ ⠆⢂⠒⢐
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠒⡠ ⧓ ⠆⢂⠒⢁ Ξ ⠆⢂⠒⢄
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠒⢄ ⦳ ⠆⢂⠌⡐
 
 ###====================================|====================================###
@@ -4108,7 +4109,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠊ STARTWABE
 
  BSK ⠆⢂⠌⢈ BXMK+BXHT-KOORDI+BXST-KOORDI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠌⡂ ⫯ ⠆⢂⠌⡠ Ξ ⠆⢂⠌⢁
 
  # AXIOM | BION-ID
@@ -4136,19 +4137,19 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠊ STARTWABE
  PRODUKT ⠆⢂⠌⠑ ĸ:
  PRODUKT ⠆⢂⠌⠒ :ĸ
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠌⠔ KOORDIS
  PRÄFIX ⠆⢂⠌⠘ KOORDIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠌⡂ ⫯ ⠆⢂⠌⠔ Ξ ⠆⢂⠌⠡
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠌⡂ ⫯ ⠆⢂⠌⠘ Ξ ⠆⢂⠌⠢
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠌⠡ BXST-KOORDIS
  BSK-PF ⠆⢂⠌⠢ BXST-KOORDIE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠌⠑ ⥗ ⠆⢂⠌⠡ ⍠ ⠆⡐⢐⠘
  AXIOM ¡ ⠆⢂⠌⠒ ⥗ ⠆⢂⠌⠢ ⍠ ⠆⡐⢐⠡
 
@@ -4156,7 +4157,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠊ STARTWABE
  EINHEIT ⠆⡐⢐⠘ ĸ: BXST-KOORDIS
  EINHEIT ⠆⡐⢐⠡ :ĸ BXST-KOORDIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠌⡐ ⦳ ⠆⢁⡄⢈
 
 ###====================================|====================================###
@@ -4179,7 +4180,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡄⡐ BAUWABE
 
  BSK ⠆⢁⡈⠃ BXMK+BXHT-KOORDI+BXST-KOORDI+BXEG-KOORDI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡄⢂ ⫯ ⠆⢁⡄⢐ Ξ ⠆⢁⡄⢠
 
  # AXIOM | BION-ID
@@ -4219,7 +4220,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡂⠃ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡄⠒ KOORDISI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡄⢂ ⫯ ⠆⢁⡄⠒ Ξ ⠆⢁⡄⠔
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -4231,7 +4232,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡂⠃ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢐⠢ ĸ: ^ BXEG-KOORDISI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡄⢈ ⦳ ⠆⡐⢈⡁
 
 ###====================================|====================================###
@@ -4254,7 +4255,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢈⡄ BAUWABE
 
  BSK ⠆⡐⢈⢐ BXMK+BXHT-KOORDI+BXST-KOORDI+BXEG-KOORDI+BXCB-KOORDI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢈⡈ ⫯ ⠆⡐⢈⢁ Ξ ⠆⡐⢈⢂
 
  # AXIOM | BION-ID
@@ -4273,22 +4274,22 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⢈⢠ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⡐⢐⠤ ⧓ ⠆⡐⢐⠨ Ξ ⠆⡐⢈⣀
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⡐⢐⠃ KOORDISIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢈⡈ ⫯ ⠆⡐⢐⠃ Ξ ⠆⡐⢈⠉
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⡐⢈⠉ BXCB-KOORDISIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⡐⢈⣀ ⥓ ⠆⡐⢈⠉ ⍠ ⠆⡐⢈⠊
 
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢈⠊ ĸ: ^ :ĸ BXCB-KOORDISIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⢈⡁ ⦳ ⠆⡐⢈⠌
 
 ###====================================|====================================###
@@ -4311,13 +4312,13 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢈⠨ ENDWABE
 
  BSK ⠆⡐⢈⠤ BXMK+BXHT-KOORDI+BXST-KOORDI+BXEG-KOORDI+BXCB-KOORDI+BXED-KOORDI
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢈⠒ ⫯ ⠆⡐⢈⠘ Ξ ⠆⡐⢈⠡
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⢈⠒ ⧓ ⠆⡐⢈⠔ Ξ ⠆⡐⢈⠌
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⡐⢈⠌ ⦱
 
 ###====================================|====================================###
@@ -4342,13 +4343,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠒⠅ HAUPTWABE
 
  BSK ⠆⢂⠒⠤ BXMK+BXHT-EINGABE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠒⠊ ⫯ ⠆⢂⠒⠘ Ξ ⠆⢂⠒⠡
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠒⠊ ⧓ ⠆⢂⠒⠑ Ξ ⠆⢂⠒⠔
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠒⠔ ⦳ ⠆⢂⠊⡐
 
 ###====================================|====================================###
@@ -4371,7 +4372,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢁⠑ STARTWABE
 
  BSK ⠆⢂⠊⢈ BXMK+BXHT-EINGABE+BXST-EINGABE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠊⡄ ⫯ ⠆⢂⠊⡠ Ξ ⠆⢂⠊⢁
 
  # AXIOM | BION-ID
@@ -4398,19 +4399,19 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢁⠑ STARTWABE
  PRODUKT ⠆⢂⠊⠌ &:
  PRODUKT ⠆⢂⠊⠑ :&
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠊⠒ EINGABES
  PRÄFIX ⠆⢂⠊⠔ EINGABEE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠊⡄ ⫯ ⠆⢂⠊⠒ Ξ ⠆⢂⠊⠘
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠊⡄ ⫯ ⠆⢂⠊⠔ Ξ ⠆⢂⠊⠡
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠊⠘ BXST-EINGABES
  BSK-PF ⠆⢂⠊⠡ BXST-EINGABEE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠊⠌ ⥗ ⠆⢂⠊⠘ ⍠ ⠆⡐⢈⠰
  AXIOM ¡ ⠆⢂⠊⠑ ⥗ ⠆⢂⠊⠡ ⍠ ⠆⡐⢄⡂
 
@@ -4418,7 +4419,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢁⠑ STARTWABE
  EINHEIT ⠆⡐⢈⠰ &: BXST-EINGABES
  EINHEIT ⠆⡐⢄⡂ :& BXST-EINGABEE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠊⡐ ⦳ ⠆⢁⡄⠰
 
 ###====================================|====================================###
@@ -4441,7 +4442,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡄⠡ BAUWABE
 
  BSK ⠆⢁⡂⡠ BXMK+BXHT-EINGABE+BXST-EINGABE+BXEG-EINGABE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡄⠤ ⫯ ⠆⢁⡄⡁ Ξ ⠆⢁⡄⡂
 
  # AXIOM | BION-ID
@@ -4481,7 +4482,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡄⠃ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡂⣀ EINGABESI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡄⠤ ⫯ ⠆⢁⡂⣀ Ξ ⠆⢁⡄⠅
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -4493,7 +4494,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡄⠃ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢄⡈ &: ^ BXEG-EINGABESI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡄⠰ ⦳ ⠆⡐⢄⡄
 
 ###====================================|====================================###
@@ -4516,7 +4517,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢄⢈ BAUWABE
 
  BSK ⠆⡐⢄⠘ BXMK+BXHT-EINGABE+BXST-EINGABE+BXEG-EINGABE+BXCB-EINGABE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢄⢠ ⫯ ⠆⡐⢄⠑ Ξ ⠆⡐⢄⠒
 
  # AXIOM | BION-ID
@@ -4535,22 +4536,22 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⢄⢂ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⡐⢄⡠ ⧓ ⠆⡐⢄⢁ Ξ ⠆⡐⢄⠊
 
- # PRÄFIX
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⡐⢈⠃ EINGABESIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢄⢠ ⫯ ⠆⡐⢈⠃ Ξ ⠆⡐⢈⠅
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⡐⢈⠅ BXCB-EINGABESIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⡐⢄⠊ ⥓ ⠆⡐⢈⠅ ⍠ ⠆⡐⢄⠌
 
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢄⠌ &: ^ :& BXCB-EINGABESIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⢄⡄ ⦳ ⠆⡐⢄⠡
 
 ###====================================|====================================###
@@ -4573,13 +4574,13 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢄⠢ ENDWABE
 
  BSK ⠆⡐⢂⡠ BXMK+BXHT-EINGABE+BXST-EINGABE+BXEG-EINGABE+BXCB-EINGABE+BXED-EINGABE
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢄⠨ ⫯ ⠆⡐⢄⡁ Ξ ⠆⡐⢂⡄
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⢄⠨ ⧓ ⠆⡐⢄⠰ Ξ ⠆⡐⢄⠡
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⡐⢄⠡ ⦱
 
 ###====================================|====================================###
@@ -4604,13 +4605,13 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠔⠒ HAUPTWABE
 
  BSK ⠆⢂⠒⡄ BXMK+BXHT-TWS
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠔⠡ ⫯ ⠆⢂⠒⠰ Ξ ⠆⢂⠒⡁
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢂⠔⠡ ⧓ ⠆⢂⠔⠢ Ξ ⠆⢂⠔⠤
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠔⠤ ⦳ ⠆⢂⠉⡐
 
 ###====================================|====================================###
@@ -4633,7 +4634,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠔⠑ STARTWABE
 
  BSK ⠆⢂⠉⢈ BXMK+BXHT-TWS+BXST-TWS
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠊⡂ ⫯ ⠆⢂⠉⡠ Ξ ⠆⢂⠉⢁
 
  # AXIOM | BION-ID
@@ -4661,19 +4662,19 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠔⠑ STARTWABE
  PRODUKT ⠆⢂⠊⠉ Æ:
  PRODUKT ⠆⢂⠉⠑ :Æ
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⢂⠉⢠ TWSS
  PRÄFIX ⠆⢂⠉⣀ TWSE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠊⡂ ⫯ ⠆⢂⠉⢠ Ξ ⠆⢂⠊⠃
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢂⠊⡂ ⫯ ⠆⢂⠉⣀ Ξ ⠆⢂⠊⠅
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⢂⠊⠃ BXST-TWSS
  BSK-PF ⠆⢂⠊⠅ BXST-TWSE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢂⠊⠉ ⥗ ⠆⢂⠊⠃ ⍠ ⠆⢂⠉⠒
  AXIOM ¡ ⠆⢂⠉⠑ ⥗ ⠆⢂⠊⠅ ⍠ ⠆⡐⢂⢄
 
@@ -4681,7 +4682,7 @@ MUTTERWABEN-KATEGORIE ⠆⢂⠔⠑ STARTWABE
  EINHEIT ⠆⢂⠉⠒ Æ: BXST-TWSS
  EINHEIT ⠆⡐⢂⢄ :Æ BXST-TWSE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢂⠉⡐ ⦳ ⠆⢁⡂⠘
 
 ###====================================|====================================###
@@ -4704,7 +4705,7 @@ MUTTERWABEN-KATEGORIE ⠆⢁⡄⠊ BAUWABE
 
  BSK ⠆⢁⡂⠨ BXMK+BXHT-TWS+BXST-TWS+BXEG-TWS
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡂⠒ ⫯ ⠆⢁⡂⠡ Ξ ⠆⢁⡂⠢
 
  # AXIOM | BION-ID
@@ -4744,7 +4745,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡂⡈ SYSTEMWABE
  # PRÄFIX
  PRÄFIX ⠆⢁⡁⢄ TWSSI
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⢁⡂⠒ ⫯ ⠆⢁⡁⢄ Ξ ⠆⢁⡁⢈
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
@@ -4756,7 +4757,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡂⡈ SYSTEMWABE
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢂⢁ Æ: ^ BXEG-TWSSI
 
- # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢁⡂⠘ ⦳ ⠆⡐⢂⣀
 
 ###====================================|====================================###
@@ -4779,7 +4780,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢄⠃ BAUWABE
 
  BSK ⠆⡐⢂⠘ BXMK+BXHT-TWS+BXST-TWS+BXEG-TWS+BXCB-TWS
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢄⠉ ⫯ ⠆⡐⢂⠑ Ξ ⠆⡐⢂⠒
 
  # AXIOM | BION-ID
@@ -4798,22 +4799,22 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⢂⠡ COMBOWABE
  # AXIOM | KOMPONENTE BAUEN  
  AXIOM ¡ ⠆⡐⢂⢈ ⧓ ⠆⡐⢂⢐ Ξ ⠆⡐⢂⢠
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⡐⢂⠢ TWSSIE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢄⠉ ⫯ ⠆⡐⢂⠢ Ξ ⠆⡐⢂⠤
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⡐⢂⠤ BXCB-TWSSIE
 
- # AXIOM | PRÄFIX TAGG ERNEUERN UND RAM  
+ # AXIOM | RAM KENNUNG ERNEUERN 
  AXIOM ¡ ⠆⡐⢂⢠ ⥓ ⠆⡐⢂⠤ ⍠ ⠆⡐⢂⠨
 
  # EINHEIT | RAM
  EINHEIT ⠆⡐⢂⠨ Æ: ^ :Æ BXCB-TWSSIE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⢂⣀ ⦳ ⠆⡐⢁⡠
 
 ###====================================|====================================###
@@ -4836,13 +4837,13 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢂⠰ ENDWABE
 
  BSK ⠆⡐⢁⢐ BXMK+BXHT-TWS+BXST-TWS+BXEG-TWS+BXCB-TWS+BXED-TWS
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⠃⡄ ⧓ ⠆⡐⢂⡂ ⫯ ⠆⡐⢁⢂ Ξ ⠆⡐⢁⢄
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⢂⡂ ⧓ ⠆⡐⢁⡈ Ξ ⠆⡐⢁⡠
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ ⠆⡐⢁⡠ ⦱
 
 ###====================================|====================================###

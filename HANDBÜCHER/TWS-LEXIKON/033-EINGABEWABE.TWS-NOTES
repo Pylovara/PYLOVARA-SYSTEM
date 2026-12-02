@@ -2,18 +2,18 @@
 ###= SEITEN-SYSTEM-ID : ⠆⢂⠉⡁ ===PYLOVARA-SYSTEM=============================###
 ###=============================TOCHTERMODUL================================###
 
-TOCHTERMODUL # EINGABEWABE
+TOCHTERMODUL TOKA EINGABEWABE
 
  # AXIOM | HOLE RAM EINHEIT 
  AXIOM ¡ RA ⍠ RA
 
  # EINHEIT | RAM 
- EINHEIT # RA
+ EINHEIT RA #
 
  # EINGABE | EINGABE INPUT
  EINGABE EA 𖣇
 
-KINDERWABEN-KATEGORIE #
+KINDERWABEN-KATEGORIE KIKA # 
 
 ###==============================INFORMATIONEN==============================###
 

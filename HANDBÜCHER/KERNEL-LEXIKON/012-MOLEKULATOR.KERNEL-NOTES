@@ -1,9 +1,9 @@
 @kernel-nr: 12 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
-###= SEITEN-SYSTEM-ID : #### ===PYLOVARA-SYSTEM=============================###
+###= SEITEN-SYSTEM-ID : ⠆⡐⡄⠌ ===PYLOVARA-SYSTEM=============================###
  #      MOLEKULATOR = THE PROTEIN MOLEKULATION HANDLER                       #
 ###===========================WICHTIGER-HINWEIS=============================###
- # DER MOLEULATOR VERBINDET CONNECTOR DER PROTEINE UND SCHLIEẞT SIE ZUSAMMEN #
- #      ALS EINEN PROTEIN BLOCK DER INNERHALB DESSEN AM FUẞBEREICH ZUM       #
+ #     DER MOLEKULATOR VERBINDET CONNECTOR DER PROTEINE UND SCHLIEẞT SIE     #
+ #  ZUSAMMEN ALS EINEN PROTEIN BLOCK DER INNERHALB DESSEN AM FUẞBEREICH ZUM  #
  #                       KOPFBEREICH ANGESCHLOẞEN WIRD.                      #
 ###===============================STARTPUNKT================================###
 
@@ -25,7 +25,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡠⢄ KOPFWABE
 
  BSK ⠆⡐⡠⠡ MO
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⡐⡠⢈ Ξ ⠆⡐⡠⢠
 
  # AXIOM | KOMPONENTE
@@ -34,10 +34,10 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡠⢄ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⡐⢁⡄ ⧑ ⠆⡐⡠⣀
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡠⢐ Ξ ⠆⡐⡠⣀
 
- # AXIOM | WEITERVERBINDEN
+ # AXIOM | WEITER
  AXIOM ¡ ⠆⡐⡠⣀ ⧑ ⠆⡐⢁⠃
 
 ###====================================|====================================###
@@ -56,13 +56,13 @@ MUTTERWABEN-KATEGORIE ⠆⡐⢁⠅ MASTERKERNWABE
 
  BSK ⠆⡐⡠⠔ MOMK
 
- # AXIOM | KEID + WAID 
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⢁⠉ Ξ ⠆⡐⢁⠌
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⢁⠉ ⧓ ⠆⡐⢁⠊ Ξ ⠆⡐⢁⠃
 
- # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
  AXIOM ¡ ⠆⡐⢁⠃ ⧖⧖ ⠆⡐⡈⢠ ͽ
 
 ###====================================|====================================###
@@ -85,13 +85,13 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡈⣀ HAUPTWABE
 
  BSK ⠆⡐⡈⠔ MOMK+MOHT-ADD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡠⠅ ⫯ ⠆⡐⡠⠊ Ξ ⠆⡐⡠⠌
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⡐⡠⠅ ⧓ ⠆⡐⡠⠉ Ξ ⠆⡐⡈⢠
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⡈⢠ ⦳ ⠆⡐⡈⠡
 
 ###====================================|====================================###
@@ -114,7 +114,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡈⠢ STARTWABE
 
  BSK ⠆⡐⡈⡠ MOMK+MOHT-ADD+MOST-ADD
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡈⠰ ⫯ ⠆⡐⡈⠨ Ξ ⠆⡐⡈⡂
 
  # AXIOM | BION-ID
@@ -136,23 +136,23 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡈⠢ STARTWABE
  # PRODUKT
  PRODUKT ⠆⡐⡄⢐ @
 
- # PRÄFIX 
+ # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⡐⡄⢠ ADDS
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⡐⡠⢈ ⧓ ⠆⡐⡈⠰ ⫯ ⠆⡐⡄⢠ Ξ ⠆⡐⡄⣀
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
  BSK-PF ⠆⡐⡄⣀ MOST-ADDS
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⡐⡄⢐ ⥗ ⠆⡐⡄⣀ ⍠ ⠆⡐⡈⠃
 
  # EINHEIT | RAM
  EINHEIT ⠆⡐⡈⠃ @ MOST-ADDS
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
- AXIOM ¡ ⠆⡐⡈⠡ ⦳ BIID
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ⠆⡐⡈⠡ ⦳ ⠆⡐⡄⠊
 
 ###====================================|====================================###
 
@@ -164,7 +164,7 @@ MUTTERWABEN-KATEGORIE # BAUWABE
 
  BION-NR # NR
 
- BION-ID # BIID
+ BION-ID ⠆⡐⡄⠊ BIID
 
  BSK-KN # BSKN
 
@@ -174,22 +174,55 @@ MUTTERWABEN-KATEGORIE # BAUWABE
 
  BSK # BSK
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⡐⡠⢈ ⧓ WAID ⫯ BSKN Ξ BSID
 
  # AXIOM | BION-ID
- AXIOM ¡ WAID ⧓ NR Ξ BIID
+ AXIOM ¡ WAID ⧓ NR Ξ ⠆⡐⡄⠊
+----------------------------------------------------
+TOCHTERWABEN-KATEGORIE # TOKA MOLEKULATORWABE
 
-TOCHTERWABEN-KATEGORIE # MOLEKULATORWABE
+ # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
+ LINK LI # 
+
+ # AXIOM | BEDINGUNGSCHALTUNG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST BA ED Ξ SG  
+
+ # SCHALTUNG | S-ID
+ SCHALTUNG SG
 
  # AXIOM | HOLE RAM EINHEIT 
  AXIOM ¡ RA ⍠ RA
 
  # EINHEIT | RAM 
- EINHEIT RA 
+ EINHEIT RA #
 
+ # AXIOMOPERATOREN | HOLEN UND ANKERN
+ !!!! AX OP 
 
+ # AXIOMPROGRAMMIERUNG | TWS-LEXIKON 03 BINDUNG
+ AXIOM ¡ RA Ξ AX
 
+ # AXIOM | FUẞ/KOPF BEREICH VERSCHALTEN
+ AXIOM ¡
+
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
+
+ # AXIOM | BSK-PF
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ BSK-PF BSFX #
+
+ # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+
+ # EINHEIT | RAM
+ EINHEIT RA #
+
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
 
 ###====================================|====================================###
 

@@ -21,7 +21,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢈⠉ KOPFWABE
 
  BSK ⠆⡐⡠⠤ TA
 
- # AXIOM | KEID GLEICH BSK-ID
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢈⠌ Ξ ⠆⢄⡠⠃
 
  # AXIOM | KOMPONENTE
@@ -30,10 +30,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢈⠉ KOPFWABE
  # AXIOM | MASTER
  AXIOM ¡ ⠆⢄⡠⠡ ⧑ ⠆⢄⢂⠔
 
- # AXIOM | KEID + NR = BION-ID
+ # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⢈⠌ ⧓ ⠆⢄⢈⠑ Ξ ⠆⢄⢂⠔
 
- # AXIOM | WEITERVERBINDEN
+ # AXIOM | WEITER
  AXIOM ¡ ⠆⢄⢂⠔ ⧑ ⠆⢄⢂⠃
 
 ###====================================|====================================###
@@ -52,13 +52,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢁⢐ MASTERKERNWABE
 
  BSK ⠆⢄⢂⠊ TAMK
 
- # AXIOM | KEID + WAID 
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢈⠌ ⧓ ⠆⢄⢁⢠ Ξ ⠆⢄⢂⠅
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⢁⢠ ⧓ ⠆⢄⢁⣀ Ξ ⠆⢄⢂⠃
 
- # AXIOM | HAUPTWABEN AUSFÜHRUNG BEI VERBINDUNG 
+ # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
  AXIOM ¡ ⠆⢄⢂⠃ ⧖⧖ ⠆⢄⢁⠡ ͽ
 
 ###====================================|====================================###
@@ -83,13 +83,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⢂⠌ HAUPTWABE
 
  BSK ⠆⢄⢁⠰ TAMK+TAHT-RUN
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢈⠌ ⧓ ⠆⢄⢂⠒ ⫯ ⠆⢄⢁⠢ Ξ ⠆⢄⢁⠤
 
  # AXIOM | BION-ID
  AXIOM ¡ ⠆⢄⢂⠒ ⧓ ⠆⢄⢁⠘ Ξ ⠆⢄⢁⠡
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⢁⠡ ⦳ ⠆⢄⠡⢠
 
 ###====================================|====================================###
@@ -106,13 +106,13 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠢⠤ STARTWABE
 
  BSK-KN ⠆⢄⠡⣀ RUN
 
- BSK-ID ⠆⢄⠢⠃ TAST-BAU
+ BSK-ID ⠆⢄⠢⠃ TAST-RUN
 
  BION ⠆⢄⠢⠅ TA001MK001HT001ST001
 
  BSK ⠆⢄⠢⠉ TAMK+TAHT-RUN+TAST-RUN
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⡠⠃ ⧓ ⠆⢄⠢⠰ ⫯ ⠆⢄⠡⣀ Ξ ⠆⢄⠢⠃
 
  # AXIOM | BION-ID
@@ -140,27 +140,27 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠢⠤ STARTWABE
  PRODUKT ⠆⢄⠡⠔ ¢!
  PRODUKT ⠆⢄⠡⠘ !¢
 
- # PRÄFIX 
- PRÄFIX ⠆⢄⠉⠤ S
- PRÄFIX ⠆⢄⠉⠨ E
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX ⠆⢄⠉⠤ RUNS
+ PRÄFIX ⠆⢄⠉⠨ RUNE
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⡠⠃ ⧓ ⠆⢄⠢⠰ ⫯ ⠆⢄⠉⠤ Ξ ⠆⢄⠉⠰
  AXIOM ¡ ⠆⢄⡠⠃ ⧓ ⠆⢄⠢⠰ ⫯ ⠆⢄⠉⠨ Ξ ⠆⢄⠉⡁
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF ⠆⢄⠉⠰ TAST-S
- BSK-PF ⠆⢄⠉⡁ TAST-E
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ BSK-PF ⠆⢄⠉⠰ TAST-RUNS
+ BSK-PF ⠆⢄⠉⡁ TAST-RUNE
 
- # AXIOM | PRÄFIX TAGGEN UND RAM  
+ # AXIOM | RAM KENNUNG SETZEN
  AXIOM ¡ ⠆⢄⠡⠔ ⥗ ⠆⢄⠉⠰ ⍠ ⠆⢄⠡⠨
  AXIOM ¡ ⠆⢄⠡⠘ ⥗ ⠆⢄⠉⡁ ⍠ ⠆⢄⠡⠰
 
  # EINHEIT | RAM
- EINHEIT ⠆⢄⠡⠨ ¢! TAST-S
- EINHEIT ⠆⢄⠡⠰ !¢ TAST-E
+ EINHEIT ⠆⢄⠡⠨ ¢! TAST-RUNS
+ EINHEIT ⠆⢄⠡⠰ !¢ TAST-RUNE
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
+ # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⠡⢠ ⦳ ⠆⢄⠡⠉
 
 ###====================================|====================================###
@@ -175,15 +175,15 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠡⡂ BAUWABE
 
  BION-ID ⠆⢄⠡⠉ CL001
 
- BSK-KN ⠆⢄⠡⠊ PI
+ BSK-KN ⠆⢄⠡⠊ RUN
 
- BSK-ID ⠆⢄⠡⠌ TACL-PI
+ BSK-ID ⠆⢄⠡⠌ TACL-RUN
 
  BION ⠆⢄⠡⠑ TA001MK001HT001ST001CL001
 
- BSK ⠆⢄⠡⠒ TAMK+TAHT-RUN+TAST-RUN+TACL-PI
+ BSK ⠆⢄⠡⠒ TAMK+TAHT-RUN+TAST-RUN+TACL-RUN
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⡠⠃ ⧓ ⠆⢄⠡⠃ ⫯ ⠆⢄⠡⠊ Ξ ⠆⢄⠡⠌
 
  # AXIOM | BION-ID
@@ -209,23 +209,23 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠘⡐ COMBOLINKWABE
  # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
  AXIOM ¡
 
- # PRÄFIX 
- PRÄFIX PR
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
 
- # AXIOM | BSK | KEID + WAID + PR
+ # AXIOM | BSK-PF
  AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG FÜR EINHEITEN
- BSK-PF BSFX
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ BSK-PF BSFX #
 
- # AXIOM | PRÄFIX ERNEUERN UND RAM  
- AXIOM ¡ ZW ⥗ BSFX ⍠ RA
+ # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
 
  # EINHEIT | RAM 
  EINHEIT RA
 
- # AXIOM | PROZESS STOP UND WEITERVERBINDEN 
- AXIOM ¡ BIID ⦳ BIID
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
 
 ###====================================|====================================###
 

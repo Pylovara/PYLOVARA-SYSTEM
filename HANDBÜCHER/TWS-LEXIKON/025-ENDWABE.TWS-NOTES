@@ -2,31 +2,31 @@
 ###= SEITEN-SYSTEM-ID : ⠆⢄⠊⠑ ===PYLOVARA-SYSTEM=============================###
 ###==============================MUTTERMODUL================================###
 
-MUTTERMODUL # ENDWABE 
+MUTTERMODUL MUKA ENDWABE
 
- PROGRAMM-KERN # NA
+ PROGRAMM-KERN NA #
 
- WABEN-ID # ED
+ WABEN-ID WAID ED
 
- BION-NR # NR
+ BION-NR NR #
 
- BION-ID # BIID
+ BION-ID BIID #
 
- BSK-KN # BSKN
+ BSK-KN BSKN #
 
- BSK-ID # BSID
+ BSK-ID BSID #
 
- BION # BION
+ BION ## #
 
- BSK # BSK
+ BSK ## #
 
- # AXIOM | KEID + WAID + BSKN
+ # AXIOM | BSK-ID
  AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
 
  # AXIOM | BION-ID
  AXIOM ¡ WAID ⧓ NR Ξ BIID
 
- # AXIOM | HAUPTWABEN DURCHLAUF BEENDEN
+ # AXIOM | BEENDEN
  AXIOM ¡ BIID ⦱
 
 ###==============================INFORMATIONEN==============================###

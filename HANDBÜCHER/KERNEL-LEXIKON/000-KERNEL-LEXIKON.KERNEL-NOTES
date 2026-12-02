@@ -14,7 +14,7 @@
  #   05  - Ŋ       NECTAR              | 06  - -       ICTUS                 #
  #   07  Æ Ŋ  ⠆⢄⠅⠌ BOXIS               | 08  - -       SENTIATOR             #
  #   09  - -       NITROX              | 10  - -       FEED                  #         
- #   11  - -       ZYTRON              | 12  - -       MOLEKULATOR           #
+ #   11  - -       ZYTRON              | 12  - -  ⠆⡐⡄⠌ MOLEKULATOR           #
 ###==============================SYSTEM-ELEMENTE============================###
  #   30  Æ Ŋ  ⠆⢄⠒⣀ PLASK               | 31  - -       MCD                   #
 ###=================================REGISTER================================###
@@ -33,8 +33,8 @@
  # SYSTEM ⠆⢄⢐⡠ PNS 2.6.4 PYLOVARA—NETZWERK—SYSTEM            #   #    #   #  #
  # PROGRAMMIERSPRACHE ⠆⢄⢐⠑ MCS 7.5 | MASCHINEN-CODE-SPEECH   #  #  ⠆⢄⢐⡠      #
  # KERNELSPRACHE  ⠆⢄⢐⢈ TWS 0.3 | THE-WABE-NEST-SYSTEM        #  #    #   #   #
- # TASTATURSTANDARD ⠆⢄⢐⠒ UTF -8 DEUTSCHER-STANDARD           #  #   #   #    #
- # LIZENZEN ⠆⢄⢐⠤ LV 1.6 LIZENZVERTRAG                        #      #     #  #
+ # TASTATURSTANDARD ⠆⢄⢐⠒ UTF -8 DEUTSCHER-STANDARD           #  #   #   #   ##
+ # LIZENZEN ⠆⢄⢐⠤ LV 1.7 LIZENZVERTRAG                        ##     #     #  #
 ###=================================IMPRESSUM===============================###
  # KERNEL-LEXIKON VERSION ⠆⢄⢐⡠ 00-83 | KERNEL                                #
  # AUTOR ⠆⢄⢐⡄ OWS-ID-DNA-THOMAS-ZIMMERMANN-þþZRB68                 GITHUB    #
