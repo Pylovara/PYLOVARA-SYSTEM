@@ -71,18 +71,18 @@
  NUTZUNG :
 
  £‹1
-»—[{ IRGENDWAS DAVOR WAS IN DIE SCHLEIFE GEHEN SOLL }]«
- <·»—[¥: SCHLEIFE-PLUS-EINS :¥]«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
-    <·¤ »—[ ^ ]
-         ÷ Ø(1): ^ :Ø
+»—[{ EXTERN IN DIE INTERNE FUNKTION SCHLEIFE BRINGEN }]«
+ <·¤ »—[¥: SCHLEIFE-PLUS-EINS :¥]«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+      <·¤ »—[ ^ ]
+           ÷ Ø(1): ^ :Ø
       
-        ± Ø: ^ :(1)Ø
-    <· »—[×: (1) ++ 1 :×]«
-        <·¤ »—[ ^ ]«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+          ± Ø: ^ :(1)Ø
+      <· »—[×: (1) ++ 1 :×]«
+          <·¤ »—[ ^ ]«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
 
-             <·¤¤ »—[×: HIER WÜRDEN WIR DANN EXTERN ABGREIFEN :×]«
-                   ÷ Ø(NR): FÜHRENDER FEED RAM ABLAGE :Ø
-                   £›1 <-- UND HIER ZURÜCK IN DIE SCHLEIFE SCHICKEN .
+               <·¤¤ »—[×: HIER WÜRDEN WIR DANN EXTERN ABGREIFEN :×]«
+                     ÷ Ø(NR): FÜHRENDER FEED RAM ABLAGE :Ø
+                     £›1 <-- UND HIER ZURÜCK IN DIE SCHLEIFE SCHICKEN .
 
  DIE ALU KANN AUCH ERWEITERT VERWENDET WERDEN IN ZUKUNFT, JEDOCH STECK DIESE 
  ENTWICKLUNG GERADE NOCH IN DER FERTIGUNG. 
