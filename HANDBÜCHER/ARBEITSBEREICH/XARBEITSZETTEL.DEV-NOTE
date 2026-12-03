@@ -415,8 +415,53 @@
 
 
 
+¢!
 
+Ŧ¹ »["KNOPF AN"]«
+    ¬·»["Kaffeemaschine"]«««S20 # 20 Sekunden Wartezeit wegen dem Heizstab
+       ¶ ¬· »["Tanken"]«««T9
+             ¬· »["Brauch Wasser"]«
+                 ¶ ¬· »["Wasser voll"]«
+                       ¬· »["Stoppe die Zufuhr"]«««E
+                 ¶¶ ¬· »["Wasser rein"]«
+                        ¬· »["Füllstand prüfen"]«««S8
+                            ¶ ¬· »["Füllstand voll"]«««E
+                            ¶¶ ¬· »["Füllstand leer"]«
+                                   ¬· »["FEHLER-Meldung"]«
 
+             ¬· »["Brauch Strom"]«««T4
+                 ¶ ¬· »["Heizstab an"]«««E
+                 ¶¶ ¬· »["Heizstab aus"]«
+                        ¬· »["Fehler-Meldung"]«
+                        
+             ¬· »["Brauch Kaffeepulver"]«««T4                
+                 ¶ ¬· »["Kaffeepulver ist voll"]«««E
+                 ¶¶ ¬· »["Kaffeepulver ist leer"]«
+                        ¬· »["FEHLER-Meldung"]«
+
+             ¬· »["Brauch Tasse"]«««T7
+                 ¶ ¬· »["Tasse ist da"]«««E
+                 ¶¶ ¬· »["Tasse ist nicht da"]«
+                        ¬· »["Wir stellen schnell eine darunter"]«
+                            ¬· »["Brauch Milch"]«««S1
+                            ¬· »["Brauch Zucker"]«««S2
+                            ¬· »["Brauch Kaffeelöffel"]«««S3
+
+    ¶¶ ¬· »["ES FEHLTE ETWAS"]«««T4
+        ¬· »["Kaffee ist nicht fertig"]«
+            ¬· »["Maschinen-Signal"]«
+                ſ »["Kaffee ist nicht fertig, reinige aber den Speicher!"]«
+
+!¢
+
+ FÜR ELTERN DIE WISSEN WOLLEN WAS IHRE KINDER LERNEN , WAR DAS WAHRSCHEINS 
+ DIE BESTE VORZEIGBARE VARIANTE DIE MAN BRINGEN KANN ... 
+
+ ICH ÜBERARBEITE DAS FÜR DAS MCS - LEXIKON ...
+
+ WARSCHEINLICH MIT EINEM VERGLEICH VON EINFACH AUF KOMPLEX ETC ... 
+
+ 
 
 
 
