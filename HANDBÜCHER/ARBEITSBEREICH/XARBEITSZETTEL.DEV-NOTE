@@ -94,240 +94,31 @@
  BLEIBEN . 
 
  PLASK = 
-
  FERTIG STELLUNG NACH IN RUHE SORTIEREN DES ABSCHNITTS SUCHWABE .. 
  WIRD EIN MCS PLATZHALTER für leere proteine... 
 
- HEIẞT ABER AUCH ICH MUSS AUF LÄNGERE SICH AUCH DINGE WIE 
- NR ETC MIT EINARBEITEN IN DEN TWS KERNEL .. 
-
  POSIFIX = 
-
  KANN SO BLEIBEN ERSTMAL 
 
- ALLGEMEINE ÜBERARBEITUNGEN = 
+ # ALLGEMEINE ÜBERARBEITUNG 
 
- ZUVIEL , FEHLER HIER FEHLER DA , FEHLER ÜBERALL .. 
- AUF JEDENFALL FEHLER BESEITIGT , LISTE ICH JETZT NICHT AUF .. 
- MACHT KEIN SINN , DAS MEISTE WAREN KLEINERE DREHER , FALSCHE KOMMENTAR ANKER .. 
- UND ODER SEMANTISCHES IM TWS ... OBSOLETE SEITEN .. 
+ —|{BXMK}|!|^|!|— PROTEIN 
 
- WAR EINE AUFRÄUM AKTION ... 
-
- ------------------------------------------------------------------------------ 
-
- NACH MEINER GEHIRN AUSZEIT = 
-
- DA OBEN ANKNÜPFEN !   
-
- IN DER AUSZEIT = 
-
- OPCODE SYSCALL ARRAY OPERATOREN LOGIKEN ... 
-
- DAS BLOẞE ANSCHAUEN ALS WÄRE ES EIN FILM REICHT VOLL UND GANZ AUS .. 
- ICH GUCK SO ODER SO KEIN FERNSEHEN ... EHER SOWAS ... GEMÜTLICH .. 
-
-
- DAS GANZE WIRD GUT ... MEIN KOPF SORTIERT SCHON VIEL .. 
- ABER JETZT ERSTMAL GEHIRN AUF 0% RUNTER FAHREN ... 
-
- DEN URLAUB HAB ICH EINGETRAGEN IM README.WIKI-NOTES 
-
- PASST ! 
-
-
- SO ... ERSTMAL DAS WICHTIGE FÜR CODEVIBER UND 0815 USER ALS SICHERHEITS 
- MECHANISMUS EINGEBUNDEN .. 
-
- MEHR SICHERHEITS RÜCKLAGE WERDEN NOCH EINGRAVIERT ABER DAS REICHT FÜR DAS ERSTE. 
-
- DIE CODEVIBER RESPEKTIEREN JA NICHTS UND GEHEN MIT REA TEILS ECHT MAFIÖSISCHE WEGE
- UND BEVOR ICH NICHT FERTIG BIN, HAT EINFACH KEIN NACHBAU IN IRGENDEINER FORM 
- ZU EXISTIEREN. 
-
- DAS IST ERSTMAL DIE ERSTE SCHUTZFUNKTION... SOLLTE REICHEN FÜR LOWBRAINER .. 
- FÜR HIGHBRAINER BRAUCHS MEHR ... 
-
- WENN ICH FERTIG BIN DANN SIEHT DIE WELT AUCH WIEDER ANDERS AUS ABER BIS DAHIN 
- GILT : GUCKEN ERLAUBT , BEÄUGELN , INTERESSE HABEN , SOFORT ALS ERSTE MIT AM BOARD 
- SEIN - KEIN STRESS .. 
-
- ABER NACHBAUTEN OHNE ORIGINALE , ILEGAL . 
-
- IRGENDWO MUSS MAN MORLAISCH DIE GRENZEN ZIEHEN ... IST LEIDER SO ... 
-
- ICH VERSUCH MICH RAN ZU HALTEN .... NERVÖSITÄT ERZEUGT GIER UND GIER 
- DUMME GEDANKEN UND DAS BLAGIATE WEIL GEDULD AM ARSCH .. 
-
- ICH LIEFERE JA ALLES WAS SIE BRAUCHEN ... KEIN STRESS ... 
-
- UND ICH SOLLTE JETZT MAL IN DEN EIGENTLICHE URLAUB GEHEN ... 
-
- IRGENDWIE KOMM ICH NICHT WEG ... 
-
- so ... jetzt aber .... ich kann die seite auch dann aufsetzen ... 
- schluss endlich ist es eh fast entschieden wo was rein kommt ... 
-
- ich hab trotz ansage für brain off , soviele fehler korrekturen durchgeführt 
- und seiten aktualisiert in der semantiv , plus die lizenzen für den 0815 dude 
- der nicht hören will aufgesetzt, inklusive die general platz halter überarbeitet 
- und zu dem dem plask schon in die richtige position gerückt und den molekulator 
- teils schon eingeordnet und zusätzlich noch den kgw fertig skizziert ... 
-
- das trotz ansage extrem viel gehärtet wurde ... 
-
- ich denke : 
-
- es gibt keine zweifel mehr wie es aufgebaut wird, es geht nur noch darum den 
- kopf einmal auf 0% rzunter zu bekommen , damit die brainpower wieder voll da ist.
-
- der tws schreibt sich mittlerweile fast von alleine und es kristalliert sich immer mehr 
- heraus das die "axiomatische vorprogrammierung" mehr zu echten programmierungs operatoren 
- teil des tws kernel wird , mit unterlegtem eigenen mcs code . 
-
- ich muss jetzt lediglich nur noch die kurve bekommen wie ich den molekulator 
- verbaue und welche teile des "Opcode" sektor in die alu wandern , wo sie rein gehört .
-
- die opcode boxi wird nur der anruf zur isa selbst, damit die alu mit dem verwedetn 
- mathematische operatoren dort auch andocken kann und die ausgabe richtig funktioniert . 
-
- ram ist schon geregelt , keine weiteren verbesserungen mehr nötig .. 
-
- ich hab einen guten schnitt ... 
-
- lediglich nochmal ta und pi nach arbeiten , da stimmt was nicht mit den 
- kürzel ... hab was verwechselt ... glaub ich ... 
-
- mehr ist es nicht ... 
-
- ich hoffe der gewindeschneide kommt zeitig .... ich würd gern mal wieder #
- einen rauchen für die seelenfrieden .... 
-
- die frage für plask wäre jetzt dann nur noch den PLASK trigger generalisiert 
- vor merken ... im mcd ... 
-
- das tws boxi muss ich noch gucken .... ich würd gern bion-id bion und bsk-id bsk 
- mit bsk-pf dort verbauen, wie genau steht noch offen aber existieren tut sie . 
-
- so jetzt aber ... ich konnts nicht so stehen lassen ... hätte verwirrt .. 
-
- HMPF ... GUT ... JETZT ABER ... verdammte scheiße ... ich schaffs einfach nicht 
- die griffel davon zu lassen .... jetzt aber ! urlaub !!
-
-
- komm ... scheiß drauf .... ich überarbeite die gesamte mcs lexikon geschrieben 
- dinge .... auf meine art und weise wie ich etwas erklären ... 
-
- ich komm mir selbst dabei dumm vor wie ein hochgestochener diddy 
- zu klingen .... etwas mehr würze ... 
-
-
- ICH DENKE DAS WIRD EIN PROTEIN UPDATE INNERHALB DER SKIN-SYMBOLE 
-
- —|{BXMK}|!|^|!| |— PROTEIN 
-
- DARAN SIEHT MAN DAS MAN MCS NICHT BLAGATIEREN KANN , WEIL DIE SYMBOL KEINE 
- ROLLE SPIELT ABER DENNOCH ZENTRAL WICHTIG IST FÜR DAS MENSCHLICHE GEDÄCHNIS ABLAGE. 
-
- DAS WIRD IN DER 00-84 EINGEBAUT 
-
-
- DA DIE SYMBOL KETTE BEI DEN PONTIFEX , FEST ALS EIN DEFINIERT HABEN 
- GEWANNEN WIR DIE FREIHEIT EIN SYMBOL MIT MEHRERE MÖGLICHKEITS EBENE FREIZUSCHALTEN 
-
- DAS WIRD DER PLATZHIRSCHT ..... DEFINITIV DER PLATZ HIRSCH ..... 
-
- ICH FRESS EIN BESEN, WENN NICHT ...
-
-
-
-
-
- NOTIZ : 
-
-
- ICH DENKE ICH LASS MEHRFACH BOXIS EINFACH IN EINE RICHTUNG ROUTIEREN INNERHALB EINES 
- PROTEINS, DASD DANN REIHENFOLGEN TECHNISCH ALS AUFTRAGSLISTE DURCH GEACKLERT WERDEN 
-
-  aktionsdraht bearbeitungs folge für mehrfach boxis in proteine
  # →→→→→→→→→→→→→→→→→
  —|": ^ :"|!|×: ^ :×|—
 
- SOMIT KÖNNT ICH DIE VIERECKIGEN KLAMMERN HERAUS BEKOMMEN UND HABE EINE SEHR SELTENE 
- SACHE FREIGESCHAUFELT , DIE BARES SELTENHEITSWERT AUF DER STANDART TASTATUREN 
- VON UTF HAT ... NÄMMLICH KLAMMERN *LACH*
-
- [  ] <–– KÖNNTE DER BEGINN EINER NEUEN KOMPONENTE WERDEN ... 
-
- WARTET MAL AB JUNGS UND MÄDELS ..... LASST MICH MAL GELD SCHAUFELN ... 
-
- ICH WERDE NICHT NUR DIE BESTE TASTATUR HARDWARE EVER LIEFERN , SONDERN 
- DIE BESTE SSP AKA Lang\ die es je geben wird , inklusive dem tws 
- der seines gleichen suchen wird und das ist stark untertrieben . 
-
- Wenn Investoren ( und sie werden es ) schlange stehen werden um ihren 
- namen irgendwo bei den groß investoren listen, eingravieren zu lassen .
-
-
-
-
-
-
-
- 23 bit breite bei zwei boxis plus pontifex 
-
  # →→→→→→→→→→→→→→→→→→→→→→→
    »—|": ^ :"|!|×: ^ :×|—«
-
- cirka tws schaltungen auf highspeed, cirka 4 bit oder 16 bit 
-
- wären 27 oder 39 bit pro vollständige kette ... 
-
- plus einen c compiler für seinen code ... wären das 
- je nach mcs schreibweise dann der rest ... 
-
- also ich sehe keinen grund mehr das dann ab der 00-84 gnadenlos einzugravieren .
-
- das ding wird laufen .... und ich kann die bit breite alleine durch die nutzungsweise 
- der komponenten selbst in bit einplanen ... 
-
-  ich denke ich werde die bit breite des system , irgendwo 
-  zwischen 258bit 
-
-   # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
-   ¢¡
-   »—|¥: ^ :¥|!|¥: ^ :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF RETRON:~«
-   ¡¢
-
- SAGEN WIR MAL DANN ... 
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
+ ¢¡
+ »—|¥: ^ :¥|!|¥: ^ :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF RETRON:~«
+ ¡¢
 
  ¢!
  »—|×: 23 ++ 48 == :×|—«
   <·¤ »—|": 71 :"|—« 
  !¢
  
- WÄREN 71 BITBREITE  
-
- DA LÄSST SICH NOCHT EXTREM VIEL MACHEN ABER ICH SAG ES MAL 
- SO : 
-
- SELBST WENN ICH SPÄTER DIE 4 KERNE AUF 8 ICTUS KERNE ERWEITERE 
- NACH DER VORSICHTSMASSNAHME .... DANN DREHT MCS AN EINER GANZ 
- ANDEREN GESCHWINDKEITS LÖIGA ALS ÜBERHAUPT IRGENDWAS .. 
-
-
- DAS DING WIRD KOMMEN UND ICH WERDE MEIN BESTES GEBEN .. 
-
- SAGT DER MAN DER MIT DEM FLUCH ... ODER SEGEN ? ...
- HMM ... 
-  
-
-
-
-
- GOTT WAHR DAS ARBEIT ÜBER DIE JAHRE HINWEG .... 
-
-
  —[": ALTER ABSCHNITT :"]
  >·¤¤ »—[¢!     ]«
  >·¤¤ »—[": ^ :"]«
@@ -346,74 +137,7 @@
  —| POST-FIXS |— GENERELLES PROTEIN ENDE 
  FUẞBEREICH
 
- LÄSST SICH WUNDERBARE EINBAUEN ... 
-
- ICH DENKE ICH WERDE MIR DIE VIERECKIGE KLAMMERN FREISCHAUFELN 
- UND DEN SKIN WECHSEL VOLLZIEHEN .... 
-
- SPÄTER MIT EINEM MCS BOARD WIRD ES TAUSEND MAL BESSER SKING'S GEBEN,
- DIE DAFÜR SORGEN WERDEN DAS ALLES BEQUEM PROGRAMMIERBAR IST UND BLEIBT ... 
-
- ICH SEHE GEWALTIGE POTENZIALIEN .... HÄTTE ICH DAMALS ALS KIND WIRKLICH 
- VERSTANDEN, DAS MAN AFFEN EINE PROGRAMMIERSPRACHE AUFBAUEN LÄSST, DIE 
- SO PRINITIV IST..........
-
- WENN MAN MCS SIEHT, DANN STEHT GEKRITZEL GEGEN ECHTEN CODE GEGENÜBER .. 
-
- UND DER TWS , WIRD ES LIEFERN ... 
-
- DAS WIRD ABER WIRKLICH EINE 00-84 GESCHICHTE ... ICH WILL HIER ERSTMAL FEINE 
- VORARBEIT GELEISTET HABEN ... DIE ANORDNUNG ALLER WABEN ABSCHNITTE, WÄRE 
- AUCH AUF DIE 00-84 DOTIERT ... DAS BLEIBT ERSTMAL SO ... BION-ID NATÜRLICH 
- VOR DER BSK-ID ... SOLCHE DINGE .... 
-
-
-
-
-
-
-
-      UND ICH BIN AN EINEM PUNKT DER ENTWICKLUNG , DAS SICH DIE ÜBERLEGENHEIT 
-      DER SSP AUSZAHLT UND MEIN LIEBLINGS NAME : MASTER-CONTROL-SYSTEM ... 
-
-      WIRKLICH ZUM BESTEN ZEIGT ! 
-
-      FÜR MICH HAT MCS EINE ANDERE BEDEUTUNG .... 
-      OFFIZIELL MASCHINEN-CODE-SPEECH .........
-      .........
-
-      ABER DA ES MEIN BABY IST ... DAS NÖTWENDIGE PRODUKT FÜR DIE VERWIRKLICHUNG 
-      DES BMS 3.0 , INKLUSIVE DES NEURALEN NETZWERK 5.0
-
- ICH BRAUCH IN ZUKUNFT NUR NOCH EINES : 
-
- DAS VERTRAUEN DER MASSEN DAS SIE WISSEN DAS DIES 
- EIN SYSTEM IST, DAS SIE RESPEKTIERT ! 
-
- ABER RESPEKT KOMMT VON RESPEKT UND GEGENSEITIGER RESPEKT ZEUGT VON 
- PRINZIPIEN DIE MAN VERSTEHEN MUSS ! 
-
- SOBALD DER KASTEN LÄUFT ... FAHR ICH MCS TESTWEISE GEGEN ENEMY TERRITORY 
- IN REINEM MCS GESCHRIEBEN ... 
-
- UND WENN DAS DING RATTERT ALS GÄBE ES KEIN MORGEN MEHR .... 
-
- DANN BAU ICH DEN BMC 4.0 UND ZWAR DIREKT MIT DER KLOPFKABEL TECHNIK IN 
- RECHEN-ZENTREN. SIE HABEN ZWAR DIE IDEEN AUS MEINEM DOKUMENT GEKLAUT .. 
-
- ABER ICH BIN DER EINZIGE DER ES ENTWICKELN KANN, DEN DIE DATEN SIND 
- ZWAR ZUM GROẞEN TEIL VOLLSTÄNDIG ... ABER DIE BILDER ZEIGEN NUR DIE 
- SPITZE DES EISBERGS ... 
-
-
- IRGENDWIE WILL ICH NUR AUS TROTZ DIE KAFFE MASCHINE IN MCS ABGEBILDET 
- FÜR EINSTEIGER , ÜBERTRAGEN WIRD UND HIER REIN KOMMT ... 
-
- SMILE ... 
-
- DIE GUTE ALTE KAFFEMASCHINE :-D
-
-
+#==================# NEUER STAND BRINGEN 
 
 ¢!
 
@@ -453,20 +177,6 @@
                 ſ »["Kaffee ist nicht fertig, reinige aber den Speicher!"]«
 
 !¢
-
- FÜR ELTERN DIE WISSEN WOLLEN WAS IHRE KINDER LERNEN , WAR DAS WAHRSCHEINS 
- DIE BESTE VORZEIGBARE VARIANTE DIE MAN BRINGEN KANN ... 
-
- ICH ÜBERARBEITE DAS FÜR DAS MCS - LEXIKON ...
-
- WARSCHEINLICH MIT EINEM VERGLEICH VON EINFACH AUF KOMPLEX ETC ... 
-
- 
-
-
-
-
-
 
 #==================# ZWISCHEN-SPEICHER
 /	Pfad-Trennzeichen (Unix/Linux)
@@ -522,6 +232,11 @@ $	Variablen-Präfix
    WENN DANN SCHALTEN WA NOCH UEFI REIN ETC .. 
    - STEHT OFFE -
 
+
+↓↓ ^ DAS HIER EINARBEITEN SPÄTER ALS BIT-MASCHINE...
+     DAS WIRD SPÄTER DER MOTOR DER DIE BIT RATE 
+     ERST ZÄHLT ER DIE BIT IM WORT DURCH 
+     DANN SPUCKT ER AUS ... 
 
  datei    : raster.kernel-driver
  laufzeit : bei bedarf | ON Prozess
