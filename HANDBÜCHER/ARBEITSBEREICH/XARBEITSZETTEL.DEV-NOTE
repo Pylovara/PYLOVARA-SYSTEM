@@ -237,6 +237,9 @@ $	Variablen-Präfix
      DAS WIRD SPÄTER DER MOTOR DER DIE BIT RATE 
      ERST ZÄHLT ER DIE BIT IM WORT DURCH 
      DANN SPUCKT ER AUS ... 
+     ÜBERNIMM ES AUF BIT EBENE , DAS IST EXTREM EFFIZIENT 
+     DA NAHTLOS DIE S-ID BION-ID BSK-ID INKLUSIVE PLASK 
+     SYSTEM ... 
 
  datei    : raster.kernel-driver
  laufzeit : bei bedarf | ON Prozess
