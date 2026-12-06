@@ -187,7 +187,7 @@
     ¶ <· »—|": TANKEN :"|—«««~: DRUCK MONITOR :~«
           <· »—|×: WASSER == 100 == %% :×|—« 
           <· »@|×: STROM == WATT == && :×|—«
-          <· »—|×: %% STROM  =< && WASSER ×× 2 %% == %% STROM:×|—«
+          <· »—|×: %% STROM  =< && WASSER ×× 2 %% == %% STROM :×|—«
               ł >· »—|×: 20 % WASSER :×|=|Ŋ: 40 WATT :Ŋ|—«
                     ¶ <· »—|": 20 % WASSER :"|&|Ŋ: 40 WATT :Ŋ|—«
                           <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
@@ -240,7 +240,7 @@
                    »—|×: && == 0   :×|—«
                     <· »—|Ŋ: 0 WATT :Ŋ|—«
                         
-                        <· »—|Ħ:KNOPF AUSHWAHL FREIGEBEN :Ħ|—
+                        <· »—|Ħ: KNOPF AUSWAHL FREIGEBEN :Ħ|—«
                             ł >· »—|Ħ: EXPRESSO :Ħ|—«
                                   £›3
 
@@ -258,14 +258,14 @@
                                   £‹4
                                   £‹5
                                   £‹6
-                            ¶ >· »—|Ħ: WASSER KOCHEN :Ħ|—«
-                                        
-                                  ¶ >· »—|Ħ: HEIẞES-WASSER-AUSGANG :Ħ|—«
-                                        ¶ >·¤ »—|": HEIẞES WASSER KOMMT :"|—«««~: DRUCK MONITOR :~«
+                            ¶ >· »—|": WASSER PUMP ROZESS :"|—«
 
+                                  >· »—|Ħ: WASSER KOCHEN :Ħ|—«
+                                      >· »—|Ħ: HEIẞES-WASSER-AUSGANG :Ħ|—«
+                                          ¶ >·¤ »—|": HEIẞES WASSER KOMMT :"|—«««~: DRUCK MONITOR :~«
 
-                                  ¶ >· »—|  |—«
-                                        ¶ >· »—|  |—«
+                                  >· »—|Ħ: KAFFEMÜHLE ABRUFEN :Ħ|—«
+                                        ¶ >· »—|Ħ:   :Ħ|—«
 
 
 
