@@ -350,6 +350,15 @@ ES WIRD SICH DANN SO VERSCHACHTELN LASSEN WIE DIE FEED RAM HALTEN
  VIELLEICHT WERDEN VIERECKIGE KLAMMER FÜR DEN DATEINAME GENUTZT ... 
  MAL SCHAUEN ... 
 
+ WENN ICH DEN WORT FINDER ZUM BIT FINDER UMRÜSTE, KANN ICH DAS  
+ NAHTLOS MIT DEN DATEITYPEN UND DIE ZUSAMMENSETZUNG PRÜFEN ... 
+
+ DIE ANSCHLÜSSE ZUR HARDWARE WÄREN DAMIT IN EINEM ABWISCH SCHON KLAR 
+ UND KÖNNEN SPÄTER DANN GEMÜTLICH INS DATENTYPEN WIE DATEITYPEN SYSTEM 
+ IHR PLÄTZE FINDEN .. 
+
+ NATÜRLICH WIRDS MEHR SEIN 
+
 
 
 
@@ -435,9 +444,8 @@ $	Variablen-Präfix
  In der Datei : 
 
 ¢!
-»—|¥: WORT-RASTER :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
-     £‹1
- >· »—|~: TEXT SCAN RASTER :~|—«
+»—|¥: BIT-RASTER :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+ >· »—|~: BIT-SCAN-RASTER :~|—«
      >·¤ »—| <*****> |—«
 
           Ω >· »—| ***** |—«
@@ -474,7 +482,7 @@ $	Variablen-Präfix
                      ÷ Ø—(40): !  Dieser Satz dient nur zum abgleich  ! :Ø
 
          £‹1
-     >· »—|¥: RASTER ANGABE :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+     >· »—|¥: BIT-SCAN-ANGABE :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
          >· »—|{PLASK}|—«
              ÷ Ø—(12): {^} :Ø
 
@@ -586,9 +594,8 @@ $	Variablen-Präfix
                     ÷ Ø—(88): <40|40> !  Dieser Satz dient nur zum abgleich  ! :Ø
 
 
- ¶¶ >· »—|": ES WURDE KEIN WORT ERKANNT :"|—«««~: ZYTRON ZYKLUS 1 :~«
-        £›1
-
+ ¶¶ >· »—|": ES WURDE KEIN WORT ERKANNT :"|—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+        
 
  !! VORMERKEN : 
 
