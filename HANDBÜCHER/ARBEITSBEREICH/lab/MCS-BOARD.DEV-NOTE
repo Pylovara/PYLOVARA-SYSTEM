@@ -135,7 +135,9 @@
  == ¡ GLEICH 
  =< ¡ GLEICH-KLEINER-ALS
  => ¡ GLEICH-GRÖẞE-RALS
- =? ¡
+
+ # ALU 2 ZUKUNFT 
+ =? ¡ 
  =! ¡
  =% ¡
  =+ ¡
