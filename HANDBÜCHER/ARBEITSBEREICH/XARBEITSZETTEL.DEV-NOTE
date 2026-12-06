@@ -186,15 +186,25 @@
     ¶ <· »—|"Tanken"|—«««~:  :~«
           <· »—|×: WASSER == WATT :×|—« 
           <· »@|×: WATT =% WASSER :×|—«
-          <· »—|×: WASSER %% 100 :×|—«
-              ¶ <· »—|": 100% WASSER :"|&|Ŋ: 0 WATT :Ŋ|—«
-                    <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
+          <· »—|×: WASSER %% 100  :×|—«
+              ł >· »—|×: 20 % :×|=|Ŋ: 110 WATT :Ŋ|—«
+                    ¶ <· »—|": 20 % WASSER :"|&|Ŋ: 110 WATT :Ŋ|—«
+                          <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
+
+              ł >· »—|×: 60 % :×|=|Ŋ: 60 WATT :Ŋ|—«
+                    ¶ <· »—|": 60 % WASSER :"|&|Ŋ: 60 WATT :Ŋ|—«
+                          <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
+
+
+              ł >· »—|×: 100 % :×|=|Ŋ: 0 WATT :Ŋ|—«
+                    ¶ <· »—|": 100 % WASSER :"|&|Ŋ: 0 WATT :Ŋ|—«
+                          <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
 
 
 
 
 
-                 ¶¶ ¬· »["Wasser rein"]«
+              ¶¶ ¬· »["Wasser rein"]«
                         ¬· »["Füllstand prüfen"]«
                             ¶ ¬· »["Füllstand voll"]«
                             ¶¶ ¬· »["Füllstand leer"]«
