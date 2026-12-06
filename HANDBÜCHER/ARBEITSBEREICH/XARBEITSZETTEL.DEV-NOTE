@@ -482,8 +482,9 @@ $	Variablen-Präfix
 
          £‹1
      >· »—|¥: BIT-SCAN-ANGABE :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
-         >· »—|{PAMK}|—«
-             ÷ Ø—(12): {^} :Ø
+         >· »—|~: TWS HERSTELLUNG PAMK :~|—«
+             >· »—[{^}]—«
+                 ÷ Ø—(12): {^} :Ø
 
          >· »—|¥: 0 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
              >· »—[ * ]—«
