@@ -181,12 +181,12 @@
 #==================# NEUER STAND BRINGEN 
 
 ¢!
-»—|"KNOPF AN"|—«
- <· —|"Kaffeemaschine"|—«««~:  :~«
+»—|¥: KNOPF AN :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+ <· —|": KAFFEMASCHINE STARTET :"|—«««~: DRUCK MONTIOR :~«
     ¶ <· »—|"Tanken"|—«««~:  :~«
-          <· »—|×: WASSER == WATT :×|—« 
-          <· »@|×: WATT =% WASSER :×|—«
-          <· »—|×: WASSER %% 100  :×|—«
+          <· »—|×: WASSER == 100 == %% :×|—« 
+          <· »@|×: STROM == WATT == && :×|—«
+          <· »—|×: %% STROM  =< && WATT => ×× 2 == :×|—«
               ł >· »—|×: 20 % :×|=|Ŋ: 110 WATT :Ŋ|—«
                     ¶ <· »—|": 20 % WASSER :"|&|Ŋ: 110 WATT :Ŋ|—«
                           <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
