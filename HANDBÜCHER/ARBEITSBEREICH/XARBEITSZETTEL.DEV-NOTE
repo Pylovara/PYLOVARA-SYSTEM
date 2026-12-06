@@ -438,8 +438,8 @@ $	Variablen-Präfix
    
 
 
- datei    : raster.kernel-driver
- laufzeit : bei bedarf | ON Prozess
+ datei    : BIT-RASTER.TWS-CORE
+ laufzeit : IMMER
 
  In der Datei : 
 
