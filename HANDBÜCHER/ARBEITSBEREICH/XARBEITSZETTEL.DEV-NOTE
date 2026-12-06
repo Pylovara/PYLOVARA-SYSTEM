@@ -112,14 +112,43 @@
  @|{BXMK:BXHT-TEXT}{POMK:POHT-TRENN}{BXMK:BXHT-ALU}|—
  —|{BXMK:BXHT-TEXT}{POMK:POHT-TRENN}{BXMK:BXHT-ALU}|—
 
+
+
  —|": ^ :"|!|×: ^ :×|—
  
-
  MOMK+MOHT-ADD
+ @|": ^ :"|!|×: ^ :×|—
 
+ PIMK+PIHT-PROTEIN
+ MOMK+MOHT-ADD
+ PIMK+PIHT-PROTEIN
+ —|": ^ :"|!|×: ^ :×|—
+ @|": ^ :"|!|×: ^ :×|—
+ —|": ^ :"|!|×: ^ :×|—
 
+ PIMK+PIHT-PROTEIN
+ MOMK+MOHT-ADD
+ MOMK+MOHT-ADD
+ PIMK+PIHT-PROTEIN
+ —|": ^ :"|!|×: ^ :×|— 
+ @|×: ^ :×|*|×: ^ :×|—
+ @|×: ^ :×|&|×: ^ :×|—
+ —|×: ^ :×|+|×: ^ :×|—
 
- # →→→→→→→→→→→→→→→→→→→→→→→
+ GENERAL-ENDE-PROTEIN 
+ |— PIED-PROTEIN 
+ 
+
+ # GESCHWINDIGKEIT
+ # →→→→→→→→→→ = 10BIT
+ # →→→→→→→→→→→→→→→→→→→→ = 20B
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→ = 30B
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→ = 40B 
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→ = 50B 
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→ = 60B
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→ = 70B
+ # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→ = 80B
+
    »—|": ^ :"|!|×: ^ :×|—«
  # →→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
  ¢¡
@@ -152,38 +181,42 @@
 #==================# NEUER STAND BRINGEN 
 
 ¢!
+»—|"KNOPF AN"|—«
+ <· —|"Kaffeemaschine"|—«««~: 30 Sekunden Wartezeit :~«
+    ¶ <· »—|"Tanken"|—«««~: 10 Sekunden Wartezeit :~«
+          <· »—|"Brauch Wasser"|—«
+              ¶ <· »—|"Wasser voll"|&|Ŋ: 220 WATT :Ŋ|—«««~: BXHT-STROM STOP BEI 100% :~«
+                    <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
 
-Ŧ¹ »["KNOPF AN"]«
-    ¬·»["Kaffeemaschine"]«««S20 # 20 Sekunden Wartezeit wegen dem Heizstab
-       ¶ ¬· »["Tanken"]«««T9
-             ¬· »["Brauch Wasser"]«
-                 ¶ ¬· »["Wasser voll"]«
-                       ¬· »["Stoppe die Zufuhr"]«««E
+
+
+
+
                  ¶¶ ¬· »["Wasser rein"]«
-                        ¬· »["Füllstand prüfen"]«««S8
-                            ¶ ¬· »["Füllstand voll"]«««E
+                        ¬· »["Füllstand prüfen"]«
+                            ¶ ¬· »["Füllstand voll"]«
                             ¶¶ ¬· »["Füllstand leer"]«
                                    ¬· »["FEHLER-Meldung"]«
 
-             ¬· »["Brauch Strom"]«««T4
-                 ¶ ¬· »["Heizstab an"]«««E
+             ¬· »["Brauch Strom"|!|Ŋ: ^ :Ŋ]«««~: 5 Sekunden Wartezeit :~«
+                 ¶ ¬· »["Heizstab an"]«
                  ¶¶ ¬· »["Heizstab aus"]«
                         ¬· »["Fehler-Meldung"]«
                         
-             ¬· »["Brauch Kaffeepulver"]«««T4                
-                 ¶ ¬· »["Kaffeepulver ist voll"]«««E
+             ¬· »["Brauch Kaffeepulver"]«««~: 5 Sekunden Wartezeit :~«                
+                 ¶ ¬· »["Kaffeepulver ist voll"]«
                  ¶¶ ¬· »["Kaffeepulver ist leer"]«
                         ¬· »["FEHLER-Meldung"]«
 
-             ¬· »["Brauch Tasse"]«««T7
-                 ¶ ¬· »["Tasse ist da"]«««E
+             ¬· »["Brauch Tasse"]«««~: 5 Sekunden Wartezeit :~«
+                 ¶ ¬· »["Tasse ist da"]«
                  ¶¶ ¬· »["Tasse ist nicht da"]«
                         ¬· »["Wir stellen schnell eine darunter"]«
-                            ¬· »["Brauch Milch"]«««S1
-                            ¬· »["Brauch Zucker"]«««S2
-                            ¬· »["Brauch Kaffeelöffel"]«««S3
+                            ¬· »["Brauch Milch"]«
+                            ¬· »["Brauch Zucker"]«
+                            ¬· »["Brauch Kaffeelöffel"]«
 
-    ¶¶ ¬· »["ES FEHLTE ETWAS"]«««T4
+    ¶¶ ¬· »["ES FEHLTE ETWAS"]«««~: 5 Sekunden Wartezeit :~«
         ¬· »["Kaffee ist nicht fertig"]«
             ¬· »["Maschinen-Signal"]«
                 ſ »["Kaffee ist nicht fertig, reinige aber den Speicher!"]«
