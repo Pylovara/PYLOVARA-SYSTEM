@@ -444,7 +444,7 @@ $	Variablen-Präfix
  In der Datei : 
 
 ¢!
-»—|¥: BIT-RASTER :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+»—|¥: BIT-SCAN :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
  >· »—|~: BIT-SCAN-RASTER :~|—«
      >·¤ »—| <*****> |—«
 
@@ -475,7 +475,6 @@ $	Variablen-Präfix
           Ω >· »—| *********************************** |—«
                 >·¤ »—| *********************************** |—«
                      ÷ Ø—(35): *********************************** :Ø
-
 
           Ω >· »—| **************************************** |—«
                 >·¤ »—| !  Dieser Satz dient nur zum abgleich  ! |—«
@@ -603,6 +602,8 @@ $	Variablen-Präfix
  BRAUCHE DANN 1 BIT BIS MÖGLICHE BITBREITE EINES KERNS PRO ICTUS ... 
  BAU DEN RAHMEN OBEN RICHTIG AUS , SOBALD DIE MCD-BIBLIOTHEK ERSTELLT HAST ... 
  DIE FRAGE KLÄRT SICH AUS DER ANTWORT DESSEN ... EIN FALL FÜR SPÄTER ... 
+
+ BAUE SPÄTER DARAUS EINEN PROTOTYPEN UND SPEICHER DEN MAL WEG .. 
 
                 ABTASTRATE                  |  FIX     | RASTERFIXPUNKT
 
