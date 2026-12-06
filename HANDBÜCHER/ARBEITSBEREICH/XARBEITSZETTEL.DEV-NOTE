@@ -257,24 +257,26 @@
                                   £‹3
                                   £‹4
                                   £‹5
-                            ¶ >· »—|": WASSER PUMP ROZESS :"|—«
+                            ¶ >· »—|": PROZESS-STRANG :"|—«
                                       £‹6
                                   >· »—|Ħ: WASSER KOCHEN :Ħ|—«
                                       >· »—|Ħ: HEIẞES-WASSER-AUSGANG :Ħ|—«
                                           ¶ >·¤ »—|": HEIẞES WASSER KOMMT :"|—«««~: DRUCK MONITOR :~«
 
-    
-                        
+                                      £‹3
+                                      £‹5
                                   >· »—|Ħ: KAFFEMÜHLE ABRUFEN :Ħ|—«
                                         ¶ >· »—|Ħ: MÜHLEN-MOTOR :Ħ|—«
                                               >· »—|Ħ: WASSER KOCHEN :Ħ|—«
                                                   >· »—|Ħ: HEIẞES-WASSER-AUSGANG :Ħ|—«
-
-
+                                      £‹4 
                                   >· »—|Ħ: KAFFEMÜHLE ABRUFEN :Ħ|—«
                                         ¶ >· »—|Ħ: MÜHLEN-MOTOR :Ħ|—«
-
-
+                                              >· »—|Ħ: WASSER KOCHEN :Ħ|—«
+                                                  >· »—|Ħ: HEIẞES-WASSER-AUSGANG :Ħ|—«
+                                              >· »—|Ħ: MILCH-PUMPE :Ħ|—«
+                                                  >· »—|Ħ: MILCH-KOCHEN :Ħ|—«
+                                                      >· »—|Ħ: HEIẞE-MILCH-AUSGANG :Ħ|—«
 
               ¶¶ <·¤ »—|": FEHLER :"|—«
                       >·¤ »—|": FÜLLSTAND WASSER %% PRÜFEN :"|—«««~: DRUCK MONITOR :~«
