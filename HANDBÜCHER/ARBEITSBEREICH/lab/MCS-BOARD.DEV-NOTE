@@ -95,6 +95,7 @@
  # KOMPONENTEN EBENE 
 
  — ¡ PIPE CONNECTOR 
+ @ ¡ MOLEKULATOR
  [ ¡ PROTEIN KLAMMER ANFANG
  ] ¡ PROTEIN KLAMMER ENDE
 
@@ -131,7 +132,17 @@
  ÷÷ ¡ GETEILT 
  ++ ¡ PLUS 
  -- ¡ MINUS
- == ¡ ISTGLEICH
+ == ¡ GLEICH 
+ =< ¡ GLEICH-KLEINER-ALS
+ => ¡ GLEICH-GRÖẞE-RALS
+ =? ¡
+ =! ¡
+ =% ¡
+ =+ ¡
+ =- ¡
+ =& ¡
+ =I ¡ 
+ =E ¡
 
  # KOMPONENTEN EBENE 
 
