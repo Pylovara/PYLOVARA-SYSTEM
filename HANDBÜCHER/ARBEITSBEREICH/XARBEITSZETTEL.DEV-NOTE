@@ -181,8 +181,8 @@
 #==================# NEUER STAND BRINGEN 
 
 ¢!
+ £‹1
 »—|¥: KNOPF AN :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
-    £‹1
  <· —|": START KAFFEMASCHINE :"|—«««~: DRUCK MONITOR :~«
     ¶ <· »—|": TANKEN :"|—«««~: DRUCK MONITOR :~«
           <· »—|×: WASSER == 100 == %% :×|—« 
@@ -221,7 +221,7 @@
                           <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
 
               ł >· »—|×: 100 % :×|=|Ŋ: 240 WATT :Ŋ|—«
-                    ¶ <· »—|": 100 % WASSER :"|&|Ŋ: 0 WATT :Ŋ|—«
+                    ¶ <· »—|": 100 % WASSER :"|&|Ŋ: 240 WATT :Ŋ|—«
                           <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
 
               ¶¶ <·¤ »—|": FEHLER :"|—«
@@ -229,7 +229,7 @@
                       >·¤ »—|": HEITZSTAB BRAUCHT STROM && :"|—«««~: DRUCK MONITOR :~«
                       >·¤ »—|": KAFFEMÜHLE MACHT KEIN PULVER :"|—«««~: DRUCK MONITOR :~«                
                       >·¤ »—|": MASCHINEN-SIGNALE :"|—«««~: DRUCK MONITOR :~« 
-
+                      £›1
 !¢
 
  !! ICH DENKE ICH WERDE NACH DEM ICH DIE BOXIS AUFGESCHRIEBEN HABE , DAS 
