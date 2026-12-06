@@ -182,8 +182,9 @@
 
 ¢!
 »—|¥: KNOPF AN :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
- <· —|": KAFFEMASCHINE STARTET :"|—«««~: DRUCK MONITOR :~«
-    ¶ <· »—|"Tanken"|—«««~:  :~«
+    £‹1
+ <· —|": START KAFFEMASCHINE :"|—«««~: DRUCK MONITOR :~«
+    ¶ <· »—|": Tanken :"|—«««~: DRUCK MONITOR :~«
           <· »—|×: WASSER == 100 == %% :×|—« 
           <· »@|×: STROM == WATT == && :×|—«
           <· »—|×: %% STROM  =< && WATT => ×× 2 == :×|—«
@@ -207,30 +208,32 @@
                     ¶ <· »—|": 60 % WASSER :"|&|Ŋ: 120 WATT :Ŋ|—«
                           <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
 
+              ł >· »—|×: 70 % :×|=|Ŋ: 140 WATT :Ŋ|—«
+                    ¶ <· »—|": 70 % WASSER :"|&|Ŋ: 140 WATT :Ŋ|—«
+                          <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
+
+              ł >· »—|×: 80 % :×|=|Ŋ: 160 WATT :Ŋ|—«
+                    ¶ <· »—|": 80 % WASSER :"|&|Ŋ: 160 WATT :Ŋ|—«
+                          <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
+
+              ł >· »—|×: 90 % :×|=|Ŋ: 180 WATT :Ŋ|—«
+                    ¶ <· »—|": 90 % WASSER :"|&|Ŋ: 180 WATT :Ŋ|—«
+                          <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
 
               ł >· »—|×: 100 % :×|=|Ŋ: 240 WATT :Ŋ|—«
                     ¶ <· »—|": 100 % WASSER :"|&|Ŋ: 0 WATT :Ŋ|—«
                           <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
 
+              ¶¶ <·¤ »—|": FEHLER :"|—«
+                      <·¤ »—|": FÜLLSTAND WASSER %% PRÜFEN :"|—«««~: DRUCK MONITOR :~«
+                      <·¤ »—|": HEITZSTAB BRAUCHT STROM && :"|—«««~: DRUCK MONITOR :~«
 
 
 
+---------------------------------------------------------------------------------
 
-              ¶¶ ¬· »["Wasser rein"]«
-                        ¬· »["Füllstand prüfen"]«
-                            ¶ ¬· »["Füllstand voll"]«
-                            ¶¶ ¬· »["Füllstand leer"]«
-                                   ¬· »["FEHLER-Meldung"]«
+                          ¬· »[": KAFFEMÜHLE MACHT KEIN PULVER :"]«««~: DRUCK MONITOR :~«                
 
-             ¬· »["Brauch Strom"|!|Ŋ: ^ :Ŋ]«««~: 5 Sekunden Wartezeit :~«
-                 ¶ ¬· »["Heizstab an"]«
-                 ¶¶ ¬· »["Heizstab aus"]«
-                        ¬· »["Fehler-Meldung"]«
-                        
-             ¬· »["Brauch Kaffeepulver"]«««~: 5 Sekunden Wartezeit :~«                
-                 ¶ ¬· »["Kaffeepulver ist voll"]«
-                 ¶¶ ¬· »["Kaffeepulver ist leer"]«
-                        ¬· »["FEHLER-Meldung"]«
 
              ¬· »["Brauch Tasse"]«««~: 5 Sekunden Wartezeit :~«
                  ¶ ¬· »["Tasse ist da"]«
