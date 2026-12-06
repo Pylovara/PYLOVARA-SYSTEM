@@ -182,10 +182,12 @@
 
 ¢!
 »—|"KNOPF AN"|—«
- <· —|"Kaffeemaschine"|—«««~: 30 Sekunden Wartezeit :~«
-    ¶ <· »—|"Tanken"|—«««~: 10 Sekunden Wartezeit :~«
-          <· »—|"Brauch Wasser"|—«
-              ¶ <· »—|"Wasser voll"|&|Ŋ: 220 WATT :Ŋ|—«««~: BXHT-STROM STOP BEI 100% :~«
+ <· —|"Kaffeemaschine"|—«««~:  :~«
+    ¶ <· »—|"Tanken"|—«««~:  :~«
+          <· »—|×: WASSER == WATT :×|—« 
+          <· »@|×: WATT =% WASSER :×|—«
+          <· »—|×: WASSER %% 100 :×|—«
+              ¶ <· »—|": 100% WASSER :"|&|Ŋ: 0 WATT :Ŋ|—«
                     <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
 
 
