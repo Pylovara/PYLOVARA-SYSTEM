@@ -184,7 +184,7 @@
 »—|¥: KNOPF AN :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
     £‹1
  <· —|": START KAFFEMASCHINE :"|—«««~: DRUCK MONITOR :~«
-    ¶ <· »—|": Tanken :"|—«««~: DRUCK MONITOR :~«
+    ¶ <· »—|": TANKEN :"|—«««~: DRUCK MONITOR :~«
           <· »—|×: WASSER == 100 == %% :×|—« 
           <· »@|×: STROM == WATT == && :×|—«
           <· »—|×: %% STROM  =< && WATT => ×× 2 == :×|—«
@@ -225,28 +225,10 @@
                           <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
 
               ¶¶ <·¤ »—|": FEHLER :"|—«
-                      <·¤ »—|": FÜLLSTAND WASSER %% PRÜFEN :"|—«««~: DRUCK MONITOR :~«
-                      <·¤ »—|": HEITZSTAB BRAUCHT STROM && :"|—«««~: DRUCK MONITOR :~«
-
-
-
----------------------------------------------------------------------------------
-
-                          ¬· »[": KAFFEMÜHLE MACHT KEIN PULVER :"]«««~: DRUCK MONITOR :~«                
-
-
-             ¬· »["Brauch Tasse"]«««~: 5 Sekunden Wartezeit :~«
-                 ¶ ¬· »["Tasse ist da"]«
-                 ¶¶ ¬· »["Tasse ist nicht da"]«
-                        ¬· »["Wir stellen schnell eine darunter"]«
-                            ¬· »["Brauch Milch"]«
-                            ¬· »["Brauch Zucker"]«
-                            ¬· »["Brauch Kaffeelöffel"]«
-
-    ¶¶ ¬· »["ES FEHLTE ETWAS"]«««~: 5 Sekunden Wartezeit :~«
-        ¬· »["Kaffee ist nicht fertig"]«
-            ¬· »["Maschinen-Signal"]«
-                ſ »["Kaffee ist nicht fertig, reinige aber den Speicher!"]«
+                      >·¤ »—|": FÜLLSTAND WASSER %% PRÜFEN :"|—«««~: DRUCK MONITOR :~«
+                      >·¤ »—|": HEITZSTAB BRAUCHT STROM && :"|—«««~: DRUCK MONITOR :~«
+                      >·¤ »—|": KAFFEMÜHLE MACHT KEIN PULVER :"|—«««~: DRUCK MONITOR :~«                
+                      >·¤ »—|": MASCHINEN-SIGNALE :"|—«««~: DRUCK MONITOR :~« 
 
 !¢
 
