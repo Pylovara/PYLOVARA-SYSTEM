@@ -297,3 +297,5 @@
  —|§: INTERNETADRESSE :§|—
  <· —[&: SUBADRESSE :&]—
 
+ —|': sudo pacman -Syu :'|—
+ <· —[&: passwort :&]
