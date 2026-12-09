@@ -301,11 +301,17 @@
  —|': sudo pacman -Syu :'|—
  <· —[&: passwort :&]
 
+ »—[{BXMK}]«««~:{BXMK}:~«
+  <· »—|$: ORDNER/ORDNER/ :$|!|&: WAYLAND.RUN :& |—«««~: START WAYLAND :~«
+  <· »—|$: ORDNER/ORDNER/ :$|!|&: MEINPIC.jpeg :&|—«««~: ÖFFNE BILD :~«
+  ¶ <·¤¤ »—| * |—«««~: PROZESS START :~«
+
+
  MIT PONTIFEX BINDUNG
 
- »—|$: ORDNER/ORDNER/ :$|!|&: WAYLAND.RUN :& |—«««~: START WAYLAND :~
+ »—|$: ORDNER/ORDNER/ :$|!|&: WAYLAND.RUN :& |—«««~: START WAYLAND :~«
  »@|                                         |—«
- »—|$: ORDNER/ORDNER/ :$|!|&: MEINPIC.jpeg :&|—«««~: ÖFFNE BILD :~
+ »—|$: ORDNER/ORDNER/ :$|!|&: MEINPIC.jpeg :&|—«««~: ÖFFNE BILD :~«
  <·¤¤ »—| * |—«««~: PROZESS START :~«
 
  —|{BXMK}|—
