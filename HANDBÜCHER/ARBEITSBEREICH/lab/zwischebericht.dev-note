@@ -309,8 +309,8 @@
  <·¤¤ –[~: START WAYLAND :~]
 
  —|{BXMK}|—
- —|$: ORDNER/ORDNER/ :$|!|&: DIRECTX11.RUN :&|—
- —|$: ORDNER/ORDNER/ :$|!|&: USB.RUN :&|—
- —|$: ORDNER/ORDNER/ :$|!|&: WAYLAND.RUN :&|—
- <· —[$: ORDNER/ORDNER/ :$|!|&: WOLFENSTEIN.exe :&]—
+ >· —|$: ORDNER/ORDNER/ :$|!|&: DIRECTX11.RUN :&|—
+    @|$: ORDNER/ORDNER/ :$|!|&: USB.RUN :&      |—
+    —|$: ORDNER/ORDNER/ :$|!|&: WAYLAND.RUN :&|—
+    <· —[$: ORDNER/ORDNER/ :$|!|&: WOLFENSTEIN.exe :&]—
 
