@@ -292,10 +292,13 @@
 
  —|$: ORDNER/ORDNER/ :$|—
  <· —[&: MEINPIC.jpeg :&]—
-
+ <· —[&: WOLFENSTEIN.exe :&]—
 
  —|§: INTERNETADRESSE :§|—
  <· —[&: SUBADRESSE :&]—
+ <· —[&: IPLOGIN :&]—
 
  —|': sudo pacman -Syu :'|—
  <· —[&: passwort :&]
+
+
