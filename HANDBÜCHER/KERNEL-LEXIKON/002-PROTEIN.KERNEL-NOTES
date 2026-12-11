@@ -281,8 +281,38 @@ TOCHTERWABEN-KATEGORIE ⠆⢄⠃⠰ COMBOLINKWABE
  AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ SG  
  # BXHT-ABI
  AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ SG  
+ # BXHT-FUNKTION
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG  
+ # BXHT-MCD
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ SG 
+ # BXHT-PFAD
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ SG 
+ # BXHT-NET
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ SG 
+ # BXHT-OPCODE
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ SG 
+ # BXHT-MACODE
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
+ # BXHT-UEFI
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ SG 
+ # BXHT-UTF
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ SG 
+ # BXHT-STROM
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ SG 
  # BXHT-
- AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG  
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
  # BXHT-
  AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
  # BXHT-
