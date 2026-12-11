@@ -55,6 +55,8 @@
 ¢!
   »—|": FUNKTIONSPAARUNGEN :"|–«
    <· »—|¥: ^ :¥|!|¥: ^ :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+       >·¤¤ »—|{BXMK}|—«
+       >·¤¤ »—|{BXMK}|—«
 !¢
 
 
@@ -249,12 +251,10 @@
                           <·¤ »—|": WASSER TANKEN :"|—«««~: DRUCK MONITOR  :~«
                                £›2
 
-              ł >· »—|×: 100 % WASSER :×|=|Ŋ: 240 WATT :Ŋ|—«
-                    ¶ <· »—|": 100 % WASSER :"|&|Ŋ: 240 WATT :Ŋ|—«
+              ł >· »—|×: 100 % WASSER :×|=|Ŋ:180 WATT :Ŋ|—«
+                    ¶ <· »—|": 100 % WASSER :"|&|Ŋ: 180 WATT :Ŋ|—«
                           <·¤ »—|": WASSER VOLL :"|—«««~: DRUCK MONITOR  :~«
                                £›2
-
-
                     £‹2
               ¶ >· »—|×: %% == 100 :×|—«
                    »@|×: 100 == && :×|—«
