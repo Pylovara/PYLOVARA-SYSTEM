@@ -82,14 +82,74 @@
  den molekulator explizit als protein erweiterung , einlesen lassen können .. 
 
 
- 
+ den das ding ist : 
 
 
+ wenn ein protein eingelesen wird 
+ muss er wissen können ob es sich 
+ um ein erweitertes protein handelt 
+ oder nicht 
+
+ gerade weil der molekulator vorraussetzt , das 2 proteine 
+ dafür verwendet verschmelzt werden . 
+
+ die andere lösung des problems wäre 
+
+ den molekulator als eigenständiges 
+ protein zu führen .... 
+
+ würde bedeuten das ich den molekulator nicht als 
+ einzel komponente führe , sondern gleich mit in die protein 
+ hauptwaben schreibe ... wären dann 2 programme statts 1 ... 
+
+ würde aber auch bedeuten das ich für die protein einen unterschied 
+ brauche ... 
 
 
+ der ideal fall wäre da 
+
+ # kopf bereich 
+ —| |— normal
+ # fuß bereich 
+
+ # kopf bereich 
+ =| |= molekulator 
+ =| |=
+ =| |=
+ =| |=
+ # fußbereich 
 
 
+ da ich aber das istgleich im plask verplant habe ... 
+ und die zeichen der utf nativen symbole extrem 
+ schlecht sind ... 
 
+ muss ich hier wieder ein kompromiss eingehen ... 
+ zum 1.000 mal ..... 
+
+
+ was wäre noch frei ? 
+
+ @ hauptsächlich .... die eigenen email clienten werden das zeichen 
+ nicht bekommen ... 
+
+
+ wenn ich das istgleich nehmen würde , auch wenn es nur im gepaarten 
+ ein molekulator ergeben würde ... 
+
+ hab ich dennoch das problem das das istgleich von plask , dann 
+ eventuell mit dem istgleich vom molekulator zu fehler führen könnte 
+ die ich nicht will ... 
+
+ fehlerfrei mit utf arbeiten ist so oder so nicht möglich , alleine 
+ schon per designe .... das ist fakt ... 
+
+ aber um den vermurksten utf scheiß , zumindest als sprungbrett 
+ zum system nutzen zu können , muss ich da abstriche dulden 
+ die bei einer gescheiten tastatur plus zeichen kette , nie entstehen würden .. 
+
+
+ hmm ... 
 
 
 
