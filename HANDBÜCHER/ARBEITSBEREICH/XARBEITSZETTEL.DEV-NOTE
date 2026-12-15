@@ -364,6 +364,12 @@ den der platz davor sind leere bereiche , da man nicht inneinander schreiben kan
 
 das ist extrem wichtig für explizite zustände ... 
 
+ es würde sich dann nur noch um den jumper bis zum block handeln , der 
+ dann selbstständig den zeilenbruch bestimmt .. und zwar für sich selbstständig .. 
+
+
+ das wäre genau die richtung die eine ssp ausmachen sollte ... 
+
 ###====================================|====================================###
 ###====================================|====================================###
 #==================# ABGEARBEITET 
