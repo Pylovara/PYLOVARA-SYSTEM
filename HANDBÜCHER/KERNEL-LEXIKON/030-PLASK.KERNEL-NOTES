@@ -309,9 +309,10 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠉⡄ ENDWABE
 ###===========================KOMPAKTE-WABEN-PFADE==========================###
 
  PFAD-PROGRAMM = ASK
- PFAD-BION-ID  = ⠆⢄⠌⢐ ⠆⢄⠌⡄ ⠆⢄⠌⠡ ⠆⢄⠊⠒ ⠆⢄⠉⢁
+ PFAD-S-ID     = ⠆⢄⠌⢐ ⠆⢄⠌⡄ ⠆⢄⠌⠡ ⠆⢄⠊⠒ ⠆⢄⠉⢁
  PFAD-BION     = PA030MK030HT004ST004SE001ED001
  PFAD-BSK      = PAMK+PAHT-ASK+PAST-ASK+PASE-ASK+PAED-ASK
+ PLASK-KOMPAKT = {PLASK-SCHALTUNG}
 
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================### 
 ###================================ENDPUNKT=================================###
