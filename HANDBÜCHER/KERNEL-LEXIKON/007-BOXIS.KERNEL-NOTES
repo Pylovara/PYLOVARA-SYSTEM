@@ -65,58 +65,58 @@ MUTTERWABEN-KATEGORIE ⠆⢂⣀⢠ MASTERKERNWABE
 
  # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
 
- # BXHT-TEXT
+ # 1 BXHT-TEXT
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⣀⠊ ͽ
 
- # BXHT-ALU
+ # 2 BXHT-ALU
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⢐⢁ ͽ
 
- # BXHT-SYSCALL
+ # 3 BXHT-SYSCALL
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⢈⠨ ͽ
 
- # BXHT-ABI
+ # 4 BXHT-ABI
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⢄⠑ ͽ
 
- # BXHT-FUNKTION
+ # 5 BXHT-FUNKTION
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⢁⠊ ͽ
 
- # BXHT-MCD
+ # 6 BXHT-MCD
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⡐⠨ ͽ
 
- # BXHT-PFAD
+ # 7 BXHT-PFAD
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⡈⢈ ͽ
 
- # BXHT-NET
+ # 8 BXHT-NET
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⡄⠑ ͽ
 
- # BXHT-OPCODE
+ # 9 BXHT-OPCODE
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⡂⠰ ͽ
 
- # BXHT-MACODE
+ # 10 BXHT-MACODE
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠰⢠ ͽ
 
- # BXHT-UEFI
+ # 11 BXHT-UEFI
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠨⠡ ͽ
 
- # BXHT-UTF
+ # 12 BXHT-UTF
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠤⡠ ͽ
 
- # BXHT-STROM
+ # 13 BXHT-STROM
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠢⠊ ͽ
 
- # BXHT-SHELL
+ # 14 BXHT-SHELL
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠘⡈ ͽ
 
- # BXHT-RAM
+ # 15 BXHT-RAM
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠔⠃ ͽ
 
- # BXHT-KOORDI
+ # 16 BXHT-KOORDI
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠒⢄ ͽ
 
- # BXHT-EINGABE
+ # 17 BXHT-EINGABE
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠒⠔ ͽ
 
- # BXHT-TWS 
+ # 18 BXHT-TWS 
  AXIOM ¡ ⠆⢂⣀⠤ ⧖⧖ ⠆⢂⠔⠤ ͽ
 
 ###====================================|====================================###
