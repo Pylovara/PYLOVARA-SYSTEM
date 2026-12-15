@@ -3,6 +3,51 @@
  #                      POSIFIX = POSITION FIXING                            #
 ###===============================STARTPUNKT================================###
 
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ SETZ DIE GESAMTE STRUKTUR AUF ABRUF ! 
+
+ LASS DIE STARTWABE WEG ! 
+
+ HOLE NUR —| RÜBER 
+
+ BEI ERKENNUNG SCHALTUNG !
+
+ LASS DEN SCHEIẞ HIER OFFEN BIS DER KASTEN FAST FERTIG IST ! 
+
+ KEINE VERLINKUNGEN DIE NUR ZEITRAUBEN ! 
+
+ SETZ DIE SEKTIONS ALS BIGWABE AUF ! 
+
+ SCHALTUNGS ERKENNUNG !!!!! 
+
+ MERK DIR : SCHALTUNGS ERKENNUNG !!!!!! 
+
+
+ MEHR BRAUCH DER STANDART PROZESS NICHT ! 
+
+ KEINE POINTER, KEINE \N BRÜCHE , NUR SCHALTUNGS ERKENNUNG ! 
+
+ DER CODE IST SO ODER SO GESCHRIEBEN , POSIFIX BRAUCH KEINE 
+ SETZUNGEN .... 
+
+ ER MUSS NUR ALLES RICHTIG LEITEN ! 
+
+ BLOCKIER DICH NICHT MIT ENDSPORT ARBEITEN , DAS BRINGT DIR NICHTS !
+
+
+
+
+
+
+
+
+
+
+
+
 MUTTERWABEN-KATEGORIE ⠆⢄⢁⡁ KOPFWABE
 
  KOMPONENTE ⠆⢄⢁⡂ POSIFIX
@@ -194,7 +239,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠨⠑ STARTWABE
  AXIOM ¡ ⠆⢄⠤⠨ ⥗ ⠆⢄⠅⡄ ⍠ ⠆⢄⠤⠃
 
  # EINHEIT | RAM
- EINHEIT ⠆⢄⠤⠃ — POST-FIXO
+ EINHEIT ⠆⢄⠤⠃ — POST-FIX
 
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⢄⠨⠡ ⦳ ⠆⢄⠔⠘
@@ -226,6 +271,15 @@ MUTTERWABEN-KATEGORIE ⠆⢄⠤⠤ BAUWABE
  AXIOM ¡ ⠆⢄⠤⠅ ⧓ ⠆⢄⠔⠒ Ξ ⠆⢄⠔⠘
 
 TOCHTERWABEN-KATEGORIE ⠆⢄⠒⢈ POSITIONSWABE
+
+-------------------------------------------------------------------------
+
+ LINK PROTEIN 
+
+
+
+
+-------------------------------------------------------------------------
 
  # AXIOM | HOLE RAM EINHEIT 
  AXIOM ¡ ⠆⢄⠅⠃ ⍠ ⠆⢄⠉⠢
