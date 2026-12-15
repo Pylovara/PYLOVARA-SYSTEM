@@ -267,6 +267,8 @@ MUTTERWABEN-KATEGORIE ⠆⡐⠰⠨ STARTWABE
  # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠰⡈ ⫯ ⠆⡐⠰⠌ Ξ ⠆⡐⠰⠒
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠰⡈ ⫯ ⠆⡐⠰⠑ Ξ ⠆⡐⠰⠔
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠰⡈ ⫯ ⠆⡐⠰⠢ Ξ ⠆⡐⠰⠘
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠰⡈ ⫯ ⠆⡐⠨⠰ Ξ ⠆⡐⠰⠡
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
  BSK-PF ⠆⡐⠰⠒ PIST-MPROTEINS
@@ -275,12 +277,16 @@ MUTTERWABEN-KATEGORIE ⠆⡐⠰⠨ STARTWABE
  BSK-PF ⠆⡐⠰⠡ PIST-MPROTEINEM
 
  # AXIOM | RAM KENNUNG SETZEN
- AXIOM ¡ PD ⥗ BSFX ⍠ RA
- AXIOM ¡ PD ⥗ BSFX ⍠ RA
+ AXIOM ¡ ⠆⡐⡁⠌ ⥗ ⠆⡐⠰⠒ ⍠ ⠆⡐⠨⡁
+ AXIOM ¡ ⠆⡐⡁⠑ ⥗ ⠆⡐⠰⠑ ⍠ ⠆⡐⠨⡂
+ AXIOM ¡ ⠆⡐⡁⠔ ⥗ ⠆⡐⠰⠘ ⍠ ⠆⡐⠨⡄
+ AXIOM ¡ ⠆⡐⡁⠘ ⥗ ⠆⡐⠰⠡ ⍠ ⠆⡐⠨⡈
 
  # EINHEIT | RAM
- EINHEIT RA #
- EINHEIT RA #
+ EINHEIT ⠆⡐⠨⡁ —| PIST-MPROTEINS
+ EINHEIT ⠆⡐⠨⡂ |— PIST-MPROTEINE
+ EINHEIT ⠆⡐⠨⡄ @| PIST-MPROTEINSM
+ EINHEIT ⠆⡐⠨⡈ |@ PIST-MPROTEINEM
 
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⠰⠤ ⦳ NEBIID
