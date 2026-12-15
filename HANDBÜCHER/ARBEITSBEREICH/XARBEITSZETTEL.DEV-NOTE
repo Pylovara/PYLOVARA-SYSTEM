@@ -25,9 +25,27 @@
 ###====================================|====================================###
 #==================# TAGES NARICHT SEKTION 
 
+ gut .... also erstmal alle daten hier weg geparkt ... 
 
+ nochmal nachgeschaut ob wirklich kein rust code in den kernel linux tools 
+ landeten ... 
 
+ jetzt wäre wichtig diesbezüglich alle programme quell offen zu haben 
+ was die vara sektion angeht , da die aber alle compiliert sind und 
+ quasi verschlüsselt .... ist das dass selbe spiel wie bei microsoft .. 
 
+ ich brauch erst ein entschlüsselungs werkzeug , damit ich sehen kann 
+ was die programme wo wie tun .... aber ich bleib realistisch ... 
+
+ ist nicht meine baustelle .... der linux kernel gehört mir nicht ...
+
+ das ist linus sein segment .... immer hin sind die pakete sauber ... 
+ das ist schonmal viel wert ... 
+
+ nächste aktualisierung Januar ende .... solange kein murks damit betrieben 
+ wird , bleiben sie original getreu ... 
+
+ 
 
 
 
@@ -88,5 +106,6 @@
  - PRIVATE NUTZUNG AN ORIGINAL KERNEL GEBUNDEN AB 00-83 = ERLEDIGT 
  - TWS GENERALPLATZHALTER BESSER GEORDNET = ERLEDIGT 
  - ALTE KOMMENTAR BESTAND ERNEUERT IM KERNEL = ERLEDIGT 
+ - VARA PAKETE AKTUALISIERT 15.DEZEMBER = ERLEDIGT
 
 ###====================================|====================================###
