@@ -59,38 +59,47 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡠⣀ MASTERKERNWABE
  AXIOM ¡ ⠆⢄⢁⠅ ⧓ ⠆⢄⢁⠉ Ξ ⠆⢄⢁⠌
 
  # AXIOM | AUSFÜHRUNG BEI VERBINDUNG 
- AXIOM ¡ ⠆⢄⢁⠌ ⧖⧖ ⠆⢄⡈⣀ ͽ
+
+ # PROTEIN
+ AXIOM ¡ ⠆⢄⢁⠌ ⧖⧖ ⠆⡐⡂⡁ ͽ
+ 
+ # MPROTEIN
+ AXIOM ¡ ⠆⢄⢁⠌ ⧖⧖ ⠆⡐⡁⣀ ͽ
 
 ###====================================|====================================###
 ###=================================PROTEIN=================================###
 ###====================================|====================================###
 
-MUTTERWABEN-KAGEORIE MUKA HAUPTWABE 
+MUTTERWABEN-KAGEORIE ⠆⡐⡂⠡ HAUPTWABE 
 
- PROGRAMM-KERN NA #
+ PROGRAMM-KERN ⠆⡐⡂⠢ PROTEIN
 
- WABEN-ID WAID HT002
+ WABEN-ID ⠆⡐⡂⠤ HT
 
- BION-NR NR #
+ BION-NR ⠆⡐⡂⠨ 002
 
- BION-ID BIID #
+ BION-ID ⠆⡐⡂⡁ HT002
 
- BSK-KN BSKN #
+ BSK-KN ⠆⡐⡂⡄ PROTEIN
 
- BSK-ID BSID #
+ BSK-ID ⠆⡐⡂⡈ PIHT-PROTEIN
 
- BION ## #
+ BION ⠆⡐⡂⡠ PI002MK002HT002
 
- BSK ## #
+ BSK ⠆⡐⡂⢁ PIMK+PIHT-PROTEIN
 
  # AXIOM | BSK-ID
- AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⡂⠤ ⫯ ⠆⡐⡂⡄ Ξ ⠆⡐⡂⡈
 
  # AXIOM | BION-ID
- AXIOM ¡ WAID ⧓ NR Ξ BIID
+ AXIOM ¡ ⠆⡐⡂⠤ ⧓ ⠆⡐⡂⠨ Ξ ⠆⡐⡂⡁
 
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ISBIID ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⡂⡁ ⦳ NEBIID
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE MUKA ! STARWABE 
 
 ###====================================|====================================###
 
@@ -100,32 +109,36 @@ MUTTERWABEN-KAGEORIE MUKA HAUPTWABE
 ###===========================MOLEKULAR-PROTEIN=============================###
 ###====================================|====================================###
 
-MUTTERWABEN-KATEGORIE MUKA HAUPTWABE 
+MUTTERWABEN-KATEGORIE ⠆⡐⡂⢂ HAUPTWABE 
 
- PROGRAMM-KERN NA #
+ PROGRAMM-KERN ⠆⡐⡂⢄ MPROTEIN
 
- WABEN-ID WAID HT
+ WABEN-ID ⠆⡐⡁⢐ HT
 
- BION-NR NR HT029
+ BION-NR ⠆⡐⡁⢠ 029
 
- BION-ID BIID #
+ BION-ID ⠆⡐⡁⣀ HT029
 
- BSK-KN BSKN #
+ BSK-KN ⠆⡐⡂⠃ MPROTEIN
 
- BSK-ID BSID #
+ BSK-ID ⠆⡐⡂⠅ PIHT-MPROTEIN
 
- BION ## #
+ BION ⠆⡐⡂⠉ PI002MK002HT029
 
- BSK ## #
+ BSK ⠆⡐⡂⠊ PIMK+PIHT-MPROTEIN
 
  # AXIOM | BSK-ID
- AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⡁⢐ ⫯ ⠆⡐⡂⠃ Ξ ⠆⡐⡂⠅
 
  # AXIOM | BION-ID
- AXIOM ¡ WAID ⧓ NR Ξ BIID
+ AXIOM ¡ ⠆⡐⡁⢐ ⧓ ⠆⡐⡁⢠ Ξ ⠆⡐⡁⣀
 
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ISBIID ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⡁⣀ ⦳ NEBIID
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE MUKA ! STARWABE 
 
 ###====================================|====================================###
 
@@ -134,7 +147,13 @@ MUTTERWABEN-KATEGORIE MUKA HAUPTWABE
 ###====================================|====================================###
 ###===========================KOMPAKTE-WABEN-PFADE==========================###
 
- PFAD-PROGRAMM = {NAME}
+ PFAD-PROGRAMM = PROTEIN
+ PFAD-BION-ID  = {SYSTEM-ID}
+ PFAD-BION     = {WABEN-PFAD}
+ PFAD-BSK      = {BAUSTEINSCHALTUNGS-PFAD}
+ PLASK-KOMPAKT = {PLASK-SCHALTUNG}
+
+ PFAD-PROGRAMM = MPROTEIN
  PFAD-BION-ID  = {SYSTEM-ID}
  PFAD-BION     = {WABEN-PFAD}
  PFAD-BSK      = {BAUSTEINSCHALTUNGS-PFAD}
