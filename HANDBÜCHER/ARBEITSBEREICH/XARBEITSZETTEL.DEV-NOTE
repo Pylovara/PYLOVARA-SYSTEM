@@ -340,8 +340,29 @@
 
  4 block breiten nutzt oder 200 , wäre egal ... 
 
- 
+ da ssp grundsätzlich geschalten geschrieben wird ... 
+ muss später höchstens die tiefe des blocks 
+ bestimmt werden 
 
+
+ wenn er vorne wäre : 
+
+  —|1234|@
+  @|    |@
+  @|    |— 
+
+  oder irgendwo auf ebene 5 oder 6 : 
+
+                                                       —|1234|@
+                                                       @|    |@
+                                                       @|    |— 
+
+
+wie auch immer . wäre das eindeutig einlesbar ... 
+
+den der platz davor sind leere bereiche , da man nicht inneinander schreiben kann .. 
+
+das ist extrem wichtig für explizite zustände ... 
 
 ###====================================|====================================###
 ###====================================|====================================###
