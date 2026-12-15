@@ -637,6 +637,61 @@ das ist extrem wichtig für explizite zustände ...
 
 
 
+ !!!!!! 
+ ich könnte aber auch die wabenhärter logik nutzen um später 
+ bei der grundüberarbeitungwen der startwaben , direkt die 
+ posifix logik als offene schnittstelle zu fixieren ... 
+
+ wenn ich sorum arbeite erspar ich mir viel stress und gewinne 
+ nur mehr speed ... 
+
+ ich bin mir sicher das der tws später irgendwo zwischen 
+ 1ms laufen wird ... 
+
+ wenn ich alle 8 kerne freigebe dann ist endgültig vorbei ... 
+
+ die test daten der test bereiche in verilog lügen nicht ... 
+
+ aber sie können auch nicht schneller testen als mit dem unterbau 
+ mit dem verilog arbeitet ... 
+
+ daher sind die test ergebnise so oder so verfälscht ... 
+
+ aber zumindest nur mit zuviel time ... 
+
+ grundsätzlich bewege ich mich bei 1ms durch die bank weg ... 
+
+ der mprotein bereich wird wahrscheins mehr fressen ... 
+ vielleicht knapp 25% plus ... je nach ausprägung im code 
+ selbst .. 
+
+ die lesegeschwindigkeit geht so oder so von deren hardware aus und 
+ ich kann nur das raus kitzeln was die hardware selbst hergibt ... 
+
+ baufehler kann ich nicht weg löten .... kann ich auch von niemanden 
+ verlangen .... wäre zu krass ... 
+
+ ich könnt höchstens für mainboards aller art die firmware bridge 
+ anbieten aber das einbauen ist kunden problematik ... 
+
+ die meisten wissen ja nicht mal wie sie eine cpu behandeln müssen ... 
+
+ von l layer und brücken verlötungen , wissen die aller wenigstens .. 
+
+ zudem werden die drecks geräte heute so assozial verbaut, das die 
+ gekauften geräte eher sondermüll sind statts echte technik ... 
+
+ gut egal .... ich schweife vollkommen ab ... 
+
+
+ ich hol bei 052 den — rüber, verbinde und überschreibe es mit dem start protein 
+ und schreibe dann weiter runter ... 
+
+ posifix muss nichts wissen ... er muss nur die schaltung kennen .. 
+ mehr nicht ... also .... hör auf dir den kopf zu zermatschen und arbeite ! 
+
+ 
+
 
 
 
