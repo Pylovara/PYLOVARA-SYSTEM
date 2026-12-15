@@ -319,11 +319,28 @@
 
  hmm ... 
 
+ den ich will in mcs kein einzigen block haben der sich wortwörtlich 
+ zerreist : 
+
+ —|
 
 
+ |—
 
+ das würde nur der genauichkeit schaden und schluss endlich fehler 
+ in der block breite und schluss endlich in der gesamten ssp erzeugen .. 
 
+ die breite selbst ist flexibel 
 
+ ob man jetzt : 
+
+  —|1234|@
+  @|    |@
+  @|    |—
+
+ 4 block breiten nutzt oder 200 , wäre egal ... 
+
+ 
 
 
 ###====================================|====================================###
