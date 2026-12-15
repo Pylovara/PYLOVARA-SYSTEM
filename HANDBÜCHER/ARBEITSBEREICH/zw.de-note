@@ -654,3 +654,359 @@ $	Variablen-Präfix
   ************************************* **     38            02|40
   ************************************** *     39            01|40
   ***************************************!     40            00|40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0002 lager platz : 
+
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡐⢁ HAUPTWABE 
+
+ PROGRAMM-KERN ⠆⢄⡐⢂ IN
+
+ WABEN-ID ⠆⢄⡐⢈ HT
+
+ BION-NR ⠆⢄⡈⢠ 002
+
+ BION-ID ⠆⢄⡈⣀ HT002
+
+ BSK-KN ⠆⢄⡐⠃ IN
+
+ BSK-ID ⠆⢄⡐⠅ PIHT-IN
+
+ BION ⠆⢄⡐⠉ PI002MK002HT002
+
+ BSK ⠆⢄⡐⠊ PIMK+PIHT-IN
+
+ # AXIOM | BSK-ID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⡐⢈ ⫯ ⠆⢄⡐⠃ Ξ ⠆⢄⡐⠅
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⢄⡐⢈ ⧓ ⠆⢄⡈⢠ Ξ ⠆⢄⡈⣀
+
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ⠆⢄⡈⣀ ⦳ ⠆⢄⠘⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠘⢂ STARTWABE 
+
+ PROGRAMM-KERN ⠆⢄⠘⢈ IN
+
+ WABEN-ID ⠆⢄⠘⢐ ST
+
+ BION-NR ⠆⢄⠘⢠ 002
+
+ BION-ID ⠆⢄⠘⠡ ST002
+
+ BSK-KN ⠆⢄⠘⠢ IN
+
+ BSK-ID ⠆⢄⠘⠤ PIST-IN
+
+ BION ⠆⢄⠘⠨ PI002MK002HT002ST002
+
+ BSK ⠆⢄⠘⠰ PIMK+PIHT-IN+PIST-IN
+
+ # AXIOM | BSK-ID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠘⢐ ⫯ ⠆⢄⠘⠢ Ξ ⠆⢄⠘⠤
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⢄⠘⢐ ⧓ ⠆⢄⠘⢠ Ξ ⠆⢄⠘⠡
+
+ # TASTEN
+ TASTENCODE ⠆⢄⠘⡁ ALTGR
+ TASTENCODE ⠆⢄⠘⡂ 8
+ TASTENCODE ⠆⢄⠘⡄ 9
+
+ # AXIOM | SYMBOL BAUEN
+ AXIOM ¡ ⠆⢄⠘⡁ ⦻ ⠆⢄⠘⡂ Ξ ⠆⢄⠘⠃
+ AXIOM ¡ ⠆⢄⠘⡁ ⦻ ⠆⢄⠘⡄ Ξ ⠆⢄⠘⠅
+
+ # SYMBOLE FERTIG
+ SYMBOLE ⠆⢄⠘⠃ [
+ SYMBOLE ⠆⢄⠘⠅ ]
+
+ # AXIOM | PRODUKT BAUEN
+ AXIOM ¡ ⠆⢄⠘⠃ Ξ ⠆⢄⠘⠉
+ AXIOM ¡ ⠆⢄⠘⠅ Ξ ⠆⢄⠘⠊
+
+ # PRODUKT
+ PRODUKT ⠆⢄⠘⠉ [
+ PRODUKT ⠆⢄⠘⠊ ]
+
+ # PRÄFIX | EINZELSTÜCK 
+ PRÄFIX ⠆⢄⠅⣀ INS
+ PRÄFIX ⠆⢄⠉⠃ INE
+
+ # AXIOM | BSK-PF
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠘⢐ ⫯ ⠆⢄⠅⣀ Ξ ⠆⢄⠉⠅
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠘⢐ ⫯ ⠆⢄⠉⠃ Ξ ⠆⢄⠉⠊
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF ⠆⢄⠉⠅ PIST-INS
+ BSK-PF ⠆⢄⠉⠊ PIST-INE
+
+ # AXIOM | RAM KENNUNG SETZEN
+ AXIOM ¡ ⠆⢄⠘⠉ ⥗ ⠆⢄⠉⠅ ⍠ ⠆⢄⠘⠒
+ AXIOM ¡ ⠆⢄⠘⠊ ⥗ ⠆⢄⠉⠊ ⍠ ⠆⢄⠘⠔
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠘⠒ [ PIST-INS
+ EINHEIT ⠆⢄⠘⠔ ] PIST-INE
+
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ⠆⢄⠘⠡ ⦳ ⠆⢄⠔⢐
+
+###====================================|====================================###
+### !!!!! BAUSTELLE | 
+MUTTERWABEN-KATEGORIE ⠆⢄⠅⡈ BAUWABE 
+
+ PROGRAMM-KERN ⠆⢄⠅⡐ IN
+
+ WABEN-ID ⠆⢄⠅⡠ CL
+
+ BION-NR ⠆⢄⠅⢁ 002
+
+ BION-ID ⠆⢄⠅⢂ CL002
+
+ BSK-KN ⠆⢄⠅⢈ IN
+
+ BSK-ID ⠆⢄⠅⢐ PICL-IN
+
+ BION ⠆⢄⠅⠘ PI002MK002HT002ST002CL002
+
+ BSK ⠆⢄⠅⠡ PIMK+PIHT-IN+PIST-IN+PICL-IN
+
+ # AXIOM | BSK-ID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠅⡠ ⫯ ⠆⢄⠅⢈ Ξ ⠆⢄⠅⢂
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⢄⠅⡠ ⧓ ⠆⢄⠅⢁ Ξ ⠆⢄⠅⢂
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠅⠢ COMBOLINKWABE
+
+ # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
+ LINK ⠆⢄⡈⡠ PSMK
+ LINK #### MOMK !!!!!!!!
+
+ # AXIOM | BEDINGUNGSCHALTUNG
+ AXIOM ¡ ⠆⢄⡈⡠ ⧖⧖ ⠆⢄⡈⡐ ⑅ ⠆⢄⡐⠘ ⠆⢄⠨⠡ ⠆⢄⠔⠘ Ξ ⠆⢄⠅⠤  
+ AXIOM ¡ #### ⧖⧖ #### ⑅                Ξ ####
+
+ # SCHALTUNG | S-ID
+ SCHALTUNG ⠆⢄⠅⠤
+ SCHALTUNG ####
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠘⠒ ⍠ ⠆⢄⠅⠰
+ AXIOM ¡ ⠆⢄⠤⠃ ⍠ ⠆⢄⠅⠨
+
+ # EINHEIT | RAM 
+ EINHEIT ⠆⢄⠅⠰ [ PIST-INS
+ EINHEIT ⠆⢄⠅⠨ — POST-FIXO
+--------------------------------------------------------------------------------
+ # AXIOM | INDIVIDUELLER BAU 
+ AXIOM ¡ ⠆⢄⠅⠨ ⧓ ⠆⢄⠅⠰ Ξ ⠆⢄⠅⡁
+
+ HIER CONNECTOR PROTEIN 
+
+ UND WENN DAZU GESCHALTET MOLEKULATOR MIT ZWEI CONNECTOREN 
+ ZU EINEM CONNECTOR PROTEIN VERSCHMELZEN 
+
+
+
+--------------------------------------------------------------------------------
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX ⠆⢄⠅⡂ INOS
+
+ # AXIOM | BSK-PF
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠅⡠ ⫯ ⠆⢄⠅⡂ Ξ ⠆⢄⠃⣀
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF ⠆⢄⠃⣀ PICL-INOS
+
+ # AXIOM | RAM KENNUNG ERNEUERN 
+ AXIOM ¡ ⠆⢄⠅⡁ ⥓ ⠆⢄⠃⣀ ⍠ ⠆⢄⠅⠃
+
+ # EINHEIT | RAM 
+ EINHEIT ⠆⢄⠅⠃ —[ PICL-INOS
+
+ # AXIOM | STOP UND WEITER  
+ AXIOM ¡ ⠆⢄⠅⢂ ⦳ NEBIID
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠃⡠ BAUWABE 
+
+ PROGRAMM-KERN ⠆⢄⠃⢁ IN
+
+ WABEN-ID ⠆⢄⠃⢂ CL
+
+ BION-NR ⠆⢄⠃⢈ 003
+
+ BION-ID ⠆⢄⠃⢠ CL003
+
+ BSK-KN ⠆⢄⠃⠡ BX
+
+ BSK-ID ⠆⢄⠃⠢ PICL-BX
+
+ BION ⠆⢄⠃⠤ BION
+
+ BSK ⠆⢄⠃⠨ BSK
+
+ # AXIOM | BSK-ID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⢄⠃⢂ ⫯ ⠆⢄⠃⠡ Ξ ⠆⢄⠃⠢
+
+ # AXIOM | BION-ID
+ AXIOM ¡ ⠆⢄⠃⢂ ⧓ ⠆⢄⠃⢈ Ξ ⠆⢄⠃⢠
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠃⠰ COMBOLINKWABE
+
+ # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
+ LINK ⠆⢂⣀⠨ BXMK
+
+!!!!!!!!! BOXIS DAVOR !!!!!!!!!!!
+
+ # AXIOM | BEDINGUNGSCHALTUNG
+ # BXHT-TEXT
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ SG 
+ # BXHT-ALU
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ SG
+ # BXHT-SYSCALL
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ SG  
+ # BXHT-ABI
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ SG  
+ # BXHT-FUNKTION
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG  
+ # BXHT-MCD
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ SG 
+ # BXHT-PFAD
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ SG 
+ # BXHT-NET
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ SG 
+ # BXHT-OPCODE
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ SG 
+ # BXHT-MACODE
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
+ # BXHT-UEFI
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ SG 
+ # BXHT-UTF
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ SG 
+ # BXHT-STROM
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+ # BXHT-
+ AXIOM ¡ ⠆⢂⣀⠨ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST EG CB ED Ξ SG 
+
+ # SCHALTUNG | S-ID
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+ SCHALTUNG SG
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA 
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+ EINHEIT # RA
+
+ # AXIOM | INDIVIDUELLER BAU 
+ AXIOM ¡ RA ⧓ RA Ξ ZW
+
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
+
+ # AXIOM | BSK-PF
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF BSFX #
+
+ # AXIOM | RAM KENNUNG ERNEUERN 
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT RA #
+
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE # 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE # 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE # 
