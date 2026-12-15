@@ -95,61 +95,63 @@ MUTTERWABEN-KAGEORIE ⠆⡐⡂⠡ HAUPTWABE
  AXIOM ¡ ⠆⡐⡂⠤ ⧓ ⠆⡐⡂⠨ Ξ ⠆⡐⡂⡁
 
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ⠆⡐⡂⡁ ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⡂⡁ ⦳ ⠆⡐⡂⠌
 
 ###====================================|====================================###
 
-MUTTERWABEN-KATEGORIE MUKA STARTWABE 
+MUTTERWABEN-KATEGORIE ⠆⡐⡂⠑ STARTWABE 
 
- PROGRAMM-KERN NA # 
+ PROGRAMM-KERN ⠆⡐⡂⠒ PROTEIN
 
- WABEN-ID WAID ST
+ WABEN-ID ⠆⡐⡂⠔ ST
 
- BION-NR NR #
+ BION-NR ⠆⡐⡂⠘ 002
 
- BION-ID BIID #
+ BION-ID ⠆⡐⡂⠌ ST002
 
- BSK-KN BSKN #
+ BSK-KN ⠆⡐⡁⠢ PROTEIN
 
- BSK-ID BSID #
+ BSK-ID ⠆⡐⡁⠤ PIST-PROTEIN
 
- BION ## #
+ BION ⠆⡐⡁⠨ PI002MK002HT002ST002
 
- BSK ## # 
+ BSK ⠆⡐⡁⠰ PIMK+PIHT-PROTEIN+PIST-PROTEIN
 
  # AXIOM | BSK-ID
- AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⡂⠔ ⫯ ⠆⡐⡁⠢ Ξ ⠆⡐⡁⠤
 
  # AXIOM | BION-ID
- AXIOM ¡ WAID ⧓ NR Ξ BIID
+ AXIOM ¡ ⠆⡐⡂⠔ ⧓ ⠆⡐⡂⠘ Ξ ⠆⡐⡂⠌
 
  # TASTEN
- TASTENCODE TT #
- TASTENCODE TT #
+ TASTENCODE ⠆⡐⡁⡂ ALTGR
+ TASTENCODE ⠆⡐⡁⡈ SHIFT
+ TASTENCODE ⠆⡐⡁⡄ <
+ TASTENCODE ⠆⡐⡁⢂ -
 
  # AXIOM | SYMBOL BAUEN
  AXIOM ¡ TT ⦻ TT ⦻ TT Ξ SY
  AXIOM ¡ TT ⦻ TT Ξ SY
 
  # SYMBOLE FERTIG
- SYMBOLE SY #
- SYMBOLE SY #
+ SYMBOLE ⠆⡐⡁⡠ |
+ SYMBOLE ⠆⡐⡁⢁ —
 
  # AXIOM | PRODUKT BAUEN
  AXIOM ¡ SY ⧓ SY Ξ PD
  AXIOM ¡ SY ⧓ SY Ξ PD
 
  # PRODUKT
- PRODUKT PD #
- PRODUKT PD #
+ PRODUKT ⠆⡐⡁⢄ —|
+ PRODUKT ⠆⡐⡁⢈ |—
 
  # PRÄFIX | EINZELSTÜCK
  PRÄFIX PR #
  PRÄFIX PR #
 
  # AXIOM | BSK-PF
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ WAID ⫯ PR Ξ BSFX
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
  BSK-PF BSFX #
@@ -164,7 +166,7 @@ MUTTERWABEN-KATEGORIE MUKA STARTWABE
  EINHEIT RA #
 
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ISBIID ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⡂⠌ ⦳ NEBIID
 
 ###====================================|====================================###
 
@@ -199,61 +201,67 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡂⢂ HAUPTWABE
  AXIOM ¡ ⠆⡐⡁⢐ ⧓ ⠆⡐⡁⢠ Ξ ⠆⡐⡁⣀
 
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ⠆⡐⡁⣀ ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⡁⣀ ⦳ ⠆⡐⠰⠤
 
 ###====================================|====================================###
 
-MUTTERWABEN-KATEGORIE MUKA STARTWABE 
+MUTTERWABEN-KATEGORIE ⠆⡐⠰⠨ STARTWABE 
 
- PROGRAMM-KERN NA # 
+ PROGRAMM-KERN ⠆⡐⠰⡂ MPROTEIN
 
- WABEN-ID WAID ST
+ WABEN-ID ⠆⡐⠰⡈ ST
 
- BION-NR NR #
+ BION-NR ⠆⡐⠰⡠ 028
 
- BION-ID BIID #
+ BION-ID ⠆⡐⠰⠤ ST028
 
- BSK-KN BSKN #
+ BSK-KN ⠆⡐⠰⢁ MPROTEIN
 
- BSK-ID BSID #
+ BSK-ID ⠆⡐⠰⢂ PIST-MPROTEIN
 
- BION ## #
+ BION ⠆⡐⠰⢄ PI002MK002HT028ST028
 
- BSK ## # 
+ BSK ⠆⡐⠰⢈ PIMK+PIHT-MPROTEIN+PIST-MPROTEIN
 
  # AXIOM | BSK-ID
- AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠰⡈ ⫯ ⠆⡐⠰⢁ Ξ ⠆⡐⠰⢂
 
  # AXIOM | BION-ID
- AXIOM ¡ WAID ⧓ NR Ξ BIID
+ AXIOM ¡ ⠆⡐⠰⡈ ⧓ ⠆⡐⠰⡠ Ξ ⠆⡐⠰⠤
 
  # TASTEN
- TASTENCODE TT #
- TASTENCODE TT #
+ TASTENCODE ⠆⡐⠰⢠ ALTGR
+ TASTENCODE ⠆⡐⠰⣀ SHIFT
+ TASTENCODE ⠆⡐⡁⠃ <
+ TASTENCODE ⠆⡐⡁⠅ -
+ TASTENCODE ⠆⡐⡁⠡ Q
 
  # AXIOM | SYMBOL BAUEN
  AXIOM ¡ TT ⦻ TT ⦻ TT Ξ SY
  AXIOM ¡ TT ⦻ TT Ξ SY
 
  # SYMBOLE FERTIG
- SYMBOLE SY #
- SYMBOLE SY #
+ SYMBOLE ⠆⡐⡁⠉ |
+ SYMBOLE ⠆⡐⡁⠊ —
+ SYMBOLE ⠆⡐⡁⠒ @
 
  # AXIOM | PRODUKT BAUEN
  AXIOM ¡ SY ⧓ SY Ξ PD
  AXIOM ¡ SY ⧓ SY Ξ PD
 
  # PRODUKT
- PRODUKT PD #
- PRODUKT PD #
+ PRODUKT ⠆⡐⡁⠌ —|
+ PRODUKT ⠆⡐⡁⠑ |—
+ PRODUKT ⠆⡐⡁⠔ @|
+ PRODUKT ⠆⡐⡁⠘ |@
 
  # PRÄFIX | EINZELSTÜCK
  PRÄFIX PR #
  PRÄFIX PR #
 
  # AXIOM | BSK-PF
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ WAID ⫯ PR Ξ BSFX
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
  BSK-PF BSFX #
@@ -268,7 +276,7 @@ MUTTERWABEN-KATEGORIE MUKA STARTWABE
  EINHEIT RA #
 
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ISBIID ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⠰⠤ ⦳ NEBIID
 
 ###====================================|====================================###
 
