@@ -65,32 +65,71 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡠⣀ MASTERKERNWABE
 ###=================================PROTEIN=================================###
 ###====================================|====================================###
 
-MUTTERWABEN-KAGEORIE MUKA
+MUTTERWABEN-KAGEORIE MUKA HAUPTWABE 
 
+ PROGRAMM-KERN NA #
 
+ WABEN-ID WAID HT002
+
+ BION-NR NR #
+
+ BION-ID BIID #
+
+ BSK-KN BSKN #
+
+ BSK-ID BSID #
+
+ BION ## #
+
+ BSK ## #
+
+ # AXIOM | BSK-ID
+ AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+
+ # AXIOM | BION-ID
+ AXIOM ¡ WAID ⧓ NR Ξ BIID
+
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
+
+###====================================|====================================###
+
+ # HIER WEITER
 
 ###====================================|====================================###
 ###=============================MOLEKULPROTEIN==============================###
 ###====================================|====================================###
 
-MUTTERWABEN-KATEGORIE MUKA 
+MUTTERWABEN-KATEGORIE MUKA HAUPTWABE 
 
+ PROGRAMM-KERN NA #
 
+ WABEN-ID WAID HT
 
+ BION-NR NR HT029
 
+ BION-ID BIID #
 
+ BSK-KN BSKN #
 
+ BSK-ID BSID #
 
+ BION ## #
 
+ BSK ## #
 
+ # AXIOM | BSK-ID
+ AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
 
+ # AXIOM | BION-ID
+ AXIOM ¡ WAID ⧓ NR Ξ BIID
 
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
 
+###====================================|====================================###
 
-
-
-
-
+ # HIER WEITER
 
 ###====================================|====================================###
 ###===========================KOMPAKTE-WABEN-PFADE==========================###
