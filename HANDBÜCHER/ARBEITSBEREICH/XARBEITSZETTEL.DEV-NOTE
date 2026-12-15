@@ -45,13 +45,44 @@
  nächste aktualisierung Januar ende .... solange kein murks damit betrieben 
  wird , bleiben sie original getreu ... 
 
+
+ so .... dann erstmal localen gewechselt , ich hoffe ich kann die tage 
+ von zuhause aus überhaupt was hinbekomme ... 
+
+
+
+ lange rede kurzer sinn ... : 
+
+
+ wo gehts weiter ? 
+
+ molekulator , weil protein abhängigkeit im schreibprozess gefodert 
+
+
+
+
+
+ jetzt stellt sich natürlich die frage ob ich den molekulator 
+ bei den zeichen ändungen ändere 
+
+
+ statts 
+
+ —| protein     |—
+ @| molekulator |—
+ —| protein     |—
+
+ eher 
+
+ —| protein     |—
+ @| molekulator |@
+ —| protein     |—
+
+ das würde das protein in der bit genauichkeit strafen und 
+ den molekulator explizit als protein erweiterung , einlesen lassen können .. 
+
+
  
-
-
-
-
-
-
 
 
 
