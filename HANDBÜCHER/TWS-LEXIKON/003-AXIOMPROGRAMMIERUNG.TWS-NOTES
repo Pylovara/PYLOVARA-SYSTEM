@@ -127,6 +127,8 @@
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
 ###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
 
+ # SCHMIERBREICH 
+
  RÜCKLAGEN : 
  U+2B44	E2 AD 84	⭄
  notiz : wenn das dann freigabe 
@@ -156,13 +158,13 @@
  RÜCKLAGE GEMISCHT : 
  U+2D4C	E2 B5 8C	ⵌ
  U+2D46	E2 B5 86	ⵆ
- U+327F	E3 89 BF	㉿
+ U+327F	E3 89 BF	㉿ <-- MEGA 
 
  RÜCKLAGE KLAMMERN : 
- U+2E55	E2 B9 95	⹕	
+ U+2E55	E2 B9 95	⹕	PROTEIN
  U+2E56	E2 B9 96	⹖	
- U+2E57	E2 B9 97	⹗	
- U+2E58	E2 B9 98	⹘
+ U+2E57	E2 B9 97	⹗	MOLEKULARPROTEIN
+ U+2E58	E2 B9 98	⹘ 
 
 
 ###=========================ASSEMBLER-PROGRAMMIERUNG========================###
