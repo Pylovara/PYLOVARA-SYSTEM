@@ -20,7 +20,10 @@ TOCHTERMODUL TOKA COMBOLINKWABE
  # EINHEIT | RAM 
  EINHEIT RA #
  EINHEIT RA #
---------------------------------------------------------------------------------
+---------------------------------
+ # AXIOM | PLATZIERUNGS LOGIK
+ AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ####
+---------------------------------
  # AXIOM | SCHALTUNGSFREIGABE 
  AXIOM ¡ SG ⭄ LI 
  AXIOM ¡ SG ⭄ LI 
@@ -45,9 +48,6 @@ TOCHTERMODUL TOKA COMBOLINKWABE
  AXIOM ¡ SG ⭄ LI 
  AXIOM ¡ SG ⭄ LI  
 ------------------------------
- # AXIOM | PLATZIERUNGS LOGIK
- AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ####
----------------------------------
  # AXIOM |  | ZW DANN BSFX
  AXIOM ¡ 
 -------------------------------------
