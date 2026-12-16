@@ -21,9 +21,36 @@ TOCHTERMODUL TOKA COMBOLINKWABE
  EINHEIT RA #
  EINHEIT RA #
 --------------------------------------------------------------------------------
- # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
- AXIOM ¡ 
+ # AXIOM | SCHALTUNGSFREIGABE 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI 
+ AXIOM ¡ SG ⭄ LI  
+------------------------------
+ # AXIOM | PLATZIERUNGS LOGIK
+ AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ####
+---------------------------------
+ # AXIOM |  | ZW DANN BSFX
+ AXIOM ¡ 
+-------------------------------------
 
 
 
@@ -96,7 +123,7 @@ TOCHTERMODUL TOKA COMBOLINKWABE
  # BENÖTIGT LINK S-ID SETZUNG LOGIK AB HIER 
 
  # AXIOM | PLATZIERUNGS LOGIK
- AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ⠆⢂⠅⠤
+ AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ####
 
 
 
