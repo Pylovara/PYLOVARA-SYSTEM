@@ -204,109 +204,114 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
 --------------------------------------------------------------------------------
  # PONTIFEX
  # UND
- AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ ⠆⡐⠨⠔ 
  # ODER 
- AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ ⠆⡐⠨⠘ 
  # TRENN
- AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠊ ⠆⡠⢂⠅ ⠆⡠⠰⢠ ⠆⡠⠰⡄ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠊ ⠆⡠⢂⠅ ⠆⡠⠰⢠ ⠆⡠⠰⡄ Ξ ⠆⡐⠨⠡ 
  # GLEICH
- AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠨ ⠆⡠⢁⠤ ⠆⡠⠰⠃ ⠆⡠⠨⡈ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠨ ⠆⡠⢁⠤ ⠆⡠⠰⠃ ⠆⡠⠨⡈ Ξ ⠆⡐⠨⠢ 
  # BIND 
- AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢂⢐ ⠆⡠⡐⢈ ⠆⡠⠨⠉ ⠆⡠⠤⢂ Ξ SG  
+ AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢂⢐ ⠆⡠⡐⢈ ⠆⡠⠨⠉ ⠆⡠⠤⢂ Ξ ⠆⡐⠨⠤  
 
  # BOXIS 
  # TEXT
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ ⠆⡐⠤⡁ 
  # ALU
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ ⠆⡐⠤⡂ 
  # SYSCALL
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ ⠆⡐⠤⡄ 
  # ABI
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ ⠆⡐⠤⡈ 
  # FUNKTION
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ ⠆⡐⠤⡠ 
  # MCD
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ ⠆⡐⠤⢁ 
  # PFAD
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ ⠆⡐⠤⢄ 
  # NET
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ ⠆⡐⠤⢈ 
  # OPCODE
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ ⠆⡐⠤⢐ 
  # MACODE
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ ⠆⡐⠤⢠ 
  # UEFI
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ ⠆⡐⠤⣀ 
  # UTF
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ ⠆⡐⠤⠉ 
  # STROM
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ ⠆⡐⠤⠊ 
  # SHELL
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ ⠆⡐⠤⠌ 
  # RAM
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠃ ⠆⢂⠑⡐ ⠆⢁⡈⠊ ⠆⡐⢐⠰ ⠆⡐⢠⠑ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠃ ⠆⢂⠑⡐ ⠆⢁⡈⠊ ⠆⡐⢐⠰ ⠆⡐⢠⠑ Ξ ⠆⡐⠤⠑ 
  # KOORDI
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⢄ ⠆⢂⠌⡐ ⠆⢁⡄⢈ ⠆⡐⢈⡁ ⠆⡐⢈⠌ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⢄ ⠆⢂⠌⡐ ⠆⢁⡄⢈ ⠆⡐⢈⡁ ⠆⡐⢈⠌ Ξ ⠆⡐⠤⠒ 
  # EINGABE
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⠔ ⠆⢂⠊⡐ ⠆⢁⡄⠰ ⠆⡐⢄⡄ ⠆⡐⢄⠡ Ξ SG 
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⠔ ⠆⢂⠊⡐ ⠆⢁⡄⠰ ⠆⡐⢄⡄ ⠆⡐⢄⠡ Ξ ⠆⡐⠤⠔ 
  # TWS
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ SG  
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ ⠆⡐⠤⠘  
 
  # SCHALTUNG | S-ID
  # POMK UND
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠨⠔
  # POMK ODER
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠨⠘
  # POMK TRENN
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠨⠡
  # POMK GLEICH
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠨⠢
  # POMK BIND
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠨⠤
  # BXMK TEXT
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⡁
  # BXMK ALU
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⡂
  # BXMK SYSCALL
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⡄
  # BXMK ABI
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⡈
  # BXMK FUNKTION
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⡠
  # BXMK MCD
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⢁
  # BXMK PFAD
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⢄
  BXMK NET
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⢈
  # BXMK OPCODE
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⢐
  # BXMK MACODE
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⢠
  # BXMK UEFI
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⣀
  # BXMK UTF
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⠉
  # BXMK STROM
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⠊
  # BXMK SHELL
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⠌
  # BXMK RAM
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⠑
  # BXMK KOORDI
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⠒
  # BXMK EINGABE
- SCHALTUNG SG #
+ SCHALTUNG ⠆⡐⠤⠔
  # BXMK TWS
- SCHALTUNG SG #
-
-
-
-
+ SCHALTUNG ⠆⡐⠤⠘
 --------------------------------------------------------------------------------
  # AXIOM | HOLE RAM EINHEIT 
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+
 
  # EINHEIT | RAM 
  EINHEIT RA #
