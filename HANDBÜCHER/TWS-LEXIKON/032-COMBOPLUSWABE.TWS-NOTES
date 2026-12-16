@@ -1,0 +1,67 @@
+@waben-nr: 32 =================== LEXIKON NAVIGATION TERMINAL = waben <NR> =###
+###= SEITEN-SYSTEM-ID : #### ===PYLOVARA-SYSTEM=============================###
+###=============================TOCHTERMODUL================================###
+!!!!!!!!!! BAUSTELLE 
+TOCHTERMODUL TOKA COMBOLINKWABE
+
+ # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
+ LINK LI #
+
+ # AXIOM | BEDINGUNGSCHALTUNG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST BA ED Ξ SG  
+
+ # SCHALTUNG | S-ID
+ SCHALTUNG SG #
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT RA #
+ EINHEIT RA #
+
+ # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
+ AXIOM ¡ RA ⧓ RA Ξ ZW
+
+ # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
+
+ # AXIOM | BSK-PF
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ BSK-PF BSFX #
+
+ # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT RA #
+
+ # AXIOM | STOP UND WEITER 
+ AXIOM ¡ ISBIID ⦳ NEBIID
+
+###==============================INFORMATIONEN==============================###
+
+ WABENKÜRZEL : CS
+
+
+
+
+
+
+
+
+
+
+
+###==========================VERWENDETE-WABEN-NR============================###
+
+
+
+###======================OPTIONALE-WABEN-ERWEITERUNGEN======================###
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
