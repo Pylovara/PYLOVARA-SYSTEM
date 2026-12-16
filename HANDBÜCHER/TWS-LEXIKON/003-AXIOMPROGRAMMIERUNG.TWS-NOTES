@@ -197,79 +197,52 @@
  U+A716	EA 9C 96	꜖
  NOTIZ : NUR IM BÜNDEL FÜR WAS NUTZEN .
 
- ZAHLEN EFFIZIENZ GEFUNDEN : 
-
-65799	U+10107	F0 90 84 87	𐄇	Aegean Number One
-65800	U+10108	F0 90 84 88	𐄈	Aegean Number Two
-65801	U+10109	F0 90 84 89	𐄉	Aegean Number Three
-65802	U+1010A	F0 90 84 8A	𐄊	Aegean Number Four
-65803	U+1010B	F0 90 84 8B	𐄋	Aegean Number Five
-65804	U+1010C	F0 90 84 8C	𐄌	Aegean Number Six
-65805	U+1010D	F0 90 84 8D	𐄍	Aegean Number Seven
-65806	U+1010E	F0 90 84 8E	𐄎	Aegean Number Eight
-65807	U+1010F	F0 90 84 8F	𐄏	Aegean Number Nine
-65808	U+10110	F0 90 84 90	𐄐	Aegean Number Ten
-65809	U+10111	F0 90 84 91	𐄑	Aegean Number Twenty
-65810	U+10112	F0 90 84 92	𐄒	Aegean Number Thirty
-65811	U+10113	F0 90 84 93	𐄓	Aegean Number Forty
-65812	U+10114	F0 90 84 94	𐄔	Aegean Number Fifty
-65813	U+10115	F0 90 84 95	𐄕	Aegean Number Sixty
-65814	U+10116	F0 90 84 96	𐄖	Aegean Number Seventy
-65815	U+10117	F0 90 84 97	𐄗	Aegean Number Eighty
-65816	U+10118	F0 90 84 98	𐄘	Aegean Number Ninety
-65817	U+10119	F0 90 84 99	𐄙	Aegean Number One Hundred
-65818	U+1011A	F0 90 84 9A	𐄚	Aegean Number Two Hundred
-65819	U+1011B	F0 90 84 9B	𐄛	Aegean Number Three Hundred
-65820	U+1011C	F0 90 84 9C	𐄜	Aegean Number Four Hundred
-65821	U+1011D	F0 90 84 9D	𐄝	Aegean Number Five Hundred
-65822	U+1011E	F0 90 84 9E	𐄞	Aegean Number Six Hundred
-65823	U+1011F	F0 90 84 9F	𐄟	Aegean Number Seven Hundred
-65824	U+10120	F0 90 84 A0	𐄠	Aegean Number Eight Hundred
-65825	U+10121	F0 90 84 A1	𐄡	Aegean Number Nine Hundred
-65826	U+10122	F0 90 84 A2	𐄢	Aegean Number One Thousand
-65827	U+10123	F0 90 84 A3	𐄣	Aegean Number Two Thousand
-65828	U+10124	F0 90 84 A4	𐄤	Aegean Number Three Thousand
-65829	U+10125	F0 90 84 A5	𐄥	Aegean Number Four Thousand
-65830	U+10126	F0 90 84 A6	𐄦	Aegean Number Five Thousand
-65831	U+10127	F0 90 84 A7	𐄧	Aegean Number Six Thousand
-65832	U+10128	F0 90 84 A8	𐄨	Aegean Number Seven Thousand
-65833	U+10129	F0 90 84 A9	𐄩	Aegean Number Eight Thousand
-65834	U+1012A	F0 90 84 AA	𐄪	Aegean Number Nine Thousand
-65835	U+1012B	F0 90 84 AB	𐄫	Aegean Number Ten Thousand
-65836	U+1012C	F0 90 84 AC	𐄬	Aegean Number Twenty Thousand
-65837	U+1012D	F0 90 84 AD	𐄭	Aegean Number Thirty Thousand
-65838	U+1012E	F0 90 84 AE	𐄮	Aegean Number Forty Thousand
-65839	U+1012F	F0 90 84 AF	𐄯	Aegean Number Fifty Thousand
-65840	U+10130	F0 90 84 B0	𐄰	Aegean Number Sixty Thousand
-65841	U+10131	F0 90 84 B1	𐄱	Aegean Number Seventy Thousand
-65842	U+10132	F0 90 84 B2	𐄲	Aegean Number Eighty Thousand
-65843	U+10133	F0 90 84 B3	𐄳	Aegean Number Ninety Thousand
-
- ZWAR ALLES SCHEIẞ UTF ABER EIN STECHT RAUS : 
- 
- 𐄡 <--  
- 𐄪 <-- 9 tausend , ein block , 1 bit ... effizient 
-
- im vergleich zu neandertaler : 
-
- 9000 Vs 𐄪
-
- soviel zum zahlensystem .... lach 
-
- die hurensohn tastatur lässt 9000 nicht mal als ein 
- bit durchgehen , weil kein neandertaler daran gedacht hat . 
-
- warum lebe ich nur auf diesen bescheuerten planeten .. 
-
-
- kein plan welches volk das nutzt aber sie haben verstanden das 
- unendlichkeit skalieren ist in der geometrie selbst . 
-
- respekt ... 
-
- aber trotzdem ein tick zu schlecht .. 
- aber um 1.000% besser als jeder verdammte drecks zahl pro bit 
-
+ RÜCKLAGE | ZAHLEN EFFIZIENZ GEFUNDEN : 
+ U+10107	F0 90 84 87	𐄇	Aegean Number One
+ U+10108	F0 90 84 88	𐄈	Aegean Number Two
+ U+10109	F0 90 84 89	𐄉	Aegean Number Three
+ U+1010A	F0 90 84 8A	𐄊	Aegean Number Four
+ U+1010B	F0 90 84 8B	𐄋	Aegean Number Five
+ U+1010C	F0 90 84 8C	𐄌	Aegean Number Six
+ U+1010D	F0 90 84 8D	𐄍	Aegean Number Seven
+ U+1010E	F0 90 84 8E	𐄎	Aegean Number Eight
+ U+1010F	F0 90 84 8F	𐄏	Aegean Number Nine
+ U+10110	F0 90 84 90	𐄐	Aegean Number Ten
+ U+10111	F0 90 84 91	𐄑	Aegean Number Twenty
+ U+10112	F0 90 84 92	𐄒	Aegean Number Thirty
+ U+10113	F0 90 84 93	𐄓	Aegean Number Forty
+ U+10114	F0 90 84 94	𐄔	Aegean Number Fifty
+ U+10115	F0 90 84 95	𐄕	Aegean Number Sixty
+ U+10116	F0 90 84 96	𐄖	Aegean Number Seventy
+ U+10117	F0 90 84 97	𐄗	Aegean Number Eighty
+ U+10118	F0 90 84 98	𐄘	Aegean Number Ninety
+ U+10119	F0 90 84 99	𐄙	Aegean Number One Hundred
+ U+1011A	F0 90 84 9A	𐄚	Aegean Number Two Hundred
+ U+1011B	F0 90 84 9B	𐄛	Aegean Number Three Hundred
+ U+1011C	F0 90 84 9C	𐄜	Aegean Number Four Hundred
+ U+1011D	F0 90 84 9D	𐄝	Aegean Number Five Hundred
+ U+1011E	F0 90 84 9E	𐄞	Aegean Number Six Hundred
+ U+1011F	F0 90 84 9F	𐄟	Aegean Number Seven Hundred
+ U+10120	F0 90 84 A0	𐄠	Aegean Number Eight Hundred
+ U+10121	F0 90 84 A1	𐄡	Aegean Number Nine Hundred
+ U+10122	F0 90 84 A2	𐄢	Aegean Number One Thousand
+ U+10123	F0 90 84 A3	𐄣	Aegean Number Two Thousand
+ U+10124	F0 90 84 A4	𐄤	Aegean Number Three Thousand
+ U+10125	F0 90 84 A5	𐄥	Aegean Number Four Thousand
+ U+10126	F0 90 84 A6	𐄦	Aegean Number Five Thousand
+ U+10127	F0 90 84 A7	𐄧	Aegean Number Six Thousand
+ U+10128	F0 90 84 A8	𐄨	Aegean Number Seven Thousand
+ U+10129	F0 90 84 A9	𐄩	Aegean Number Eight Thousand
+ U+1012A	F0 90 84 AA	𐄪	Aegean Number Nine Thousand
+ U+1012B	F0 90 84 AB	𐄫	Aegean Number Ten Thousand
+ U+1012C	F0 90 84 AC	𐄬	Aegean Number Twenty Thousand
+ U+1012D	F0 90 84 AD	𐄭	Aegean Number Thirty Thousand
+ U+1012E	F0 90 84 AE	𐄮	Aegean Number Forty Thousand
+ U+1012F	F0 90 84 AF	𐄯	Aegean Number Fifty Thousand
+ U+10130	F0 90 84 B0	𐄰	Aegean Number Sixty Thousand
+ U+10131	F0 90 84 B1	𐄱	Aegean Number Seventy Thousand
+ U+10132	F0 90 84 B2	𐄲	Aegean Number Eighty Thousand
+ U+10133	F0 90 84 B3	𐄳	Aegean Number Ninety Thousand
 
 ###=========================ASSEMBLER-PROGRAMMIERUNG========================###
 ###================================ENDPUNKT=================================###
