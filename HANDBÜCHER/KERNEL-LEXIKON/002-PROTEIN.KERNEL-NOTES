@@ -162,8 +162,8 @@ MUTTERWABEN-KATEGORIE ⠆⡐⡂⠑ STARTWABE
  AXIOM ¡ ⠆⡐⡁⢈ ⥗ ⠆⡐⠰⠅ ⍠ ⠆⡐⠰⠊
 
  # EINHEIT | RAM
- EINHEIT ⠆⡐⠰⠉ PIST-PROTEINS
- EINHEIT ⠆⡐⠰⠊ PIST-PROTEINE
+ EINHEIT ⠆⡐⠰⠉ —| PIST-PROTEINS
+ EINHEIT ⠆⡐⠰⠊ |— PIST-PROTEINE
 
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⡂⠌ ⦳ ⠆⡐⠨⢁
@@ -201,7 +201,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  LINK ⠆⡐⠨⠒ BXMK
 
  # AXIOM | BEDINGUNGSCHALTUNG
---------------------------------------------------------------------------------
+
  # PONTIFEX
  # UND
  AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ ⠆⡐⠨⠔ 
@@ -301,22 +301,65 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  SCHALTUNG ⠆⡐⠤⠘
 --------------------------------------------------------------------------------
  # AXIOM | HOLE RAM EINHEIT 
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
+ # PROTEIN
+ AXIOM ¡ ⠆⡐⠰⠉ ⍠ ⠆⡐⠤⠡
+ AXIOM ¡ ⠆⡐⠰⠊ ⍠ ⠆⡐⠤⠢
+
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
 
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
 
  # EINHEIT | RAM 
- EINHEIT RA #
- EINHEIT RA #
+ EINHEIT ⠆⡐⠤⠡ —| PIST-PROTEINS
+ EINHEIT ⠆⡐⠤⠢ |— PIST-PROTEINE
 
+
+
+
+
+
+
+
+ EINHEIT RA #
+ EINHEIT RA # 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------
  # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
  AXIOM ¡ RA ⧓ RA Ξ ZW
  AXIOM ¡ RA ⧓ RA Ξ ZW
