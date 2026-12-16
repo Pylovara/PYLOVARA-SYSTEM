@@ -305,11 +305,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  AXIOM ¡ ⠆⡐⠰⠉ ⍠ ⠆⡐⠤⠡
  AXIOM ¡ ⠆⡐⠰⠊ ⍠ ⠆⡐⠤⠢
 
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ ⠆⡠⡄⠑ ⍠ ⠆⡐⠤⠨
+ AXIOM ¡ ⠆⡠⡁⠘ ⍠ ⠆⡐⠤⠰
+ AXIOM ¡ ⠆⡠⠰⠢ ⍠ ⠆⡐⠢⡂
+ AXIOM ¡ ⠆⡠⠨⠤ ⍠ ⠆⡐⠢⡄
+ AXIOM ¡ ⠆⡠⠤⡂ ⍠ ⠆⡐⠢⡈
 
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
@@ -333,23 +333,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  # EINHEIT | RAM 
  EINHEIT ⠆⡐⠤⠡ —| PIST-PROTEINS
  EINHEIT ⠆⡐⠤⠢ |— PIST-PROTEINE
-
-
-
-
-
-
-
-
- EINHEIT RA #
- EINHEIT RA # 
-
-
-
-
-
-
-
+ EINHEIT ⠆⡐⠤⠨ |&| POFK-UNDSE
+ EINHEIT ⠆⡐⠤⠰ |?| POFK-ODERSE
+ EINHEIT ⠆⡐⠢⡂ |!| POFK-TRENNSE
+ EINHEIT ⠆⡐⠢⡄ |=| POFK-GLEICHSE
+ EINHEIT ⠆⡐⠢⡈ |;| POFK-BINDSE
 
 
 
