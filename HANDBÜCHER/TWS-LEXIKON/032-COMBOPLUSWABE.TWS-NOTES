@@ -20,10 +20,19 @@ TOCHTERMODUL TOKA COMBOLINKWABE
  # EINHEIT | RAM 
  EINHEIT RA #
  EINHEIT RA #
-
+--------------------------------------------------------------------------------
  # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
- AXIOM ¡ RA ⧓ RA Ξ ZW
+ AXIOM ¡ 
 
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
  PRÄFIX PR #
 
@@ -63,5 +72,39 @@ TOCHTERMODUL TOKA COMBOLINKWABE
 ###======================OPTIONALE-WABEN-ERWEITERUNGEN======================###
 
 ###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+ # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
+ LINK LI #
+
+ # AXIOM | BEDINGUNGSCHALTUNG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST BA ED Ξ SG  
+
+ # SCHALTUNG | S-ID
+ SCHALTUNG SG #
+
+ # AXIOM | FREIGABE 
+ BENÖTIGT FREIGABE HIER | BEDINGUNGSSCHALTUNG ZU SG 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT RA #
+ EINHEIT RA #
+
+ # BENÖTIGT LINK S-ID SETZUNG LOGIK AB HIER 
+
+ # AXIOM | PLATZIERUNGS LOGIK
+ AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ⠆⢂⠅⠤
+
+
+
+
+
+
+
+
+
 
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
