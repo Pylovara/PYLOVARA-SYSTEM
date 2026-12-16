@@ -215,25 +215,42 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  AXIOM ¡ ⠆⡐⠨⠑ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢂⢐ ⠆⡠⡐⢈ ⠆⡠⠨⠉ ⠆⡠⠤⢂ Ξ SG  
 
  # BOXIS 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG 
- AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ HT ST BA ED Ξ SG  
-
+ # TEXT
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ SG 
+ # ALU
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ SG 
+ # SYSCALL
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ SG 
+ # ABI
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ SG 
+ # FUNKTION
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG 
+ # MCD
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ SG 
+ # PFAD
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ SG 
+ # NET
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ SG 
+ # OPCODE
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ SG 
+ # MACODE
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
+ # UEFI
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ SG 
+ # UTF
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ SG 
+ # STROM
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ SG 
+ # SHELL
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ SG 
+ # RAM
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠃ ⠆⢂⠑⡐ ⠆⢁⡈⠊ ⠆⡐⢐⠰ ⠆⡐⢠⠑ Ξ SG 
+ # KOORDI
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⢄ ⠆⢂⠌⡐ ⠆⢁⡄⢈ ⠆⡐⢈⡁ ⠆⡐⢈⠌ Ξ SG 
+ # EINGABE
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⠔ ⠆⢂⠊⡐ ⠆⢁⡄⠰ ⠆⡐⢄⡄ ⠆⡐⢄⠡ Ξ SG 
+ # TWS
+ AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ SG  
 
  # SCHALTUNG | S-ID
  SCHALTUNG SG #
