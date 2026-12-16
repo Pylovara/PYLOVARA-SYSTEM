@@ -129,9 +129,7 @@
 
  RÜCKLAGEN : 
  U+2B44	E2 AD 84	⭄
-
-
-
+ notiz : wenn das dann freigabe 
 
  RÜCKLAGEN : ( GESAMTEINHEITLICHE NUTZUNGS SEKTION )
  U+2A40	E2 A9 80	⩀
@@ -153,9 +151,13 @@
  U+2AD6	E2 AB 96	⫖
  U+2AD7	E2 AB 97	⫗
  U+2AD8	E2 AB 98	⫘
-
-
  NOTIZ : SYMBOLIK ALS EINHEIT FÜR ETWAS NUTZEN, BIETET SICH FÖRMLICH AN. 
+
+ RÜCKLAGE GEMISCHT : 
+
+ U+2D4C	E2 B5 8C	ⵌ
+
+
 
 ###=========================ASSEMBLER-PROGRAMMIERUNG========================###
 ###================================ENDPUNKT=================================###
