@@ -311,24 +311,24 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  AXIOM ¡ ⠆⡠⠨⠤ ⍠ ⠆⡐⠢⡄
  AXIOM ¡ ⠆⡠⠤⡂ ⍠ ⠆⡐⠢⡈
 
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ ⠆⢁⠰⢄ ⍠ ⠆⡐⠢⡠
+ AXIOM ¡ ⠆⢁⠨⣀ ⍠ ⠆⡐⠢⢁
+ AXIOM ¡ ⠆⢁⠨⠊ ⍠ ⠆⡐⠢⢂
+ AXIOM ¡ ⠆⢁⠤⠑ ⍠ ⠆⡐⠢⢄
+ AXIOM ¡ ⠆⢁⠢⠔ ⍠ ⠆⡐⠢⢈
+ AXIOM ¡ ⠆⢁⠡⠢ ⍠ ⠆⡐⠢⢐
+ AXIOM ¡ ⠆⢁⠘⠨ ⍠ ⠆⡐⠢⢠
+ AXIOM ¡ ⠆⢁⠒⡂ ⍠ ⠆⡐⠢⣀
+ AXIOM ¡ ⠆⢁⠑⡈ ⍠ ⠆⡐⠤⠃
+ AXIOM ¡ ⠆⢁⠌⡠ ⍠ ⠆⡐⠢⠉
+ AXIOM ¡ ⠆⢁⠊⢂ ⍠ ⠆⡐⠢⠊
+ AXIOM ¡ ⠆⢁⠉⢐ ⍠ ⠆⡐⠢⠌
+ AXIOM ¡ ⠆⢁⠅⣀ ⍠ ⠆⡐⠢⠑
+ AXIOM ¡ ⠆⢁⠅⠃ ⍠ ⠆⡐⠢⠒
+ AXIOM ¡ ⠆⡐⢐⠔ ⍠ ⠆⡐⠢⠔
+ AXIOM ¡ ⠆⡐⢈⠊ ⍠ ⠆⡐⠢⠘
+ AXIOM ¡ ⠆⡐⢄⠌ ⍠ ⠆⡐⠢⠡
+ AXIOM ¡ ⠆⡐⢂⠨ ⍠ ⠆⡐⠢⠤
 
  # EINHEIT | RAM 
  EINHEIT ⠆⡐⠤⠡ —| PIST-PROTEINS
@@ -338,15 +338,24 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOLINKWABE
  EINHEIT ⠆⡐⠢⡂ |!| POFK-TRENNSE
  EINHEIT ⠆⡐⠢⡄ |=| POFK-GLEICHSE
  EINHEIT ⠆⡐⠢⡈ |;| POFK-BINDSE
-
-
-
-
-
-
-
-
-
+ EINHEIT ⠆⡐⠢⡠ ": ^ :" BXCB-TEXTSIE
+ EINHEIT ⠆⡐⠢⢁ ×: ^ :× BXCB-ALUSIE
+ EINHEIT ⠆⡐⠢⢂ ,: ^ :, BXCB-SYSCALLSIE
+ EINHEIT ⠆⡐⠢⢄ Ħ: ^ :Ħ BXCB-ABISIE
+ EINHEIT ⠆⡐⠢⢈ ¥: ^ :¥ BXCB-FUNKTIONSIE
+ EINHEIT ⠆⡐⠢⢐ ~: ^ :~ BXCB-MCDSIE
+ EINHEIT ⠆⡐⠢⢠ $: ^ :$ BXCB-PFADSIE
+ EINHEIT ⠆⡐⠢⣀ §: ^ :§ BXCB-NETSIE
+ EINHEIT ⠆⡐⠤⠃ º: ^ :º BXCB-OPCODESIE
+ EINHEIT ⠆⡐⠢⠉ ſ: ^ :ſ BXCB-MACODESIE
+ EINHEIT ⠆⡐⠢⠊ ¿: ^ :¿ BXCB-UEFISIE
+ EINHEIT ⠆⡐⠢⠌ Ŧ: ^ :Ŧ BXCB-UTFSIE
+ EINHEIT ⠆⡐⠢⠑ Ŋ: ^ :Ŋ BXCB-STROMSIE
+ EINHEIT ⠆⡐⠢⠒ ': ^ :' BXCB-SHELLSIE
+ EINHEIT ⠆⡐⠢⠔ #: ^ :# BXCB-RAMSIE 
+ EINHEIT ⠆⡐⠢⠘ ĸ: ^ :ĸ BXCB-KOORDISIE
+ EINHEIT ⠆⡐⠢⠡ &: ^ :& BXCB-EINGABESIE
+ EINHEIT ⠆⡐⠢⠤ Æ: ^ :Æ BXCB-TWSSIE
 --------------------------------------------------------------------------------
  # AXIOM | INDIVIDUELLER BAU MIT SG | ZW DANN BSFX
  AXIOM ¡ RA ⧓ RA Ξ ZW
