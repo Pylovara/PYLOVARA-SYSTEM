@@ -358,9 +358,6 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  EINHEIT ⠆⡐⠢⠤ Æ: ^ :Æ BXCB-TWSSIE
 --------------------------------------------------------------------------------
 
- # AXIOM | PLATZIERUNGS LOGIK
- AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ####
-
  # AXIOM | SCHALTUNGSFREIGABE 
  AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ 
  AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ 
@@ -385,6 +382,8 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ 
  AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ 
 
+ # AXIOM | PLATZIERUNGS LOGIK
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡####⮠⠆⡐⠤⠢𖭱 ⭾ Ξ ####
 --------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
  PRÄFIX PR #
