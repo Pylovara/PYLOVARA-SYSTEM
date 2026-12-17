@@ -365,24 +365,26 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  AXIOM ¡ ⠆⡐⠨⠢ ⭄ ⠆⡐⠢⡄ Ξ ⠆⡐⠡⠌
  AXIOM ¡ ⠆⡐⠨⠤ ⭄ ⠆⡐⠢⡈ Ξ ⠆⡐⠡⠌
 
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ AR Ξ ZO
- AXIOM ¡ SG ⭄ AR Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ ⠆⡐⠤⡁ ⭄ ⠆⡐⠢⡠ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⡂ ⭄ ⠆⡐⠢⢁ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⡄ ⭄ ⠆⡐⠢⢂ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⡈ ⭄ ⠆⡐⠢⢄ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⡠ ⭄ ⠆⡐⠢⢈ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⢁ ⭄ ⠆⡐⠢⢐ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⢄ ⭄ ⠆⡐⠢⢠ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⢈ ⭄ ⠆⡐⠢⣀ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⢐ ⭄ ⠆⡐⠤⠃ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⢠ ⭄ ⠆⡐⠢⠉ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⣀ ⭄ ⠆⡐⠢⠊ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠉ ⭄ ⠆⡐⠢⠌ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠊ ⭄ ⠆⡐⠢⠑ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠌ ⭄ ⠆⡐⠢⠒ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠑ ⭄ ⠆⡐⠢⠔ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠒ ⭄ ⠆⡐⠢⠘ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠔ ⭄ ⠆⡐⠢⠡ Ξ ⠆⡐⠡⠑
+ AXIOM ¡ ⠆⡐⠤⠘ ⭄ ⠆⡐⠢⠤ Ξ ⠆⡐⠡⠑
 
- # AXIOM | PLATZIERUNGS LOGIK | 4 BOXIS ERLAUBT
+ # AXIOM | PLATZIERUNGS LOGIK | 4 BOXIS ERLAUBT | ZO
  AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000⮠⠆⡐⠤⠢𖭱 Ξ ####
  AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ####
  AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ####
