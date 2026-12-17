@@ -47,7 +47,8 @@
 
 ###==========================WABEN-PRÄFIX-BEREICHE==========================###
 
- KOMPONENTE :
+ KOMPONENTE
+ ——————————
 
  DIESER ABSCHNITT LIEGT SPEZIELL IN DER KOPFWABE UND DEKLARIERT 
  DEN NAMEN DER JEWEILIEGEN KOMPONENTE.
@@ -57,10 +58,10 @@
 
 ###====================================|====================================###
 
- KOMPONENTEN-ID : 
- 
- DIES IST DIE ABKÜRZUNG ( MORPHIC ) DES LANG AUSGESPROCHENEN NAMENS.
+ KOMPONENTEN-ID 
+ ——————————————
 
+ DIES IST DIE ABKÜRZUNG ( MORPHIC ) DES LANG AUSGESPROCHENEN NAMENS.
 
  SIE BESITZT 2 BUCHSTABEN DER KOMPONENTE UND WIRD FÜR DEN 
  BAUSTEINSCHALTUNGSKREISLAUF (BSK|BSK-ID|BSK-PF) VERWENDET.
@@ -74,8 +75,9 @@
 
 ###====================================|====================================###
 
- WABEN-ID :
- 
+ WABEN-ID 
+ ————————
+
  FOLGT DEM BAUSTEINSCHALTUNGSKREISLAUF UND TRÄGT ZWEI KENNZIFFERN VOM 
  WABEN NAMEN. 
 
@@ -88,13 +90,15 @@
 
 ###====================================|====================================###
 
- PROGRAMM-KERN :
+ PROGRAMM-KERN 
+ —————————————
 
  EIN PRÄFIX ANKER FÜR DAS GESAMTE HAUPTWABEN PROGRAM.
 
 ###====================================|====================================###
 
- BION-NR :
+ BION-NR 
+ ———————
 
  SIE WIRD GENUTZT UM VERBAUTE WABEN EINDEUTIG MIT EINER NUMMER ZU KENNZEICHEN 
  UND SORGT DAFÜR, DAS KEINE WABE DER SELBEN KLASSE, MIT EINER ANDEREN 
@@ -102,7 +106,8 @@
  
 ###====================================|====================================###
 
- BION-ID :
+ BION-ID 
+ ———————
 
  SIE IST DAS HERZSTÜCK DER WABE SELBST UND IST DAS ERSTE TRAGENDE ELEMENT 
  EINER SCHALTUNGSABFOLGE FÜR DIE WABE SELBST. 
@@ -112,21 +117,24 @@
 
 ###====================================|====================================###
 
- BSK-KN :
+ BSK-KN 
+ ——————
 
  SIE ZIEHT DIE KENNUNG AUS DEM PROGRAMM-KERN UND NUTZT SIE, UM DIE BSK 
  KENNUNG ZU ERMÖGLICHEN.
 
 ###====================================|====================================###
 
- BSK-ID :
+ BSK-ID 
+ ——————
 
  DIE BSK-ID VERSCHMELZT KOMPONENTEN-ID MIT WABEN-ID MIT PROGRAMM-KERN
  UND ERZEUGEN DAS ENDPRODUKT BSK-ID ALS PRÄFIX ANKER ZUR BION-ID
 
 ###====================================|====================================###
 
- BSK-PF : 
+ BSK-PF 
+ ——————
 
  WIRD VERWENDET UM PROGRAMMIERTE EINHEITEN ZU KENNZEICHNEN UND SORGT 
  FÜR DEN NÖTIGEN UNTERSCHIED INNERHALB DER WABE SELBST, FÜR DEN 
@@ -137,7 +145,8 @@
 
 ###====================================|====================================###
 
- BION : 
+ BION 
+ ————
 
  BIBLIOTHEKEN KURZ BION, IST DAS SUCH NETZWERK ÜBERHALB DER SYSTEM-ID 
  UND SORGT FÜR LESBARE UND ABRUFBARE WIE AUCH KETTENSCHALTUNGEN IM TWS. 
@@ -155,7 +164,8 @@
 ###====================================|====================================###
 
  BSK 
- 
+ ———
+
  WIRD GENUTZT UM DIE BSK-ID IN ABFOLGE AUFZUZEIGEN UND SCHLIEẞT SICH 
  NAHTLOS AN DIE BION-ID AN UND WIRD OHNE ZUSATZ WIE DIE BION AUFGELISTET 
  IN MENSCHENLESBARER SCHRIFT. 
@@ -164,16 +174,23 @@
 
 ###====================================|====================================###
 
- MASTER-ID :
+ MASTER-ID 
+ —————————
 
  DIE MASTER-ID SORGT FÜR DIE EINHALTUNG DER GLOBALEN LIZENZRECHTE 
  UND WIRD NUR VOM ENTWICKLER SELBST VERWENDET.
 
 ###====================================|====================================###
 
- AXIOM : 
+ AXIOM 
+ —————
 
- DEFINIERT EINE VORPROGRAMMIERUNGS EBENE ( MEHR DAZU AUF SEITE 003 ).
+ HIER FINDEN DIE AXIOMPROGRAMMIERUNGEN STATT, DIE DIE LOGIK BEINHALTEN 
+ VON ALLEM WAS EXISTIERT. 
+ 
+ SIE WIRD MIT DEM PYLOVARA-SYSTEM ISTGLEICH ZEICHEN ZUSAMMEN GENUTZT.
+
+ ( MEHR DAZU AUF SEITE 003 )
 
 ###====================================|====================================###
 
