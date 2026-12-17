@@ -1,78 +1,151 @@
 @waben-nr: 32 =================== LEXIKON NAVIGATION TERMINAL = waben <NR> =###
-###= SEITEN-SYSTEM-ID : #### ===PYLOVARA-SYSTEM=============================###
+###= SEITEN-SYSTEM-ID : ⠆⡐⠘⣀ ===PYLOVARA-SYSTEM=============================###
 ###=============================TOCHTERMODUL================================###
-!!!!!!!!!! BAUSTELLE 
-TOCHTERMODUL TOKA COMBOLINKWABE
+
+TOCHTERMODUL TOKA COMBOPLUSWABE
 
  # LINK | S-ID GLEICH BSK-ID MASTERKERNWABE 
  LINK LI #
+ LINK LI #
 
- # AXIOM | BEDINGUNGSCHALTUNG
- AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST BA ED Ξ SG  
-
- # SCHALTUNG | S-ID
- SCHALTUNG SG #
+ # AXIOM | BEDINGUNGSCHALTUNG BIS SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG 
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
+ AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG  
 
  # AXIOM | HOLE RAM EINHEIT 
  AXIOM ¡ RA ⍠ RA
  AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
 
  # EINHEIT | RAM 
  EINHEIT RA #
  EINHEIT RA #
----------------------------------
- # AXIOM | PLATZIERUNGS LOGIK
- AXIOM ¡ 𖭰####⮡####⮠𖭱 ⭾ Ξ ####
----------------------------------
- # AXIOM | SCHALTUNGSFREIGABE 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI 
- AXIOM ¡ SG ⭄ LI  
-------------------------------
- # AXIOM |  | ZW DANN BSFX
- AXIOM ¡ 
--------------------------------------
+ # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG 
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
 
+ # AXIOM | PLATZIERUNGS LOGIK 
+ AXIOM ¡ 𖭰RA⮡ZO⮠RA𖭱 Ξ ZW
+ AXIOM ¡ 𖭰RA⮡ZOꔀZOꔀZO⮠RA𖭱 Ξ ZW
+ AXIOM ¡ 𖭰RA⮡ZOꔀZOꔀZOꔀZOꔀZO⮠RA𖭱 Ξ ZW
+ AXIOM ¡ 𖭰RA⮡ZOꔀZOꔀZOꔀZOꔀZOꔀZOꔀZO⮠RA𖭱 Ξ ZW
 
-
-
-
-
-
-
---------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
  PRÄFIX PR #
 
  # AXIOM | BSK-PF
  AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
  BSK-PF BSFX #
 
  # AXIOM | RAM KENNUNG ERNEUERN  
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
 
  # EINHEIT | RAM 
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
  EINHEIT RA #
 
  # AXIOM | STOP UND WEITER 
@@ -80,7 +153,7 @@ TOCHTERMODUL TOKA COMBOLINKWABE
 
 ###==============================INFORMATIONEN==============================###
 
- WABENKÜRZEL : CS
+ WABENKÜRZEL : CP
 
 
 
