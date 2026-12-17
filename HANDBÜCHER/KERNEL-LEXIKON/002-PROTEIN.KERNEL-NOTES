@@ -263,6 +263,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  SCHALTUNG ⠆⡐⠨⠢
  # POMK BIND
  SCHALTUNG ⠆⡐⠨⠤
+ 
  # BXMK TEXT
  SCHALTUNG ⠆⡐⠤⡁
  # BXMK ALU
@@ -357,30 +358,29 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  EINHEIT ⠆⡐⠢⠡ &: ^ :& BXCB-EINGABESIE
  EINHEIT ⠆⡐⠢⠤ Æ: ^ :Æ BXCB-TWSSIE
 --------------------------------------------------------------------------------
+ # AXIOM | SCHALTUNGSFREIGABE | SG - EINHEIT - ZUORDNUNG
+ AXIOM ¡ ⠆⡐⠨⠔ ⭄ ⠆⡐⠤⠨ Ξ ⠆⡐⠡⠌
+ AXIOM ¡ ⠆⡐⠨⠘ ⭄ ⠆⡐⠤⠰ Ξ ⠆⡐⠡⠌
+ AXIOM ¡ ⠆⡐⠨⠡ ⭄ ⠆⡐⠢⡂ Ξ ⠆⡐⠡⠌
+ AXIOM ¡ ⠆⡐⠨⠢ ⭄ ⠆⡐⠢⡄ Ξ ⠆⡐⠡⠌
+ AXIOM ¡ ⠆⡐⠨⠤ ⭄ ⠆⡐⠢⡈ Ξ ⠆⡐⠡⠌
 
- # AXIOM | SCHALTUNGSFREIGABE 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠑ Ξ 
-
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
- AXIOM ¡ SG ⭄ ⠆⡐⠨⠒ Ξ 
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ AR Ξ ZO
+ AXIOM ¡ SG ⭄ AR Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ZO
 
  # AXIOM | PLATZIERUNGS LOGIK | 4 BOXIS ERLAUBT
  AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000⮠⠆⡐⠤⠢𖭱 Ξ ####
