@@ -194,10 +194,11 @@
 
 ###====================================|====================================###
 
- TASTENCODE : 
+ TASTENCODE
+ ——————————
 
  SIND VORLÄUFIGE PLATZHALTER ZUR ECHTEN TASTENCODE ADRESSE DER TASTE SELBST 
- UND WIRD AUF BARE-METAL EBENE ANGESETZT.
+ UND WIRD AUF BARE-METAL EBENE SPÄTER AUFGESETZT .
 
 ###====================================|====================================###
 
