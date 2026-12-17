@@ -3,11 +3,18 @@
   1 1
   » «      - IMPULS
 
-  AUSFÜHRUNG 11
+ AUSFÜHRUNG 11
+
+ AUSFÜRHUNGS LOGIK :
+ EINLESEN, 11 PROTEIN
 
   1 1022
   » ««««   - PLUS-IMPULS 
 
-  AUSFÜHRUNG 22 0 11 
+ AUSFÜHRUNG 22 0 11 
+
+ AUSFÜRHUNGS LOGIK :
+ EINLESEN , 22 VORZIEHEN, 0 VOR-REGISTRIEREN, 11 PROTEIN
+
 
 ##########################################################
