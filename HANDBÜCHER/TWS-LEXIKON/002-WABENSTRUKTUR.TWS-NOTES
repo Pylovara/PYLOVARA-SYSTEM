@@ -274,9 +274,13 @@
 
 ###====================================|====================================###
 
- SCHALTUNG : 
+ SCHALTUNG 
+ —————————
 
  IST DER ZUSTAND AN DEM DIE VERBINDUNG DURCH GEARBEITET WURDE UND STEHT.
+
+ SIE DIENT ZU FREIGABE WENN GEFUNDEN ODER GENUTZT UND HAT MEHR MIT 
+ SICHERHEITS ASPEKTE ZU TUN ALS MIT DER PROGRAMMIERUNG SELBST.
 
 ###====================================|====================================###
 
