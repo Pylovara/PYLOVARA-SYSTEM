@@ -308,14 +308,16 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  EINHEIT ⠆⡐⠢⠘ ĸ: ^ :ĸ BXCB-KOORDISIE
  EINHEIT ⠆⡐⠢⠡ &: ^ :& BXCB-EINGABESIE
  EINHEIT ⠆⡐⠢⠤ Æ: ^ :Æ BXCB-TWSSIE
---------------------------------------------------------------------------------
+
  # AXIOM | SCHALTUNGSFREIGABE | SG - EINHEIT - ZUORDNUNG
+ 
+ # PONTIFEX
  AXIOM ¡ ⠆⡐⠨⠔ ⭄ ⠆⡐⠤⠨ Ξ ⠆⡐⠡⠌
  AXIOM ¡ ⠆⡐⠨⠘ ⭄ ⠆⡐⠤⠰ Ξ ⠆⡐⠡⠌
  AXIOM ¡ ⠆⡐⠨⠡ ⭄ ⠆⡐⠢⡂ Ξ ⠆⡐⠡⠌
  AXIOM ¡ ⠆⡐⠨⠢ ⭄ ⠆⡐⠢⡄ Ξ ⠆⡐⠡⠌
  AXIOM ¡ ⠆⡐⠨⠤ ⭄ ⠆⡐⠢⡈ Ξ ⠆⡐⠡⠌
-
+ # BOXIS
  AXIOM ¡ ⠆⡐⠤⡁ ⭄ ⠆⡐⠢⡠ Ξ ⠆⡐⠡⠑
  AXIOM ¡ ⠆⡐⠤⡂ ⭄ ⠆⡐⠢⢁ Ξ ⠆⡐⠡⠑
  AXIOM ¡ ⠆⡐⠤⡄ ⭄ ⠆⡐⠢⢂ Ξ ⠆⡐⠡⠑
@@ -334,23 +336,12 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  AXIOM ¡ ⠆⡐⠤⠒ ⭄ ⠆⡐⠢⠘ Ξ ⠆⡐⠡⠑
  AXIOM ¡ ⠆⡐⠤⠔ ⭄ ⠆⡐⠢⠡ Ξ ⠆⡐⠡⠑
  AXIOM ¡ ⠆⡐⠤⠘ ⭄ ⠆⡐⠢⠤ Ξ ⠆⡐⠡⠑
-
- # AXIOM | PLATZIERUNGS LOGIK | 4 BOXIS ERLAUBT | ZO
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000⮠⠆⡐⠤⠢𖭱 Ξ ####
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ####
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ####
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ####
-
-
-
-
-
-
-
-
-
-
-
+--------------------------------------------------------------------------------
+ # AXIOM | PLATZIERUNGS LOGIK | 4 BOXIS ERLAUBT 
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000⮠⠆⡐⠤⠢𖭱 Ξ ZW
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ZW
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ZW
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000ꔀ1111ꔀ0000⮠⠆⡐⠤⠢𖭱 Ξ ZW
 
 
 
