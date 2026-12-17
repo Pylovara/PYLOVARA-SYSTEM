@@ -126,6 +126,45 @@
 
  danach ist es leichter ... bis zum punkt sentiatoren ... da dann wieder etwas grübeln .. 
 
+ SO ... LANGE UND ZWAR LANGE DARÜBER NACHGEDACHT UND VERDAMMTE SCHEIẞE , DEN SWEET 
+ SPOT GEFUNDEN ! 
+
+ das lässt die waben länge nicht explodieren und zudem sorgt sie für die 
+ nötige sicherheit innerhalb der syntax - fehler sind damit aussichtlos nicht 
+ ausführbar ! 
+
+ da wird jetzt im 00-84 noch ein einziger punkt folgen den ich absichtlich 
+ nicht rein geschrieben habe , den sonnst lassen sich die pontifex mit boxis 
+ verwenden und genau das soll noch nicht passieren ! 
+
+ zumindest nicht mit dem original .. 
+
+ die meisten werden nicht verstehen wie sie das unerlaubt nachbauen können 
+ aber das ist auch so in ordnung , nur der original kernel ist rechtlich auf der 
+ erlaubten liste für mcs . 
+
+ aber ich denke ich werde bewusst in dieser sektion , keine waben zwischen 
+ startwabe und comboplus einbauen , die bsk pist reicht voll und ganz aus 
+ weil so oder so alle startwabe noch ihre logiken für die einheiten bekommen . 
+
+ und nach der cp brauch es nichts mehr ... im besten falle nur noch 
+ die endwabe .... die cp ist so gut .. das es keine weiteren waben benötigt . 
+
+ der rest wäre so oder so dann in mcs selbst und oder noch honigtropfen 
+ oder eine spezielle sorte der tropfen , die punktuell nach implementiert 
+ werden können ... 
+
+ dazu werde ich im kopf schonmal vormerken daas ich variable zusatz bausteine 
+ entwickel , nach dem eine tws komponenten struktur erstellt wurde . 
+
+ macht am meisten sinn . 
+
+ da jede wabe einmalig ist in seiner kennung selbst, ist jede wabe für 
+ sich genommen eine eigenständige instanz . 
+
+ ich muss später ( viel später ) nur darauf achten das wenn ich waben typen 
+ per bit einordne ... also datentypen . das die bitbreite stimmt . 
+
  
 
 
