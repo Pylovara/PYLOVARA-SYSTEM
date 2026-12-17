@@ -366,13 +366,15 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  AXIOM ¡ ⠆⡐⠘⡠ ⥓ ⠆⡐⠡⠰ ⍠ ⠆⡐⠘⢈
  AXIOM ¡ ⠆⡐⠘⢁ ⥓ ⠆⡐⠡⡁ ⍠ ⠆⡐⠘⢐
  AXIOM ¡ ⠆⡐⠘⢂ ⥓ ⠆⡐⠡⡂ ⍠ ⠆⡐⠘⢠
-
+------------------------------später nach plask setzen--------------------------
  # EINHEIT | RAM 
  EINHEIT ⠆⡐⠘⢄ —|{BXMK}|— PICP-PROTEIN1
  EINHEIT ⠆⡐⠘⢈ —|{BXMK}{POMK}{BXMK}|— PICP-PROTEIN2
  EINHEIT ⠆⡐⠘⢐ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PICP-PROTEIN3
- EINHEIT ⠆⡐⠘⢠ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PICP-PROTEIN4
+ EINHEIT ⠆⡐⠘⢠ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PICP-PROTEIN4 
 
+ notiz : plask sind gerade noch einzelnd , ist nicht falsch , geht aber zusammen.
+--------------------------------------------------------------------------------
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⠨⢁ ⦳ NEBIID
 
