@@ -47,9 +47,31 @@
  es bleibt verilog tauglich und ist nativ übersetzbar später in fpga 
  und allem anderen ... das ist der kern ! 
 
+ ich werde nach der 00-83 in den lizenzen eine vorläufigen punkt einfügen : 
 
+ „ private vorarbeit für sich selbst , darf mit fremden sprachen stattfinden 
+   um einen test kernel für mcs zu bauen , der aber local gehalten werden muss 
+   und nirgends hochgeladen werden darf  “
 
+ so in die richtung ... oder ich bau selbst einen für die leute 
+ die mcs schonmal im vorfeld testen wollen und lernen .. 
 
+ auf jedenfall nur einen offiziellen test lern kernel ... 
+ nicht mehr oder minder ... nichts anderes .. 
+
+ ich hab ja selber 7 test kernel .... irgendwo muss man ja 
+ testen ... aber ich bin auch der urheber .. das ist was anderes .. 
+
+ aber ich sollte zumindest nach der version , den anderen die möglichkeit geben 
+ nicht nur die arbeit zu verfolgen sondern einen dedizierten test kernel 
+ für ihre test codes , verwenden zu dürfen .. 
+
+ das wäre sinnvoll und richtig ... aber da bin ich vorsichtig ! 
+
+ den einmal so ein scheiß teil in die welt gesetzt , bin ich nur noch 
+ am anzeige schreiben und strafgelder fordern ... 
+
+ und das will ich nicht .... bin nicht nintendo ... 
 
 
 
