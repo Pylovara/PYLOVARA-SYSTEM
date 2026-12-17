@@ -200,7 +200,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  LINK ⠆⡐⠨⠑ POMK
  LINK ⠆⡐⠨⠒ BXMK
 
- # AXIOM | BEDINGUNGSCHALTUNG
+ # AXIOM | BEDINGUNGSCHALTUNG BIS SG 
 
  # PONTIFEX
  # UND
@@ -252,66 +252,17 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  # TWS
  AXIOM ¡ ⠆⡐⠨⠒ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ ⠆⡐⠤⠘  
 
- # SCHALTUNG | S-ID
- # POMK UND
- SCHALTUNG ⠆⡐⠨⠔
- # POMK ODER
- SCHALTUNG ⠆⡐⠨⠘
- # POMK TRENN
- SCHALTUNG ⠆⡐⠨⠡
- # POMK GLEICH
- SCHALTUNG ⠆⡐⠨⠢
- # POMK BIND
- SCHALTUNG ⠆⡐⠨⠤
- 
- # BXMK TEXT
- SCHALTUNG ⠆⡐⠤⡁
- # BXMK ALU
- SCHALTUNG ⠆⡐⠤⡂
- # BXMK SYSCALL
- SCHALTUNG ⠆⡐⠤⡄
- # BXMK ABI
- SCHALTUNG ⠆⡐⠤⡈
- # BXMK FUNKTION
- SCHALTUNG ⠆⡐⠤⡠
- # BXMK MCD
- SCHALTUNG ⠆⡐⠤⢁
- # BXMK PFAD
- SCHALTUNG ⠆⡐⠤⢄
- BXMK NET
- SCHALTUNG ⠆⡐⠤⢈
- # BXMK OPCODE
- SCHALTUNG ⠆⡐⠤⢐
- # BXMK MACODE
- SCHALTUNG ⠆⡐⠤⢠
- # BXMK UEFI
- SCHALTUNG ⠆⡐⠤⣀
- # BXMK UTF
- SCHALTUNG ⠆⡐⠤⠉
- # BXMK STROM
- SCHALTUNG ⠆⡐⠤⠊
- # BXMK SHELL
- SCHALTUNG ⠆⡐⠤⠌
- # BXMK RAM
- SCHALTUNG ⠆⡐⠤⠑
- # BXMK KOORDI
- SCHALTUNG ⠆⡐⠤⠒
- # BXMK EINGABE
- SCHALTUNG ⠆⡐⠤⠔
- # BXMK TWS
- SCHALTUNG ⠆⡐⠤⠘
-
  # AXIOM | HOLE RAM EINHEIT 
  # PROTEIN
  AXIOM ¡ ⠆⡐⠰⠉ ⍠ ⠆⡐⠤⠡
  AXIOM ¡ ⠆⡐⠰⠊ ⍠ ⠆⡐⠤⠢
-
+ # PONTIFEX
  AXIOM ¡ ⠆⡠⡄⠑ ⍠ ⠆⡐⠤⠨
  AXIOM ¡ ⠆⡠⡁⠘ ⍠ ⠆⡐⠤⠰
  AXIOM ¡ ⠆⡠⠰⠢ ⍠ ⠆⡐⠢⡂
  AXIOM ¡ ⠆⡠⠨⠤ ⍠ ⠆⡐⠢⡄
  AXIOM ¡ ⠆⡠⠤⡂ ⍠ ⠆⡐⠢⡈
-
+ # BOXIS
  AXIOM ¡ ⠆⢁⠰⢄ ⍠ ⠆⡐⠢⡠
  AXIOM ¡ ⠆⢁⠨⣀ ⍠ ⠆⡐⠢⢁
  AXIOM ¡ ⠆⢁⠨⠊ ⍠ ⠆⡐⠢⢂
