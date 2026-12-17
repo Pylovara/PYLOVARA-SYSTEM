@@ -174,19 +174,19 @@ MUTTERWABEN-KATEGORIE ⠆⡐⠨⢐ BAUWABE
 
  PROGRAMM-KERN ⠆⡐⠨⢂ PROTEIN
 
- WABEN-ID ⠆⡐⠨⢄ CS
+ WABEN-ID ⠆⡐⠨⢄ CP
 
  BION-NR ⠆⡐⠨⢠ 001
 
- BION-ID ⠆⡐⠨⢁ CL002
+ BION-ID ⠆⡐⠨⢁ CP001
 
  BSK-KN ⠆⡐⠨⠃ PROTEIN
 
- BSK-ID ⠆⡐⠨⠉ PICL-PROTEIN
+ BSK-ID ⠆⡐⠨⠉ PICP-PROTEIN
 
- BION ⠆⡐⠨⠊ PI002MK002HT002ST002CL002
+ BION ⠆⡐⠨⠊ PI002MK002HT002ST002CP001
 
- BSK ⠆⡐⠨⠌ PIMK-PIHT-PROTEIN+PIST-PROTEIN+PICL-PROTEIN
+ BSK ⠆⡐⠨⠌ PIMK-PIHT-PROTEIN+PIST-PROTEIN+PICP-PROTEIN
 
  # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ ⠆⡐⠨⠃ Ξ ⠆⡐⠨⠉
@@ -338,41 +338,41 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  AXIOM ¡ ⠆⡐⠤⠘ ⭄ ⠆⡐⠢⠤ Ξ ⠆⡐⠡⠑
 
  # AXIOM | PLATZIERUNGS LOGIK | 4 BOXIS ERLAUBT 
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ZW
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ZW
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ZW
- AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ZW
---------------------------------------------------------------------------------
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ⠆⡐⠘⡈
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ⠆⡐⠘⡠
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ⠆⡐⠘⢁
+ AXIOM ¡ 𖭰⠆⡐⠤⠡⮡⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑ꔀ⠆⡐⠡⠌ꔀ⠆⡐⠡⠑⮠⠆⡐⠤⠢𖭱 Ξ ⠆⡐⠘⢂
+
  # PRÄFIX | EINZELSTÜCK
- PRÄFIX PR #
- PRÄFIX PR #
- PRÄFIX PR #
- PRÄFIX PR #
+ PRÄFIX ⠆⡐⠡⠔ PROTEIN1
+ PRÄFIX ⠆⡐⠡⠘ PROTEIN2
+ PRÄFIX ⠆⡐⠡⠢ PROTEIN3
+ PRÄFIX ⠆⡐⠡⠤ PROTEIN4
 
  # AXIOM | BSK-PF
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ PR Ξ BSFX
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ PR Ξ BSFX
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ PR Ξ BSFX
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ ⠆⡐⠡⠔ Ξ ⠆⡐⠡⠨
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ ⠆⡐⠡⠘ Ξ ⠆⡐⠡⠰
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ ⠆⡐⠡⠢ Ξ ⠆⡐⠡⡁
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ ⠆⡐⠡⠤ Ξ ⠆⡐⠡⡂
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
- BSK-PF BSFX #
- BSK-PF BSFX #
- BSK-PF BSFX #
- BSK-PF BSFX #
+ BSK-PF ⠆⡐⠡⠨ PICP-PROTEIN1
+ BSK-PF ⠆⡐⠡⠰ PICP-PROTEIN2
+ BSK-PF ⠆⡐⠡⡁ PICP-PROTEIN3
+ BSK-PF ⠆⡐⠡⡂ PICP-PROTEIN4
 
  # AXIOM | RAM KENNUNG ERNEUERN  
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ⠆⡐⠘⡈ ⥓ ⠆⡐⠡⠨ ⍠ ⠆⡐⠘⢄
+ AXIOM ¡ ⠆⡐⠘⡠ ⥓ ⠆⡐⠡⠰ ⍠ ⠆⡐⠘⢈
+ AXIOM ¡ ⠆⡐⠘⢁ ⥓ ⠆⡐⠡⡁ ⍠ ⠆⡐⠘⢐
+ AXIOM ¡ ⠆⡐⠘⢂ ⥓ ⠆⡐⠡⡂ ⍠ ⠆⡐⠘⢠
 
  # EINHEIT | RAM 
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
---------------------------------------------------------------------------------
+ EINHEIT ⠆⡐⠘⢄ —|{BXMK}|— PICP-PROTEIN1
+ EINHEIT ⠆⡐⠘⢈ —|{BXMK}{POMK}{BXMK}|— PICP-PROTEIN2
+ EINHEIT ⠆⡐⠘⢐ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PICP-PROTEIN3
+ EINHEIT ⠆⡐⠘⢠ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PICP-PROTEIN4
+
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⠨⢁ ⦳ NEBIID
 
