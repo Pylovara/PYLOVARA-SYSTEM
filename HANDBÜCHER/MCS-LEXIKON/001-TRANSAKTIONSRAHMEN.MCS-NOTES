@@ -34,11 +34,11 @@
  ¢!
  —|": BERECHNUNGSBEISPIEL :"|—
  <· »—|×: 1 ++ 0 :×|—«
-     <· »—|¥ PLUS-RECHNEN ¥|—«««~: BAUMODUS FUNKTIONS SPEICHER ABRUF :~«
+     <· »—|¥ PLUS-RECHNEN ¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
          <·¤¤ —| 1 |—
               ÷ Ø—(1): 1 :Ø
 
-     <· »—|¥ PRINT ¥|—«««~: BAUMODUS FUNKTIONS SPEICHER ABRUF :~«
+     <· »—|¥ PRINT ¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
          <·¤¤ —|":  :"|—
               ÷ Ø—(2): ":  :" :Ø
 
