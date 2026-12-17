@@ -70,7 +70,7 @@ MUTTERWABEN-KATEGORIE ⠆⢄⡠⣀ MASTERKERNWABE
 ###=================================PROTEIN=================================###
 ###====================================|====================================###
 
-MUTTERWABEN-KAGEORIE ⠆⡐⡂⠡ HAUPTWABE 
+MUTTERWABEN-KATEGORIE ⠆⡐⡂⠡ HAUPTWABE 
 
  PROGRAMM-KERN ⠆⡐⡂⠢ PROTEIN
 
@@ -186,7 +186,7 @@ MUTTERWABEN-KATEGORIE ⠆⡐⠨⢐ BAUWABE
 
  BION ⠆⡐⠨⠊ PI002MK002HT002ST002CP001
 
- BSK ⠆⡐⠨⠌ PIMK-PIHT-PROTEIN+PIST-PROTEIN+PICP-PROTEIN
+ BSK ⠆⡐⠨⠌ PIMK+PIHT-PROTEIN+PIST-PROTEIN+PICP-PROTEIN
 
  # AXIOM | BSK-ID
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠨⢄ ⫯ ⠆⡐⠨⠃ Ξ ⠆⡐⠨⠉
@@ -378,7 +378,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
 
 ###====================================|====================================###
 
- # HIER WEITER
+MUTTERWABEN-KATEGORIE MUKA ENDWABE
 
 ###====================================|====================================###
 ###===========================MOLEKULAR-PROTEIN=============================###
