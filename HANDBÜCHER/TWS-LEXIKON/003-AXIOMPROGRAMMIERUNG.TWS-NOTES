@@ -100,15 +100,14 @@
  ⥱  = FREMDE-SYSTEM-BEIGABEN ZU 
 
 ### BEDIENUNGSLOGIKEN 
-
  ⹕	= WENN DAS | DARF DAS NICHT
  ⹖	= DARF NICHT | WENN DAS 
  ⹗	= 
  ⹘  =
  ﴾	=
  ﴿	=
- ﹝	=
- ﹞	=
+ ﹝	= WENN DAS | ANFANG
+ ﹞	= WENN DAS | ENDE
  ㉿ = FREIGABE
 
 ### SPEICHER
