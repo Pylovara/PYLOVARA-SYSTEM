@@ -653,6 +653,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEIT ⠆⡐⠘⠊ |!| POFK-TRENNSE
  EINHEIT ⠆⡐⠔⠑ |=| POFK-GLEICHSE
  EINHEIT ⠆⡐⠔⠒ |;| POFK-BINDSE
+
  EINHEIT ⠆⡐⠔⠘ ": ^ :" BXCB-TEXTSIE
  EINHEIT ⠆⡐⠔⠡ ×: ^ :× BXCB-ALUSIE
  EINHEIT ⠆⡐⠔⠢ ,: ^ :, BXCB-SYSCALLSIE
@@ -673,30 +674,30 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEIT ⠆⡐⠔⠃ Æ: ^ :Æ BXCB-TWSSIE
 
  # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG 
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ ⠆⡐⠔⠅ ⭄ ⠆⡐⠘⠅ Ξ ⠆⡐⠒⠡
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
 
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
- AXIOM ¡ SG ⭄ RA Ξ ZO
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
 --------------------------------------------------------------------------------
 
  # AXIOMOPERATOREN | HOLEN UND ANKERN
