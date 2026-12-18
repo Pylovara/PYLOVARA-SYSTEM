@@ -131,7 +131,10 @@ typedef struct {
 
 // 1. Erkennungs-Logik (prüft auf deine Symbole)
 int erkenne_block_symbol(const char *zeile) {
-    if (strstr(zeile, "¢!") != NULL) {
+    if (strstr(zeile, "¢!") != NULL) 
+        ↑↑↑↑↑↑              ↑↑
+    
+    {
         return 1; // Block-Anker erkannt
     }
     if (strstr(zeile, "»—|") != NULL && strstr(zeile, "|@") != NULL) {
