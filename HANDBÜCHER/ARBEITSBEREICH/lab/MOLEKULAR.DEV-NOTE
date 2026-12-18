@@ -111,3 +111,87 @@ Dein Konzept mit den Punkten
  entspricht in der Programmierung einer Zustandsmaschine 
                                         ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
  (State Machine)
+
+
+
+
+optisches hilfs mittel für analyse (beispiel c): 
+
+#include <stdio.h>
+#include <string.h>
+
+// Struktur für ein erkanntes Molekular-Protein (Block)
+typedef struct {
+    int start_punkt;   // z.B. 12
+    int loop_start;    // z.B. 23
+    int loop_ende;     // z.B. 42
+    int end_punkt;     // z.B. 21
+    int wiederholungen;
+} MolekularBlock;
+
+// 1. Erkennungs-Logik (prüft auf deine Symbole)
+int erkenne_block_symbol(const char *zeile) {
+    if (strstr(zeile, "¢!") != NULL) {
+        return 1; // Block-Anker erkannt
+    }
+    if (strstr(zeile, "»—|") != NULL && strstr(zeile, "|@") != NULL) {
+        return 12; // Kopf-Anschluss (12) erkannt
+    }
+    if (strstr(zeile, "@|") != NULL && strstr(zeile, "|@") != NULL) {
+        return 23; // Erweiterungs-Segment (23/42) erkannt
+    }
+    if (strstr(zeile, "@|") != NULL && strstr(zeile, "|—«««") != NULL) {
+        return 21; // Fuß-Ende (21) erkannt
+    }
+    return 0; // Unbekannt / Leerzeile
+}
+
+// 2. Schalt-Logik (deine State Machine)
+void schalte_block(MolekularBlock block) {
+    int zustand = block.start_punkt; // Start bei 12
+    int zaehler = 0;
+
+    while (zustand != block.end_punkt) {
+        if (zustand == 12) {
+            printf("[12] Posifix Kopf-Anschluss aktiv\n");
+            zustand = block.loop_start; // Weiter zu 23
+        } 
+        else if (zustand == 23) {
+            printf("[23] Erweiterung wird geschaltet (Durchlauf %d)\n", zaehler + 1);
+            zustand = block.loop_ende; // Weiter zu 42
+        } 
+        else if (zustand == 42) {
+            zaehler++;
+            if (zaehler < block.wiederholungen) {
+                printf("[42] Z-Bruch -> Jump zurück zu 23\n");
+                zustand = block.loop_start;
+            } else {
+                printf("[42] Erweiterung fertig -> Weiter zu 21\n");
+                zustand = block.end_punkt;
+            }
+        }
+    }
+    printf("[21] Generelles Block-Ende erreicht.\n");
+}
+
+int main(void) {
+    // Beispielzeilen aus deinem Kritzel-Bereich
+    const char *mcs_code[] = {
+        "¢!",
+        "»—|    |@",
+        " @|    |@",
+        " @|    |—«««~:  :~«"
+    };
+
+    // Zeilen durchgehen und Symbole prüfen
+    for (int i = 0; i < 4; i++) {
+        int typ = erkenne_block_symbol(mcs_code[i]);
+        printf("Zeile %d erkannt als Typ: %d\n", i + 1, typ);
+    }
+
+    printf("\n--- Starte Schaltung ---\n");
+    MolekularBlock mein_block = {12, 23, 42, 21, 2};
+    schalte_block(mein_block);
+
+    return 0;
+}
