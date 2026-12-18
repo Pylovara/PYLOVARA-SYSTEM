@@ -274,10 +274,10 @@ Funktion schalte_block ab.
  -  = setzt einen Wert <-- alu 
 
  -  int i = 0; i < 4; i++ | kompakte schleife 
- -  i platz halter für etwas
+ -  i platz halter für etwas , also platzhalter logik 
  -  ; zeile bruch operator 
- -  i++ platzhalter für etwas
- -
+ -  i++ platzhalter für etwas , also platzhalter logik 
+ - int typ = ... (Speicherfächer) | also nitrox feed
 
 
 
