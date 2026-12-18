@@ -9,6 +9,15 @@
    42    21
    @|    |—
 
+ AUSFÜHRUNG 12 23 42 23 42 21
+
+ AUSFÜRHUNGS LOGIK :
+ POSIFIX 12, ERWEITERUNG 23, ERWEITERUNGS-Z-BRUCH 42, ERWEITERUNG 23, 
+ ERWEITERUNGS-Z-BRUCH 42, ENDE 21
+
+ SPEZIELL : 
+
+ 23 42 - \ logik ersetzen davor jump to point 23, ende 42 - loop
 
 ################################################################################
 
