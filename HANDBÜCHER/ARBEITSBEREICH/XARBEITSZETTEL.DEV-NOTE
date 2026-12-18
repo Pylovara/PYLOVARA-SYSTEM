@@ -41,269 +41,17 @@
 ###====================================|====================================###
 #==================# TAGES NARICHT SEKTION 
 
- ich hab mal beide faktoren erstmal vorgemerkt aktionsdraht selbst , wobei 
- ich damals schon bei der reihenfolge die variante am schnellsten fand . 
+ SO JETZT GEMÜTLICH ... 
 
- syntatisch gesehen macht es keinen sinn das mcd vor den protein zu schieben .. 
- das würde alles zereissen bzw den gesamten code eher breiter ziehen .. 
+ ERSTMAL EIN PAAR LOGISCHE MÖGLICHE VARIANTEN DURCHGEHEN 
+ WAS ALLES MIT EINEM MOL GEHT WAS MIT ZWEI USW .. 
 
- will ich nicht ... designe entscheidung ... punkt .. 
+ ICH WERDE NICHT ALLES AUF EINMAL GLEICH 
+ HIN BEKOMMEN ABER UMSO MEHR MÖGLICHKEITEN 
+ EXISTIEREN , UMSO BESSER IST ES FÜR DEN 
+ SPÄTEREN VERLAUF ... ALLEINE SCHON FÜR MICH .. 
 
- auch wenns anders rum 1 nano sekunde schneller gehen würde aber 
- scheiß der hund drauf ! 
 
- es bleibt verilog tauglich und ist nativ übersetzbar später in fpga 
- und allem anderen ... das ist der kern ! 
-
- ich werde nach der 00-83 in den lizenzen eine vorläufigen punkt einfügen : 
-
- „ private vorarbeit für sich selbst , darf mit fremden sprachen stattfinden 
-   um einen test kernel für mcs zu bauen , der aber local gehalten werden muss 
-   und nirgends hochgeladen werden darf  “
-
- so in die richtung ... oder ich bau selbst einen für die leute 
- die mcs schonmal im vorfeld testen wollen und lernen .. 
-
- auf jedenfall nur einen offiziellen test lern kernel ... 
- nicht mehr oder minder ... nichts anderes .. 
-
- ich hab ja selber 7 test kernel .... irgendwo muss man ja 
- testen ... aber ich bin auch der urheber .. das ist was anderes .. 
-
- aber ich sollte zumindest nach der version , den anderen die möglichkeit geben 
- nicht nur die arbeit zu verfolgen sondern einen dedizierten test kernel 
- für ihre test codes , verwenden zu dürfen .. 
-
- das wäre sinnvoll und richtig ... aber da bin ich vorsichtig ! 
-
- den einmal so ein scheiß teil in die welt gesetzt , bin ich nur noch 
- am anzeige schreiben und strafgelder fordern ... 
-
- und das will ich nicht .... bin nicht nintendo ... 
-
-
- schluss endlich müssen alle auf den tws warten ... 
- die arbeit zieht sich aber das ist der einzige richtige weg und 
- ich bin mir wirklich zu 100% sicher ! 
-
- alles andere wäre zeitverschwendung und drittanbieter lizenzen .. 
- nein ! 
-
- ich bin der hausherr .... nicht microsoft oder apple ... oder ibm .. 
-
- ich ! und ich sage was laufen darf ! 
-
- und das mit gutem grund .... nicht aus egoistischen gründen .. 
-
-
- das ding ist brandt gefährlich ... und ich weis es ... 
- ich bauen ihn 
-
-
- wenn ich den gurus später ans bein pisse , dann will ich das 
- sie genötigt sind sich vor mir mit ihren gesichert hinzustellen .. 
-
- den ich dulde keinen fernkontakt .. 
-
- nur ein echter macher zeigt sich vor dir .. 
-
- der rest ist schall und rauch und propaganda 
-
- nur so kann ich jeden entwickler schützen später .. 
- alles andere wäre juristischer unfug ... 
-
- und mir sagt keine von de leyen was ich zu tun habe ! 
-
- wer sich jünger wär sie mein hausmädchen das im keller schlafen darf . 
-
-
-
- sooo okey ... mehr kann ich auch nicht aufsetzen , das wäre dann wieder 20 mal 
- nach arbeit im mcs lexikon ... 
-
-
- ich würde sage ich machs mir jetzt gemütlich mit kerzen musik und kaffe ... 
-
- vielleicht nochmal kurz tankstelle .... bissel grass hab ich noch .. passt .. 
-
-
- dann heißt es comboplus wabe designen ... protein durch schauen und hochziehen .. 
-
- das wäre wichtig .... das mprotein folg danach ... dann kann ich auch den transaktionsrahmen 
- beenden dann wäre 001 und 002 fertig ... von dort aus lässt es sich leichter vor arbeiten .. 
-
- danach ist es leichter ... bis zum punkt sentiatoren ... da dann wieder etwas grübeln .. 
-
- SO ... LANGE UND ZWAR LANGE DARÜBER NACHGEDACHT UND VERDAMMTE SCHEIẞE , DEN SWEET 
- SPOT GEFUNDEN ! 
-
- das lässt die waben länge nicht explodieren und zudem sorgt sie für die 
- nötige sicherheit innerhalb der syntax - fehler sind damit aussichtlos nicht 
- ausführbar ! 
-
- da wird jetzt im 00-84 noch ein einziger punkt folgen den ich absichtlich 
- nicht rein geschrieben habe , den sonnst lassen sich die pontifex mit boxis 
- verwenden und genau das soll noch nicht passieren ! 
-
- zumindest nicht mit dem original .. 
-
- die meisten werden nicht verstehen wie sie das unerlaubt nachbauen können 
- aber das ist auch so in ordnung , nur der original kernel ist rechtlich auf der 
- erlaubten liste für mcs . 
-
- aber ich denke ich werde bewusst in dieser sektion , keine waben zwischen 
- startwabe und comboplus einbauen , die bsk pist reicht voll und ganz aus 
- weil so oder so alle startwabe noch ihre logiken für die einheiten bekommen . 
-
- und nach der cp brauch es nichts mehr ... im besten falle nur noch 
- die endwabe .... die cp ist so gut .. das es keine weiteren waben benötigt . 
-
- der rest wäre so oder so dann in mcs selbst und oder noch honigtropfen 
- oder eine spezielle sorte der tropfen , die punktuell nach implementiert 
- werden können ... 
-
- dazu werde ich im kopf schonmal vormerken daas ich variable zusatz bausteine 
- entwickel , nach dem eine tws komponenten struktur erstellt wurde . 
-
- macht am meisten sinn . 
-
- da jede wabe einmalig ist in seiner kennung selbst, ist jede wabe für 
- sich genommen eine eigenständige instanz . 
-
- ich muss später ( viel später ) nur darauf achten das wenn ich waben typen 
- per bit einordne ... also datentypen . das die bitbreite stimmt . 
-
-
-
- DAS IST DAS ERSTE MAL DAS ICH SAGEN KANN : 
-
- DER TWS HAT AB DER 00-83 EIN WIRKLICH GUTES EIGENES LEXIKON ! 
- DAS HATTE IN DER GESAMMTEN ARBEIT NICHT MAL DIE KLASSENVERSION DES SYSTEMS 
- DAVOR ... JA GUT DOCH ... ABER NICHT IN DEM UMFANG  .. 
-
- UMSO ÖFTER ICH DRÜBER SCHAUE UMSO BESSER WIRDS ... 
-
- ÜBER DIE SCHREIBWEISE KANN MAN SICH STREITEN ABER WENN MAN MAL MEINE SCHREIBWEISE 
- EINIGERMAẞEN IM REDE FLUSS VERSTANDEN HAT , WIRD DAS KEIN GROẞES PROBLEM SEIN .. 
-
- DIE MINIMALEN RECHTSCHREIB FEHLERCHEN , SIND IN DEM BEZUG TRIVIAL .. 
- ICH SCHREIB SO ODER SO DAS SELBE WORT MEIST IN 300 FACHER AUSFERTIGUNG 
- WOBEI 1/3 DANN RICHIG SIND UND IN GEDANKEN GESCHRIEBEN 2)3 FALSCH SIND .. 
-
- ANZEIGE IST RAUS ! LACH 
-
-
- gut ... logik ging schnell ... kopf auf cirka 95% leistung .. 
-
- aber ... ich brauch kaaaaffeeeeeeeeeee , verdammte scheiße ! 
- also kaffe kochen ... noch paar neue kerchen .. 
-
- dann mal die elven realm sounds ... gut für die konzetration .. 
-
- dann noch einen kleinen jiont ... jammjam ... 
-
- danach 32 und 28 waben bildungs prozess .. 
-
- identischer aufbau mit der mulekular erweiterung .. 
- 
- ich hab dank des skin wechsels des proteins von —[] zu —||—
- die viereck klammern immer noch frei ... 
-
- extremes gold .... bloss nicht verbauen ... ich kann sie 
- für was besseres gebrauchen ... weiss zwar noch nicht für was 
- aber das kommt automatisch ... spätestens in den nöächsten ausgaben .. 
-
-
- so kaffe ... 
-
- ALLES ZURECHT GELEGT , ICH GEH DEN WEG DAS ICH DIE STEUERLOGIK AUS DEN 
- VERKRITZELTEN PROGRAMMIERSPRACHEN WIE C \* ANALYSIERE 
- UND SIE IN DEN MOLEKULARTOR EINBAUE .. 
-
- DEN ALLGEMEINEN DAVOR HIN JUMPER KOMMT DA NICHT REIN.. 
-
- ABER DEN SCHROTT AUS C Z.B \/ <-- DEREN LOGIK GEHT RAUS .. 
- DAS GEHT VIEL NATIVER UND OHNE EXTRA FETZ .. 
-
-
-
- seit dem die mir wirklich nach 38 pure versklavun wirklich den letzten spaß 
- an allem geraubt haben und ich bis zu weißglut hochkoche wenn ich nur an deren 
- bullshit architekturen denke oder deren dummbabblerreien .. 
-
- sehe ich das hier als neuen kampfsport .. 
-
- damals hab ioch aus spaß jeden gegner am mic bis auf die urahnen seines 
- urstammes von deren blutbahn beleidigt, nur um zu sehen ob der gegenüber 
- den rap codex kennt und ruhig bleibt ... 
-
- seit dem mir sogar die lust an musik geklaut worden ist wegen verhurten 
- 3 sekunden generatoren ... nach dem ich schon kein bock mehr hatte 
- wegen autotune schlampen gedöns .. 
-
- zerreiss ich jetzt die die dafür verantwortlich sind das ich nicht mal 
- meiner seelischen liebe mehr nach gehen kann ! 
-
- dann noch die scheiß game diktate aller riotgames aosp sperren oder 
- so dumm scheiß wie die drecks internet anbieter und dann die bodenloseste 
- frechheit was technik kosten soll ... 
-
- sehe ich jetzt die konzerne als meine opfer ! 
-
- mit dem babba legen die sich nie wieder an und ich schwöre bei 
- meinem ahnen stamm : sie werden vor mir kniehend nach gnade flehen !!! 
-
- dieses abgefuckter drecks pack ! 
-
- meine wut ist der antrioeb ...,. 
-
- kein kind auf diesem planeten wird in zukunft mehr von deren 
- gehirndünnschiss belässtigt !!! 
-
- ich nehme alle auf die denen den mittelfinger zeigen wollen 
-
- und ich gehe über leichen !!! 
-
- ich fresse billgates im seinem schlafzimmer , wenn er dumm muckt !!! 
-
- und kein coe des erdballs braquch sich einbilden das ich nicht 
- irgendwann vor seinem bett stehen werde wenn er meint 
- das system hinterfotzig zu koorupieren !!! 
-
- ich bin kein sklave !!! und alle anderen auch nicht !!! 
-
- diese missgeburten werden jetzt die bekannschaft mit bandino machen 
-
- der ungelehrte hochbegabte , der ssein leben lang auf sowas geschissen hat !! 
-
- und ich führe den kgw mit zwang ein !! 
-
- wenn der adel rum piensen will , sind sie jetzt beim falschen mutterficker 
- angekommen !! 
-
- und die brauchen sich nichts einbilden : ich lernen sschnell ! 
-
- wenn ich will , alles ! 
-
-
- na gut ... jetzt wirds deutlich ... 
-
- automative sachlagen für etwas das fehlerbeahftet am falschen ort zu lecks 
- oder fehlerhaften sprüngen führen kann .. 
-
- das heißt ich muss sie selber machen ... 
-
- ich hol mir nur die pest ins system wenn ich das die hardware alleine 
- bewerkstelligen lasse ... die dinge sind so scheiße gebaut das die nicht mal 
- ordentlich block für block auf high speed abarbeiten können .. 
-
- das wie russisch roulett .. 
-
- ne ... dann mach ich mir mal gedanken ... 
-
- ich brauch meinen eigenen block erkennungs system .. 
-
- SO ... JETZT ZWEI HÜPSCHE ZEICHEN SUCHEN DAFÜR .. 
 
 
 
@@ -357,16 +105,6 @@
       @|": AND ONE TASTEBRIDGE PLEASE :"|—«««~: DRUCK MONITOR :~«
  !¢
 
-
-
-
-
-
-
-
-
-
-
 #### merken wegen später 
 
 Wichtiger Hinweis für C: 
@@ -381,6 +119,13 @@ als einzelne char-Buchstaben.
  ich dulde maximal 2 byte .. 
 
  auslagern und verilog vergleiche analysieren .. 
+
+ LIZENZ ANPASSUNG NACH BEENDIGUNG : 
+
+  „ private vorarbeit für sich selbst , darf mit fremden sprachen stattfinden 
+   um einen test kernel für mcs zu bauen , der aber local gehalten werden muss 
+   und nirgends hochgeladen werden darf  “
+
 
 ###====================================|====================================###
 ###====================================|====================================###
