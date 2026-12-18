@@ -314,10 +314,15 @@ Funktion schalte_block ab.
  in die mcs-bibliothek geschrieben , da das nichts im tws 
  zu suchen hat in der form zumindest . 
 
- 
 
 
 
+ hier wird auch nur per schleife und variable der endpunkt für c bestimmt : 
+
+     while (zustand                      != block.end_punkt) 
+     schleife ↑ präfix operator          ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ verkitzelte variable 
+                                        {
+        if (zustand == 12) 
 
 
 
