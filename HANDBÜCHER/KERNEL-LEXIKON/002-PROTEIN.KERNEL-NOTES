@@ -707,15 +707,14 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠔⠌ Ξ ⠆⡐⠌⢄
  AXIOM ¡ ⠆⡐⠒⠔ Ξ ⠆⡐⠌⢈
 --------------------------------------------------------------------------------
+ # AXIOMBAUM
+ AXIOMBAUM ⠆⡐⠌⢐ AXIOMBAUM
 
-
-
-
- # AXIOM | PLATZIERUNGS-LOGIK 
- AXIOM ¡ 𖭰RA⮡ZO⮠RA𖭱 Ξ ZW
- AXIOM ¡ 𖭰RA⮡ZOꔀZOꔀZO⮠RA𖭱 Ξ ZW
- AXIOM ¡ 𖭰RA⮡ZOꔀZOꔀZOꔀZOꔀZO⮠RA𖭱 Ξ ZW
- AXIOM ¡ 𖭰RA⮡ZOꔀZOꔀZOꔀZOꔀZOꔀZOꔀZO⮠RA𖭱 Ξ ZW
+ # AXIOMBAUM | PLATZIERUNGS-LOGIK  
+ AXIOMBAUM ¡ 
+ AXIOMBAUM ¡ 
+ AXIOMBAUM ¡ 
+ AXIOMBAUM ¡ 
 
 
 
