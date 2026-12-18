@@ -561,6 +561,127 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # AXIOM | BEDINGUNGSSCHALTUNG BIS SG 
 
  # PONTIFEX
+ # UND
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ SG 
+ # ODER 
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ SG 
+ # TRENN
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠊ ⠆⡠⢂⠅ ⠆⡠⠰⢠ ⠆⡠⠰⡄ Ξ SG 
+ # GLEICH
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠨ ⠆⡠⢁⠤ ⠆⡠⠰⠃ ⠆⡠⠨⡈ Ξ SG 
+ # BIND 
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢂⢐ ⠆⡠⡐⢈ ⠆⡠⠨⠉ ⠆⡠⠤⢂ Ξ SG  
+
+ # BOXIS 
+ # TEXT
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ SG 
+ # ALU
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ SG 
+ # SYSCALL
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ SG 
+ # ABI
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ SG 
+ # FUNKTION
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG 
+ # MCD
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ SG 
+ # PFAD
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ SG 
+ # NET
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ SG 
+ # OPCODE
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ SG 
+ # MACODE
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
+ # UEFI
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ SG 
+ # UTF
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ SG 
+ # STROM
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ SG 
+ # SHELL
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ SG 
+ # RAM
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠃ ⠆⢂⠑⡐ ⠆⢁⡈⠊ ⠆⡐⢐⠰ ⠆⡐⢠⠑ Ξ SG 
+ # KOORDI
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⢄ ⠆⢂⠌⡐ ⠆⢁⡄⢈ ⠆⡐⢈⡁ ⠆⡐⢈⠌ Ξ SG 
+ # EINGABE
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⠔ ⠆⢂⠊⡐ ⠆⢁⡄⠰ ⠆⡐⢄⡄ ⠆⡐⢄⠡ Ξ SG 
+ # TWS
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ SG  
+
+ # AXIOM | HOLE RAM EINHEIT 
+ # PROTEIN
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ # PONTIFEX
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ # BOXIS
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ RA ⍠ RA
+
+ # EINHEIT | RAM 
+ EINHEIT RA —| PIST-PROTEINS
+ EINHEIT RA |— PIST-PROTEINE
+ EINHEIT RA |&| POFK-UNDSE
+ EINHEIT RA |?| POFK-ODERSE
+ EINHEIT RA |!| POFK-TRENNSE
+ EINHEIT RA |=| POFK-GLEICHSE
+ EINHEIT RA |;| POFK-BINDSE
+ EINHEIT RA ": ^ :" BXCB-TEXTSIE
+ EINHEIT RA ×: ^ :× BXCB-ALUSIE
+ EINHEIT RA ,: ^ :, BXCB-SYSCALLSIE
+ EINHEIT RA Ħ: ^ :Ħ BXCB-ABISIE
+ EINHEIT RA ¥: ^ :¥ BXCB-FUNKTIONSIE
+ EINHEIT RA ~: ^ :~ BXCB-MCDSIE
+ EINHEIT RA $: ^ :$ BXCB-PFADSIE
+ EINHEIT RA §: ^ :§ BXCB-NETSIE
+ EINHEIT RA º: ^ :º BXCB-OPCODESIE
+ EINHEIT RA ſ: ^ :ſ BXCB-MACODESIE
+ EINHEIT RA ¿: ^ :¿ BXCB-UEFISIE
+ EINHEIT RA Ŧ: ^ :Ŧ BXCB-UTFSIE
+ EINHEIT RA Ŋ: ^ :Ŋ BXCB-STROMSIE
+ EINHEIT RA ': ^ :' BXCB-SHELLSIE
+ EINHEIT RA #: ^ :# BXCB-RAMSIE 
+ EINHEIT RA ĸ: ^ :ĸ BXCB-KOORDISIE
+ EINHEIT RA &: ^ :& BXCB-EINGABESIE
+ EINHEIT RA Æ: ^ :Æ BXCB-TWSSIE
+
+
+
+
+
+
+
+
+
+
+
+
+
+ # AXIOM | BEDINGUNGSSCHALTUNG BIS SG 
+
+ # PONTIFEX
  AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
  AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
  AXIOM ¡ LI ⧖⧖ MK ⑅ HT ST EG CB ED Ξ SG
