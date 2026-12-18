@@ -562,7 +562,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # PONTIFEX
  # UND
- AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ ⠆⡐⠔⠅ 
  # ODER 
  AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ SG 
  # TRENN
@@ -612,8 +612,10 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # AXIOM | HOLE RAM EINHEIT 
  # PROTEIN
- AXIOM ¡ ⠆⡐⠰⠉ ⍠ ⠆⡐⠔⣀
- AXIOM ¡ ⠆⡐⠰⠊ ⍠ ⠆⡐⠘⠃
+ AXIOM ¡ ⠆⡐⠨⡁ ⍠ ⠆⡐⠔⠉
+ AXIOM ¡ ⠆⡐⠨⡂ ⍠ ⠆⡐⠔⠊
+ AXIOM ¡ ⠆⡐⠨⡄ ⍠ ⠆⡐⠔⠌
+ AXIOM ¡ ⠆⡐⠨⡈ ⍠ ⠆⡐⠒⠔
  # PONTIFEX
  AXIOM ¡ ⠆⡠⡄⠑ ⍠ ⠆⡐⠘⠅
  AXIOM ¡ ⠆⡠⡁⠘ ⍠ ⠆⡐⠘⠉
@@ -641,8 +643,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⢂⠨ ⍠ ⠆⡐⠔⠃
 
  # EINHEIT | RAM 
- EINHEIT ⠆⡐⠔⣀ —| PIST-PROTEINS
- EINHEIT ⠆⡐⠘⠃ |— PIST-PROTEINE
+ EINHEIT ⠆⡐⠔⠉ —| PIST-MPROTEINS
+ EINHEIT ⠆⡐⠔⠊ |— PIST-MPROTEINE
+ EINHEIT ⠆⡐⠔⠌ @| PIST-MPROTEINSM
+ EINHEIT ⠆⡐⠒⠔ |@ PIST-MPROTEINEM
+
  EINHEIT ⠆⡐⠘⠅ |&| POFK-UNDSE
  EINHEIT ⠆⡐⠘⠉ |?| POFK-ODERSE
  EINHEIT ⠆⡐⠘⠊ |!| POFK-TRENNSE
@@ -673,6 +678,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ SG ⭄ RA Ξ ZO
  AXIOM ¡ SG ⭄ RA Ξ ZO
  AXIOM ¡ SG ⭄ RA Ξ ZO
+
  AXIOM ¡ SG ⭄ RA Ξ ZO
  AXIOM ¡ SG ⭄ RA Ξ ZO
  AXIOM ¡ SG ⭄ RA Ξ ZO
