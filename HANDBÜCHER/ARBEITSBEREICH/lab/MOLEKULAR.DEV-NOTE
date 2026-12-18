@@ -309,7 +309,12 @@ Funktion schalte_block ab.
  - 2 operatoren für erkennen und zeile weiter jumpen 
    mit speicher behalten des gelesenen . 
 
-   
+
+ - i platzhalter unbeachtet lassen , wird später in purem mcs 
+ in die mcs-bibliothek geschrieben , da das nichts im tws 
+ zu suchen hat in der form zumindest . 
+
+ 
 
 
 
