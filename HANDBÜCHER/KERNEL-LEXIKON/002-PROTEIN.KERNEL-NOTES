@@ -576,11 +576,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # TEXT
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ ⠆⡐⠒⡄ 
  # ALU
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ ⠆⡐⠒⡈ 
  # SYSCALL
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢈⠨ ⠆⢂⢈⠑ ⠆⢁⣀⢐ ⠆⢁⠨⡁ ⠆⢁⠨⠌ Ξ ⠆⡐⠒⡠ 
  # ABI
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ ⠆⡐⠑⢂ 
  # FUNKTION
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG 
  # MCD
@@ -681,9 +681,9 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠒⡂ ⭄ ⠆⡐⠔⠒ Ξ ⠆⡐⠒⠡
 
  AXIOM ¡ ⠆⡐⠒⡄ ⭄ ⠆⡐⠔⠘ Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⡈ ⭄ ⠆⡐⠔⠡ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⡠ ⭄ ⠆⡐⠔⠢ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⢂ ⭄ ⠆⡐⠔⠤ Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
