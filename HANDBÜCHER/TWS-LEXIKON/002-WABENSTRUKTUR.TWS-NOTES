@@ -308,6 +308,17 @@
 
 ###====================================|====================================###
 
+ KOMPONENTE-BAUEN
+ ————————————————
+
+ DIES IST DER DIREKTE VERBINDUNGS WEG IN DER EINFACHSTEN FORM FÜR RAM EINHEITEN 
+ DIE VERBUNDEN WERDEN MÜSSEN. 
+
+ SIE IST KEINE SETZUNG-LOGIK SONDERN DER DIREKTES WEG FÜR DAS VERBINDEN VON 
+ EINZELTEILEN.
+
+###====================================|====================================###
+
  AWD 
  ———
 
@@ -320,6 +331,7 @@
  PLATZ FINDEN KANN ABER ANDERS BENANNT WIRD.
 
 ###=========================GENERAL-ZUSATZ-INFOS============================###
+
  KOMPAKTE-WABEN-PFADE 
  ————————————————————
 
