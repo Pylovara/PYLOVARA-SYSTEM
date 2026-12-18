@@ -698,15 +698,15 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠑⠘ ⭄ ⠆⡐⠒⢠ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠑⠡ ⭄ ⠆⡐⠒⣀ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠑⠢ ⭄ ⠆⡐⠔⠃ Ξ ⠆⡐⠒⠢
---------------------------------------------------------------------------------
 
  # AXIOMOPERATOREN | HOLEN UND ANKERN
- !!!! AX OP
+ B-START ⠆⡐⠌⢄ 𓀨
+ A-BEHALTE ⠆⡐⠌⢈ 𓁉
 
  # AXIOMPROGRAMMIERUNG | TWS-LEXIKON 03 BINDUNG
- AXIOM ¡ RA Ξ AX
-
- !-
+ AXIOM ¡ ⠆⡐⠔⠌ Ξ ⠆⡐⠌⢄
+ AXIOM ¡ ⠆⡐⠒⠔ Ξ ⠆⡐⠌⢈
+--------------------------------------------------------------------------------
 
 
 
