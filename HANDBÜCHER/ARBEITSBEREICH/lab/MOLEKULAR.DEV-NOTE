@@ -210,3 +210,37 @@ int main(void) {
 
     return 0;
 }
+
+All diese markierten Zeichen sind Steuer- und Strukturwerkzeuge für den Compiler – 
+ohne sie wüsste die Hardware nicht, was sie rechnen, wo sie etwas speichern oder 
+wohin sie springen soll.
+Die CPU läuft nämlich nur blind geradeaus. Deine markierten Stellen geben ihr 
+überhaupt erst die Weichen, den Speicherplatz und die Daten in die Hand.
+
+
+
+ beobachtung : 
+
+ das heißt ich lass mir jetzt die makieren stellen auflisten und was sie ganz genau 
+ tun , dann weis ich was die hinter den bullshit verstecken und kann 
+ es sauber ummünzen .. 
+
+ dadurch dann das mprotein bauen und somit den rest von dem gekritzel entfernen . 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
