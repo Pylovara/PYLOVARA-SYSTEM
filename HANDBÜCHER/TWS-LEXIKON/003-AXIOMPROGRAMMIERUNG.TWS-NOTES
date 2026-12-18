@@ -114,8 +114,8 @@
  ⥱  = FREMDE-SYSTEM-BEIGABEN ZU 
 
 ### KONTROLLFLUSS | EXTRA ( EXPLIZIT FÜR MPROTEIN )
- ?   = START | BEGINNE EINLESEN 
- ?   = BEHALTE | EINGELESENES BEHALTEN , NÄCHSTE ZEILE  
+ 𓀨   = START | BEGINNE EINLESEN 
+ 𓁉   = BEHALTE | EINGELESENES BEHALTEN , NÄCHSTE ZEILE  
 ( LASS DIE PROTEINE NOCH RAUS , WIRD SPÄTER NATIV IN DEN STARWABEN VERBAUT )
 
 ### BEDINGUNGS-LOGIKEN (LINKS RECHTS | KLAMMER LOGIK)
@@ -195,7 +195,6 @@
  U+2D4C	E2 B5 8C	ⵌ
  U+2D46	E2 B5 86	ⵆ
  U+3400	E3 90 80	㐀
- U+A500	EA 94 80	ꔀ
 
  RÜCKLAGE : 
  U+A708	EA 9C 88	꜈
@@ -261,6 +260,20 @@
  U+10131	F0 90 84 B1	𐄱	Aegean Number Seventy Thousand
  U+10132	F0 90 84 B2	𐄲	Aegean Number Eighty Thousand
  U+10133	F0 90 84 B3	𐄳	Aegean Number Ninety Thousand
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
 
 ###=========================ASSEMBLER-PROGRAMMIERUNG========================###
 ###================================ENDPUNKT=================================###
