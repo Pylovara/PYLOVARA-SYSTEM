@@ -574,7 +574,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # BOXIS 
  # TEXT
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⣀⠊ ⠆⢂⢠⢄ ⠆⢂⠅⢄ ⠆⢁⡁⠔ ⠆⢁⡁⠊ Ξ ⠆⡐⠒⡄ 
  # ALU
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢐⢁ ⠆⢂⢐⠰ ⠆⢂⠅⠊ ⠆⢁⠰⠤ ⠆⢁⠰⠅ Ξ SG 
  # SYSCALL
@@ -680,7 +680,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠒⠰ ⭄ ⠆⡐⠔⠑ Ξ ⠆⡐⠒⠡
  AXIOM ¡ ⠆⡐⠒⡂ ⭄ ⠆⡐⠔⠒ Ξ ⠆⡐⠒⠡
 
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⡄ ⭄ ⠆⡐⠔⠘ Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
