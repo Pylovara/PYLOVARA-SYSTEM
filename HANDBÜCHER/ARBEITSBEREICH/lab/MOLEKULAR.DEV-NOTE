@@ -270,12 +270,18 @@ Funktion schalte_block ab.
  - strstr | ist eine fertige Such-Funktion  
 
  - != NULL | Wenn etwas gefunden wurde (nicht Nichts), dann mach weiter
+   ↑↑ 
+   übernahme als eigener operator . 
+
 
  -  = setzt einen Wert <-- alu 
 
  -  int i = 0; i < 4; i++ | kompakte schleife 
  -  i platz halter für etwas , also platzhalter logik 
  -  ; zeile bruch operator 
+    ↑ 
+    eigener operator daraus machen 
+
  -  i++ platzhalter für etwas , also platzhalter logik 
  - int typ = ... (Speicherfächer) | also nitrox feed
 
