@@ -600,15 +600,15 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # STROM
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ ⠆⡐⠒⠊ 
  # SHELL
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ ⠆⡐⠒⠌ 
  # RAM
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠃ ⠆⢂⠑⡐ ⠆⢁⡈⠊ ⠆⡐⢐⠰ ⠆⡐⢠⠑ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠃ ⠆⢂⠑⡐ ⠆⢁⡈⠊ ⠆⡐⢐⠰ ⠆⡐⢠⠑ Ξ ⠆⡐⠒⠑ 
  # KOORDI
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⢄ ⠆⢂⠌⡐ ⠆⢁⡄⢈ ⠆⡐⢈⡁ ⠆⡐⢈⠌ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⢄ ⠆⢂⠌⡐ ⠆⢁⡄⢈ ⠆⡐⢈⡁ ⠆⡐⢈⠌ Ξ ⠆⡐⠑⠘ 
  # EINGABE
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⠔ ⠆⢂⠊⡐ ⠆⢁⡄⠰ ⠆⡐⢄⡄ ⠆⡐⢄⠡ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠒⠔ ⠆⢂⠊⡐ ⠆⢁⡄⠰ ⠆⡐⢄⡄ ⠆⡐⢄⠡ Ξ ⠆⡐⠑⠡ 
  # TWS
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ SG  
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠔⠤ ⠆⢂⠉⡐ ⠆⢁⡂⠘ ⠆⡐⢂⣀ ⠆⡐⢁⡠ Ξ ⠆⡐⠑⠢  
 
  # AXIOM | HOLE RAM EINHEIT 
  # PROTEIN
@@ -693,11 +693,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠒⠅ ⭄ ⠆⡐⠒⢁ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠒⠉ ⭄ ⠆⡐⠒⢂ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠒⠊ ⭄ ⠆⡐⠒⢄ Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⠌ ⭄ ⠆⡐⠒⢈ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⠑ ⭄ ⠆⡐⠒⢐ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⠘ ⭄ ⠆⡐⠒⢠ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⠡ ⭄ ⠆⡐⠒⣀ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⠢ ⭄ ⠆⡐⠔⠃ Ξ ⠆⡐⠒⠢
 --------------------------------------------------------------------------------
 
  # AXIOMOPERATOREN | HOLEN UND ANKERN
