@@ -227,10 +227,41 @@ Die CPU läuft nämlich nur blind geradeaus. Deine markierten Stellen geben ihr
 
  dadurch dann das mprotein bauen und somit den rest von dem gekritzel entfernen . 
 
- 
 
 
 
+
+. Die Weichen & Schleifen (Ablaufsteuerung)
+
+• strstr(...) und != NULL (Der Detektor): strstr ist eine fertige Such-Funktion 
+aus <string.h>. Sie durchsucht zeile nach "¢!". != NULL bedeutet: 
+„Wenn etwas gefunden wurde (nicht Nichts), dann mach weiter.“
+• zustand == 12 (Der Vergleich): Ein einzelnes = setzt einen Wert (x = 5). 
+Zwei Gleichheitszeichen == stellen eine Frage: „Steht in zustand 
+gerade wirklich die 12?“
+• for (int i = 0; i < 4; i++) (Der Automatik-Zähler): Das ist eine kompakte
+ Schleife aus drei Teilen (getrennt durch ;): Starte bei 0 (i = 0), laufe 
+ solange i kleiner als 4 ist (i < 4), und zähle nach jeder Runde 1 dazu (i++).
+
+2. Speicher & Daten (Variablen & Texte)
+
+• int zaehler = 0; und int typ = ... (Speicherfächer): Damit reservierst du 
+ein kleines Fach im Arbeitsspeicher (RAM) für eine ganze Zahl (int) und gibst 
+ihm einen Namen, damit die CPU sich Werte merken kann.
+• " ... " (Anführungszeichen): Alles zwischen doppelten Anführungszeichen 
+behandelt C als reinen Text (Zeichenkette) und versucht nicht, es als 
+C-Befehl auszuführen.
+• %d und i + 1 in printf (Platzhalter): %d ist ein Loch im Text, in das 
+printf beim Ausgeben automatisch das Ergebnis von i + 1 einsetzt.
+
+3. Klammern (Grenzen & Übergaben)
+
+• (mcs_code[i]) (Das Paket an die Funktion): Hier greifst du dir die i-te 
+Zeile aus deiner Liste ([i]) und reichst sie durch die runden Klammern (...) 
+an die Funktion erkenne_block_symbol weiter.
+• } (Das Block-Ende): Geschweifte Klammern { ... } fassen mehrere Befehle zu 
+einem gemeinsamen Kasten zusammen. Die markierte } schließt die komplette 
+Funktion schalte_block ab.
 
 
 
