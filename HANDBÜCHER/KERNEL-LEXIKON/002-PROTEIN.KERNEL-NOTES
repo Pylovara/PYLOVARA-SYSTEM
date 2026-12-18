@@ -376,36 +376,36 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
  notiz : plask sind gerade noch einzelnd , ist nicht falsch , geht aber zusammen.
 --------------------------------------------------------------------------------
  # AXIOM | STOP UND WEITER 
- AXIOM ¡ ⠆⡐⠨⢁ ⦳ NEBIID
+ AXIOM ¡ ⠆⡐⠨⢁ ⦳ ⠆⡐⠘⠑
 
 ###====================================|====================================###
 
-MUTTERWABEN-KATEGORIE MUKA ENDWABE
+MUTTERWABEN-KATEGORIE ⠆⡐⠡⠃ ENDWABE
 
- PROGRAMM-KERN NA #
+ PROGRAMM-KERN ⠆⡐⠡⠅ PROTEIN
 
- WABEN-ID WAID ED
+ WABEN-ID ⠆⡐⠡⠉ ED
 
- BION-NR NR #
+ BION-NR ⠆⡐⠘⠌ 025
 
- BION-ID BIID #
+ BION-ID ⠆⡐⠘⠑ ED025
 
- BSK-KN BSKN #
+ BSK-KN ⠆⡐⠘⠒ PROTEIN
 
- BSK-ID BSID #
+ BSK-ID ⠆⡐⠘⠔ PIED-PROTEIN
 
- BION ## #
+ BION ⠆⡐⠘⠡ PI002MK002HT002ST002CP001ED025
 
- BSK ## #
+ BSK ⠆⡐⠘⠢ PIMK+PIHT-PROTEIN+PIST-PROTEIN+PICP-PROTEIN+PIED-PROTEIN
 
  # AXIOM | BSK-ID
- AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠡⠉ ⫯ ⠆⡐⠘⠒ Ξ ⠆⡐⠘⠔
 
  # AXIOM | BION-ID
- AXIOM ¡ WAID ⧓ NR Ξ BIID
+ AXIOM ¡ ⠆⡐⠡⠉ ⧓ ⠆⡐⠘⠌ Ξ ⠆⡐⠘⠑
 
  # AXIOM | BEENDEN
- AXIOM ¡ BIID ⦱
+ AXIOM ¡ ⠆⡐⠘⠑ ⦱
 
 ###====================================|====================================###
 ###===========================MOLEKULAR-PROTEIN=============================###

@@ -77,6 +77,10 @@
  R       = RAM EINHEIT
  E       = ENDPUNKT
  M       = MOLEKÜL
+ 1       = ANZAHL
+ 2       = ANZAHL
+ 3       = ANZAHL
+ 4       = ANZAHL
 
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
 ###================================ENDPUNKT=================================###
