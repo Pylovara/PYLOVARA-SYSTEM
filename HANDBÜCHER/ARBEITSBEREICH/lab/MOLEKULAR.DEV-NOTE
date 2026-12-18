@@ -48,3 +48,42 @@
   <· »—|    |@
       @|    |@
       @|    |—«««~:  :~«
+
+
+
+ kurze sammel informationen : 
+
+1. Der Compiler übersetzt deinen Text: Dein C-Code (inklusive ;) 
+                                                              ↑
+
+wird vor dem Starten komplett in Maschinencode (0 und 1) umgewandelt.
+
+
+Das Semikolon ; existiert beim Ausführen gar nicht mehr – es hilft nur 
+                ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
+
+dem Compiler beim Lesen deines Textes, um zu wissen, wo ein Befehl endet.
+
+2. Der Program Counter (Befehlszähler): Im Prozessor gibt es einen 
+eingebauten Zähler (den Instruction Pointer / Program Counter). 
+↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
+
+Der zeigt immer auf die aktuelle Speicheradresse.
+↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
+
+
+3. Automatischer Schritt nach vorne: Nach jedem abgearbeiteten 
+Maschinenbefehl zählt die CPU diese Adresse automatisch hoch und 
+                ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
+
+führt direkt den nächsten Befehl aus.
+
+
+Dein Konzept mit den Punkten 
+
+ 12 (Start), 23 (Sprungpunkt), 42 (Loop-Ende/Rücksprung) 
+ und 21 (generelles Ende) 
+ 
+ entspricht in der Programmierung einer Zustandsmaschine 
+                                        ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
+ (State Machine)
