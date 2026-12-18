@@ -382,6 +382,31 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠨⢈ COMBOPLUSWABE
 
 MUTTERWABEN-KATEGORIE MUKA ENDWABE
 
+ PROGRAMM-KERN NA #
+
+ WABEN-ID WAID ED
+
+ BION-NR NR #
+
+ BION-ID BIID #
+
+ BSK-KN BSKN #
+
+ BSK-ID BSID #
+
+ BION ## #
+
+ BSK ## #
+
+ # AXIOM | BSK-ID
+ AXIOM ¡ KEID ⧓ WAID ⫯ BSKN Ξ BSID
+
+ # AXIOM | BION-ID
+ AXIOM ¡ WAID ⧓ NR Ξ BIID
+
+ # AXIOM | BEENDEN
+ AXIOM ¡ BIID ⦱
+
 ###====================================|====================================###
 ###===========================MOLEKULAR-PROTEIN=============================###
 ###====================================|====================================###
