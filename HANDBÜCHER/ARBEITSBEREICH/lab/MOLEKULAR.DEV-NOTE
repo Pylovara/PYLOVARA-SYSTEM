@@ -265,9 +265,11 @@ Funktion schalte_block ab.
 
 
 
+ auflistung : 
 
+ - strstr | ist eine fertige Such-Funktion  
 
-
+ - != NULL | Wenn etwas gefunden wurde (nicht Nichts), dann mach weiter
 
 
 
