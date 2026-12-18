@@ -592,13 +592,13 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # OPCODE
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ ⠆⡐⠑⣀ 
  # MACODE
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ ⠆⡐⠒⠃ 
  # UEFI
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠨⠡ ⠆⢂⠤⢁ ⠆⢁⢂⢠ ⠆⢁⠌⠡ ⠆⢁⠊⢄ Ξ ⠆⡐⠒⠅ 
  # UTF
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠤⡠ ⠆⢂⠤⠊ ⠆⢁⡠⡐ ⠆⢁⠊⠒ ⠆⢁⠉⢠ Ξ ⠆⡐⠒⠉ 
  # STROM
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠢⠊ ⠆⢂⠡⡂ ⠆⢁⡠⠨ ⠆⢁⠉⡄ ⠆⢁⠉⠑ Ξ ⠆⡐⠒⠊ 
  # SHELL
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠘⡈ ⠆⢂⠘⠅ ⠆⢁⡐⠘ ⠆⢁⠅⡂ ⠆⢁⠅⠊ Ξ SG 
  # RAM
@@ -689,10 +689,10 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠑⢐ ⭄ ⠆⡐⠔⡁ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠑⢠ ⭄ ⠆⡐⠔⡂ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠑⣀ ⭄ ⠆⡐⠔⡄ Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⠃ ⭄ ⠆⡐⠔⡈ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⠅ ⭄ ⠆⡐⠒⢁ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⠉ ⭄ ⠆⡐⠒⢂ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠒⠊ ⭄ ⠆⡐⠒⢄ Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
