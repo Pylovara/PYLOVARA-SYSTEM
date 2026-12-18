@@ -323,6 +323,6 @@ Funktion schalte_block ab.
      schleife ↑ präfix operator          ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ verkitzelte variable 
                                         {
         if (zustand == 12) 
-
+        ↑↑ wenn operator mit alu anweisung ... 
 
 
