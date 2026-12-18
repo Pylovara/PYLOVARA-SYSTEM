@@ -274,9 +274,9 @@ Funktion schalte_block ab.
  -  = setzt einen Wert <-- alu 
 
  -  int i = 0; i < 4; i++ | kompakte schleife 
- -  i
- -  ;
- -  i++
+ -  i platz halter für etwas
+ -  ; zeile bruch operator 
+ -  i++ platzhalter für etwas
  -
 
 
