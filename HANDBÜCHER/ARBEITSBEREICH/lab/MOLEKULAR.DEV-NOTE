@@ -326,3 +326,33 @@ Funktion schalte_block ab.
         ↑↑ wenn operator mit alu anweisung ... 
 
 
+
+
+ fazit : 
+
+ wenn ich schlau bin , lass ich den automations prozess der cpu erstmal laufen 
+ und lebe mit der pest auf fremder hardware , kann aber den schuldigen der fehler 
+ jedem entwickler sofort auf dem silbe tablett servieren damit keiner glaubt 
+ es komme vom TWS selbst ! 
+
+ ansonnsten sehe ich viel verkritzelten dünnschiss , auch wenn das wahrscheins sogar 
+ in c gut geschrieben ist .... operatoren teils total unkenntlich .. 
+
+ alles in allem eine mischung von cpu autiomation und speicher zusammenführung 
+ mit zeilen bruch und einlese scan funktion .. 
+
+ und das extrem hässlich .... 
+
+ gut .. 
+
+
+ also kern aufgabe für @| und |@
+
+ @| einlese beginn 
+ |@ speicher behalten und nächste zeile 
+
+ fertig ... 
+
+ alles andere wäre mcs pure ... 
+
+
