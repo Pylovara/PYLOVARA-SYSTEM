@@ -271,7 +271,7 @@ Funktion schalte_block ab.
 
  - != NULL | Wenn etwas gefunden wurde (nicht Nichts), dann mach weiter
 
-
+ -  = setzt einen Wert <-- alu 
 
 
 
