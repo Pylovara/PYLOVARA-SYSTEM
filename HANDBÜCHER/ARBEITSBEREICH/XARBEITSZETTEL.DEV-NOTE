@@ -358,6 +358,30 @@
  !¢
 
 
+
+
+
+
+
+
+
+
+
+#### merken wegen später 
+
+Wichtiger Hinweis für C: 
+Da du Sonderzeichen wie », —, Ø, Ω oder ¢ nutzt, 
+sind das in UTF-8 Mehrbyte-Zeichen 
+(ein Zeichen belegt 2 bis 3 Bytes im Speicher). 
+Du solltest sie in C daher als Zeichenketten 
+(const char*, z. B. "»—|") vergleichen, nicht 
+als einzelne char-Buchstaben.
+
+ lösung suchen , das ist zu inkompetent .. 
+ ich dulde maximal 2 byte .. 
+
+ auslagern und verilog vergleiche analysieren .. 
+
 ###====================================|====================================###
 ###====================================|====================================###
 #==================# ABGEARBEITET 
