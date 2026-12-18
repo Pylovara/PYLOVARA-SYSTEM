@@ -566,11 +566,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # ODER 
  AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ ⠆⡐⠒⠤ 
  # TRENN
- AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠊ ⠆⡠⢂⠅ ⠆⡠⠰⢠ ⠆⡠⠰⡄ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠊ ⠆⡠⢂⠅ ⠆⡠⠰⢠ ⠆⡠⠰⡄ Ξ ⠆⡐⠒⠨ 
  # GLEICH
- AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠨ ⠆⡠⢁⠤ ⠆⡠⠰⠃ ⠆⡠⠨⡈ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠨ ⠆⡠⢁⠤ ⠆⡠⠰⠃ ⠆⡠⠨⡈ Ξ ⠆⡐⠒⠰ 
  # BIND 
- AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢂⢐ ⠆⡠⡐⢈ ⠆⡠⠨⠉ ⠆⡠⠤⢂ Ξ SG  
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢂⢐ ⠆⡠⡐⢈ ⠆⡠⠨⠉ ⠆⡠⠤⢂ Ξ ⠆⡐⠒⡂  
 
  # BOXIS 
  # TEXT
@@ -676,9 +676,9 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG 
  AXIOM ¡ ⠆⡐⠔⠅ ⭄ ⠆⡐⠘⠅ Ξ ⠆⡐⠒⠡
  AXIOM ¡ ⠆⡐⠒⠤ ⭄ ⠆⡐⠘⠉ Ξ ⠆⡐⠒⠡
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
+ AXIOM ¡ ⠆⡐⠒⠨ ⭄ ⠆⡐⠘⠊ Ξ ⠆⡐⠒⠡
+ AXIOM ¡ ⠆⡐⠒⠰ ⭄ ⠆⡐⠔⠑ Ξ ⠆⡐⠒⠡
+ AXIOM ¡ ⠆⡐⠒⡂ ⭄ ⠆⡐⠔⠒ Ξ ⠆⡐⠒⠡
 
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
