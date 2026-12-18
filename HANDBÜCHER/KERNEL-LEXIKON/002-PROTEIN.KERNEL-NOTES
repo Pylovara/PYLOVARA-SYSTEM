@@ -582,15 +582,15 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # ABI
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢄⠑ ⠆⢂⢁⢠ ⠆⢂⠃⢄ ⠆⢁⠤⡠ ⠆⢁⠢⠨ Ξ ⠆⡐⠑⢂ 
  # FUNKTION
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⢁⠊ ⠆⢂⡠⠰ ⠆⢁⣀⠌ ⠆⢁⠢⢄ ⠆⢁⠢⠘ Ξ ⠆⡐⠑⢄ 
  # MCD
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡐⠨ ⠆⢂⡐⢈ ⠆⢁⢠⠅ ⠆⢁⠡⡠ ⠆⢁⠡⠤ Ξ ⠆⡐⠑⢈ 
  # PFAD
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡈⢈ ⠆⢂⡈⠒ ⠆⢁⢐⢂ ⠆⢁⠘⢠ ⠆⢁⠔⡁ Ξ ⠆⡐⠑⢐ 
  # NET
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡄⠑ ⠆⢂⡂⡄ ⠆⢁⢈⡂ ⠆⢁⠔⠒ ⠆⢁⠒⡄ Ξ ⠆⡐⠑⢠ 
  # OPCODE
- AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⡂⠰ ⠆⢂⡁⢠ ⠆⢁⢈⠡ ⠆⢁⠒⠡ ⠆⢁⠑⡐ Ξ ⠆⡐⠑⣀ 
  # MACODE
  AXIOM ¡ ⠆⡐⠔⢐ ⧖⧖ ⠆⢂⣀⠤ ⑅ ⠆⢂⠰⢠ ⠆⢂⠰⠘ ⠆⢁⢂⠰ ⠆⢁⠒⠅ ⠆⢁⠌⢂ Ξ SG 
  # UEFI
@@ -684,11 +684,11 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠒⡈ ⭄ ⠆⡐⠔⠡ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠒⡠ ⭄ ⠆⡐⠔⠢ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠑⢂ ⭄ ⠆⡐⠔⠤ Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⢄ ⭄ ⠆⡐⠔⠨ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⢈ ⭄ ⠆⡐⠔⠰ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⢐ ⭄ ⠆⡐⠔⡁ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⢠ ⭄ ⠆⡐⠔⡂ Ξ ⠆⡐⠒⠢
+ AXIOM ¡ ⠆⡐⠑⣀ ⭄ ⠆⡐⠔⡄ Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠢
