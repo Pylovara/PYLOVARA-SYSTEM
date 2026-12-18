@@ -612,60 +612,60 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # AXIOM | HOLE RAM EINHEIT 
  # PROTEIN
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ ⠆⡐⠰⠉ ⍠ ⠆⡐⠔⣀
+ AXIOM ¡ ⠆⡐⠰⠊ ⍠ ⠆⡐⠘⠃
  # PONTIFEX
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ ⠆⡠⡄⠑ ⍠ ⠆⡐⠘⠅
+ AXIOM ¡ ⠆⡠⡁⠘ ⍠ ⠆⡐⠘⠉
+ AXIOM ¡ ⠆⡠⠰⠢ ⍠ ⠆⡐⠘⠊
+ AXIOM ¡ ⠆⡠⠨⠤ ⍠ ⠆⡐⠔⠑
+ AXIOM ¡ ⠆⡠⠤⡂ ⍠ ⠆⡐⠔⠒
  # BOXIS
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
- AXIOM ¡ RA ⍠ RA
+ AXIOM ¡ ⠆⢁⠰⢄ ⍠ ⠆⡐⠔⠘
+ AXIOM ¡ ⠆⢁⠨⣀ ⍠ ⠆⡐⠔⠡
+ AXIOM ¡ ⠆⢁⠨⠊ ⍠ ⠆⡐⠔⠢
+ AXIOM ¡ ⠆⢁⠤⠑ ⍠ ⠆⡐⠔⠤
+ AXIOM ¡ ⠆⢁⠢⠔ ⍠ ⠆⡐⠔⠨
+ AXIOM ¡ ⠆⢁⠡⠢ ⍠ ⠆⡐⠔⠰
+ AXIOM ¡ ⠆⢁⠘⠨ ⍠ ⠆⡐⠔⡁
+ AXIOM ¡ ⠆⢁⠒⡂ ⍠ ⠆⡐⠔⡂
+ AXIOM ¡ ⠆⢁⠑⡈ ⍠ ⠆⡐⠔⡄
+ AXIOM ¡ ⠆⢁⠌⡠ ⍠ ⠆⡐⠔⡈
+ AXIOM ¡ ⠆⢁⠊⢂ ⍠ ⠆⡐⠒⢁
+ AXIOM ¡ ⠆⢁⠉⢐ ⍠ ⠆⡐⠒⢂
+ AXIOM ¡ ⠆⢁⠅⣀ ⍠ ⠆⡐⠒⢄
+ AXIOM ¡ ⠆⢁⠅⠃ ⍠ ⠆⡐⠒⢈
+ AXIOM ¡ ⠆⡐⢐⠔ ⍠ ⠆⡐⠒⢐
+ AXIOM ¡ ⠆⡐⢈⠊ ⍠ ⠆⡐⠒⢠
+ AXIOM ¡ ⠆⡐⢄⠌ ⍠ ⠆⡐⠒⣀
+ AXIOM ¡ ⠆⡐⢂⠨ ⍠ ⠆⡐⠔⠃
 
  # EINHEIT | RAM 
- EINHEIT RA —| PIST-PROTEINS
- EINHEIT RA |— PIST-PROTEINE
- EINHEIT RA |&| POFK-UNDSE
- EINHEIT RA |?| POFK-ODERSE
- EINHEIT RA |!| POFK-TRENNSE
- EINHEIT RA |=| POFK-GLEICHSE
- EINHEIT RA |;| POFK-BINDSE
- EINHEIT RA ": ^ :" BXCB-TEXTSIE
- EINHEIT RA ×: ^ :× BXCB-ALUSIE
- EINHEIT RA ,: ^ :, BXCB-SYSCALLSIE
- EINHEIT RA Ħ: ^ :Ħ BXCB-ABISIE
- EINHEIT RA ¥: ^ :¥ BXCB-FUNKTIONSIE
- EINHEIT RA ~: ^ :~ BXCB-MCDSIE
- EINHEIT RA $: ^ :$ BXCB-PFADSIE
- EINHEIT RA §: ^ :§ BXCB-NETSIE
- EINHEIT RA º: ^ :º BXCB-OPCODESIE
- EINHEIT RA ſ: ^ :ſ BXCB-MACODESIE
- EINHEIT RA ¿: ^ :¿ BXCB-UEFISIE
- EINHEIT RA Ŧ: ^ :Ŧ BXCB-UTFSIE
- EINHEIT RA Ŋ: ^ :Ŋ BXCB-STROMSIE
- EINHEIT RA ': ^ :' BXCB-SHELLSIE
- EINHEIT RA #: ^ :# BXCB-RAMSIE 
- EINHEIT RA ĸ: ^ :ĸ BXCB-KOORDISIE
- EINHEIT RA &: ^ :& BXCB-EINGABESIE
- EINHEIT RA Æ: ^ :Æ BXCB-TWSSIE
+ EINHEIT ⠆⡐⠔⣀ —| PIST-PROTEINS
+ EINHEIT ⠆⡐⠘⠃ |— PIST-PROTEINE
+ EINHEIT ⠆⡐⠘⠅ |&| POFK-UNDSE
+ EINHEIT ⠆⡐⠘⠉ |?| POFK-ODERSE
+ EINHEIT ⠆⡐⠘⠊ |!| POFK-TRENNSE
+ EINHEIT ⠆⡐⠔⠑ |=| POFK-GLEICHSE
+ EINHEIT ⠆⡐⠔⠒ |;| POFK-BINDSE
+ EINHEIT ⠆⡐⠔⠘ ": ^ :" BXCB-TEXTSIE
+ EINHEIT ⠆⡐⠔⠡ ×: ^ :× BXCB-ALUSIE
+ EINHEIT ⠆⡐⠔⠢ ,: ^ :, BXCB-SYSCALLSIE
+ EINHEIT ⠆⡐⠔⠤ Ħ: ^ :Ħ BXCB-ABISIE
+ EINHEIT ⠆⡐⠔⠨ ¥: ^ :¥ BXCB-FUNKTIONSIE
+ EINHEIT ⠆⡐⠔⠰ ~: ^ :~ BXCB-MCDSIE
+ EINHEIT ⠆⡐⠔⡁ $: ^ :$ BXCB-PFADSIE
+ EINHEIT ⠆⡐⠔⡂ §: ^ :§ BXCB-NETSIE
+ EINHEIT ⠆⡐⠔⡄ º: ^ :º BXCB-OPCODESIE
+ EINHEIT ⠆⡐⠔⡈ ſ: ^ :ſ BXCB-MACODESIE
+ EINHEIT ⠆⡐⠒⢁ ¿: ^ :¿ BXCB-UEFISIE
+ EINHEIT ⠆⡐⠒⢂ Ŧ: ^ :Ŧ BXCB-UTFSIE
+ EINHEIT ⠆⡐⠒⢄ Ŋ: ^ :Ŋ BXCB-STROMSIE
+ EINHEIT ⠆⡐⠒⢈ ': ^ :' BXCB-SHELLSIE
+ EINHEIT ⠆⡐⠒⢐ #: ^ :# BXCB-RAMSIE 
+ EINHEIT ⠆⡐⠒⢠ ĸ: ^ :ĸ BXCB-KOORDISIE
+ EINHEIT ⠆⡐⠒⣀ &: ^ :& BXCB-EINGABESIE
+ EINHEIT ⠆⡐⠔⠃ Æ: ^ :Æ BXCB-TWSSIE
 
  # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG 
  AXIOM ¡ SG ⭄ RA Ξ ZO
