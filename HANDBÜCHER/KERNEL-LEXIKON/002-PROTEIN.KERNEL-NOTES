@@ -564,7 +564,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # UND
  AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢈⠔ ⠆⡠⢂⠔ ⠆⡠⡂⢂ ⠆⡠⡂⠤ Ξ ⠆⡐⠔⠅ 
  # ODER 
- AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ SG 
+ AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⡐ ⠆⡠⢁⡈ ⠆⡠⡁⢈ ⠆⡠⡁⠰ Ξ ⠆⡐⠒⠤ 
  # TRENN
  AXIOM ¡ ⠆⡐⠔⢈ ⧖⧖ ⠆⡠⡐⠑ ⑅ ⠆⡠⢄⠊ ⠆⡠⢂⠅ ⠆⡠⠰⢠ ⠆⡠⠰⡄ Ξ SG 
  # GLEICH
@@ -675,7 +675,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG 
  AXIOM ¡ ⠆⡐⠔⠅ ⭄ ⠆⡐⠘⠅ Ξ ⠆⡐⠒⠡
- AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
+ AXIOM ¡ ⠆⡐⠒⠤ ⭄ ⠆⡐⠘⠉ Ξ ⠆⡐⠒⠡
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
  AXIOM ¡ SG ⭄ RA Ξ ⠆⡐⠒⠡
