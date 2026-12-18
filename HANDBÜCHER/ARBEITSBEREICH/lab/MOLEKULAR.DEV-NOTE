@@ -197,9 +197,12 @@ int main(void) {
     for (int i = 0; i < 4; i++) 
          ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
     {
-        int typ = erkenne_block_symbol(mcs_code[i]);
+        int typ = erkenne_block_symbol(mcs_code[i])
+        ↑↑↑↑↑↑↑                        ↑↑↑↑↑↑↑↑↑↑↑
+        
+        ;
         printf("Zeile %d erkannt als Typ: %d\n", i + 1, typ);
-    }
+    }           ↑↑↑↑↑↑↑↑                  ↑↑↑↑     
 
     printf("\n--- Starte Schaltung ---\n");
     MolekularBlock mein_block = {12, 23, 42, 21, 2};
