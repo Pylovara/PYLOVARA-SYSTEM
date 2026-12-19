@@ -193,6 +193,18 @@
  ( MEHR DAZU AUF SEITE 003 )
 
 ###====================================|====================================###
+ 
+ AXIOMBAUM 
+ —————————
+
+ ER STELLT DIE AXIOM PROGRAMMIERUNGS EBENE AUF MEHERER ZEILEN ZUR VEFÜGUNG, UM 
+ SAUBERE ZUSAMMENHÄNGE ALS GESAMMTER BLOCK ZU ERKENNEN . 
+
+ ANDERSTER ALS DAS AXIOM SELBST.
+
+ ( MEHR DAZU AUF SEITE 003 )
+
+###====================================|====================================###
 
  TASTENCODE
  ——————————
@@ -327,7 +339,25 @@
 
 ###====================================|====================================###
 
- RAM KENNUNG ERNEUERN
+ AXIOMOPERATOREN
+ ———————————————
+
+ DIES HOLT DIE AXIOMPROGRAMMIERUNG IN DEN TWS UND VERKNÜPFT SIE. 
+ DIESER TEIL STEHT IN DER PERMANENTEN ENTWICKLUNG UND SOLL FÜR WEITERE 
+ VERSIONEN DAFÜR SORGE TRAGEN, OPERATOREN AUS DER EIGENEN LOGIK FÜR SPÄTERE 
+ ENTWICKLUNGEN, ZU PRÄZISIEREN. 
+
+###====================================|====================================###
+
+ MASTERWORT 
+ ——————————
+
+ WIRD VERWENDET UM DAS WORT MIT SICH SELBST ZU VERKNÜPFEN UND DIREKT IN 
+ DEN S-ID SPEICHER EINZUPFLEGEN.
+
+###====================================|====================================###
+
+ RAM-KENNUNG-ERNEUERN
  ———————————————————— 
 
  WIRD VERWENDET UM DIE PRÄFIX KENNUNG ZU ERNEUERN FÜR RAM BEZOGENE 
