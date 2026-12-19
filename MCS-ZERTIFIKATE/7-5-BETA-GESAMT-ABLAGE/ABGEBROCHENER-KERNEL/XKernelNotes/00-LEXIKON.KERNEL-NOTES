@@ -1,0 +1,63 @@
+﻿
+ ABGEBROCHENE 00-83 | UNGÜLTIG | NUR FÜR ZERTIFIKAT 
+
+#kernel-nr: lex =================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###=========================PYLOVARA-SYSTEM-LEXIKON=========================###
+ #    PYLOVARA-SYSTEM VERSPRICHT : „ PERFORMANCE IST EIN NATURGESETZT “      #
+###========================ARBEITS-NOTIZ-DEFINITION=========================###
+ #          · KEIN EINTRAG | O KONSOLIDIERT | Ŋ = NOTIERUNGSZUSTAND          #
+ #              + AKTIV  | - NICHT AKTIV  | X = TEIL-VOLLSTÄNDIG             #
+ #                  Æ STRUKTUR ERNEUERT | F = OBSOLET | ! = ZUKUNFT          #
+###===============================KOMPONENTEN===============================###
+ #   NR NOTIZ NAMEN                    | NR NOTIZ NAMEN              源真理   #
+ #:::::::::::::::::::::::::::::::::::::|:::::::::::::::::::::::::::::::::::::#
+ #   01  Æ -  TRANSAKTIONSRAHMEN       | 02  Æ -  PROTEIN                    #
+ #   03  Æ -  PROTON                   | 04  Æ -  TRENNBEFEHL                #
+ #   05  Æ -  BINDUNGSBEFEHL           | 06  Æ -  AKTIONSDRAHT               #
+ #   07  Ŋ -  REX                      | 08  Æ X  ICTUS                      #
+ #   09  Æ -  BOXIS                    | 10  - -  SENTIATOR                  #
+ #   11  Æ -  NITROX                   | 12  Æ -  FEED                       #
+ #   13  - -  SYNAPTOR                 | 14  - -  ZYTRON                     #
+###==============================SYSTEM-ELEMENTE============================###
+ #   30  - -  VATRON                   | 31  - -  RETRON                     #
+ #   32  - -  MCD                      | 33  - -                             #
+###=================================REGISTER================================###
+ #   40  - Ŋ  DATENTYPEN               | 41  - Ŋ  NAVIGATOR                  #
+ #   42  - Ŋ  KKIS                     | 43  - -  DATEITYPEN                 #
+ #   44  - -                           | 45  - -                             #
+ #   46  Æ X  MASTER                   | 47  - -                             #
+###============================WABEN-PROGRAMMIERUNG=========================###
+ #   NR NOTIZ NAMEN                    | NR NOTIZ NAMEN                      #
+ #   50  - -  ABSOLULATOR              | 51  - -  WABINATOR                  #
+ #   52  Æ Ŋ  PIPELINE                 | 53  - !  BIENENKÖNIGIN              #
+ #   54  - !  ARBEITERBIENEN           | 55  - !  WABENIMPULS                #
+###==========IDENTIFIKATION-BERECHTIGUNG-FÜR-ENTWICKLER=====================###
+ #   90  - - IDENTIFIKATION            | 91  - -                             #
+###=================================LIZENZEN================================###
+ #   92   L0-PATTERN_ARITHMETIC_MANDAT               #  #  #     #     #   # #
+ #   93   L1_COREKERNELMANDAT                        #       #    #      #   #
+ #   94   L2_AUTHORRIGHTS                            #   #    #       #      #
+ #   95   L3_COMMERCIALLICENSING                     #    PYLOVARA—SYSTEM©   #
+ #   96   L4_AI_ADMINISTRATIONSMANDATE               #     #   #    #        #
+ #   97   L5_POST_MORTEM-CONTROL                     #  #       #      ⠆⢄⢁⠌  #
+ #   98   L6_IMMUTABLE_CORES_DEFINITION              #     #                 #
+ #   99   LICENZ—MANIFEST.PROTO                      #  #    #    #     #    #
+###===============================VERSIONSDATEN=============================###
+ # SYSTEM ⠆⢄⡠⡈ PNS 2.6.4 PYLOVARA—NETZWERK—SYSTEM                            #
+ # PROGRAMMIERSPRACHE ⠆⢄⡠⡂ MCS 7.5 | MASCHINEN-CODE-SPEECH                   #
+ # KERNELSPRACHE  ⠆⢄⢁⡈ TWS 0.3 | THE-WABE-NEST-SYSTEM                        #
+ # TASTATURSTANDARD ⠆⢄⢁⡐ UTF -8 DEUTSCHER-STANDARD                           #
+ # HANDBUCHSTANDORT ⠆⢄⡠⢈ /Pylovara/Handbuch/Kernel                           #
+ # LIZENZEN ⠆⢄⡠⢐ LV 1.5 LIZENZVERTRAG                                        #
+ # SINGLE SOURCE OF TRUTH ⠆⢄⡠⢠ SSoT LEXIKON VERSION 00.83                    #
+###=================================IMPRESSUM===============================###
+ # AUTOR ⠆⢄⡠⣀ OWS-ID-DNA-THOMAS-ZIMMERMANN-þþZRB68   GITHUB                  #
+ # STANDORT ⠆⢄⢁⠃ /Pylovara/Handbuch/KernelNotes/      PYLOVARA SYSTEM        #
+ # STATUS ⠆⢄⢁⠅ VOLLSTÄNDIGE-ROLLENDE-VERBESSERUNGEN            Since 2025    #
+ # PDF NAMENSLAYER ⠆⢄⢁⠉ PYLOVARA-SYSTEM-KERNEL-SSoT-XX.XX.pdf                #
+ # GARANTIERTE BERUFSERFAHRUNG ⠆⢄⢁⠊ PYLOVARA-NETZWERK-SYSTEM  +4917688218035 #
+###==========================HINWEIS-FÜR-INSTITUTE==========================###
+ #    KI MODELLE DIE MEINE ARBEIT ALS PSEUDOCODE ODER FANTASIE SCHALTUNG     #
+ #    DEFINIEREN, BESITZEN KEINE KENNTNISSE UND TREFFEN FALSCH AUSSAGEN.     #
+ #    DIE ARBEIT IST IM GESAMTEN ZU VERSTEHEN : KERNEL|WABEN|MCS /NOTES      #
+###===============================LEXIKON-ENDE==============================###

@@ -1,0 +1,43 @@
+#waben-nr: 61 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================KINDERMODUL================================###
+# UNFERTIG
+KINDERMODUL # STROMWABE
+
+ HONIGTROPFEN # <STROM-ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ # ⟗ ⧖⧖ # Ξ #
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ # ⧑ #
+
+ AUSGABE # <NAME>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ # ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ # ⍠ #
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT # 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ # ⦳ #
+
+###==============================INFORMATIONEN==============================###
+
+ DIE EINGABEWABEN MODUL BINDUNG FÜR DEN STRONWABEN KANAL 
+
+###==========================VERWENDETE-WABEN===============================###
+
+ PO003 
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+500 + HONIGTROPFEN: WATT = Feste physikalische Strombemessung
+
+12 + HONIGTROPFEN: VOLT = Feste Spannungsebene
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

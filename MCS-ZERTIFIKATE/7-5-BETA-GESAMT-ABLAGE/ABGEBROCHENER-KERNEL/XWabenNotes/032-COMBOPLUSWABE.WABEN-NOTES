@@ -1,0 +1,27 @@
+#waben-nr: 32 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###=============================TOCHTERMODUL================================###
+
+TOCHTERMODUL # COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX #
+
+ # AXIOM | RAM 
+ AXIOM ¡ # ⥓ # ⍠ #
+
+ # EINHEIT | RAM
+ EINHEIT #
+
+KINDERWABEN-KATEGORIE #
+
+###==============================INFORMATIONEN==============================###
+
+ BAUT KOMPONENTE WEITER MIT MÖGLICHEN KINDERMODUL BINDUNGEN .
+
+###==========================VERWENDETE-WABEN===============================###
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

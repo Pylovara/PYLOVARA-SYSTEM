@@ -1,0 +1,37 @@
+#waben-nr: 38 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###=============================TOCHTERMODUL================================###
+
+TOCHTERMODUL # PROZESSRASTERWABE
+
+ # PROZESS 
+ PROZESS # PIMK 
+ PROZESS # PIMK 
+
+ # AXIOM | PROZESS
+ # ON-PIPE
+ AXIOM ¡ # ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ 
+ AXIOM ¡ # ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠔ ⧑ ⠆⢁⡠⢈ ⧑ ⠆⢁⡐⠢
+ AXIOM ¡ # ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢄⠅ ⧑ ⠆⢁⡠⠡ ⧑ ⠆⢁⡈⢐
+ # OFF-PIPE
+ AXIOM ¡ # ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂
+ AXIOM ¡ # ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠑⠔ ⧑ ⠆⢁⠌⢠ ⧑ ⠆⢁⠌⡁
+ AXIOM ¡ # ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠌⠃ ⧑ ⠆⢁⠉⠨ ⧑ ⠆⢁⠉⠅
+
+ # AXIOM | COMBINIERE AKTIONSDRAHT IMPULS PROTEIN ON/OFF-PIPE
+ AXIOM ¡ # ⧖⧖ ⧓ # ⧖⧖ ⧓ # Ξ #
+ AXIOM ¡ # ⧖⧖ ⧓ # ⧖⧖ ⧓ # Ξ #
+
+KINDERWABEN-KATEGORIE #
+
+###==============================INFORMATIONEN==============================###
+
+ BEENDET DIE GESAMTE AUFBAU PROZESSE UND BRINGT SIE ZUR VERARBEITUNG !
+
+ INFO : 
+
+ DAS ENDGÜLTIGE ENDE DURCH AKTIONSDRAHT 
+
+###==========================VERWENDETE-WABEN===============================###
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

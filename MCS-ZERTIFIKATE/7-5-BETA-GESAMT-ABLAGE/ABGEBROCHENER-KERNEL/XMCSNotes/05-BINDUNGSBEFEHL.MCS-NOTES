@@ -1,0 +1,31 @@
+#mcs-nr: 05 ==================LEXIKON NAVIGATION TERMINAL ======= mcs <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #             BINDUNGSBEFEHL =  THE PROTON HARDWARE BINDING                 #
+###==============================MCS-ERKLÄRUNG==============================###
+
+ ⠆⢄⠢⠌ BINDUNGSBEFEHL
+ ———————————————————
+
+ SYMBOL : ;
+
+ NAMENSDEUTUNG : 
+
+ WIR BINDEN ENERGIE IN PROTONEN ... 
+
+ ERKLÄRUNG :
+
+ DER BINDUNGSBEFEHL IST EIN PROTON EIGENES ELEMENT UND SORGT DAFÜR 
+ DAS HARDWARE NAMEN UND HARDWARE WERT, MIT EINANDER VERBUNDEN WERDEN. 
+
+ ER WIRD EXPLIZIT IN MCS IM PROTON SO GESETZT : 
+
+ ¢! 
+ [{<NAME>;<WERT>}]
+ !¢
+
+ MEHR AUF SEITE 03-PROTON
+
+ MEHR INFORMATIONEN GIBT ES ZUM BINDUNGSBEFEHL MOMENTAN NICHT UND 
+ WIRD NUR MIT PROTON EINGESETZT.
+
+###================================ENDPUNKT=================================###

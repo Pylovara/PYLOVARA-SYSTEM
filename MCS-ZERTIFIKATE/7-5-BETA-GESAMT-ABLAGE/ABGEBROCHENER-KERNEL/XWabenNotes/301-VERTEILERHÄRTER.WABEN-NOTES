@@ -1,0 +1,25 @@
+#waben-nr: 301 ====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================HÄRTERMODUL================================###
+
+WABENHÄRTER # VERTEILERHÄRTER
+
+ # AXIOM | VERTEILERHÄRTER TRAGENDE SYSTEM-ID ÜBERGREIFEND
+ AXIOM ¡ ⍿ ⠆⢁⠰⡂ 
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ <KOMPONENTE-MASTERKERNWABE-SYSTEM-ID>
+
+ # AXIOM | VERTEILERHÄRTER ID PORT ZU VERBINDUNGSWABE BION-ID 
+ AXIOM ¡ <KOMPONENTE-MASTERKERNWABE-SYSTEM-ID> ⑀ ⠆⢁⠰⡂
+
+###==============================INFORMATIONEN==============================###
+ 
+ DER VERTEILERHÄRTER IST MIT DER PIPELINE VERBUNDEN UND TRÄGT DIE VERBINDUNGS 
+ ID ZUR WABE : <MUSS NOCH EINGETRAGEN WERDEN > 
+
+ <VERTEILERHÄRTER-SYSTEM-ID> = ⠆⢁⠰⡂
+
+###==========================VERWENDETE-WABEN===============================###
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

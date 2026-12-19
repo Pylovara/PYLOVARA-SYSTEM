@@ -1,0 +1,295 @@
+#kernel-nr: 53 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #        BIENENGÖNIGIN = PYLOVARA-MATRIX-MATHEMATIK-ARITHMETIK = PMMA       #
+###===============================STARTPUNKT================================###
+
+# NOTIZ BEREICH :
+
+# BENUTZTE ABZIEHEN 
+䷀ ䷁ ䷂ ䷃ ䷄ ䷅ ䷆ ䷇ ䷈ ䷉ ䷊ 
+䷋ ䷌ ䷍ ䷎ ䷏ ䷐ ䷑ ䷒ ䷓ ䷔ ䷕ 
+䷗ ䷖ ䷘ ䷙ ䷚ ䷛ ䷜ ䷝ ䷞ ䷟ ䷠ 
+䷡ ䷢ ䷣ ䷤ ䷥ ䷦ ䷧ ䷨ ䷩ ䷪ ䷫ 
+䷬ ䷭ ䷮ ䷯ ䷰ ䷱ ䷲ ䷳ ䷴ ䷵ ䷶ 
+䷷ ䷸ ䷹ ䷺ ䷻ ䷼ ䷽ ䷾ ䷿
+
+### BIENENKÖNIGIN 
+
+ #### 2 STELLIG | BIS 99
+
+ ䷁ Jump   ䷁ Jump   ䷁ Jump   ䷁ Jump
+ ⠀ 0      ⠁⠀ 10    ⠂⠀ 20    ⠄⠀ 30
+ ⠁ 1      ⠁⠁ 11    ⠂⠁ 21    ⠄⠁ 31
+ ⠂ 2      ⠁⠂ 12    ⠂⠂ 22    ⠄⠂ 32
+ ⠄ 3      ⠁⠄ 13    ⠂⠄ 23    ⠄⠄ 33
+ ⡀ 4      ⠁⡀ 14    ⠂⡀ 24    ⠄⡀ 34
+ ⠈ 5      ⠁⠈ 15    ⠂⠈ 25    ⠄⠈ 35
+ ⠐ 6      ⠁⠐ 16    ⠂⠐ 26    ⠄⠐ 36
+ ⠠ 7      ⠁⠠ 17    ⠂⠠ 27    ⠄⠠ 37
+ ⢀ 8      ⠁⢀ 18    ⠂⢀ 28    ⠄⢀ 38
+ ⣀ 9      ⠁⣀ 19    ⠂⣀ 29    ⠄⣀ 39
+ ䷁ Jump   ䷁ Jump   ䷁ Jump   ䷁ Jump 
+
+ #### 3 STELLIG | AB 100 
+
+ ䷁ ䷗ Jump   ䷁ ䷗ Jump   ䷁ ䷗ Jump
+ ⠁⠀⠀ 100    ⠂⠀⠀ 200    ⠄⠀⠀ 300
+ ⠁⠀⠁ 101    ⠂⠀⠁ 201    ⠄⠀⠁ 301
+ ⠁⠀⠂ 102    ⠂⠀⠂ 202    ⠄⠀⠂ 302
+ ⠁⠀⠄ 103    ⠂⠀⠄ 203    ⠄⠀⠄ 303
+ ⠁⠀⡀ 104    ⠂⠀⡀ 204    ⠄⠀⡀ 304
+ ⠁⠀⠈ 105    ⠂⠀⠈ 205    ⠄⠀⠈ 305
+ ⠁⠀⠐ 106    ⠂⠀⠐ 206    ⠄⠀⠐ 306
+ ⠁⠀⠠ 107    ⠂⠀⠠ 207    ⠄⠀⠠ 307
+ ⠁⠀⢀ 108    ⠂⠀⢀ 208    ⠄⠀⢀ 308
+ ⠁⠀⣀ 109    ⠂⠀⣀ 209    ⠄⠀⣀ 309
+ ䷁ ䷗ Jump   ䷁ ䷗ Jump   ䷁ ䷗ Jump
+
+ #### 4 STELLIG | AB 1000 
+
+ ䷁  ䷖ Jump  ䷁  ䷖ Jump  ䷁  ䷖ Jump
+ ⠁⠀⠀⠀ 1000  ⠂⠀⠀⠀ 2000  ⠄⠀⠀⠀ 3000
+ ⠁⠀⠁⠀ 1010  ⠂⠀⠁⠀ 2010  ⠄⠀⠁⠀ 3010
+ ⠁⠀⠂⠀ 1020  ⠂⠀⠂⠀ 2020  ⠄⠀⠂⠀ 3020
+ ⠁⠀⠄⠀ 1030  ⠂⠀⠄⠀ 2030  ⠄⠀⠄⠀ 3030
+ ⠁⠀⡀⠀ 1040  ⠂⠀⡀⠀ 2040  ⠄⠀⡀⠀ 3040
+ ⠁⠀⠈⠀ 1050  ⠂⠀⠈⠀ 2050  ⠄⠀⠈⠀ 3050
+ ⠁⠀⠐⠀ 1060  ⠂⠀⠐⠀ 2060  ⠄⠀⠐⠀ 3060
+ ⠁⠀⠠⠀ 1070  ⠂⠀⠠⠀ 2070  ⠄⠀⠠⠀ 3070
+ ⠁⠀⢀⠀ 1080  ⠂⠀⢀⠀ 2080  ⠄⠀⢀⠀ 3080
+ ⠁⠀⣀⠀ 1090  ⠂⠀⣀⠀ 2090  ⠄⠀⣀⠀ 3090
+ ䷁  ䷖ Jump  ䷁  ䷖ Jump  ䷁  ䷖ Jump
+
+ #### 5 STELLIG | AB 10000 
+
+ ䷁   ䷇ Jump   ䷁   ䷇ Jump   ䷁   ䷇ Jump
+ ⠁⠀⠀⠀⠀ 10000  ⠂⠀⠀⠀⠀ 20000  ⠄⠀⠀⠀⠀ 30000
+ ⠁⠀⠁⠀⠀ 10100  ⠂⠀⠁⠀⠀ 20100  ⠄⠀⠁⠀⠀ 30100
+ ⠁⠀⠂⠀⠀ 10200  ⠂⠀⠂⠀⠀ 20200  ⠄⠀⠂⠀⠀ 30200
+ ⠁⠀⠄⠀⠀ 10300  ⠂⠀⠄⠀⠀ 20300  ⠄⠀⠄⠀⠀ 30300
+ ⠁⠀⡀⠀⠀ 10400  ⠂⠀⡀⠀⠀ 20400  ⠄⠀⡀⠀⠀ 30400
+ ⠁⠀⠈⠀⠀ 10500  ⠂⠀⠈⠀⠀ 20500  ⠄⠀⠈⠀⠀ 30500
+ ⠁⠀⠐⠀⠀ 10600  ⠂⠀⠐⠀⠀ 20600  ⠄⠀⠐⠀⠀ 30600
+ ⠁⠀⠠⠀⠀ 10700  ⠂⠀⠠⠀⠀ 20700  ⠄⠀⠠⠀⠀ 30700
+ ⠁⠀⢀⠀⠀ 10800  ⠂⠀⢀⠀⠀ 20800  ⠄⠀⢀⠀⠀ 30800
+ ⠁⠀⣀⠀⠀ 10900  ⠂⠀⣀⠀⠀ 20900  ⠄⠀⣀⠀⠀ 30900
+ ䷁   ䷇ Jump   ䷁   ䷇ Jump   ䷁   ䷇ Jump
+
+ # 6 STELLIG | AB 100000
+
+ ䷁    ䷆ Jump    ䷁    ䷆ Jump    ䷁    ䷆ Jump
+ ⠁⠀⠀⠀⠀⠀ 100000  ⠂⠀⠀⠀⠁⠀ 200010  ⠄⠀⠀⠀⠂⠀ 300020
+ ⠁⠀⠁⠀⠀⠁ 101001  ⠂⠀⠁⠀⠁⠁ 201011  ⠄⠀⠁⠀⠂⠁ 301021
+ ⠁⠀⠂⠀⠀⠂ 102002  ⠂⠀⠂⠀⠁⠂ 202012  ⠄⠀⠂⠀⠂⠂ 302022
+ ⠁⠀⠄⠀⠀⠄ 103003  ⠂⠀⠄⠀⠁⠄ 203013  ⠄⠀⠄⠀⠂⠄ 303023
+ ⠁⠀⡀⠀⠀⡀ 104004  ⠂⠀⡀⠀⠁⡀ 204014  ⠄⠀⡀⠀⠂⡀ 304024
+ ⠁⠀⠈⠀⠀⠁ 105005  ⠂⠀⠈⠀⠁⠈ 205015  ⠄⠀⠈⠀⠂⠈ 305025
+ ⠁⠀⠐⠀⠀⠐ 106006  ⠂⠀⠐⠀⠁⠐ 206016  ⠄⠀⠐⠀⠂⠐ 306026
+ ⠁⠀⠠⠀⠀⠠ 107007  ⠂⠀⠠⠀⠁⠠ 207017  ⠄⠀⠠⠀⠂⠠ 307027
+ ⠁⠀⢀⠀⠀⢀ 108008  ⠂⠀⢀⠀⠁⢀ 208018  ⠄⠀⢀⠀⠂⢀ 308028
+ ⠁⠀⣀⠀⠀⣀ 109009  ⠂⠀⣀⠀⠁⣀ 209019  ⠄⠀⣀⠀⠂⣀ 309029
+ ䷁    ䷆ Jump    ䷁    ䷆ Jump    ䷁    ䷆ Jump
+
+ Jump = LEGT DIE SCHWERE DER BERECHNUNG FEST
+
+ JUMP = ䷁ = ⠀⠀     =     01 -     99
+ JUMP = ䷗ = ⠀⠀⠀    =    100 -    999
+ JUMP = ䷖ = ⠀⠀⠀⠀   =   1000 -   9999
+ JUMP = ䷇ = ⠀⠀⠀⠀⠀  =  10000 -  99999
+ JUMP = ䷆ = ⠀⠀⠀⠀⠀⠀ = 100000 - 999999
+
+ JUMP = ䷁ = KOPF-JUMP = BITBREITE 2
+ JUMP = ䷗ = HECK-JUMP = BITBREITE 3
+ JUMP = ䷖ = HECK-JUMP = BITBREITE 4
+ JUMP = ䷇ = HECK-JUMP = BITBREITE 5
+ JUMP = ䷆ = HECK-JUMP = BITBREITE 6
+ ——————————————————————————————————
+ JUMP = * = HECK-JUMP = SKALIERBAR 
+
+ MATHEMATISCHE BITBREITE = KOPF-JUMP ~ HECK-JUMP
+ DIMENSIONS-SKALIERUNG = JUMP
+
+ SIE SKALIERT JE NACH EBENE DER DIMENSION, DIE 
+ TRAGFÄHIGE HARDWARE DIE SIE BERECHNEN KANN .
+
+ DER KOPF-JUMP = DEFINIERT DIE BASIS-BITBREITE 
+ DER HECK-JUMP = SKALIERT DIE DIMENSION
+
+ DIE KOMBINATION ERGIBT DIE GESAMTE RECHENKAPAZITÄT
+
+ ䷁ <- SOLLTE SPÄTER MIT EINZELNEN STRICHEN IM 8 BRILLIAN PATTER ERSTELLT WERDEN
+ ⠀ <- EQUIVALENT 
+
+ ### BEISPIEL: 42 + 137
+
+ # 1. BITBREITE FESTLEGEN
+ ䷁ = 01 - 99  (8 Bit, reicht für 42)
+ ䷗ = 100 - 999 (16 Bit, reicht für 137)
+
+ # 2. ZAHLEN IN SEGMENTE
+ 42 = ⠄⠂
+ 137 = ⠁⠄⠠
+
+ # 3. RECHNUNG
+ ⠄⠂ + ⠁⠄⠠ = 179
+ 179 = ⠁⠠⣀
+
+ ⠄⠂ + ⠁⠄⠠ = ⠁⠠⣀
+
+ # 4. AUSGABE
+ ䷗ (Bitbreite) + ⠁⠠⣀ (Wert) = 179
+ 
+ VORTEIL : 
+
+ ZAHLENBERECHNEN WIRD TRIVIAL PER SEGMENT 
+ DEN SEGMENT SELBST IST DIE ZAHL. 
+
+ DIMENSIONSBERECHNUNG : 
+
+ ䷁ Jump       ䷁ Jump       ䷁ Jump   
+ ⠀ 0          ⠁⠀ 10        ⠂⠀ 20    
+    ,           ,            ,        
+     ䷁ ䷗ Jump   ䷁ ䷗ Jump      ䷁ ䷗ Jump
+     ⠁⠀⠀ 100    ⠂⠀⠀ 200       ⠄⠀⠀ 300
+
+ ䷁,䷁䷗ = 0,100 | 10,200 | 20,300
+
+
+ ANMERKUNG : 
+
+ SOBALD ICH ALLES EINMAL IN DIE NEUE 0.3 TWS STRUKUTUR GEGOSSEN HABE 
+ UND DANN IM NACHGANG FEHLERKOREKTUR BEI TYPOS USW DURCH KONSOLIDIERT HABE 
+ UND DANACH DIE HONIG TROPFEN DURCH DEKLRAIERT HABE MIT MCS . 
+
+ WERDE ICH DANN BEI SELBEN ATEMZUG ZU DEN DANN FOLGENDEN ARBEITERBIENEN 
+ FÜR DEN FIRST BOOT IN ASSEMBLY, DIE BIENENKÖNNIGIN ALS PMMA INTEGRIEREN. 
+
+ KEIN APL SCHWACHSIN MEHR DAS MEHR EINEM LABYRINTH ÄHNELT ALS ALLES ANDERE 
+ SONDERN GLEICHZEITIG DIE EXTREM BESTIALISTISCHE RECHENEINHEIT, DIE JE 
+ ALS MATHEMATISCHE TEIL - VERBAUT WURDE. 
+
+ ICH BIN EXTREMS DAVON ÜBERZEUGT DAS DIE KRÖNUNG SELBST, BEI ALLEN ASPEKTEN 
+ DER TWS UND MCS STRUKTUR - DAS „ FÜR IMMER “ ARGUMENT WIRD. 
+
+###====================================|====================================###
+
+ # ANHANG :
+
+ DIMENSIONSKATALOG : 
+
+ MATHEMATIK = BLANK = ZEILE
+
+ DIMENSIONS-KAPSELUNGEN :
+ 2D ABBILDUNG  = 2D
+ 3D ABBILDUNG  = 3D
+ 4D ABBILDUNG  = 4D
+
+ DIMENSIONENS-ARTEN : 
+ WANA = WAAGERECHTER RAUM
+ SENA = SENKRECHTER RAUM
+ RUNA = RUNDER RAUM
+ WELA = WELLIGER RAUM
+ ULA  = UNDEFINIERTER RAUM
+ BELA = BLASENFÖRMIGER RAUM
+
+ DIMENSIONS-BERECHNUNG : 
+ KERNSTRAHL
+
+ DIMENSIONS-FÄDENSTREUUNG : 
+ NETZ
+
+ DIMENSIONS-METERNAMEN : 
+ PERLEN 
+
+ DIMENSIONS-PERLENGRÖẞE :
+ - HMMM
+ 
+###====================================|====================================###
+
+ PERLEN 
+
+ - EINE PERLE IST EIN BIT IN EINEM ORT
+ - DER ORT EXISTIERT INNERHALB EINES NETZWERKES 
+ - DAS NETZWERK IST EINE ANSAMMLUNG VON RÄUMEN 
+ - DIE RÄUME ERGEBEN EIN GESTAPELTES NETZWERK 
+
+ # ORT
+ [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!]
+ [!] [!] [!] [!] [!] [1] [!] [!] [!] [!] [!]
+ [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!]
+
+ # ANDERER RAUM
+ [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!]
+ [!] [!] [!] [!] [!] [!] [!] [!] [!] [1] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!]
+ [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!] [!]
+
+ # L/R
+ - ZUERST GERADE AUS
+ - RECHTS
+ - LINKS
+ - LOOP
+---------------------------------------------------
+ # RECHNUNGSWEISE ( NOTIZ )
+ - UMGEHEN DIE SELBE ZAHL  | PLUS 
+ - NIMM DIE SELBE ZAHL WEG | MINUS
+ - BERECHNE DIE ZAHL SO OFT MIT SICH SELBST | MAL 
+ - ZIEHE DIE ZAHL IN DER SELBEN GRÖẞE AB | GETEILT 
+---------------------------------------------------
+
+ ( HIER DAVOR DIE ABFOLGE TABELLE )
+   1 + 2 = 
+   ↓   ↓
+  FELDPLATZ B2
+   ↓   ↓
+  LLLLLLLLR
+   ↓   ↓
+ GERADE DANN | WENN BEI GERADE KEIN L/R DANN GERADE GLEICH L/R PUNKT 
+
+ # FELDPLATZ B2 | RÄUMLICH | BIT IM SEGMENT
+ [!] [!] [!] [!] [2] [3] [4] [!] [!] [!] [!]
+ [!] [!] [!] [!] [1] [9] [5] [!] [!] [!] [!]
+ [!] [!] [!] [!] [8] [7] [6] [!] [!] [!] [!]
+
+ ↑!!!- SIMULIER DIE LOGIK IN GROẞEN DIMENSIONEN, DANN WEISTE 
+       ES OBS FUNKTIONIERT ! 
+
+
+ ( HIER DAVOR DIE ABFOLGE TABELLE )
+   1 + 2 = 
+     ↓
+  FELDPLATZ B1
+   ↓   ↓ 
+  - UMGEHEN DIE SELBE ZAHL
+
+ # FELDPLATZ B1 | LINEAR | BIT 
+ [1] [2] [3] [4] [!] [!] [!] [!] [!] [!] [!]
+
+ VERMERK : ICH MÜSSTE NICHT MAL BEI STUMPFEN BERECHNUNGEN DIE LOGIK ÄNDERN.
+
+ NÄCHSTER CLOU : LINKS | RECHTS | WEITER ( JUMPER REGELUNG - IN ARBEIT )
+
+ ZUSATZ : DER EINZIGE FAKTOR „ GERADE AUS “ MÜSSTE DANN NUR NOCH VERTIKAL 
+        ZUM ZIEL ORT BESTIMMT WERDEN ... WENN ICH DAS DIE TAGE HINBEKOMME 
+        HAB ICH DIE RECHENMASCHINE DER NÄCHSTEN JAHRTAUSENDE GEBAUT . 
+
+        THESE : DA KANN LEIBNITZ NICHT MITHALTEN, AUCH KEIN GAMESTUDIO ..
+                HÖCHSTENS UNBEZAHL ABKUPFERN , DIE ASGEIER .
+
+
+ - EXTRA REGEL : WENN ZIEL GERADE AUS - DANN DRAUF ZU 
+
+ # ZAHNRAD ÜBERSETZUNG | EQUIVALENT 
+
+     *
+    *#*
+     X
+
+
+###====================================|====================================###
+###=====================KOMPONENTEN-GENERAL-SCHALTUNG=======================###
+ #  
+ # 
+ # 
+ #  
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

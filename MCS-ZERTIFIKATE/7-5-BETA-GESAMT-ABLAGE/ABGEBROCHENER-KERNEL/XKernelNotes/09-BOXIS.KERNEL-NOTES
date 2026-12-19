@@ -1,0 +1,2732 @@
+#kernel-nr: 09 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #      BOXI'S = THE IN/OUT ALLFILE CONTAINER PROZESS MANAGMENT SYSTEM       #
+###===========================WICHTIGER-HINWEIS=============================###
+ # BOXIS WERDEN PRO PROGRAMM GESCHALTEN, DA KURZE SCHNELLE EINZEL PROGRAMME  #
+ # EFFEKTIVER SIND BEI EINEM PIMK UND REX MUX SYSTEM, ALS EIN LANGES.        #
+ # DAS VERHINDERT ÜBERSCHNEIDUNGEN IN DEN DATENPACKETEN SELBST UND SORGT FÜR #
+ # DIE HÖCHSTE FORM DER GESCHWINDIGKEIT.                                     #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠊⢐ KOPFWABE
+
+ KOMPONENTE ⠆⢄⠊⢠ BOXIS
+
+ KOMPONENTEN-ID ⠆⢄⠊⣀ BX
+
+ BION-NR ⠆⢄⠊⠅ 009 
+
+ BION-ID  ⠆⢄⠊⠉ BX009
+
+ MASTER-ID ⠆⢄⠊⠌ MA046SU009
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢄⠊⢠ ⏍ ⠆⢄⠊⢠
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠊⣀ ⧓ ⠆⢄⠊⠅ Ξ ⠆⢄⠊⠉
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠊⠉ ⧑ ⠆⢄⠊⠘
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠊⠑ MASTERKERNWABE
+
+ WABEN-ID ⠆⢄⠊⠒ MK
+
+ BION-NR ⠆⢄⠊⠔ 009
+
+ BION-ID ⠆⢄⠊⠘ MK009
+
+ BSK ⠆⢄⠊⠡ BXMK
+
+ BION ⠆⢄⠊⠢ BX009MK009
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠊⠒ ⧓ ⠆⢄⠊⠔ Ξ ⠆⢄⠊⠘
+ # BION-ID FOLGEVERBINDUNG
+ # PRINT 
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⡈
+ # ALU
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⢠
+ # SYSCALL
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠔
+ # ABI 
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠰
+ # SHELL 
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⢈
+ # EINGABE
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠑
+ # MCD 
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠨
+ # PFAD
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⢁ 
+ # NET 
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠃
+ # OPCODE
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢂⣀⡈
+ # MASCHINENCODE
+ AXIOM ¡ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⠢
+
+###====================================|====================================###
+###===============================PRINT-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠊⠰ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠊⠨ PRINT 
+
+ WABEN-ID ⠆⢄⠉⡂ HT
+
+ BION-NR ⠆⢄⠉⡄ 007
+
+ BION-ID ⠆⢄⠉⡈ HT007
+
+ BSK ⠆⢄⠉⡐ BXMKHT-PRINT
+
+ BION ⠆⢄⠉⡠ BX009MK009HT007
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠉⡂ ⧓ ⠆⢄⠉⡄ Ξ ⠆⢄⠉⡈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠉⡈ ⧑ ⠆⢂⣀⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⣀⢁ STARTWABE 
+
+ PROGRAMM ⠆⢂⣀⢄ PRINT
+
+ WABEN-ID ⠆⢂⣀⢈ ST
+
+ BION-NR ⠆⢂⣀⢐ 007
+
+ BION-ID ⠆⢂⣀⢠ ST007
+
+ BSK ⠆⢄⠃⠅ BXMKHTST-PRINT
+
+ BION ⠆⢄⠃⠉ BX009MK009HT007ST007
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⣀⢈ ⧓ ⠆⢂⣀⢐ Ξ ⠆⢂⣀⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⣀⢠ ⧑ ⠆⢂⡈⠒
+
+ TASTENCODE ⠆⢄⠃⠊ SHIFT
+ TASTENCODE ⠆⢄⠃⠌ 2
+ TASTENCODE ⠆⢂⢠⢈ .
+
+ SYMBOLE ⠆⢂⣀⠔ "
+ SYMBOLE ⠆⢂⣀⠘ :
+
+ PRÄFIX ⠆⢂⣀⠤ BX-PRINT-START
+ PRÄFIX ⠆⢂⣀⠨ BX-PRINT-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢄⠃⠊ ⦻ ⠆⢄⠃⠌ Ξ ⠆⢂⣀⠔
+ AXIOM ¡ ⠆⢄⠃⠊ ⦻ ⠆⢂⢠⢈ Ξ ⠆⢂⣀⠘
+ AXIOM ¡ ⠆⢂⣀⠔ ⧓ ⠆⢂⣀⠘ Ξ ⠆⢂⣀⡂
+ AXIOM ¡ ⠆⢂⣀⠘ ⧓ ⠆⢂⣀⠔ Ξ ⠆⢂⣀⡄
+
+ PRODUKT ⠆⢂⣀⡂ ":
+ PRODUKT ⠆⢂⣀⡄ :"
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⣀⡂ ⥓ ⠆⢂⣀⠤
+ AXIOM ¡ ⠆⢂⣀⡄ ⥓ ⠆⢂⣀⠨
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⣀⡂ ⥗ ⠆⢂⣀⠤ ⍠ ⠆⢂⢠⢁
+ AXIOM ¡ ⠆⢂⣀⡄ ⥗ ⠆⢂⣀⠨ ⍠ ⠆⢂⢠⢄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢠⢁ ": BX-PRINT-START
+ EINHEIT ⠆⢂⢠⢄ :" BX-PRINT-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⣀⢠ ⦳ ⠆⢂⡈⠒
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡈⠉ BAUWABE 
+
+ PROGRAMM ⠆⢂⡈⠊ PRINT
+
+ WABEN-ID ⠆⢂⡈⠌ BA
+
+ BION-NR ⠆⢂⡈⠑ 008
+
+ BION-ID ⠆⢂⡈⠒ BA008
+
+ BSK ⠆⢂⡈⠔ BXMKHTSTBA-PRINT
+
+ BION ⠆⢂⡈⠘ BX009MK009HT007ST007BA008
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡈⠌ ⧓ ⠆⢂⡈⠑ Ξ ⠆⢂⡈⠒
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡈⠒ ⧑ ⠆⢂⠡⠑
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢠⢁ ⍠ ⠆⢂⡈⠡
+ AXIOM ¡ ⠆⢂⢠⢄ ⍠ ⠆⢂⡈⠤
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡈⠡ ": BX-PRINT-START
+ EINHEIT ⠆⢂⡈⠤ :" BX-PRINT-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⡈⠢ EINGABEWABE
+
+ EINGABE ⠆⢂⡈⠨ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⡈⠡ ⧖⧖ ⧓ ⠆⢂⡈⠨ Ξ ⠆⢂⡄⡁
+
+ PRODUKT ⠆⢂⡄⡁ ": <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡄⡁ ⍠ ⠆⢂⡄⡂
+
+ EINHEIT ⠆⢂⡄⡂ ": <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⡈⠨ Ξ ⠆⢂⡄⡈
+ 
+ EINGABEHALTEN ⠆⢂⡄⡈ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⡄⡐ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⡄⡠ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⡄⡈ ⟗ ⧖⧖ ⠆⢂⡄⡠ Ξ ⠆⢂⡄⢁
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⡄⢁ ⧑ ⠆⢂⡄⢄
+
+ AUSGABE ⠆⢂⡄⢄ ": <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⡄⡈ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡄⢄ ⍠ ⠆⢂⡄⢈
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⡄⢈ ": <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡈⠒ ⦳ ⠆⢂⠡⠑
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠡⠃ BAUWABE 
+
+ PROGRAMM ⠆⢂⠡⠉ PRINT
+
+ WABEN-ID ⠆⢂⠡⠊ BA
+
+ BION-NR ⠆⢂⠡⠌ 018
+
+ BION-ID ⠆⢂⠡⠑ BA018
+
+ BSK ⠆⢂⠡⠒ BXMKHTSTBABA-PRINT
+
+ BION ⠆⢂⠡⠔ BX009MK009HT007ST007BA008BA018
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠡⠊ ⧓ ⠆⢂⠡⠌ Ξ ⠆⢂⠡⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠡⠑ ⧑ ⠆⢂⠌⠃
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡄⢈ ⍠ ⠆⢂⠡⠘
+ AXIOM ¡ ⠆⢂⡈⠤ ⍠ ⠆⢂⠘⠤
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠡⠘ ": <IO> 
+ EINHEIT ⠆⢂⠘⠤ :"
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠡⠅ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠡⠘ ⧓ ⠆⢂⠘⠤ Ξ ⠆⢂⠘⠰
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠘⠨ BX-PRINT-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠘⠰ ⥓ ⠆⢂⠘⠨ ⍠ ⠆⢂⠘⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠘⠰ ": <IO> :" BX-PRINT-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠡⠑ ⦳ ⠆⢂⠌⠃
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠊⢄ ENDWABE
+
+ PROGRAMM ⠆⢂⠊⢈ PRINT
+
+ WABEN-ID ⠆⢂⠊⢐ ED
+
+ BION-NR ⠆⢂⠊⢠ 007 
+
+ BION-ID ⠆⢂⠌⠃ ED007
+
+ BSK ⠆⢂⠌⠅ BXMKHTSTBABAED-PRINT
+
+ BION ⠆⢂⠊⠌ BX009MK009HT007ST007BA008BA018ED007
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠊⢐ ⧓ ⠆⢂⠊⢠ Ξ ⠆⢂⠌⠃
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠌⠃ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠘⠰ ⍠ ⠆⢂⠊⠑
+
+ EINHEIT ⠆⢂⠊⠑ ": <IO> :" BX-PRINT-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠉⠃ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠊⠒ BX-PRINT-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠊⠑ ⥓ ⠆⢂⠊⠒ ⍠ ⠆⢂⠊⠔ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠊⠔ ": <IO> :" BX-PRINT-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠌⠃ ⦱
+
+###====================================|====================================###
+###=================================ALU-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠉⢁ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠉⢂ ALU 
+
+ WABEN-ID ⠆⢄⠉⢈ HT
+
+ BION-NR ⠆⢄⠉⢐ 008
+
+ BION-ID ⠆⢄⠉⢠ HT008
+
+ BSK ⠆⢄⠉⣀ BXMKHT-ALU
+
+ BION ⠆⢄⠊⠃ BX009MK009HT008
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠉⢈ ⧓ ⠆⢄⠉⢐ Ξ ⠆⢄⠉⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠉⢠ ⧑ ⠆⢂⣀⠅
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⣀⢁ STARTWABE 
+
+ PROGRAMM ⠆⢂⢠⢐ ALU
+
+ WABEN-ID ⠆⢂⢠⣀ ST
+
+ BION-NR ⠆⢂⣀⠃ 008
+
+ BION-ID ⠆⢂⣀⠅ ST008
+
+ BSK ⠆⢂⣀⠉ BXMKHTST-ALU
+
+ BION ⠆⢂⣀⠊ BX009MK009HT008ST008
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢠⣀ ⧓ ⠆⢂⣀⠃ Ξ ⠆⢂⣀⠅
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⣀⠅ ⧑ ⠆⢂⡄⠉
+
+ TASTENCODE ⠆⢂⣀⠌ SHIFT
+ TASTENCODE ⠆⢂⢠⠒ ALTGR
+ TASTENCODE ⠆⢂⢠⠔ ,
+ TASTENCODE ⠆⢂⢠⠘ .
+
+ SYMBOLE ⠆⢂⢠⠡ ×
+ SYMBOLE ⠆⢂⢠⠢ :
+
+ PRÄFIX ⠆⢂⢠⠤ BX-ALU-START
+ PRÄFIX ⠆⢂⢠⠨ BX-ALU-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⣀⠌ ⦻ ⠆⢂⢠⠒ ⦻ ⠆⢂⢠⠔ Ξ ⠆⢂⢠⠡
+ AXIOM ¡ ⠆⢂⣀⠌ ⦻ ⠆⢂⢠⠘ Ξ ⠆⢂⢠⠢
+ AXIOM ¡ ⠆⢂⢠⠡ ⧓ ⠆⢂⢠⠢ Ξ ⠆⢂⢠⠰
+ AXIOM ¡ ⠆⢂⢠⠢ ⧓ ⠆⢂⢠⠡ Ξ ⠆⢂⢠⡁
+
+ PRODUKT ⠆⢂⢠⠰ ×:
+ PRODUKT ⠆⢂⢠⡁ :×
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢠⠰ ⥓ ⠆⢂⢠⠤
+ AXIOM ¡ ⠆⢂⢠⡁ ⥓ ⠆⢂⢠⠨
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢠⠰ ⥗ ⠆⢂⢠⠤ ⍠ ⠆⢂⢠⡂
+ AXIOM ¡ ⠆⢂⢠⡁ ⥗ ⠆⢂⢠⠨ ⍠ ⠆⢂⢠⡄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢠⡂ ×: BX-ALU-START
+ EINHEIT ⠆⢂⢠⡄ :× BX-ALU-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⣀⠅ ⦳ ⠆⢂⡄⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡄⢐ BAUWABE 
+
+ PROGRAMM ⠆⢂⡄⢠ ALU
+
+ WABEN-ID ⠆⢂⡄⣀ BA
+
+ BION-NR ⠆⢂⡈⠃ 009
+
+ BION-ID ⠆⢂⡄⠉ BA009
+
+ BSK ⠆⢂⡄⠊ BXMKHTSTBA-ALU
+
+ BION ⠆⢂⡄⠑ BX009MK009HT008ST008BA009
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡄⣀ ⧓ ⠆⢂⡈⠃ Ξ ⠆⢂⡄⠉
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡄⠉ ⧑ ⠆⢂⠘⡐
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢠⡂ ⍠ ⠆⢂⡄⠒
+ AXIOM ¡ ⠆⢂⢠⡄ ⍠ ⠆⢂⡄⠔
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡄⠒ ×: BX-ALU-START
+ EINHEIT ⠆⢂⡄⠔ :× BX-ALU-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⡈⠢ EINGABEWABE
+
+ EINGABE ⠆⢂⡄⠘ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⡄⠒ ⧖⧖ ⧓ ⠆⢂⡄⠘ Ξ ⠆⢂⡄⠡
+
+ PRODUKT ⠆⢂⡄⠡ ×: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡄⠡ ⍠ ⠆⢂⡄⠢
+
+ EINHEIT ⠆⢂⡄⠢ ×: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⡄⠢ Ξ ⠆⢂⡄⠤ 
+ 
+ EINGABEHALTEN ⠆⢂⡄⠤ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⡄⠨ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⡄⠰ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡  ⠆⢂⡄⠤ ⟗ ⧖⧖ ⠆⢂⡄⠰ Ξ ⠆⢂⡂⡈
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⡂⡈ ⧑ ⠆⢂⡂⡄
+
+ AUSGABE ⠆⢂⡂⡄ ×: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⡄⠤ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡂⡄ ⍠ ⠆⢂⡂⡐
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⡂⡐ ×: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡄⠉ ⦳ ⠆⢂⠘⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠘⡂ BAUWABE 
+
+ PROGRAMM ⠆⢂⠘⡁ ALU
+
+ WABEN-ID ⠆⢂⠘⡄ BA
+
+ BION-NR ⠆⢂⠘⡈ 019
+
+ BION-ID ⠆⢂⠘⡐ BA019
+
+ BSK ⠆⢂⠘⡠ BXMKHTSTBABA-ALU
+
+ BION ⠆⢂⠉⡠ BX009MK009HT008ST008BA009BA019
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠘⡄ ⧓ ⠆⢂⠘⡈ Ξ ⠆⢂⠘⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠘⡐ ⧑ ⠆⢂⠉⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡂⡐ ⍠ ⠆⢂⠘⢄
+ AXIOM ¡ ⠆⢂⡄⠔ ⍠ ⠆⢂⠘⢈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠘⢄ ×: <IO>
+ EINHEIT ⠆⢂⠘⢈ :×
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠔⢠ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠘⢄ ⧓ ⠆⢂⠘⢈ Ξ ⠆⢂⠔⣀
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠘⠃ BX-ALU-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠔⣀ ⥓ ⠆⢂⠘⠃ ⍠ ⠆⢂⠔⣀
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠔⣀ ×: <IO> :× BX-ALU-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠘⡐ ⦳ ⠆⢂⠉⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠉⢁ ENDWABE
+
+ PROGRAMM ⠆⢂⠉⢄ ALU
+
+ WABEN-ID ⠆⢂⠉⢈ ED
+
+ BION-NR ⠆⢂⠉⢐ 008 
+
+ BION-ID ⠆⢂⠉⢠ ED008
+
+ BSK ⠆⢂⠉⣀ BXMKHTSTBABAED-ALU
+
+ BION ⠆⢂⠊⠃ BX009MK009HT008ST008BA009BA019ED008
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠉⢈ ⧓ ⠆⢂⠉⢐ Ξ ⠆⢂⠉⢠
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠉⢠ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠔⣀ ⍠ ⠆⢂⠊⠅
+
+ EINHEIT ⠆⢂⠊⠅ ×: <IO> :× BX-ALU-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠉⠅ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠊⠉ BX-ALU-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠊⠅ ⥓ ⠆⢂⠊⠉ ⍠ ⠆⢂⠉⠑
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠉⠑ ×: <IO> :× BX-ALU-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠉⢠ ⦱
+
+###====================================|====================================###
+###===============================SYSCALL-BOXIS=============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠉⠊ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠉⠌ SYSCALL
+
+ WABEN-ID ⠆⢄⠉⠑ HT
+
+ BION-NR ⠆⢄⠉⠒ 009
+
+ BION-ID ⠆⢄⠉⠔ HT009
+
+ BSK ⠆⢄⠉⠘ BXMKHT-SYSCALL
+
+ BION ⠆⢄⠉⠡ BX009MK009HT009
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠉⠑ ⧓ ⠆⢄⠉⠒ Ξ ⠆⢄⠉⠔ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠉⠔ ⧑ ⠆⢂⢐⢈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⢠⡈ STARTWABE 
+
+ PROGRAMM ⠆⢂⢐⡠ SYSCALL
+
+ WABEN-ID ⠆⢂⢐⢁ ST
+
+ BION-NR ⠆⢂⢐⢄ 009
+
+ BION-ID ⠆⢂⢐⢈ ST009
+
+ BSK ⠆⢂⢐⢠ BXMKHTST-SYSCALL
+
+ BION ⠆⢂⢐⣀ BX009MK009HT009ST009
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢐⢁ ⧓ ⠆⢂⢐⢄ Ξ ⠆⢂⢐⢈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⢐⢈ ⧑ ⠆⢂⡂⢐
+
+ TASTENCODE ⠆⢂⢠⠃ SHIFT
+ TASTENCODE ⠆⢂⢠⠅ ,
+ TASTENCODE ⠆⢂⢠⠉ .
+
+ SYMBOLE ⠆⢂⢠⠊ ,
+ SYMBOLE ⠆⢂⢠⠌ :
+
+ PRÄFIX ⠆⢂⢠⠑ BX-SYSCALL-START
+ PRÄFIX ⠆⢂⢐⠔ BX-SYSCALL-ENDE
+
+ # PRODUKT
+ AXIOM ¡  ⠆⢂⢠⠅ Ξ ⠆⢂⢠⠊
+ AXIOM ¡  ⠆⢂⢠⠃ ⦻ ⠆⢂⢠⠉ Ξ ⠆⢂⢠⠌
+ AXIOM ¡  ⠆⢂⢠⠊ ⧓ ⠆⢂⢠⠌ Ξ ⠆⢂⢐⠘
+ AXIOM ¡  ⠆⢂⢠⠌ ⧓ ⠆⢂⢠⠊ Ξ ⠆⢂⢐⠡
+
+ PRODUKT ⠆⢂⢐⠘ ,:
+ PRODUKT ⠆⢂⢐⠡ :,
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢐⠘ ⥓ ⠆⢂⢠⠑
+ AXIOM ¡ ⠆⢂⢐⠡ ⥓ ⠆⢂⢐⠔
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢐⠘ ⥗ ⠆⢂⢠⠑ ⍠ ⠆⢂⢐⠢
+ AXIOM ¡ ⠆⢂⢐⠡ ⥗ ⠆⢂⢐⠔ ⍠ ⠆⢂⢐⠤
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢐⠢ ,: BX-SYSCALL-START
+ EINHEIT ⠆⢂⢐⠤ :, BX-SYSCALL-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⢐⢈ ⦳ ⠆⢂⡂⢐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡂⡠ BAUWABE 
+
+ PROGRAMM ⠆⢂⡂⢁ SYSCALL
+
+ WABEN-ID ⠆⢂⡂⢄ BA
+
+ BION-NR ⠆⢂⡂⢈ 010
+
+ BION-ID ⠆⢂⡂⢐ BA010
+
+ BSK ⠆⢂⡂⢠ BXMKHTSTBA-SYSCALL
+
+ BION ⠆⢂⡂⣀ BX009MK009HT009ST009BA010
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡂⢄ ⧓ ⠆⢂⡂⢈ Ξ ⠆⢂⡂⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡂⢐ ⧑ ⠆⢂⠘⠑
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢐⠢ ⍠ ⠆⢂⡄⠃
+ AXIOM ¡ ⠆⢂⢐⠤ ⍠ ⠆⢂⡄⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡄⠃ ,: BX-SYSCALL-START
+ EINHEIT ⠆⢂⡄⠅ :, BX-SYSCALL-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⡈⠢ EINGABEWABE
+
+ EINGABE ⠆⢂⡂⠊ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⡄⠃ ⧖⧖ ⧓ ⠆⢂⡂⠊ Ξ ⠆⢂⡂⠌
+
+ PRODUKT ⠆⢂⡂⠌ ,: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡂⠌ ⍠ ⠆⢂⡂⠑
+
+ EINHEIT ⠆⢂⡂⠑ ,: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⡂⠑ Ξ ⠆⢂⡂⠢ 
+ 
+ EINGABEHALTEN ⠆⢂⡂⠢ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠨⢄ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⡂⠔ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⡂⠢ ⟗ ⧖⧖ ⠆⢂⡂⠔ Ξ ⠆⢂⡂⠘
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⡂⠘ ⧑ ⠆⢂⡂⠡
+
+ AUSGABE ⠆⢂⡂⠡ ,: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⡂⠢ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡂⠡ ⍠ ⠆⢂⡂⠤
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⡂⠤ ,: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡂⢐ ⦳ ⠆⢂⠘⠑
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠘⠅ BAUWABE 
+
+ PROGRAMM ⠆⢂⠘⠉ SYSCALL
+
+ WABEN-ID ⠆⢂⠘⠊ BA
+
+ BION-NR ⠆⢂⠘⠌ 020
+
+ BION-ID ⠆⢂⠘⠑ BA020
+
+ BSK ⠆⢂⠘⠒ BXMKHTSTBABA-SYSCALL
+
+ BION ⠆⢂⠘⠔ BX009MK009HT009ST009BA010BA020
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠘⠊ ⧓ ⠆⢂⠘⠌ Ξ ⠆⢂⠘⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠘⠑ ⧑ ⠆⢂⠊⠨
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡂⠤ ⍠ ⠆⢂⠘⠢
+ AXIOM ¡ ⠆⢂⡄⠅ ⍠ ⠆⢂⠔⠨
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠘⠢ ,: <IO> 
+ EINHEIT ⠆⢂⠔⠨ :,
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠔⠰ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠘⠢ ⧓ ⠆⢂⠔⠨ Ξ ⠆⢂⠔⡂
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠔⡁ BX-SYSCALL-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠔⡂ ⥓ ⠆⢂⠔⡁ ⍠ ⠆⢂⠔⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠔⡂ ,: <IO> :, BX-SYSCALL-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠘⠑ ⦳ ⠆⢂⠊⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠊⠘ ENDWABE
+
+ PROGRAMM ⠆⢂⠊⠡ SYSCALL
+
+ WABEN-ID ⠆⢂⠊⠢ ED
+
+ BION-NR ⠆⢂⠊⠤ 009
+
+ BION-ID ⠆⢂⠊⠨ ED009
+
+ BSK ⠆⢂⠊⠰ BXMKHTSTBABAED-SYSCALL
+
+ BION ⠆⢂⠊⡁ BX009MK009HT009ST009BA010BA020ED009
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠊⠢ ⧓ ⠆⢂⠊⠤ Ξ ⠆⢂⠊⠨
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠊⠨ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠔⡂ ⍠ ⠆⢂⠊⡂
+
+ EINHEIT ⠆⢂⠊⡂ ,: <IO> :, BX-SYSCALL-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠉⠊ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠉⡈ BX-SYSCALL-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠊⡂ ⥓ ⠆⢂⠉⡈ ⍠ ⠆⢂⠉⡐ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠉⡐ ,: <IO> :, BX-SYSCALL-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠊⠨ ⦱
+
+###====================================|====================================###
+###=================================ABI-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠅⡈ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠉⠢ ABI
+
+ WABEN-ID ⠆⢄⠉⠤ HT
+
+ BION-NR ⠆⢄⠉⠨ 010
+
+ BION-ID ⠆⢄⠉⠰ HT010
+
+ BSK ⠆⢄⠉⡁ BXMKHT-ABI
+
+ BION ⠆⢄⠅⡄ BX009MK009HT010
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠉⠤ ⧓ ⠆⢄⠉⠨ Ξ ⠆⢄⠉⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠉⠰ ⧑ ⠆⢂⢐⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⢐⠨ STARTWABE 
+
+ PROGRAMM ⠆⢂⢐⠰ ABI
+
+ WABEN-ID ⠆⢂⢐⡁ ST
+
+ BION-NR ⠆⢂⢐⡂ 010
+
+ BION-ID ⠆⢂⢐⡄ ST010
+
+ BSK ⠆⢂⢐⡈ BXMKHTST-ABI
+
+ BION ⠆⢂⢐⡐ BX009MK009HT010ST010
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢐⡁ ⧓ ⠆⢂⢐⡂ Ξ ⠆⢂⢐⡄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⢐⡄ ⧑ ⠆⢂⡁⡐
+
+ TASTENCODE ⠆⢂⢈⢁ SHIFT
+ TASTENCODE ⠆⢂⢈⢄ ALTGR
+ TASTENCODE ⠆⢂⢈⢐ H
+ TASTENCODE ⠆⢂⢈⢠ .
+
+ SYMBOLE ⠆⢂⢈⣀ Ħ 
+ SYMBOLE ⠆⢂⢐⠃ :
+
+ PRÄFIX ⠆⢂⢐⠅ BX-ABI-START
+ PRÄFIX ⠆⢂⢐⠉ BX-ABI-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⢈⢄ ⦻ ⠆⢂⢈⢁ ⦻ ⠆⢂⢈⢐ Ξ ⠆⢂⢈⣀
+ AXIOM ¡ ⠆⢂⢈⢁ ⦻ ⠆⢂⢈⢠ Ξ ⠆⢂⢐⠃
+ AXIOM ¡ ⠆⢂⢈⣀ ⧓ ⠆⢂⢐⠃ Ξ ⠆⢂⢐⠊
+ AXIOM ¡ ⠆⢂⢐⠃ ⧓ ⠆⢂⢈⣀ Ξ ⠆⢂⢐⠌
+
+ PRODUKT ⠆⢂⢐⠊ Ħ:
+ PRODUKT ⠆⢂⢐⠌ :Ħ
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢐⠊ ⥓ ⠆⢂⢐⠅
+ AXIOM ¡ ⠆⢂⢐⠌ ⥓ ⠆⢂⢐⠉
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢐⠊ ⥗ ⠆⢂⢐⠅ ⍠ ⠆⢂⢐⠑
+ AXIOM ¡ ⠆⢂⢐⠌ ⥗ ⠆⢂⢐⠉ ⍠ ⠆⢂⢐⠒
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢐⠑ Ħ: BX-ABI-START
+ EINHEIT ⠆⢂⢐⠒ :Ħ BX-ABI-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⢐⡄ ⦳ ⠆⢂⡁⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡂⠨ BAUWABE 
+
+ PROGRAMM ⠆⢂⡂⠰ ABI
+
+ WABEN-ID ⠆⢂⡂⡁ BA
+
+ BION-NR ⠆⢂⡁⡈ 011
+
+ BION-ID ⠆⢂⡁⡐ BA011
+
+ BSK ⠆⢂⡁⡠ BXMKHTSTBA-ABI
+
+ BION ⠆⢂⡁⢁ BX009MK009HT010ST010BA011
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡂⡁ ⧓ ⠆⢂⡁⡈ Ξ ⠆⢂⡁⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡁⡐ ⧑ ⠆⢂⠔⢁
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢐⠑ ⍠ ⠆⢂⡁⢄
+ AXIOM ¡ ⠆⢂⢐⠒ ⍠ ⠆⢂⡁⢈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡁⢄ Ħ: BX-ABI-START
+ EINHEIT ⠆⢂⡁⢈ :Ħ BX-ABI-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⡈⠢ EINGABEWABE
+
+ EINGABE ⠆⢂⡁⢐ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⡁⢄ ⧖⧖ ⧓ ⠆⢂⡁⢐ Ξ ⠆⢂⡁⢠
+
+ PRODUKT ⠆⢂⡁⢠ Ħ: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡁⢠ ⍠ ⠆⢂⡁⣀
+
+ EINHEIT ⠆⢂⡁⣀ Ħ: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⡁⢐ Ξ ⠆⢂⡂⠃ 
+ 
+ EINGABEHALTEN ⠆⢂⡂⠃ <IO>
+
+KINDERWABEN-KATEGORIE  SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⡂⠅ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⡂⠃ ⟗ ⧖⧖ ⠆⢂⡂⠅ Ξ ⠆⢂⡁⠌
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⡁⠌ ⧑ ⠆⢂⡂⠉
+
+ AUSGABE ⠆⢂⡂⠉ Ħ: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⡂⠃ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⡂⠉ ⍠ ⠆⢂⡁⠑
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⡁⠑ Ħ: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡁⡐ ⦳ ⠆⢂⠔⢁
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠔⡄ BAUWABE 
+
+ PROGRAMM ⠆⢂⠔⡈ ABI
+
+ WABEN-ID ⠆⢂⠔⡐ BA
+
+ BION-NR ⠆⢂⠔⡠ 021
+
+ BION-ID ⠆⢂⠔⢁ BA021
+
+ BSK ⠆⢂⠔⢄ BXMKHTSTBABA-ABI
+
+ BION ⠆⢂⠔⢈ BX009MK009HT010ST010BA011BA021
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠔⡐ ⧓ ⠆⢂⠔⡠ Ξ ⠆⢂⠔⢁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠔⢁ ⧑ ⠆⢂⠉⠢
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡁⠑ ⍠ ⠆⢂⠒⣀
+ AXIOM ¡ ⠆⢂⡁⢈ ⍠ ⠆⢂⠔⢐
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⣀ Ħ: <IO>
+ EINHEIT ⠆⢂⠔⢐ :Ħ
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠑⣀ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠒⣀ ⧓ ⠆⢂⠔⢐ Ξ ⠆⢂⠔⠅
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠔⠉ BX-ABI-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠔⠅ ⥓ ⠆⢂⠔⠉ ⍠ ⠆⢂⠔⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠔⠅ Ħ: <IO> :Ħ BX-ABI-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠔⢁ ⦳ ⠆⢂⠉⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠉⠒ ENDWABE
+
+ PROGRAMM ⠆⢂⠉⠔ ABI
+
+ WABEN-ID ⠆⢂⠉⠘ ED
+
+ BION-NR ⠆⢂⠉⠡ 010
+
+ BION-ID ⠆⢂⠉⠢ ED010 
+
+ BSK ⠆⢂⠉⠤ BXMKHTSTBABAED-ABI
+
+ BION ⠆⢂⠉⠨ BX009MK009HT010ST010BA011BA021ED010
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠉⠘ ⧓ ⠆⢂⠉⠡ Ξ ⠆⢂⠉⠢
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠉⠢ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠔⠅ ⍠ ⠆⢂⠉⠰
+
+ EINHEIT ⠆⢂⠉⠰ Ħ: <IO> :Ħ BX-ABI-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠉⠌ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠉⡁ BX-ABI-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠉⠰ ⥓ ⠆⢂⠉⡁ ⍠ ⠆⢂⠉⡂
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠉⡂ Ħ: <IO> :Ħ BX-ABI-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠉⠢ ⦱
+
+###====================================|====================================###
+###===============================SHELL-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠅⡐ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠅⡠ SHELL
+
+ WABEN-ID ⠆⢄⠅⢁ HT
+
+ BION-NR ⠆⢄⠅⢂ 011
+
+ BION-ID ⠆⢄⠅⢈ HT011
+
+ BSK ⠆⢄⠅⢐ BXMKHT-SHELL
+
+ BION ⠆⢄⠅⢠ BX009MK009HT011
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠅⢁ ⧓ ⠆⢄⠅⢂ Ξ ⠆⢄⠅⢈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠅⢈ ⧑ ⠆⢂⢈⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⢈⠘ STARTWABE 
+
+ PROGRAMM ⠆⢂⢈⠡ SHELL
+
+ WABEN-ID ⠆⢂⢈⠢ ST
+
+ BION-NR ⠆⢂⢈⠤ 011
+
+ BION-ID ⠆⢂⢈⠨ ST011
+
+ BSK ⠆⢂⢈⠰ BXMKHTST-SHELL
+
+ BION ⠆⢂⢈⡁ BX009MK009HT011ST011
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢈⠢ ⧓ ⠆⢂⢈⠤ Ξ ⠆⢂⢈⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⢈⠨ ⧑ ⠆⢂⡁⠢
+
+ TASTENCODE ⠆⢂⢈⡂ SHIFT
+ TASTENCODE ⠆⢂⢈⡄ #
+ TASTENCODE ⠆⢂⢈⡈ .
+
+ SYMBOLE ⠆⢂⢈⡐ ' 
+ SYMBOLE ⠆⢂⢈⡠ :
+
+ PRÄFIX ⠆⢂⢄⢈ BX-SHELL-START
+ PRÄFIX ⠆⢂⢄⢐ BX-SHELL-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⢈⡂ ⦻ ⠆⢂⢈⡄ Ξ ⠆⢂⢈⡐
+ AXIOM ¡ ⠆⢂⢈⡂ ⦻ ⠆⢂⢈⡈ Ξ ⠆⢂⢈⡠
+ AXIOM ¡ ⠆⢂⢈⡐ ⧓ ⠆⢂⢈⡠ Ξ ⠆⢂⢄⢠
+ AXIOM ¡ ⠆⢂⢈⡠ ⧓ ⠆⢂⢈⡐ Ξ ⠆⢂⢄⣀
+
+ PRODUKT ⠆⢂⢄⢠ ':
+ PRODUKT ⠆⢂⢄⣀ :'
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢄⢠ ⥓ ⠆⢂⢄⢈
+ AXIOM ¡ ⠆⢂⢄⣀ ⥓ ⠆⢂⢄⢐
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢄⢠ ⥗ ⠆⢂⢄⢈ ⍠ ⠆⢂⢈⠃
+ AXIOM ¡ ⠆⢂⢄⣀ ⥗ ⠆⢂⢄⢐ ⍠ ⠆⢂⢈⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢈⠃ ': BX-SHELL-START
+ EINHEIT ⠆⢂⢈⠅ :' BX-SHELL-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⢈⠨ ⦳ ⠆⢂⡁⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡁⠒ BAUWABE 
+
+ PROGRAMM ⠆⢂⡁⠔ SHELL
+
+ WABEN-ID ⠆⢂⡁⠘ BA
+
+ BION-NR ⠆⢂⡁⠡ 012
+
+ BION-ID ⠆⢂⡁⠢ BA012
+
+ BSK ⠆⢂⡁⠤ BXMKHTSTBA-SHELL
+
+ BION ⠆⢂⡁⠨ BX009MK009HT011ST011BA012
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡁⠘ ⧓ ⠆⢂⡁⠡ Ξ ⠆⢂⡁⠢
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡁⠢ ⧑ ⠆⢂⠔⠘
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢈⠃ ⍠ ⠆⢂⡁⠰
+ AXIOM ¡ ⠆⢂⢈⠅ ⍠ ⠆⢂⡁⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡁⠰ ': BX-SHELL-START
+ EINHEIT ⠆⢂⡁⡂ :' BX-SHELL-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⡈⠢ EINGABEWABE
+
+ EINGABE ⠆⢂⡁⡄ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⡁⠰ ⧖⧖ ⧓ ⠆⢂⡁⡄ Ξ ⠆⢂⠰⡐
+
+ PRODUKT ⠆⢂⠰⡐ ': <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠰⡐ ⍠ ⠆⢂⠰⡠
+
+ EINHEIT ⠆⢂⠰⡠ ': <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠰⡠ Ξ ⠆⢂⠰⢁
+ 
+ EINGABEHALTEN ⠆⢂⠰⢁ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠨⢁ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠰⢄ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠰⢁ ⟗ ⧖⧖ ⠆⢂⠰⢄ Ξ ⠆⢂⠰⢈ 
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠰⢈ ⧑ ⠆⢂⠰⢐
+
+ AUSGABE ⠆⢂⠰⢐ ': <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠰⢁ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠰⢐ ⍠ ⠆⢂⠰⢠
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠰⢠ ': <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡁⠢ ⦳ ⠆⢂⠔⠘
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠔⠊ BAUWABE 
+
+ PROGRAMM ⠆⢂⠔⠌ SHELL
+
+ WABEN-ID ⠆⢂⠔⠑ BA
+
+ BION-NR ⠆⢂⠔⠒ 022
+
+ BION-ID ⠆⢂⠔⠘ BA022
+
+ BSK ⠆⢂⠔⠡ BXMKHTSTBABA-SHELL
+
+ BION ⠆⢂⠔⠢ BX009MK009HT011ST011BA012BA022
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠔⠑ ⧓ ⠆⢂⠔⠒ Ξ ⠆⢂⠔⠘
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠔⠘ ⧑ ⠆⢂⠅⢄
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠰⢠ ⍠ ⠆⢂⠒⠰
+ AXIOM ¡ ⠆⢂⡁⡂ ⍠ ⠆⢂⠔⠤
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⠰ ': <IO>
+ EINHEIT ⠆⢂⠔⠤ :' BX-SHELL-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠑⢠ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠒⠰ ⧓ ⠆⢂⠔⠤ Ξ ⠆⢂⠒⡂
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠒⡁ BX-SHELL-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠒⡂ ⥓ ⠆⢂⠒⡁ ⍠ ⠆⢂⠒⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⡂ ': <IO> :' BX-SHELL-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠔⠘ ⦳ ⠆⢂⠅⢄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠉⡄ ENDWABE
+
+ PROGRAMM ⠆⢂⠅⡐ SHELL
+
+ WABEN-ID ⠆⢂⠅⡠ ED
+
+ BION-NR ⠆⢂⠅⢁ 011
+
+ BION-ID ⠆⢂⠅⢄ ED011
+
+ BSK ⠆⢂⠅⢈ BXMKHTSTBABAED-SHELL
+
+ BION ⠆⢂⠅⢐ BX009MK009HT011ST011BA012BA022ED011
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠅⡠ ⧓ ⠆⢂⠅⢁ Ξ ⠆⢂⠅⢄
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠅⢄ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠒⡂ ⍠ ⠆⢂⠅⢠
+
+ EINHEIT ⠆⢂⠅⢠ ': <IO> :' BX-SHELL-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠅⣀ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠅⠒ BX-SHELL-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠅⢠ ⥓ ⠆⢂⠅⠒ ⍠ ⠆⢂⠅⠔ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠅⠔ ': <IO> :' BX-SHELL-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠅⢄ ⦱
+
+###====================================|====================================###
+###===============================EINGABE-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠅⣀ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠉⠃ EINGABE
+
+ WABEN-ID ⠆⢄⠉⠅ HT
+
+ BION-NR ⠆⢄⠅⠌ 012
+
+ BION-ID ⠆⢄⠅⠑ HT012
+
+ BSK ⠆⢄⠅⠒ BXMKHT-EINGABE
+
+ BION ⠆⢄⠅⠔ BX009MK009HT012
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠉⠅ ⧓ ⠆⢄⠅⠌ Ξ ⠆⢄⠅⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠅⠑ ⧑ ⠆⢂⢈⠒
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⢈⠉ STARTWABE 
+
+ PROGRAMM ⠆⢂⢈⠊ EINGABE
+
+ WABEN-ID ⠆⢂⢈⠌ ST
+
+ BION-NR ⠆⢂⢈⠑ 012
+
+ BION-ID ⠆⢂⢈⠒ ST012
+
+ BSK ⠆⢂⢈⠔ BXMKHTST-EINGABE
+
+ BION ⠆⢂⢄⠡ BX009MK009HT012ST012
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢈⠌ ⧓ ⠆⢂⢈⠑ Ξ ⠆⢂⢈⠒
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⢈⠒ ⧑ ⠆⢂⡁⠊
+
+ TASTENCODE ⠆⢂⢄⠢ SHIFT
+ TASTENCODE ⠆⢂⢄⠤ ALTGR
+ TASTENCODE ⠆⢂⢄⠨ Z
+ TASTENCODE ⠆⢂⢄⠰ .
+
+ SYMBOLE ⠆⢂⢄⡁ ¥
+ SYMBOLE ⠆⢂⢄⡂ :
+
+ PRÄFIX ⠆⢂⢄⡄ BX-EINGABE-START
+ PRÄFIX ⠆⢂⢄⡈ BX-EINGABE-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⢄⠤ ⦻ ⠆⢂⢄⠢ ⦻ ⠆⢂⢄⠨ Ξ ⠆⢂⢄⡁
+ AXIOM ¡ ⠆⢂⢄⠢ ⦻ ⠆⢂⢄⠰ Ξ ⠆⢂⢄⡂
+ AXIOM ¡ ⠆⢂⢄⡁ ⧓ ⠆⢂⢄⡂ Ξ ⠆⢂⢄⡐
+ AXIOM ¡ ⠆⢂⢄⡂ ⧓ ⠆⢂⢄⡁ Ξ ⠆⢂⢄⡠
+
+ PRODUKT ⠆⢂⢄⡐ ¥:
+ PRODUKT ⠆⢂⢄⡠ :¥
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢄⡐ ⥓ ⠆⢂⢄⡄
+ AXIOM ¡ ⠆⢂⢄⡠ ⥓ ⠆⢂⢄⡈
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢄⡐ ⥗ ⠆⢂⢄⡄ ⍠ ⠆⢂⢄⢁
+ AXIOM ¡ ⠆⢂⢄⡠ ⥗ ⠆⢂⢄⡈ ⍠ ⠆⢂⢁⢐
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢄⢁ ¥: BX-EINGABE-START
+ EINHEIT ⠆⢂⢁⢐ :¥ BX-EINGABE-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⢈⠒ ⦳ ⠆⢂⡁⠊
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠰⣀ BAUWABE 
+
+ PROGRAMM ⠆⢂⡁⠃ EINGABE
+
+ WABEN-ID ⠆⢂⡁⠅ BA
+
+ BION-NR ⠆⢂⡁⠉ 013
+
+ BION-ID ⠆⢂⡁⠊ BA013
+
+ BSK ⠆⢂⠰⠑ BXMKHTSTBA-EINGABE
+
+ BION ⠆⢂⠰⠒ BX009MK009HT012ST012BA013 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡁⠅ ⧓ ⠆⢂⡁⠉ Ξ ⠆⢂⡁⠊
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡁⠊ ⧑ ⠆⢂⠒⢁
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢄⢁ ⍠ ⠆⢂⠰⠔
+ AXIOM ¡ ⠆⢂⢁⢐ ⍠ ⠆⢂⠰⠘
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠰⠔ ¥: BX-EINGABE-START
+ EINHEIT ⠆⢂⠰⠘ :¥ BX-EINGABE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⡈⠢ EINGABEWABE
+
+ EINGABE ⠆⢂⠰⠡ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⠰⠔ ⧖⧖ ⧓ ⠆⢂⠰⠡ Ξ ⠆⢂⠰⠢
+
+ PRODUKT ⠆⢂⠰⠢ ¥: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠰⠢ ⍠ ⠆⢂⠰⠤
+
+ EINHEIT ⠆⢂⠰⠤ ¥: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠰⠤ Ξ ⠆⢂⠰⠨
+ 
+ EINGABEHALTEN ⠆⢂⠰⠨ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠰⡁ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠰⡂ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠰⠨ ⟗ ⧖⧖ ⠆⢂⠰⡂ Ξ ⠆⢂⠰⡄
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠰⡄ ⧑ ⠆⢂⠰⡈
+
+ AUSGABE ⠆⢂⠰⡈ ¥: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠰⠨ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠰⡈ ⍠ ⠆⢂⠨⡠
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠨⡠ ¥: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡁⠊ ⦳ ⠆⢂⠒⢁
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠒⡄ BAUWABE 
+
+ PROGRAMM ⠆⢂⠒⡈ EINGABE
+
+ WABEN-ID ⠆⢂⠒⡐ BA
+
+ BION-NR ⠆⢂⠒⡠ 023
+
+ BION-ID ⠆⢂⠒⢁ BA023
+
+ BSK ⠆⢂⠒⢄ BXMKHTSTBABA-EINGABE
+
+ BION ⠆⢂⠒⢈ BX009MK009HT012ST012BA013BA023
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠒⡐ ⧓ ⠆⢂⠒⡠ Ξ ⠆⢂⠒⢁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠒⢁ ⧑ #
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠨⡠ ⍠ ⠆⢂⠒⢐
+ AXIOM ¡ ⠆⢂⠰⠘ ⍠ ⠆⢂⠒⢠
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⢐ ¥: <IO> 
+ EINHEIT ⠆⢂⠒⢠ :¥ 
+ 
+TOCHTERWABEN-KATEGORIE ⠆⢂⠑⢐ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠒⢐ ⧓ ⠆⢂⠒⢠ Ξ ⠆⢂⠒⠅
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠒⠃ BX-EINGABE-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠒⠅ ⥓ ⠆⢂⠒⠃ ⍠ ⠆⢂⠒⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⠅ ¥: <IO> :¥ BX-EINGABE-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠒⢁ ⦳ ⠆⢂⠅⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠅⠘ ENDWABE
+
+ PROGRAMM ⠆⢂⠅⠡ EINGABE
+
+ WABEN-ID ⠆⢂⠅⠢ ED
+
+ BION-NR ⠆⢂⠅⠤ 012
+
+ BION-ID ⠆⢂⠅⠨ ED012
+
+ BSK ⠆⢂⠅⠰ BXMKHTSTBABAED-EINGABE
+
+ BION ⠆⢂⠅⡁ BX009MK009HT012ST012BA013BA023ED012
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠅⠢ ⧓ ⠆⢂⠅⠤ Ξ ⠆⢂⠅⠨
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠅⠨ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠒⠅ ⍠ ⠆⢂⠅⡂
+
+ EINHEIT ⠆⢂⠅⡂ ¥: <IO> :¥ BX-EINGABE-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠃⠌ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠅⡄ BX-EINGABE-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠅⡂ ⥓ ⠆⢂⠅⡄ ⍠ ⠆⢂⠅⡈ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠅⡈ ¥: <IO> :¥ BX-EINGABE-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠅⠨ ⦱
+
+###====================================|====================================###
+###=================================MCD-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠅⠘ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠅⠡ MCD
+
+ WABEN-ID ⠆⢄⠅⠢ HT
+
+ BION-NR ⠆⢄⠅⠤ 013
+
+ BION-ID ⠆⢄⠅⠨ HT013
+
+ BSK ⠆⢄⠅⠰ BXMKHT-MCD
+
+ BION ⠆⢄⠅⡁ BX009MK009HT013
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠅⠢ ⧓ ⠆⢄⠅⠤ Ξ ⠆⢄⠅⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⢁⢠ STARTWABE 
+
+ PROGRAMM ⠆⢂⢁⣀ MCD
+
+ WABEN-ID ⠆⢂⢄⠃ ST
+
+ BION-NR ⠆⢂⢄⠅ 013
+
+ BION-ID ⠆⢂⢄⠉ ST013
+
+ BSK ⠆⢂⢄⠊ BXMKHTST-MCD
+
+ BION ⠆⢂⢄⠌ BX009MK009HT013ST013
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢄⠃ ⧓ ⠆⢂⢄⠅ Ξ ⠆⢂⢄⠉ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃
+
+ TASTENCODE ⠆⢂⢄⠑ SHIFT
+ TASTENCODE ⠆⢂⢄⠒ ALTGR
+ TASTENCODE ⠆⢂⢄⠔ +
+ TASTENCODE ⠆⢂⢄⠘ .
+
+ SYMBOLE ⠆⢂⢁⠢ ~
+ SYMBOLE ⠆⢂⢁⠤ :
+
+ PRÄFIX ⠆⢂⢁⠨ BX-MCD-START
+ PRÄFIX ⠆⢂⢁⠰ BX-MCD-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⢄⠒ ⦻ ⠆⢂⢄⠔ Ξ ⠆⢂⢁⠢
+ AXIOM ¡ ⠆⢂⢄⠑ ⦻ ⠆⢂⢄⠘ Ξ ⠆⢂⢁⠤
+ AXIOM ¡ ⠆⢂⢁⠢ ⧓ ⠆⢂⢁⠤ Ξ ⠆⢂⢁⡁
+ AXIOM ¡ ⠆⢂⢁⠤ ⧓ ⠆⢂⢁⠢ Ξ ⠆⢂⢁⡂
+
+ PRODUKT ⠆⢂⢁⡁ ~:
+ PRODUKT ⠆⢂⢁⡂ :~
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢁⡁ ⥓ ⠆⢂⢁⠨ 
+ AXIOM ¡ ⠆⢂⢁⡂ ⥓ ⠆⢂⢁⠰
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢁⡁ ⥗ ⠆⢂⢁⠨ ⍠ ⠆⢂⢁⡄
+ AXIOM ¡ ⠆⢂⢁⡂ ⥗ ⠆⢂⢁⠰ ⍠ ⠆⢂⢁⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⢁⡄ ~: BX-MCD-START
+ EINHEIT ⠆⢂⢁⡈ :~ BX-MCD-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⢄⠉ ⦳ ⠆⢂⠰⠃
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠨⢈ BAUWABE 
+
+ PROGRAMM ⠆⢂⠨⢐ MCD 
+
+ WABEN-ID ⠆⢂⠨⢠ BA
+
+ BION-NR ⠆⢂⠨⣀ 014
+
+ BION-ID ⠆⢂⠰⠃ BA014
+
+ BSK ⠆⢂⠰⠅ BXMKHTSTBA-MCD
+
+ BION ⠆⢂⠰⠉ BX009MK009HT013ST013BA014
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠨⢠ ⧓ ⠆⢂⠨⣀ Ξ ⠆⢂⠰⠃
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⢁⡄ ⍠ ⠆⢂⠰⠊
+ AXIOM ¡ ⠆⢂⢁⡈ ⍠ ⠆⢂⠰⠌
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠰⠊ ~: BX-MCD-START
+ EINHEIT ⠆⢂⠰⠌ :~ BX-MCD-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠨⠒ EINGABEWABE
+
+ EINGABE ⠆⢂⠨⠔ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⠰⠊ ⧖⧖ ⧓ ⠆⢂⠨⠔ Ξ ⠆⢂⠨⠘
+
+ PRODUKT ⠆⢂⠨⠘ ~: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡  ⍠ 
+
+ EINHEIT ⠆⢂⠨⠘ ~: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠨⠘ Ξ ⠆⢂⠨⠡
+ 
+ EINGABEHALTEN ⠆⢂⠨⠡ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠨⠢ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠨⠤ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠨⠡ ⟗ ⧖⧖ ⠆⢂⠨⠤ Ξ ⠆⢂⠨⡁ 
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠨⡁ ⧑ ⠆⢂⠨⠰
+
+ AUSGABE ⠆⢂⠨⠰ ~: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠨⠡ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠨⠰ ⍠ ⠆⢂⠨⡂
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠨⡂ ~: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠰⠃ ⦳ ⠆⢂⠒⠤
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠒⠔ BAUWABE 
+
+ PROGRAMM ⠆⢂⠒⠘ MCD
+
+ WABEN-ID ⠆⢂⠒⠡ BA
+
+ BION-NR ⠆⢂⠒⠢ 024
+
+ BION-ID ⠆⢂⠒⠤ BA024
+
+ BSK ⠆⢂⠒⠨ BXMKHTSTBABA-MCD
+
+ BION ⠆⢂⠑⢈ BX009MK009HT013ST013BA014BA024
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠒⠡ ⧓ ⠆⢂⠒⠢ Ξ ⠆⢂⠒⠤
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠨⡂ ⍠ ⠆⢂⠒⠉
+ AXIOM ¡ ⠆⢂⠰⠌ ⍠ ⠆⢂⠒⠊
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⠉ ~: <IO> 
+ EINHEIT ⠆⢂⠒⠊ :~ BX-MCD-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠑⢄ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠒⠉ ⧓ ⠆⢂⠒⠊ Ξ ⠆⢂⠒⠑
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠒⠌ BX-MCD-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠒⠑ ⥓ ⠆⢂⠒⠌ ⍠ ⠆⢂⠒⠑
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠒⠑ ~: <IO> :~ BX-MCD-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠒⠤ ⦳ ⠆⢂⠃⢐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠃⡠ ENDWABE
+
+ PROGRAMM ⠆⢂⠃⢁ MCD
+
+ WABEN-ID ⠆⢂⠃⢄ ED
+
+ BION-NR ⠆⢂⠃⢈ 013 
+
+ BION-ID ⠆⢂⠃⢐ ED013
+
+ BSK ⠆⢂⠃⢠ BXMKHTSTBABAED-MCD
+
+ BION ⠆⢂⠃⣀ BX009MK009HT013ST013BA014BA024ED013
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠃⢄ ⧓ ⠆⢂⠃⢈ Ξ ⠆⢂⠃⢐
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠃⢐ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠒⠑ ⍠ ⠆⢂⠅⠃
+
+ EINHEIT ⠆⢂⠅⠃ ~: <IO> :~ BX-MCD-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠅⠉ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠅⠊ BX-MCD-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠅⠃ ⥓ ⠆⢂⠅⠊ ⍠ ⠆⢂⠅⠌ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠅⠌ ~: <IO> :~ BX-MCD-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠃⢐ ⦱
+
+###====================================|====================================###
+###=================================PFAD-BOXIS==============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠅⡂ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠃⡈ PFAD
+
+ WABEN-ID ⠆⢄⠃⡐ HT
+
+ BION-NR ⠆⢄⠃⡠ 014
+
+ BION-ID ⠆⢄⠃⢁ HT014
+
+ BSK ⠆⢄⠃⢂ BXMKHT-PFAD
+
+ BION ⠆⢄⠃⢈ BX009MK009HT014
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠃⡐ ⧓ ⠆⢄⠃⡠ Ξ ⠆⢄⠃⢁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠃⢁ ⧑ ⠆⢂⡠⣀
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⢁⡐ STARTWABE 
+
+ PROGRAMM ⠆⢂⢁⢄ PFAD
+
+ WABEN-ID ⠆⢂⢁⢈ ST
+
+ BION-NR ⠆⢂⡠⢠ 014
+
+ BION-ID ⠆⢂⡠⣀ ST014
+
+ BSK ⠆⢂⢁⠃ BXMKHTST-PFAD
+
+ BION ⠆⢂⢁⠅ BX009MK009HT014ST014
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⢁⢈ ⧓ ⠆⢂⡠⢠ Ξ ⠆⢂⡠⣀
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡠⣀ ⧑ ⠆⢂⠤⢄
+
+ TASTENCODE ⠆⢂⢁⠉ SHIFT
+ TASTENCODE ⠆⢂⢁⠊ 4
+ TASTENCODE ⠆⢂⢁⠌ .
+
+ SYMBOLE ⠆⢂⢁⠑ $
+ SYMBOLE ⠆⢂⢁⠒ :
+
+ PRÄFIX ⠆⢂⢁⠔ BX-PFAD-START
+ PRÄFIX ⠆⢂⢁⠘ BX-PFAD-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⢁⠉ ⦻ ⠆⢂⢁⠊ Ξ ⠆⢂⢁⠑
+ AXIOM ¡ ⠆⢂⢁⠉ ⦻ ⠆⢂⢁⠌ Ξ ⠆⢂⢁⠒
+ AXIOM ¡ ⠆⢂⢁⠑ ⧓ ⠆⢂⢁⠒ Ξ ⠆⢂⢁⠡
+ AXIOM ¡ ⠆⢂⢁⠒ ⧓ ⠆⢂⢁⠑ Ξ ⠆⢂⡠⠤
+
+ PRODUKT ⠆⢂⢁⠡ $:
+ PRODUKT ⠆⢂⡠⠤ :$
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⢁⠡ ⥓ ⠆⢂⢁⠔ 
+ AXIOM ¡ ⠆⢂⡠⠤ ⥓ ⠆⢂⢁⠘
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⢁⠡ ⥗ ⠆⢂⢁⠔ ⍠ ⠆⢂⡠⠨
+ AXIOM ¡ ⠆⢂⡠⠤ ⥗ ⠆⢂⢁⠘ ⍠ ⠆⢂⡠⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡠⠨ $: BX-PFAD-START
+ EINHEIT ⠆⢂⡠⠰ :$ BX-PFAD-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡠⣀ ⦳ ⠆⢂⠤⢄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠨⡄ BAUWABE 
+
+ PROGRAMM ⠆⢂⠨⡈ PFAD
+
+ WABEN-ID ⠆⢂⠨⡐ BA
+
+ BION-NR ⠆⢂⠤⢁ 015
+
+ BION-ID ⠆⢂⠤⢄ BA015
+
+ BSK ⠆⢂⠤⢈ BXMKHTSTBA-PFAD
+
+ BION ⠆⢂⠤⢐ BX009MK009HT014ST014BA015
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠨⡐ ⧓ ⠆⢂⠤⢁ Ξ ⠆⢂⠤⢄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠤⢄ ⧑ ⠆⢂⠑⡈
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡠⠨ ⍠ ⠆⢂⠤⢠
+ AXIOM ¡ ⠆⢂⡠⠰ ⍠ ⠆⢂⠤⣀
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠤⢠ $: BX-PFAD-START
+ EINHEIT ⠆⢂⠤⣀ :$ BX-PFAD-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠨⠃ EINGABEWABE
+
+ EINGABE ⠆⢂⠨⠅ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⠤⢠ ⧖⧖ ⧓ ⠆⢂⠨⠅ Ξ ⠆⢂⠨⠉
+
+ PRODUKT ⠆⢂⠨⠉ $: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠨⠉ ⍠ ⠆⢂⠨⠊
+
+ EINHEIT ⠆⢂⠨⠊ $: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠨⠊ Ξ ⠆⢂⠨⠌
+ 
+ EINGABEHALTEN ⠆⢂⠨⠌ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠨⠑ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠤⠔ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠨⠌ ⟗ ⧖⧖ ⠆⢂⠤⠔ Ξ ⠆⢂⠤⠘
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠤⠘ ⧑ ⠆⢂⠤⠡
+
+ AUSGABE ⠆⢂⠤⠡ $: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠨⠌ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠤⠡ ⍠ ⠆⢂⠤⠢
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠤⠢ $: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠤⢄ ⦳ ⠆⢂⠑⡈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠑⢁ BAUWABE 
+
+ PROGRAMM ⠆⢂⠑⡁ PFAD
+
+ WABEN-ID ⠆⢂⠑⡂ BA
+
+ BION-NR ⠆⢂⠑⡄ 025
+
+ BION-ID ⠆⢂⠑⡈ BA025
+
+ BSK ⠆⢂⠑⡐ BXMKHTSTBABA-PFAD
+
+ BION ⠆⢂⠑⡠ BX009MK009HT014ST014BA015BA025
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠑⡂ ⧓ ⠆⢂⠑⡄ Ξ ⠆⢂⠑⡈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠑⡈ ⧑ ⠆⢁⣀⢂
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠤⠢ ⍠ ⠆⢂⠑⠅
+ AXIOM ¡ ⠆⢂⠤⣀ ⍠ ⠆⢂⠑⠉
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠑⠅ $: <IO>
+ EINHEIT ⠆⢂⠑⠉ :$ BX-PFAD-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠑⠒ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠑⠅ ⧓ ⠆⢂⠑⠉ Ξ ⠆⢂⠑⠌
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠑⠊ BX-PFAD-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠑⠌ ⥓ ⠆⢂⠑⠊ ⍠ ⠆⢂⠑⠌
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠑⠌ $: <IO> :$ BX-PFAD-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠑⡈ ⦳ ⠆⢁⣀⢂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠃⡄ ENDWABE
+
+ PROGRAMM ⠆⢂⠃⡈ PFAD
+
+ WABEN-ID ⠆⢂⠃⡐ ED
+
+ BION-NR ⠆⢁⣀⡠ 014
+
+ BION-ID ⠆⢁⣀⢂ ED014
+
+ BSK ⠆⢁⣀⢄ BXMKHTSTBABAED-PFAD
+
+ BION ⠆⢁⣀⢈ BX009MK009HT014ST014BA015BA025ED014
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠃⡐ ⧓ ⠆⢁⣀⡠ Ξ ⠆⢁⣀⢂
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢁⣀⢂ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠑⠌ ⍠ ⠆⢁⣀⢐
+
+ EINHEIT ⠆⢁⣀⢐ $: <IO> :$ BX-PFAD-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⣀⢠ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠃⠅ BX-PFAD-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⣀⢐ ⥓ ⠆⢂⠃⠅ ⍠ ⠆⢂⠃⠉ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠃⠉ $: <IO> :$ BX-PFAD-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⣀⢂ ⦱
+
+###====================================|====================================###
+###=================================NET-BOXIS===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠃⢠ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠃⢐ NET
+
+ WABEN-ID ⠆⢄⠃⠑ HT
+
+ BION-NR ⠆⢄⠃⣀ 015
+
+ BION-ID ⠆⢄⠅⠃ HT015
+
+ BSK ⠆⢄⠅⠉ BXMKHT-NET
+
+ BION ⠆⢄⠅⠊ BX009MK009HT015
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠃⠑ ⧓ ⠆⢄⠃⣀ Ξ ⠆⢄⠅⠃
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠅⠃ ⧑ ⠆⢂⡠⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡠⡁ STARTWABE 
+
+ PROGRAMM ⠆⢂⡠⡂ NET
+
+ WABEN-ID ⠆⢂⡠⡄ ST
+
+ BION-NR ⠆⢂⡠⡈ 015
+
+ BION-ID ⠆⢂⡠⡐ ST015
+
+ BSK ⠆⢂⡠⢁ BXMKHTST-NET
+
+ BION ⠆⢂⡠⢄ BX009MK009HT015ST015
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡠⡄ ⧓ ⠆⢂⡠⡈ Ξ ⠆⢂⡠⡐ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡠⡐ ⧑ ⠆⢂⠤⡈
+
+ TASTENCODE ⠆⢂⡠⢈ SHIFT
+ TASTENCODE ⠆⢂⡠⢐ 3
+ TASTENCODE ⠆⢂⡐⣀ .
+
+ SYMBOLE ⠆⢂⡠⠃ §
+ SYMBOLE ⠆⢂⡠⠅ :
+
+ PRÄFIX ⠆⢂⡠⠉ BX-NET-START
+ PRÄFIX ⠆⢂⡠⠊ BX-NET-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⡠⢈ ⦻ ⠆⢂⡠⢐ Ξ ⠆⢂⡠⠃
+ AXIOM ¡ ⠆⢂⡠⢈ ⦻ ⠆⢂⡐⣀ Ξ ⠆⢂⡠⠅
+ AXIOM ¡ ⠆⢂⡠⠃ ⧓ ⠆⢂⡠⠅ Ξ ⠆⢂⡠⠌
+ AXIOM ¡ ⠆⢂⡠⠅ ⧓ ⠆⢂⡠⠃ Ξ ⠆⢂⡠⠑
+
+ PRODUKT ⠆⢂⡠⠌ §:
+ PRODUKT ⠆⢂⡠⠑ :§
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⡠⠌ ⥓ ⠆⢂⡠⠉
+ AXIOM ¡ ⠆⢂⡠⠑ ⥓ ⠆⢂⡠⠊
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⡠⠌ ⥗ ⠆⢂⡠⠉ ⍠ ⠆⢂⡠⠒
+ AXIOM ¡ ⠆⢂⡠⠑ ⥗ ⠆⢂⡠⠊ ⍠ ⠆⢂⡠⠔
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡠⠒ §: BX-NET-START
+ EINHEIT ⠆⢂⡠⠔ :§ BX-NET-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡠⡐ ⦳ ⠆⢂⠤⡈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠤⡂ BAUWABE 
+
+ PROGRAMM ⠆⢂⠤⠰ NET
+
+ WABEN-ID ⠆⢂⠤⡁ BA
+
+ BION-NR ⠆⢂⠤⡄ 016
+
+ BION-ID ⠆⢂⠤⡈ BA016
+
+ BSK ⠆⢂⠤⡐ BXMKHTSTBA-NET
+
+ BION ⠆⢂⠤⡠ BX009MK009HT015ST015BA016
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠤⡁ ⧓ ⠆⢂⠤⡄ Ξ ⠆⢂⠤⡈ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠤⡈ ⧑ ⠆⢂⠑⠰
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡠⠒ ⍠ ⠆⢂⠢⢄
+ AXIOM ¡ ⠆⢂⡠⠔ ⍠ ⠆⢂⠢⢈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠢⢄ §: BX-NET-START
+ EINHEIT ⠆⢂⠢⢈ :§ BX-NET-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠢⢐ EINGABEWABE
+
+ EINGABE ⠆⢂⠢⢠ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⠢⢄ ⧖⧖ ⧓ ⠆⢂⠢⢠ Ξ ⠆⢂⠢⣀
+
+ PRODUKT ⠆⢂⠢⣀ §: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠢⣀ ⍠ ⠆⢂⠤⠃
+
+ EINHEIT ⠆⢂⠤⠃ $: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠤⠃ Ξ ⠆⢂⠤⠅
+ 
+ EINGABEHALTEN ⠆⢂⠤⠅ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠤⠉ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠤⠊ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠤⠅ ⟗ ⧖⧖ ⠆⢂⠤⠊ Ξ ⠆⢂⠤⠌
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠤⠌ ⧑ ⠆⢂⠤⠑
+
+ AUSGABE ⠆⢂⠤⠑ §: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠤⠅ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠤⠑ ⍠ ⠆⢂⠤⠒
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠤⠒ §: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠤⡈ ⦳ ⠆⢂⠑⠰
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠑⠡ BAUWABE 
+
+ PROGRAMM ⠆⢂⠑⠢ NET
+
+ WABEN-ID ⠆⢂⠑⠤ BA
+
+ BION-NR ⠆⢂⠑⠨ 026
+
+ BION-ID ⠆⢂⠑⠰ BA026
+
+ BSK ⠆⢂⠌⡂ BXMKHTSTBABA-NET
+
+ BION ⠆⢂⠌⡄ BX009MK009HT015ST015BA016BA026
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠑⠤ ⧓ ⠆⢂⠑⠨ Ξ ⠆⢂⠑⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠑⠰ ⧑ ⠆⢂⠃⠢
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠤⠒ ⍠ ⠆⢂⠑⠔
+ AXIOM ¡ ⠆⢂⠢⢈ ⍠ ⠆⢂⠑⠘
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠑⠔ §: <IO> 
+ EINHEIT ⠆⢂⠑⠘ :§ BX-NET-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠌⡈ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠑⠔ ⧓ ⠆⢂⠑⠘ Ξ ⠆⢂⠌⡠
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠌⡐ BX-NET-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠌⡠ ⥓ ⠆⢂⠌⡐ ⍠ ⠆⢂⠌⡠
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠌⡠ §: <IO> :§ BX-NET-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠑⠰ ⦳ ⠆⢂⠃⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠅⠑ ENDWABE
+
+ PROGRAMM ⠆⢂⠃⠔ NET
+
+ WABEN-ID ⠆⢂⠃⠘ ED
+
+ BION-NR ⠆⢂⠃⠡ 015
+
+ BION-ID ⠆⢂⠃⠢ ED015
+
+ BSK ⠆⢂⠃⠤ BXMKHTSTBABAED-NET
+
+ BION ⠆⢂⠃⠨ BX009MK009HT015ST015BA016BA026ED015
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠃⠘ ⧓ ⠆⢂⠃⠡ Ξ ⠆⢂⠃⠢
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢂⠃⠢ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠌⡠ ⍠ ⠆⢂⠃⠰
+
+ EINHEIT ⠆⢂⠃⠰ §: <IO> :§ BX-NET-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠃⠊ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠃⡁ BX-NET-KOMPLETT 
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠃⠰ ⥓ ⠆⢂⠃⡁ ⍠ ⠆⢂⠃⡂
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢂⠃⡂ §: <IO> :§ BX-NET-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠃⠢ ⦱
+
+###====================================|====================================###
+###===============================OPCODE-BOXIS==============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠃⠰ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠃⡁ OPCODE
+
+ WABEN-ID ⠆⢄⠃⡂ HT
+
+ BION-NR ⠆⢄⠃⡄ 016
+
+ BION-ID ⠆⢂⣀⡈ HT016
+
+ BSK ⠆⢂⣀⡐ BXMKHT-OPCODE
+
+ BION ⠆⢂⣀⡠ BX009MK009HT016
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠃⡂ ⧓ ⠆⢄⠃⡄ Ξ ⠆⢂⣀⡈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⣀⡈ ⧑ ⠆⢂⡐⠰
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡠⠘ STARTWABE 
+
+ PROGRAMM ⠆⢂⡠⠡ OPCODE
+
+ WABEN-ID ⠆⢂⡠⠢ ST
+
+ BION-NR ⠆⢂⡐⠨ 016
+
+ BION-ID ⠆⢂⡐⠰ ST016
+
+ BSK ⠆⢂⡐⡁ BXMKHTST-OPCODE
+
+ BION ⠆⢂⡐⡂ BX009MK009HT016ST016
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡠⠢ ⧓ ⠆⢂⡐⠨ Ξ ⠆⢂⡐⠰ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡐⠰ ⧑ ⠆⢂⠢⠰
+
+ TASTENCODE ⠆⢂⡐⡄ SHIFT
+ TASTENCODE ⠆⢂⡐⡈ ALTGR
+ TASTENCODE ⠆⢂⡐⡠ M
+ TASTENCODE ⠆⢂⡐⢁ .
+
+ SYMBOLE ⠆⢂⡐⢄ º
+ SYMBOLE ⠆⢂⡐⢈ :
+
+ PRÄFIX ⠆⢂⡐⢐ BX-OPCODE-START
+ PRÄFIX ⠆⢂⡐⢠ BX-OPCODE-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⡐⡄ ⦻ ⠆⢂⡐⡈ ⦻ ⠆⢂⡐⡠ Ξ ⠆⢂⡐⢄
+ AXIOM ¡ ⠆⢂⡐⡄ ⦻ ⠆⢂⡐⢁ Ξ ⠆⢂⡐⢈
+ AXIOM ¡ ⠆⢂⡐⢄ ⧓ ⠆⢂⡐⢈ Ξ ⠆⢂⡐⠃
+ AXIOM ¡ ⠆⢂⡐⢈ ⧓ ⠆⢂⡐⢄ Ξ ⠆⢂⡐⠅
+
+ PRODUKT ⠆⢂⡐⠃ º:
+ PRODUKT ⠆⢂⡐⠅ :º
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⡐⠃ ⥓ ⠆⢂⡐⢐
+ AXIOM ¡ ⠆⢂⡐⠅ ⥓ ⠆⢂⡐⢠
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⡐⠃ ⥗ ⠆⢂⡐⢐ ⍠ ⠆⢂⡐⠉
+ AXIOM ¡ ⠆⢂⡐⠅ ⥗ ⠆⢂⡐⢠ ⍠ ⠆⢂⡐⠊
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡐⠉ º: BX-OPCODE-START
+ EINHEIT ⠆⢂⡐⠊ :º BX-OPCODE-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡐⠰ ⦳ ⠆⢂⠢⠰
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠢⠘ BAUWABE 
+
+ PROGRAMM ⠆⢂⠢⠡ OPCODE
+
+ WABEN-ID ⠆⢂⠢⠤ BA
+
+ BION-NR ⠆⢂⠢⠨ 017
+
+ BION-ID ⠆⢂⠢⠰ BA017
+
+ BSK ⠆⢂⠢⡁ BXMKHTSTBA-OPCODE
+
+ BION ⠆⢂⠢⡂ BX009MK009HT016ST016BA017
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠢⠤ ⧓ ⠆⢂⠢⠨ Ξ ⠆⢂⠢⠰ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠢⠰ ⧑ ⠆⢂⠌⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡐⠉ ⍠ ⠆⢂⠢⡄
+ AXIOM ¡ ⠆⢂⡐⠊ ⍠ ⠆⢂⠢⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠢⡄ º: BX-OPCODE-START
+ EINHEIT ⠆⢂⠢⡈ :º BX-OPCODE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠢⡐ EINGABEWABE
+
+ EINGABE ⠆⢂⠢⡠ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⠢⡄ ⧖⧖ ⧓ ⠆⢂⠢⡠ Ξ ⠆⢂⠢⢁
+
+ PRODUKT ⠆⢂⠢⢁ º: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠢⢁ ⍠ ⠆⢂⠡⢈
+
+ EINHEIT ⠆⢂⠡⢈ º: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠡⢈ Ξ ⠆⢂⠡⢐
+ 
+ EINGABEHALTEN ⠆⢂⠡⢐ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠡⢠ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠡⣀ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠡⢐ ⟗ ⧖⧖ ⠆⢂⠡⣀ Ξ ⠆⢂⠢⠃
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠢⠃ ⧑ ⠆⢂⠢⠅
+
+ AUSGABE ⠆⢂⠢⠅ º: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠡⢐ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠢⠅ ⍠ ⠆⢂⠢⠉
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠢⠉ º: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠢⠰ ⦳ ⠆⢂⠌⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠌⢁ BAUWABE 
+
+ PROGRAMM ⠆⢂⠌⢄ OPCODE
+
+ WABEN-ID ⠆⢂⠌⢈ BA
+
+ BION-NR ⠆⢂⠌⢐ 027
+
+ BION-ID ⠆⢂⠌⢠ BA027
+
+ BSK ⠆⢂⠌⣀ BXMKHTSTBABA-OPCODE
+
+ BION ⠆⢂⠑⠃ BX009MK009HT016ST016BA017BA027
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠌⢈ ⧓ ⠆⢂⠌⢐ Ξ ⠆⢂⠌⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠌⢠ ⧑ ⠆⢁⣀⠡
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠢⠉ ⍠ ⠆⢂⠌⠉
+ AXIOM ¡ ⠆⢂⡐⠊ ⍠ ⠆⢂⠌⠊
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠌⠉ º: <IO>
+ EINHEIT ⠆⢂⠌⠊ :º BX-OPCODE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠌⠔ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠌⠉ ⧓ ⠆⢂⠌⠊ Ξ ⠆⢂⠌⠒
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠌⠑ BX-OPCODE-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠌⠒ ⥓ ⠆⢂⠌⠑ ⍠ ⠆⢂⠌⠒
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠌⠒ º: <IO> :º BX-OPCODE-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠌⢠ ⦳ ⠆⢁⣀⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠃⠑ ENDWABE
+
+ PROGRAMM ⠆⢂⠃⠒ OPCODE
+
+ WABEN-ID ⠆⢁⣀⠔ ED
+
+ BION-NR ⠆⢁⣀⠘ 016
+
+ BION-ID ⠆⢁⣀⠡ ED016
+
+ BSK ⠆⢁⣀⠢ BXMKHTSTBABAED-OPCODE
+
+ BION ⠆⢁⣀⠤ BX009MK009HT016ST016BA017BA027ED016
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⣀⠔ ⧓ ⠆⢁⣀⠘ Ξ ⠆⢁⣀⠡
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢁⣀⠡ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠌⠒ ⍠ ⠆⢁⣀⠨
+
+ EINHEIT ⠆⢁⣀⠨ º: <IO> :º BX-OPCODE-KOMPLETT 
+
+TOCHTERWABEN-KATEGORIE AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⣀⠰ BX-OPCODE-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⣀⠨ ⥓ ⠆⢁⣀⠰ ⍠ ⠆⢁⣀⡁ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⣀⡁ º: <IO> :º BX-OPCODE-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⣀⠡ ⦱
+
+###====================================|====================================###
+###===========================MASCHINENCODE-BOXIS===========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠃⠒ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠃⠔ MASCHINENCODE
+
+ WABEN-ID ⠆⢄⠃⠘ HT
+
+ BION-NR ⠆⢄⠃⠡ 017
+
+ BION-ID ⠆⢄⠃⠢ HT017
+
+ BSK ⠆⢄⠃⠤ BXMKHT-MASCHINENCODE
+
+ BION ⠆⢄⠃⠨ BX009MK009HT017
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠃⠘ ⧓ ⠆⢄⠃⠡ Ξ ⠆⢄⠃⠢
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠃⠢ ⧑ ⠆⢂⡐⠘
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⡐⠌ STARTWABE 
+
+ PROGRAMM ⠆⢂⡐⠑ MASCHINENCODE
+
+ WABEN-ID ⠆⢂⡐⠒ ST
+
+ BION-NR ⠆⢂⡐⠔ 017
+
+ BION-ID ⠆⢂⡐⠘ ST017
+
+ BSK ⠆⢂⡐⠡ BXMKHTST-MASCHINENCODE
+
+ BION ⠆⢂⡐⠢ BX009MK009HT017ST017
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⡐⠒ ⧓ ⠆⢂⡐⠔ Ξ ⠆⢂⡐⠘ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⡐⠘ ⧑ ⠆⢂⠢⠔
+
+ TASTENCODE ⠆⢂⡐⠤ SHIFT
+ TASTENCODE ⠆⢂⡈⠰ ALTGR
+ TASTENCODE ⠆⢂⡈⡁ M
+ TASTENCODE ⠆⢂⡈⡂ .
+
+ SYMBOLE ⠆⢂⡈⡄ º
+ SYMBOLE ⠆⢂⡈⡐ :
+
+ PRÄFIX ⠆⢂⡈⡠ BX-MASCHINENCODE-START
+ PRÄFIX ⠆⢂⡈⢁ BX-MASCHINENCODE-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢂⡐⠤ ⦻ ⠆⢂⡈⠰ ⦻ ⠆⢂⡈⡁ Ξ ⠆⢂⡈⡄
+ AXIOM ¡ ⠆⢂⡐⠤ ⦻ ⠆⢂⡈⡂ Ξ ⠆⢂⡈⡐
+ AXIOM ¡ ⠆⢂⡈⡄ ⧓ ⠆⢂⡈⡄ ⧓ ⠆⢂⡈⡐ Ξ ⠆⢂⡈⢈
+ AXIOM ¡ ⠆⢂⡈⡐ ⧓ ⠆⢂⡈⡄ ⧓ ⠆⢂⡈⡄ Ξ ⠆⢂⡈⢐
+
+ PRODUKT ⠆⢂⡈⢈ ºº:
+ PRODUKT ⠆⢂⡈⢐ :ºº
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢂⡈⢈ ⥓ ⠆⢂⡈⡠
+ AXIOM ¡ ⠆⢂⡈⢐ ⥓ ⠆⢂⡈⢁
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢂⡈⢈ ⥗ ⠆⢂⡈⡠ ⍠ ⠆⢂⡈⢠
+ AXIOM ¡ ⠆⢂⡈⢐ ⥗ ⠆⢂⡈⢁ ⍠ ⠆⢂⡈⣀
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⡈⢠ ºº: BX-MASCHINENCODE-START
+ EINHEIT ⠆⢂⡈⣀ :ºº BX-MASCHINENCODE-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⡐⠘ ⦳ ⠆⢂⠢⠔
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠢⠊ BAUWABE 
+
+ PROGRAMM ⠆⢂⠢⠌ MASCHINENCODE
+
+ WABEN-ID ⠆⢂⠢⠑ BA
+
+ BION-NR ⠆⢂⠢⠒ 018
+
+ BION-ID ⠆⢂⠢⠔ BA018
+
+ BSK ⠆⢂⠡⠢ BXMKHTSTBA-MASCHINENCODE
+
+ BION ⠆⢂⠡⠤ BX009MK009HT017ST017BA018
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠢⠑ ⧓ ⠆⢂⠢⠒ Ξ ⠆⢂⠢⠔ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠢⠔ ⧑ ⠆⢂⠌⠨
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⡈⢠ ⍠ ⠆⢂⠡⠨
+ AXIOM ¡ ⠆⢂⡈⣀ ⍠ ⠆⢂⠡⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠡⠨ ºº: BX-MASCHINENCODE-START
+ EINHEIT ⠆⢂⠡⠰ :ºº BX-MASCHINENCODE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠡⡁ EINGABEWABE
+
+ EINGABE ⠆⢂⠡⡂ <IO>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢂⠡⠨ ⧖⧖ ⧓ ⠆⢂⠡⡂ Ξ ⠆⢂⠡⡄
+
+ PRODUKT ⠆⢂⠡⡄ ºº: <IO>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠡⡄ ⍠ ⠆⢂⠡⡈
+
+ EINHEIT ⠆⢂⠡⡈ ºº: <IO>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢂⠡⡈ Ξ ⠆⢂⠡⡐
+ 
+ EINGABEHALTEN ⠆⢂⠡⡐ <IO>
+
+KINDERWABEN-KATEGORIE ⠆⢂⠡⡠ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⢂⠡⢁ <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢂⠡⡐ ⟗ ⧖⧖ ⠆⢂⠡⢁ Ξ ⠆⢂⠡⢄
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢂⠡⢄ ⧑ ⠆⢂⠘⢐
+
+ AUSGABE ⠆⢂⠘⢐ ºº: <IO>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢂⠡⡐ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠘⢐ ⍠ ⠆⢂⠘⢠
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢂⠘⢠ ºº: <IO>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠢⠔ ⦳ ⠆⢂⠌⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢂⠌⠘ BAUWABE 
+
+ PROGRAMM ⠆⢂⠌⠡ MASCHINENCODE
+
+ WABEN-ID ⠆⢂⠌⠢ BA
+
+ BION-NR ⠆⢂⠌⠤ 028
+
+ BION-ID ⠆⢂⠌⠨ BA028
+
+ BSK ⠆⢂⠌⠰ BXMKHTSTBABA-MASCHINENCODE
+
+ BION ⠆⢂⠌⡁ BX009MK009HT017ST017BA018BA028
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢂⠌⠢ ⧓ ⠆⢂⠌⠤ Ξ ⠆⢂⠌⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢂⠌⠨ ⧑ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠘⢠ ⍠ ⠆⢂⠊⡄
+ AXIOM ¡ ⠆⢂⡈⣀ ⍠ ⠆⢂⠊⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠊⡄ ºº: <IO>
+ EINHEIT ⠆⢂⠊⡈ :ºº BX-MASCHINENCODE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢂⠊⡐ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢂⠊⡄ ⧓ ⠆⢂⠊⡈ Ξ ⠆⢂⠊⡠
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢂⠊⢁ BX-MASCHINENCODE-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢂⠊⡠ ⥓ ⠆⢂⠊⢁ ⍠ ⠆⢂⠊⡠
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢂⠊⡠ ºº: <IO> :ºº BX-MASCHINENCODE-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢂⠌⠨ ⦳ #
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⣀⡂ ENDWABE
+
+ PROGRAMM ⠆⢁⣀⡄ MASCHINENCODE
+
+ WABEN-ID ⠆⢁⣀⡈ ED
+
+ BION-NR ⠆⢁⣀⡐ 017
+
+ BION-ID ⠆⢁⢠⢂ ED017
+
+ BSK ⠆⢁⢠⢄ BXMKHTSTBABAED-MASCHINENCODE
+
+ BION ⠆⢁⢠⢈ BX009MK009HT017ST017BA018BA028ED017
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡  ⧓  Ξ 
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡  ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢂⠊⡠ ⍠ ⠆⢁⢠⢐
+
+ EINHEIT ⠆⢁⢠⢐ ºº: <IO> :ºº BX-MASCHINENCODE-KOMPLETT 
+
+TOCHTERWABEN-KATEGORIE AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⢠⣀ BX-MASCHINENCODE-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⢠⢐ ⥓ ⠆⢁⢠⣀ ⍠ ⠆⢁⣀⠃ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⣀⠃ ºº: <IO> :ºº BX-MASCHINENCODE-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⢠⢂ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = PRINT
+ PFAD-SYSTEM-ID  = ⠆⢄⠉⡈ ⧑ ⠆⢂⣀⢠ ⧑ ⠆⢂⡈⠒ ⧑ ⠆⢂⠡⠑ ⧑ ⠆⢂⠌⠃
+ PFAD-BION-ID    = HT007 ⧑ ST007 ⧑ BA008 ⧑ BA018 ⧑ ED007
+ PFAD-BION       = BX009MK009HT007ST007BA008BA018ED007
+
+ PFAD-PROGRAMM   = ALU
+ PFAD-SYSTEM-ID  = ⠆⢄⠉⢠ ⧑ ⠆⢂⣀⠅ ⧑ ⠆⢂⡄⠉ ⧑ ⠆⢂⠘⡐ ⧑ ⠆⢂⠉⢠
+ PFAD-BION-ID    = HT008 ⧑ ST008 ⧑ BA009 ⧑ BA019 ⧑ ED008
+ PFAD-BION       = BX009MK009HT008ST008BA009BA019ED008
+
+ PFAD-PROGRAMM   = SYSCALL
+ PFAD-SYSTEM-ID  = ⠆⢄⠉⠔ ⧑ ⠆⢂⢐⢈ ⧑ ⠆⢂⡂⢐ ⧑ ⠆⢂⠘⠑ ⧑ ⠆⢂⠊⠨
+ PFAD-BION-ID    = HT009 ⧑ ST009 ⧑ BA010 ⧑ BA020 ⧑ ED009
+ PFAD-BION       = BX009MK009HT009ST009BA010BA020ED009
+
+ PFAD-PROGRAMM   = ABI
+ PFAD-SYSTEM-ID  = ⠆⢄⠉⠰ ⧑ ⠆⢂⢐⡄ ⧑ ⠆⢂⡁⡐ ⧑ ⠆⢂⠔⢁ ⧑ ⠆⢂⠉⠢
+ PFAD-BION-ID    = HT010 ⧑ ST010 ⧑ BA011 ⧑ BA021 ⧑ ED010
+ PFAD-BION       = BX009MK009HT010ST010BA011BA021ED010
+
+ PFAD-PROGRAMM   = SHELL
+ PFAD-SYSTEM-ID  = ⠆⢄⠅⢈ ⧑ ⠆⢂⢈⠨ ⧑ ⠆⢂⡁⠢ ⧑ ⠆⢂⠔⠘ ⧑ ⠆⢂⠅⢄
+ PFAD-BION-ID    = HT011 ⧑ ST011 ⧑ BA012 ⧑ BA022 ⧑ ED011
+ PFAD-BION       = BX009MK009HT011ST011BA012BA022ED011
+
+ PFAD-PROGRAMM   = EINGABE
+ PFAD-SYSTEM-ID  = ⠆⢄⠅⠑ ⧑ ⠆⢂⢈⠒ ⧑ ⠆⢂⡁⠊ ⧑ ⠆⢂⠒⢁ ⧑ ⠆⢂⠅⠨
+ PFAD-BION-ID    = HT012 ⧑ ST012 ⧑ BA013 ⧑ BA023 ⧑ ED012
+ PFAD-BION       = BX009MK009HT012ST012BA013BA023ED012
+
+ PFAD-PROGRAMM   = MCD
+ PFAD-SYSTEM-ID  = ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐
+ PFAD-BION-ID    = HT013 ⧑ ST013 ⧑ BA014 ⧑ BA024 ⧑ ED013
+ PFAD-BION       = BX009MK009HT013ST013BA014BA024ED013
+
+ PFAD-PROGRAMM   = PFAD
+ PFAD-SYSTEM-ID  = ⠆⢄⠃⢁ ⧑ ⠆⢂⡠⣀ ⧑ ⠆⢂⠤⢄ ⧑ ⠆⢂⠑⡈ ⧑ ⠆⢁⣀⢂
+ PFAD-BION-ID    = HT014 ⧑ ST014 ⧑ BA015 ⧑ BA025 ⧑ ED014
+ PFAD-BION       = BX009MK009HT014ST014BA015BA025ED014
+
+ PFAD-PROGRAMM   = NET
+ PFAD-SYSTEM-ID  = ⠆⢄⠅⠃ ⧑ ⠆⢂⡠⡐ ⧑ ⠆⢂⠤⡈ ⧑ ⠆⢂⠑⠰ ⧑ ⠆⢂⠃⠢
+ PFAD-BION-ID    = HT015 ⧑ ST015 ⧑ BA016 ⧑ BA026 ⧑ ED015
+ PFAD-BION       = BX009MK009HT015ST015BA016BA026ED015
+
+ PFAD-PROGRAMM   = OPCODE
+ PFAD-SYSTEM-ID  = ⠆⢂⣀⡈ ⧑ ⠆⢂⡐⠰ ⧑ ⠆⢂⠢⠰ ⧑ ⠆⢂⠌⢠ ⧑ ⠆⢁⣀⠡
+ PFAD-BION-ID    = HT016 ⧑ ST016 ⧑ BA017 ⧑ BA027 ⧑ ED016
+ PFAD-BION       = BX009MK009HT016ST016BA017BA027ED016
+
+ PFAD-PROGRAMM   = MASCHINENCODE
+ PFAD-SYSTEM-ID  = ⠆⢄⠃⠢ ⧑ ⠆⢂⡐⠘ ⧑ ⠆⢂⠢⠔ ⧑ ⠆⢂⠌⠨ ⧑ ⠆⢁⢠⢂
+ PFAD-BION-ID    = HT017 ⧑ ST017 ⧑ BA018 ⧑ BA028 ⧑ ED017
+ PFAD-BION       = BX009MK009HT017ST017BA018BA028ED017
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

@@ -1,0 +1,41 @@
+#waben-nr: 62 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================KINDERMODUL================================###
+
+KINDERMODUL # SYSTEMWABE
+
+ HONIGTROPFEN # <ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ # ⟗ ⧖⧖ # Ξ #
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ # ⧑ #
+
+ AUSGABE # <NAME>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ # ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ # ⍠ #
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT # 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ # ⦳ #
+
+###==============================INFORMATIONEN==============================###
+
+ DAS EINGABEWABEN MODUL BINDUNG FÜR SYSTEM ROUTING .
+
+###==========================VERWENDETE-WABEN===============================###
+
+ 
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+ HONIGTROPFEN: FONTS = Feste physikalische Strombemessung
+ HONIGTROPFEN: UTF = Feste Spannungsebene
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

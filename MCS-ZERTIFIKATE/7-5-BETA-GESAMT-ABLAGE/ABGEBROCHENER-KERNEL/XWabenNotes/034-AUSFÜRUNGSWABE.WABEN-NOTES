@@ -1,0 +1,32 @@
+#waben-nr: 34 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###=============================TOCHTERMODUL================================###
+
+TOCHTERMODUL # AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX #
+
+ # AXIOM | RAM 
+ AXIOM ¡ # ⥓ # ⍠ # 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT #
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ # ⦱ 
+
+###==============================INFORMATIONEN==============================###
+
+ BEENDET DIE HAUPTWABEN PROZESSE UND DEN DATENSATZ.
+
+ INFO = DIESE WABEN BILDUNG , DIENT DER REFERENZ UND 
+        DEM SAUBEREN ABSCHLUSS .
+
+###==========================VERWENDETE-WABEN===============================###
+
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

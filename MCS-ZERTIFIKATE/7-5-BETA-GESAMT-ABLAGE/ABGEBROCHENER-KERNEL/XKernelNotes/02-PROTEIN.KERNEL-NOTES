@@ -1,0 +1,1232 @@
+#kernel-nr: 02 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #             PROTEIN WABE = THE BOXIS AND PROTON MAINTAINER                #
+###===========================WICHTIGER-HINWEIS=============================###
+ #               DIESE KOMPONENTE IST EIN MASTER PROZESS !                   #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡈⠊ KOPFWABE
+
+ KOMPONENTE ⠆⢄⡈⠌ PROTEIN
+
+ KOMPONENTEN-ID ⠆⢄⡈⠒ PI
+
+ BION-NR ⠆⢄⡈⠔ 002
+
+ BION-ID ⠆⢄⡈⠘ PI002
+
+ MASTER-ID ⠆⢄⡈⠡ MA046SU002
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢄⡈⠌ ⏍ ⠆⢄⡈⠌
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡈⠒ ⧓ ⠆⢄⡈⠔ Ξ ⠆⢄⡈⠘
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡈⠘ ⧑ ⠆⢄⡄⡁
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡈⠢ MASTERKERNWABE
+
+ WABEN-ID ⠆⢄⡄⠨ MK
+
+ BION-NR ⠆⢄⡄⠰ 002
+
+ BION-ID ⠆⢄⡄⡁ MK002
+
+ BSK ⠆⢄⡄⡂ PIMK
+
+ BION ⠆⢄⡄⡈ PI002MK002
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡄⠨ ⧓ ⠆⢄⡄⠰ Ξ ⠆⢄⡄⡁
+ # BION-ID FOLGEVERBINDUNG
+ # ON-PIPE
+ AXIOM ¡ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘
+ # OFF-PIPE 
+ AXIOM ¡ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐
+
+###====================================|====================================###
+
+WABENHÄRTER # VERTEILERHÄRTER
+
+ # AXIOM | VERTEILERHÄRTER TRAGENDE SYSTEM-ID ÜBERGREIFEND
+ AXIOM ¡ ⍿ ⠆⢁⠰⡂ 
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ ⠆⢄⡄⡁
+
+ # AXIOM | VERTEILERHÄRTER ID PORT ZU VERBINDUNGSWABE BION-ID 
+ AXIOM ¡ ⠆⢄⡄⡁ ⑀ ⠆⢁⠰⡂
+
+###====================================|====================================###
+###===============================ON-PIPE-PROTEIN===========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡂⠌ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⡂⠑ ON-PIPE
+
+ WABEN-ID ⠆⢄⡂⠒ HT
+
+ BION-NR ⠆⢄⡂⠔ 002
+
+ BION-ID ⠆⢄⡂⠘ HT002
+
+ BSK ⠆⢄⡂⠡ PIMKHT-ON-PIPE
+
+ BION ⠆⢄⡂⠢ PI002MK002HT002
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡂⠒ ⧓ ⠆⢄⡂⠔ Ξ ⠆⢄⡂⠘
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡂⠤ STARTWABE 
+
+ PROGRAMM ⠆⢄⡂⠨ ON-PIPE
+
+ WABEN-ID ⠆⢄⡁⡂ ST
+
+ BION-NR ⠆⢄⡁⡄ 002
+
+ BION-ID ⠆⢄⡁⡈ ST002
+
+ BSK ⠆⢄⡁⡐ PIMKST-ON-PIPE
+
+ BION ⠆⢄⡁⡠ PI002MK002HT002ST002
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡁⡂ ⧓ ⠆⢄⡁⡄ Ξ ⠆⢄⡁⡈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡁⡈ ⧑ ⠆⢄⠰⠌
+
+ TASTENCODE ⠆⢄⡁⢁ ALT GR
+ TASTENCODE ⠆⢄⡁⢂ SHIFT
+ TASTENCODE ⠆⢁⠘⡈ -
+ TASTENCODE ⠆⢄⡁⢈ 8
+ TASTENCODE ⠆⢄⡁⢠ 9
+
+ SYMBOLE ⠆⢄⡁⢐ —
+ SYMBOLE ⠆⢄⡂⠃ [
+ SYMBOLE ⠆⢄⡁⣀ ]
+
+ PRÄFIX ⠆⢄⡁⠉ PI-ON-PIPE-START
+ PRÄFIX ⠆⢄⡁⠊ PI-ON-PIPE-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢄⡁⢁ ⦻ ⠆⢄⡁⢂ ⦻ ⠆⢁⠘⡈ Ξ ⠆⢄⡁⢐
+ AXIOM ¡ ⠆⢄⡁⢁ ⦻ ⠆⢄⡁⢈ Ξ ⠆⢄⡂⠃
+ AXIOM ¡ ⠆⢄⡁⢁ ⦻ ⠆⢄⡁⢠ Ξ ⠆⢄⡁⣀
+ AXIOM ¡ ⠆⢄⡁⢐ ⧓ ⠆⢄⡂⠃ Ξ ⠆⢄⡁⠌
+ AXIOM ¡ ⠆⢄⡁⣀ ⧓ ⠆⢄⡁⢐ Ξ ⠆⢄⡁⠑
+
+ PRODUKT ⠆⢄⡁⠌ —[
+ PRODUKT ⠆⢄⡁⠑ ]—
+ 
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢄⡁⠌ ⥓ ⠆⢄⡁⠉
+ AXIOM ¡ ⠆⢄⡁⠑ ⥓ ⠆⢄⡁⠊
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢄⡁⠌ ⥗ ⠆⢄⡁⠉ ⍠ ⠆⢄⡁⠒
+ AXIOM ¡ ⠆⢄⡁⠑ ⥗ ⠆⢄⡁⠊ ⍠ ⠆⢄⡁⠔
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⡁⠒ —[ PI-ON-PIPE-START
+ EINHEIT ⠆⢄⡁⠔ ]— PI-ON-PIPE-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # BOXIS
+ AXIOM ¡ ⠆⢄⡁⡈ ⦳ ⠆⢁⢈⠰  
+ # PROTON 
+ AXIOM ¡ ⠆⢄⡁⡈ ⦳ ⠆⢁⢈⠑       
+ # BOXIS TRENNBEFEHL PROTON 
+ AXIOM ¡ ⠆⢄⡁⡈ ⦳ ⠆⢁⢄⠅
+
+###====================================|====================================###
+###==========================ON-PIPE-PROTEIN-BOXIS==========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢐⠅ BAUWABE 
+
+ PROGRAMM ⠆⢁⢐⠘ ON-PIPE
+
+ WABEN-ID ⠆⢁⢈⠢ BA
+
+ BION-NR ⠆⢁⢈⠤ 003
+
+ BION-ID ⠆⢁⢈⠰ BA003
+
+ BSK ⠆⢁⢈⠨ PIMKHTSTBA-ON-PIPE
+
+ BION ⠆⢁⢈⡁ PI002MK002HT002ST002BA003
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢈⠢ ⧓ ⠆⢁⢈⠤ Ξ ⠆⢁⢈⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⡁⠒ ⍠ ⠆⢄⢂⠉
+ AXIOM ¡ ⠆⢄⡁⠔ ⍠ ⠆⢁⢈⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⢂⠉ —[ PI-ON-PIPE-START
+ EINHEIT ⠆⢁⢈⡂ ]— PI-ON-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⢐⠔ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢁⢐⠉ BXMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⡈ ⧑ ⠆⢂⣀⢠ ⧑ ⠆⢂⡈⠒ ⧑ ⠆⢂⠡⠑ ⧑ ⠆⢂⠌⠃ ⍠ ⠆⢁⢐⠊
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⢠ ⧑ ⠆⢂⣀⠅ ⧑ ⠆⢂⡄⠉ ⧑ ⠆⢂⠘⡐ ⧑ ⠆⢂⠉⢠ ⍠ ⠆⢁⢈⡄
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠔ ⧑ ⠆⢂⢐⢈ ⧑ ⠆⢂⡂⢐ ⧑ ⠆⢂⠘⠑ ⧑ ⠆⢂⠊⠨ ⍠ ⠆⢁⢈⡈
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠰ ⧑ ⠆⢂⢐⡄ ⧑ ⠆⢂⡁⡐ ⧑ ⠆⢂⠔⢁ ⧑ ⠆⢂⠉⠢ ⍠ ⠆⢁⢈⡐
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⢈ ⧑ ⠆⢂⢈⠨ ⧑ ⠆⢂⡁⠢ ⧑ ⠆⢂⠔⠘ ⧑ ⠆⢂⠅⢄ ⍠ ⠆⢁⢈⡠
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠑ ⧑ ⠆⢂⢈⠒ ⧑ ⠆⢂⡁⠊ ⧑ ⠆⢂⠒⢁ ⧑ ⠆⢂⠅⠨ ⍠ ⠆⢁⢈⢂
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐ ⍠ ⠆⢁⢈⢄
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⢁ ⧑ ⠆⢂⡠⣀ ⧑ ⠆⢂⠤⢄ ⧑ ⠆⢂⠑⡈ ⧑ ⠆⢁⣀⢂ ⍠ ⠆⢁⢄⢠
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠃ ⧑ ⠆⢂⡠⡐ ⧑ ⠆⢂⠤⡈ ⧑ ⠆⢂⠑⠰ ⧑ ⠆⢂⠃⠢ ⍠ ⠆⢁⢄⣀
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢂⣀⡈ ⧑ ⠆⢂⡐⠰ ⧑ ⠆⢂⠢⠰ ⧑ ⠆⢂⠌⢠ ⧑ ⠆⢁⣀⠡ ⍠ ⠆⢁⢈⠃
+ AXIOM ¡ ⠆⢁⢐⠉ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⠢ ⧑ ⠆⢂⡐⠘ ⧑ ⠆⢂⠢⠔ ⧑ ⠆⢂⠌⠨ ⧑ ⠆⢁⢠⢂ ⍠ ⠆⢁⢈⠅
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⢁⢐⠊ ": <IO> :" BX-PRINT-KOMPLETT
+ EINHEIT ⠆⢁⢈⡄ ×: <IO> :× BX-ALU
+ EINHEIT ⠆⢁⢈⡈ ,: <IO> :, BX-SYSCALL
+ EINHEIT ⠆⢁⢈⡐ Ħ: <IO> :Ħ BX-ABI
+ EINHEIT ⠆⢁⢈⡠ ': <IO> :' BX-SHELL
+ EINHEIT ⠆⢁⢈⢂ ¥: <IO> :¥ BX-EINGABE
+ EINHEIT ⠆⢁⢈⢄ ~: <IO> :~ BX-MCD
+ EINHEIT ⠆⢁⢄⢠ $: <IO> :$ BX-PFAD
+ EINHEIT ⠆⢁⢄⣀ §: <IO> :§ BX-NET
+ EINHEIT ⠆⢁⢈⠃ º: <IO> :º BX-OPCODE 
+ EINHEIT ⠆⢁⢈⠅ ºº: <IO> :ºº BX-MASCHINENCODE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⢐⠌ PI-ON-PIPE-BXMK
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢄⢂⠉ ⧓ ⠆⢁⢐⠉ Ξ ⠆⢁⢈⠉
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⢈⠉ ⥓ ⠆⢁⢐⠌ ⍠ ⠆⢁⢐⠒
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⢐⠒ —[<BXMK> PI-ON-PIPE-BXMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⢈⠰ ⦳ ⠆⢁⢂⠔
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢂⠊ BAUWABE 
+
+ PROGRAMM ⠆⢁⢂⠌ ON-PIPE
+
+ WABEN-ID ⠆⢁⢂⠑ BA
+
+ BION-NR ⠆⢁⢂⠒ 032
+
+ BION-ID ⠆⢁⢂⠔ BA032
+
+ BSK ⠆⢁⢂⠘ PIMKHTSTBABA-ON-PIPE
+
+ BION ⠆⢁⢂⠡ PI002MK002HT002ST002BA003BA032
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢂⠑ ⧓ ⠆⢁⢂⠒ Ξ ⠆⢁⢂⠔
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⢐⠒ ⍠ ⠆⢁⢂⠢
+ AXIOM ¡ ⠆⢄⡁⠔ ⍠ ⠆⢁⡠⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⢂⠢ —[<BXMK> PI-ON-PIPE-BXMK
+ EINHEIT ⠆⢁⡠⡂ ]— PI-ON-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⢂⠤ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢁⢂⠢ ⧓ ⠆⢁⡠⡂ Ξ ⠆⢁⡠⡄
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⡠⠰ PI-ON-PIPE-BXMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⡠⡄ ⥓ ⠆⢁⡠⠰ ⍠ ⠆⢁⡠⡁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡠⡁ —[<BXMK>]— PI-ON-PIPE-BXMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⢂⠔ ⦳ ⠆⢁⡐⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡐⢂ ENDWABE 
+
+ PROGRAMM ⠆⢁⡐⢄ ON-PIPE
+
+ WABEN-ID ⠆⢁⡐⢈ ED
+
+ BION-NR ⠆⢁⡐⢐ 002
+
+ BION-ID ⠆⢁⡐⢠ ED002
+
+ BSK ⠆⢁⡐⣀ PIMKHTSTBABAED-ON-PIPE
+
+ BION ⠆⢁⡠⠃ PI002MK002HT002ST002BA003BA032ED002
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡐⢈ ⧓ ⠆⢁⡐⢐ Ξ ⠆⢁⡐⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡐⢠ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⡠⡁ ⍠ ⠆⢁⡐⠉
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡐⠉ —[<BXMK>]— PI-ON-PIPE-BXMK-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⡐⠑ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⡐⠌ PI-ON-PIPE-BXMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⡐⠉ ⥓ ⠆⢁⡐⠌ ⍠ ⠆⢁⡐⠊ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⡐⠊ —[<BXMK>]— PI-ON-PIPE-BXMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⡐⢠ ⦱ 
+
+###====================================|====================================###
+###==========================ON-PIPE-PROTEIN-PROTON=========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢈⠊ BAUWABE 
+
+ PROGRAMM ⠆⢁⢈⠌ ON-PIPE
+
+ WABEN-ID ⠆⢁⢈⠑ BA
+
+ BION-NR ⠆⢁⢈⠒ 030
+
+ BION-ID ⠆⢁⢈⠔ BA030
+
+ BSK ⠆⢁⢈⠘ PIMKHTSTBA-ON-PIPE
+
+ BION ⠆⢁⢈⠡ PI002MK002HT002ST002BA030
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢈⠑ ⧓ ⠆⢁⢈⠒ Ξ ⠆⢁⢈⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⢈⠑ ⧑ ⠆⢁⡠⢈
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⡁⠒ ⍠ ⠆⢁⢄⡠
+ AXIOM ¡ ⠆⢄⡁⠔ ⍠ ⠆⢁⢄⢂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⢄⡠ —[ PI-ON-PIPE-START
+ EINHEIT ⠆⢁⢄⢂ ]— PI-ON-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⢄⠰ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢁⢄⡁ POMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⢁⢄⡁ ⑅ ⠆⢄⠢⡐ ⧑ ⠆⢄⠢⠃ ⧑ ⠆⢄⠡⠉ ⧑ ⠆⢄⠒⢠ ⧑ ⠆⢄⠒⡐ ⧑ ⠆⢄⠌⣀ ⧑ ⠆⢄⠊⡄ ⧑ ⠆⢄⠌⡠ ⍠ ⠆⢁⢄⡂
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⢁⢄⡂ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⢄⡄ PI-ON-PIPE-POMK
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢁⢄⡠ ⧓ ⠆⢁⢄⡂ Ξ ⠆⢁⢄⡐
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⢄⡐ ⥓ ⠆⢁⢄⡄ ⍠ ⠆⢁⢄⡈
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⢄⡈ —[<POMK> PI-ON-PIPE-POMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⢈⠔ ⦳ ⠆⢁⡠⢈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡠⡈ BAUWABE 
+
+ PROGRAMM ⠆⢁⡠⡐ ON-PIPE
+
+ WABEN-ID ⠆⢁⡠⢂ BA
+
+ BION-NR ⠆⢁⡠⢄ 033
+
+ BION-ID ⠆⢁⡠⢈ BA033
+
+ BSK ⠆⢁⡠⢐ PIMKHTSTBABA-ON-PIPE
+
+ BION ⠆⢁⡠⢠ PI002MK002HT002ST002BA030BA033
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡠⢂ ⧓ ⠆⢁⡠⢄ Ξ ⠆⢁⡠⢈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡠⢈ ⧑ ⠆⢁⡐⠢
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⢄⡈ ⍠ ⠆⢁⡠⣀
+ AXIOM ¡ ⠆⢄⡁⠔ ⍠ ⠆⢁⡠⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡠⣀ —[<POMK> PI-ON-PIPE-POMK
+ EINHEIT ⠆⢁⡠⠅ ]— PI-ON-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⢂⠤ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢁⡠⣀ ⧓ ⠆⢁⡠⠅ Ξ ⠆⢁⡠⠉
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⡠⠊ PI-ON-PIPE-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⡠⠉ ⥓ ⠆⢁⡠⠊ ⍠ ⠆⢁⡠⠌
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡠⠌ —[<POMK>]— PI-ON-PIPE-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⡠⢈ ⦳ ⠆⢁⡐⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡐⠒ ENDWABE 
+
+ PROGRAMM ⠆⢁⡐⠔ ON-PIPE
+
+ WABEN-ID ⠆⢁⡐⠘ ED
+
+ BION-NR ⠆⢁⡐⠡ 003
+
+ BION-ID ⠆⢁⡐⠢ ED003
+
+ BSK ⠆⢁⡐⠤ PIMKHTSTBABAED-ON-PIPE
+
+ BION ⠆⢁⡐⠨ PI002MK002HT002ST002BA030BA033ED003
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡐⠘ ⧓ ⠆⢁⡐⠡ Ξ ⠆⢁⡐⠢
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡐⠢ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⡠⠌ ⍠ ⠆⢁⡐⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡐⠰ —[<POMK>]— PI-ON-PIPE-POMK-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⡈⡂ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⡈⡄ PI-ON-PIPE-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⡐⠰ ⥓ ⠆⢁⡈⡄ ⍠ ⠆⢁⡈⡐ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⡈⡐ —[<POMK>]— PI-ON-PIPE-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⡐⠢ ⦱ 
+
+###====================================|====================================###
+###=================ON-PIPE-PROTEIN-BOXIS-TRENNBEFEHL-PROTON================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢄⢈ BAUWABE 
+
+ PROGRAMM ⠆⢁⢄⢐ ON-PIPE
+
+ WABEN-ID ⠆⢁⢂⣀ BA
+
+ BION-NR ⠆⢁⢄⠃ 031
+
+ BION-ID ⠆⢁⢄⠅ BA031
+
+ BSK ⠆⢁⢄⠉ PIMKHTSTBA-ON-PIPE
+
+ BION ⠆⢁⢄⠊ PI002MK002HT002ST002BA031
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢂⣀ ⧓ ⠆⢁⢄⠃ Ξ ⠆⢁⢄⠅
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⢄⠅ ⧑ ⠆⢁⡠⠡
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⡁⠒ ⍠ ⠆⢁⢄⠌
+ AXIOM ¡ ⠆⢄⡁⠔ ⍠ ⠆⢁⢄⠑
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⢄⠌ —[ PI-ON-PIPE-START
+ EINHEIT ⠆⢁⢄⠑ ]— PI-ON-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⢂⠰ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢁⢄⠒ BXMK
+ LINK ⠆⢁⢄⠔ TEMK
+ LINK ⠆⢁⢄⠘ POMK
+
+ # AXIOM | LINK COMBINATOR  
+ # BOXIS
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⡈ ⧑ ⠆⢂⣀⢠ ⧑ ⠆⢂⡈⠒ ⧑ ⠆⢂⠡⠑ ⧑ ⠆⢂⠌⠃ ⍠ ⠆⢁⢂⠨
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⢠ ⧑ ⠆⢂⣀⠅ ⧑ ⠆⢂⡄⠉ ⧑ ⠆⢂⠘⡐ ⧑ ⠆⢂⠉⢠ ⍠ ⠆⢁⢂⡁
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠔ ⧑ ⠆⢂⢐⢈ ⧑ ⠆⢂⡂⢐ ⧑ ⠆⢂⠘⠑ ⧑ ⠆⢂⠊⠨ ⍠ ⠆⢁⢂⡂
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠰ ⧑ ⠆⢂⢐⡄ ⧑ ⠆⢂⡁⡐ ⧑ ⠆⢂⠔⢁ ⧑ ⠆⢂⠉⠢ ⍠ ⠆⢁⢂⡄
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⢈ ⧑ ⠆⢂⢈⠨ ⧑ ⠆⢂⡁⠢ ⧑ ⠆⢂⠔⠘ ⧑ ⠆⢂⠅⢄ ⍠ ⠆⢁⢂⡈
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠑ ⧑ ⠆⢂⢈⠒ ⧑ ⠆⢂⡁⠊ ⧑ ⠆⢂⠒⢁ ⧑ ⠆⢂⠅⠨ ⍠ ⠆⢁⢂⡐
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐ ⍠ ⠆⢁⢂⡠
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⢁ ⧑ ⠆⢂⡠⣀ ⧑ ⠆⢂⠤⢄ ⧑ ⠆⢂⠑⡈ ⧑ ⠆⢁⣀⢂ ⍠ ⠆⢁⢂⢄
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠃ ⧑ ⠆⢂⡠⡐ ⧑ ⠆⢂⠤⡈ ⧑ ⠆⢂⠑⠰ ⧑ ⠆⢂⠃⠢ ⍠ ⠆⢁⢂⢈
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢂⣀⡈ ⧑ ⠆⢂⡐⠰ ⧑ ⠆⢂⠢⠰ ⧑ ⠆⢂⠌⢠ ⧑ ⠆⢁⣀⠡ ⍠ ⠆⢁⢂⢐
+ AXIOM ¡ ⠆⢁⢄⠒ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⠢ ⧑ ⠆⢂⡐⠘ ⧑ ⠆⢂⠢⠔ ⧑ ⠆⢂⠌⠨ ⧑ ⠆⢁⢠⢂ ⍠ ⠆⢁⢂⢠
+ # TRENNBEFEHL
+ AXIOM ¡ ⠆⢁⢄⠔ ⑅ ⠆⢄⠨⠡ ⧑ ⠆⢄⠤⡐ ⧑ ⠆⢄⠤⠒ ⧑ ⠆⢄⠢⣀ ⍠ ⠆⢁⢄⠡
+ # PROTON
+ AXIOM ¡ ⠆⢁⢄⠘ ⑅ ⠆⢄⠢⡐ ⧑ ⠆⢄⠢⠃ ⧑ ⠆⢄⠡⠉ ⧑ ⠆⢄⠒⢠ ⧑ ⠆⢄⠒⡐ ⧑ ⠆⢄⠌⣀ ⧑ ⠆⢄⠊⡄ ⧑ ⠆⢄⠌⡠ ⍠ ⠆⢁⢄⠢
+
+ # AXIOM | RAM 
+ # BOXIS
+ EINHEIT ⠆⢁⢂⠨ ": <IO> :" BX-PRINT-KOMPLETT
+ EINHEIT ⠆⢁⢂⡁ ×: <IO> :× BX-ALU
+ EINHEIT ⠆⢁⢂⡂ ,: <IO> :, BX-SYSCALL
+ EINHEIT ⠆⢁⢂⡄ Ħ: <IO> :Ħ BX-ABI
+ EINHEIT ⠆⢁⢂⡈ ': <IO> :' BX-SHELL
+ EINHEIT ⠆⢁⢂⡐ ¥: <IO> :¥ BX-EINGABE
+ EINHEIT ⠆⢁⢂⡠ ~: <IO> :~ BX-MCD
+ EINHEIT ⠆⢁⢂⢄ $: <IO> :$ BX-PFAD
+ EINHEIT ⠆⢁⢂⢈ §: <IO> :§ BX-NET
+ EINHEIT ⠆⢁⢂⢐ º: <IO> :º BX-OPCODE 
+ EINHEIT ⠆⢁⢂⢠ ºº: <IO> :ºº BX-MASCHINENCODE
+ # TRENNBEFEHL
+ EINHEIT ⠆⢁⢄⠡ | TE-WAND
+ # PROTON
+ EINHEIT ⠆⢁⢄⠢ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⢂⠃ PI-ON-PIPE-BXMK-TEMK-POMK
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢁⢄⠌ ⧓ ⠆⢁⢄⠒ ⧓ ⠆⢁⢄⠔ ⧓ ⠆⢁⢄⠘ Ξ ⠆⢁⢂⠅
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⢂⠅ ⥓ ⠆⢁⢂⠃ ⍠ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⢂⠉ —[<BXMK><TEMK><POMK> PI-ON-PIPE-BXMK-TEMK-POMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⢄⠅ ⦳ ⠆⢁⡠⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡠⠑ BAUWABE 
+
+ PROGRAMM ⠆⢁⡠⠒ ON-PIPE
+
+ WABEN-ID ⠆⢁⡠⠔ BA
+
+ BION-NR ⠆⢁⡠⠘ 034
+
+ BION-ID ⠆⢁⡠⠡ BA034
+
+ BSK ⠆⢁⡠⠢ PIMKHTSTBABA-ON-PIPE
+
+ BION ⠆⢁⡠⠤ PI002MK002HT002ST002BA031BA034
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡠⠔ ⧓ ⠆⢁⡠⠘ Ξ ⠆⢁⡠⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡠⠡ ⧑ ⠆⢁⡈⢐
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⢂⠉ ⍠ ⠆⢁⡠⠨
+ AXIOM ¡ ⠆⢄⡁⠔ ⍠ ⠆⢁⡐⡁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡠⠨ —[<BXMK><TEMK><POMK> PI-ON-PIPE-BXMK-TEMK-POMK
+ EINHEIT ⠆⢁⡐⡁ ]— PI-ON-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⡐⡂ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢁⡠⠨ ⧓ ⠆⢁⡐⡁ Ξ ⠆⢁⡐⡄
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⡐⡈ PI-ON-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⡐⡄ ⥓ ⠆⢁⡐⡈ ⍠ ⠆⢁⡐⡠
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡐⡠ —[<BXMK><TEMK><POMK>]— PI-ON-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⡠⠡ ⦳ ⠆⢁⡈⢐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡈⡠ ENDWABE 
+
+ PROGRAMM ⠆⢁⡈⢂ ON-PIPE
+
+ WABEN-ID ⠆⢁⡈⢄ ED
+
+ BION-NR ⠆⢁⡈⢈ 018
+
+ BION-ID ⠆⢁⡈⢐ ED018
+
+ BSK ⠆⢁⡈⢠ PIMKHTSTBABAED-ON-PIPE
+
+ BION ⠆⢁⡈⣀ PI002MK002HT002ST002BA031BA034ED018
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡈⢄ ⧓ ⠆⢁⡈⢈ Ξ ⠆⢁⡈⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡈⢐ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⡐⡠ ⍠ ⠆⢁⡈⠒
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⡈⠒ —[<BXMK><TEMK><POMK>]— PI-ON-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⡐⠅ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⡈⠊ PI-ON-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⡈⠒ ⥓ ⠆⢁⡈⠊ ⍠ ⠆⢁⡈⠌ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⡈⠌ —[<BXMK><TEMK><POMK>]— PI-ON-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⡈⢐ ⦱ 
+
+###====================================|====================================###
+###=========================OFF-PIPE BEARBEITUNG============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠘⡠ HAUPTWABE 
+
+ PROGRAMM ⠆⢁⠘⢂ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠘⢄ HT
+
+ BION-NR ⠆⢁⠘⢈ 003
+
+ BION-ID ⠆⢁⠘⢐ HT003
+
+ BSK ⠆⢁⠘⢠ PIMKHT-OFF-PIPE
+
+ BION ⠆⢁⠘⠃ PI002MK002HT003
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠘⢄ ⧓ ⠆⢁⠘⢈ Ξ ⠆⢁⠘⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠘⠅ STARTWABE 
+
+ PROGRAMM ⠆⢁⠘⠉ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠘⠊ ST
+
+ BION-NR ⠆⢁⠘⠌ 003
+
+ BION-ID ⠆⢁⠘⠑ ST003
+
+ BSK ⠆⢁⠘⠒ PIMKST-OFF-PIPE
+
+ BION ⠆⢁⠘⠔ PI002MK002HT003ST003
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠘⠊ ⧓ ⠆⢁⠘⠌ Ξ ⠆⢁⠘⠑
+ # BION-ID FOLGEVERBINDUNG
+ # BOXIS
+ AXIOM ¡ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊
+ # PROTON
+ AXIOM ¡ ⠆⢁⠘⠑ ⧑ ⠆⢁⠑⠔
+ # BOXIS TRENNBEFEHL PROTON
+ AXIOM ¡ ⠆⢁⠘⠑ ⧑ ⠆⢁⠌⠃
+
+ TASTENCODE ⠆⢁⠘⠡ ALTGR
+ TASTENCODE ⠆⢁⠘⠤ 8
+ TASTENCODE ⠆⢁⠘⠨ 9
+
+ SYMBOLE ⠆⢁⠔⡁ [
+ SYMBOLE ⠆⢁⠔⡂ ]
+
+ PRÄFIX ⠆⢁⠔⡄ PI-OFF-PIPE-START
+ PRÄFIX ⠆⢁⠔⡈ PI-OFF-PIPE-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢁⠘⠡ ⦻ ⠆⢁⠘⠤ Ξ ⠆⢁⠔⡁
+ AXIOM ¡ ⠆⢁⠘⠡ ⦻ ⠆⢁⠘⠨ Ξ ⠆⢁⠔⡂
+ AXIOM ¡ ⠆⢁⠔⡁ Ξ ⠆⢁⠔⡐
+ AXIOM ¡ ⠆⢁⠔⡂ Ξ ⠆⢁⠔⡠
+
+ PRODUKT ⠆⢁⠔⡐ [
+ PRODUKT ⠆⢁⠔⡠ ]
+ 
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢁⠔⡐ ⥓ ⠆⢁⠔⡄
+ AXIOM ¡ ⠆⢁⠔⡠ ⥓ ⠆⢁⠔⡈
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢁⠔⡐ ⥗ ⠆⢁⠔⡄ ⍠ ⠆⢁⠔⢂
+ AXIOM ¡ ⠆⢁⠔⡠ ⥗ ⠆⢁⠔⡈ ⍠ ⠆⢁⠔⢄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠔⢂ [ PI-OFF-PIPE-START
+ EINHEIT ⠆⢁⠔⢄ ] PI-OFF-PIPE-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # BOXIS
+ AXIOM ¡ ⠆⢁⠘⠑ ⦳ ⠆⢁⠔⠊
+ # PROTON 
+ AXIOM ¡ ⠆⢁⠘⠑ ⦳ ⠆⢁⠑⠔
+ # BOXIS TRENNBEFEHL PROTON 
+ AXIOM ¡ ⠆⢁⠘⠑ ⦳ ⠆⢁⠌⠃
+
+###====================================|====================================###
+###=========================OFF-PIPE-PROTEIN-BOXIS==========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠔⢠ BAUWABE 
+
+ PROGRAMM ⠆⢁⠔⣀ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠔⠅ BA
+
+ BION-NR ⠆⢁⠔⠉ 039
+
+ BION-ID ⠆⢁⠔⠊ BA039
+
+ BSK ⠆⢁⠔⠌ PIMKHTSTBA-OFF-PIPE
+
+ BION ⠆⢁⠔⠑ PI002MK002HT003ST003BA039
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠔⠅ ⧓ ⠆⢁⠔⠉ Ξ ⠆⢁⠔⠊
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠔⢂ ⍠ ⠆⢁⠔⠒
+ AXIOM ¡ ⠆⢁⠔⢄ ⍠ ⠆⢁⠔⠘
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠔⠒ [ PI-OFF-PIPE-START
+ EINHEIT ⠆⢁⠔⠘ ] PI-OFF-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠔⠡ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢁⠔⢐ BXMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⡈ ⧑ ⠆⢂⣀⢠ ⧑ ⠆⢂⡈⠒ ⧑ ⠆⢂⠡⠑ ⧑ ⠆⢂⠌⠃ ⍠ ⠆⢁⠔⠢
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⢠ ⧑ ⠆⢂⣀⠅ ⧑ ⠆⢂⡄⠉ ⧑ ⠆⢂⠘⡐ ⧑ ⠆⢂⠉⢠ ⍠ ⠆⢁⠔⠤
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠔ ⧑ ⠆⢂⢐⢈ ⧑ ⠆⢂⡂⢐ ⧑ ⠆⢂⠘⠑ ⧑ ⠆⢂⠊⠨ ⍠ ⠆⢁⠔⠨
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠰ ⧑ ⠆⢂⢐⡄ ⧑ ⠆⢂⡁⡐ ⧑ ⠆⢂⠔⢁ ⧑ ⠆⢂⠉⠢ ⍠ ⠆⢁⠔⠰
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⢈ ⧑ ⠆⢂⢈⠨ ⧑ ⠆⢂⡁⠢ ⧑ ⠆⢂⠔⠘ ⧑ ⠆⢂⠅⢄ ⍠ ⠆⢁⠒⡂
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠑ ⧑ ⠆⢂⢈⠒ ⧑ ⠆⢂⡁⠊ ⧑ ⠆⢂⠒⢁ ⧑ ⠆⢂⠅⠨ ⍠ ⠆⢁⠒⡄
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐ ⍠ ⠆⢁⠒⡈
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⢁ ⧑ ⠆⢂⡠⣀ ⧑ ⠆⢂⠤⢄ ⧑ ⠆⢂⠑⡈ ⧑ ⠆⢁⣀⢂ ⍠ ⠆⢁⠒⡐
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠃ ⧑ ⠆⢂⡠⡐ ⧑ ⠆⢂⠤⡈ ⧑ ⠆⢂⠑⠰ ⧑ ⠆⢂⠃⠢ ⍠ ⠆⢁⠒⡠
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢂⣀⡈ ⧑ ⠆⢂⡐⠰ ⧑ ⠆⢂⠢⠰ ⧑ ⠆⢂⠌⢠ ⧑ ⠆⢁⣀⠡ ⍠ ⠆⢁⠒⢂
+ AXIOM ¡ ⠆⢁⠔⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⠢ ⧑ ⠆⢂⡐⠘ ⧑ ⠆⢂⠢⠔ ⧑ ⠆⢂⠌⠨ ⧑ ⠆⢁⢠⢂ ⍠ ⠆⢁⠒⢄
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⢁⠔⠢ ": <IO> :" BX-PRINT-KOMPLETT
+ EINHEIT ⠆⢁⠔⠤ ×: <IO> :× BX-ALU
+ EINHEIT ⠆⢁⠔⠨ ,: <IO> :, BX-SYSCALL
+ EINHEIT ⠆⢁⠔⠰ Ħ: <IO> :Ħ BX-ABI
+ EINHEIT ⠆⢁⠒⡂ ': <IO> :' BX-SHELL
+ EINHEIT ⠆⢁⠒⡄ ¥: <IO> :¥ BX-EINGABE
+ EINHEIT ⠆⢁⠒⡈ ~: <IO> :~ BX-MCD
+ EINHEIT ⠆⢁⠒⡐ $: <IO> :$ BX-PFAD
+ EINHEIT ⠆⢁⠒⡠ §: <IO> :§ BX-NET
+ EINHEIT ⠆⢁⠒⢂ º: <IO> :º BX-OPCODE 
+ EINHEIT ⠆⢁⠒⢄ ºº: <IO> :ºº BX-MASCHINENCODE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠒⢈ PI-OFF-PIPE-BXMK
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢁⠔⠒ ⧓ ⠆⢁⠔⢐ Ξ ⠆⢁⠒⢠
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠒⢠ ⥓ ⠆⢁⠒⢈ ⍠ ⠆⢁⠒⢐
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠒⢐ [<BXMK> PI-OFF-PIPE-BXMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠔⠊ ⦳ ⠆⢁⠒⠑
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠔⠃ BAUWABE 
+
+ PROGRAMM ⠆⢁⠒⠉ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠒⠊ BA
+
+ BION-NR ⠆⢁⠒⠌ 040
+
+ BION-ID ⠆⢁⠒⠑ BA040
+
+ BSK ⠆⢁⠒⠔ PIMKHTSTBABA-OFF-PIPE
+
+ BION ⠆⢁⠒⠘ PI002MK002HT003ST003BA039BA040
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠒⠊ ⧓ ⠆⢁⠒⠌ Ξ ⠆⢁⠒⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠒⢐ ⍠ ⠆⢁⠒⠡
+ AXIOM ¡ ⠆⢁⠔⢄ ⍠ ⠆⢁⠒⠢
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠒⠡ [<BXMK> PI-OFF-PIPE-BXMK
+ EINHEIT ⠆⢁⠒⠢ ] PI-OFF-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠒⠤ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢁⠒⠡ ⧓ ⠆⢁⠒⠢ Ξ ⠆⢁⠒⡁
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠒⠨ PI-OFF-PIPE-BXMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠒⡁ ⥓ ⠆⢁⠒⠨ ⍠ ⠆⢁⠒⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠒⠰ [<BXMK>] PI-OFF-PIPE-BXMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠒⠑ ⦳ ⠆⢁⠑⢂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠑⡄ ENDWABE 
+
+ PROGRAMM ⠆⢁⠑⡈ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠑⡐ ED
+
+ BION-NR ⠆⢁⠑⡠ 023
+
+ BION-ID ⠆⢁⠑⢂ ED023
+
+ BSK ⠆⢁⠑⢄ PIMKHTSTBABAED-OFF-PIPE
+
+ BION ⠆⢁⠑⢈ PI002MK002HT003ST003BA039BA040ED023
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠑⡐ ⧓ ⠆⢁⠑⡠ Ξ ⠆⢁⠑⢂
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠑⢂ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠒⠰ ⍠ ⠆⢁⠑⢐
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠑⢐ [<BXMK>] PI-OFF-PIPE-BXMK-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠑⢠ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠑⣀ PI-OFF-PIPE-BXMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠑⢐ ⥓ ⠆⢁⠑⣀ ⍠ ⠆⢁⠒⠃
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠒⠃ [<BXMK>] PI-OFF-PIPE-BXMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠑⢂ ⦱ 
+
+###====================================|====================================###
+###=========================OFF-PIPE-PROTEIN-PROTON=========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠑⠊ BAUWABE 
+
+ PROGRAMM ⠆⢁⠒⠅ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠑⠌ BA
+
+ BION-NR ⠆⢁⠑⠒ 041
+
+ BION-ID ⠆⢁⠑⠔ BA041
+
+ BSK ⠆⢁⠑⠘ PIMKHTSTBA-OFF-PIPE
+
+ BION ⠆⢁⠑⠡ PI002MK002HT003ST003BA041
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠑⠌ ⧓ ⠆⢁⠑⠒ Ξ ⠆⢁⠑⠔
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠑⠔ ⧑ ⠆⢁⠌⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠔⢂ ⍠ ⠆⢁⠑⠢
+ AXIOM ¡ ⠆⢁⠔⢄ ⍠ ⠆⢁⠑⠤
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠑⠢ [ PI-OFF-PIPE-START
+ EINHEIT ⠆⢁⠑⠤ ] PI-OFF-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠌⡠ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢁⠑⠰ POMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⢁⠑⠰ ⑅ ⠆⢄⠢⡐ ⧑ ⠆⢄⠢⠃ ⧑ ⠆⢄⠡⠉ ⧑ ⠆⢄⠒⢠ ⧑ ⠆⢄⠒⡐ ⧑ ⠆⢄⠌⣀ ⧑ ⠆⢄⠊⡄ ⧑ ⠆⢄⠌⡠ ⍠ ⠆⢁⠑⡁
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⢁⠑⡁ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠑⡂ PI-OFF-PIPE-POMK
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢁⠑⠢ ⧓ ⠆⢁⠑⡁ Ξ ⠆⢁⠌⡈
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠌⡈ ⥓ ⠆⢁⠑⡂ ⍠ ⠆⢁⠌⡐
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠌⡐ [<POMK> PI-OFF-PIPE-POMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠑⠔ ⦳ ⠆⢁⠌⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠌⢂ BAUWABE 
+
+ PROGRAMM ⠆⢁⠌⢄ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠌⢈ BA
+
+ BION-NR ⠆⢁⠌⢐ 042
+
+ BION-ID ⠆⢁⠌⢠ BA042
+
+ BSK ⠆⢁⠌⣀ PIMKHTSTBABA-OFF-PIPE
+
+ BION ⠆⢁⠑⠃ PI002MK002HT003ST003BA041BA042
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠌⢈ ⧓ ⠆⢁⠌⢐ Ξ ⠆⢁⠌⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠌⢠ ⧑ ⠆⢁⡐⠢
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠌⡐ ⍠ ⠆⢁⠑⠉
+ AXIOM ¡ ⠆⢁⠑⠤ ⍠ ⠆⢁⠑⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠑⠉ [<POMK> PI-OFF-PIPE-POMK
+ EINHEIT ⠆⢁⠑⠅ ] PI-OFF-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠌⠑ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢁⠑⠉ ⧓ ⠆⢁⠑⠅ Ξ ⠆⢁⠌⠒
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠌⠔ PI-OFF-PIPE-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠌⠒ ⥓ ⠆⢁⠌⠔ ⍠ ⠆⢁⠌⠘
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠌⠘ [<POMK>] PI-OFF-PIPE-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠌⢠ ⦳ ⠆⢁⡐⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠌⠡ ENDWABE 
+
+ PROGRAMM ⠆⢁⠌⠢ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠌⠤ ED
+
+ BION-NR ⠆⢁⠌⠰ 024
+
+ BION-ID ⠆⢁⠌⡁ ED024
+
+ BSK ⠆⢁⠌⡄ PIMKHTSTBABAED-OFF-PIPE
+
+ BION ⠆⢁⠌⡂ PI002MK002HT003ST003BA041BA042ED024
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠌⠤ ⧓ ⠆⢁⠌⠰ Ξ ⠆⢁⠌⡁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠌⡁ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠌⠘ ⍠ ⠆⢁⠊⡐
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠊⡐ [<POMK>] PI-OFF-PIPE-POMK-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠊⡠ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠊⢂ PI-OFF-PIPE-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠊⡐ ⥓ ⠆⢁⠊⢂ ⍠ ⠆⢁⠊⢄
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠊⢄ [<POMK>] PI-OFF-PIPE-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠌⡁ ⦱ 
+
+###====================================|====================================###
+###================OFF-PIPE-PROTEIN-BOXIS-TRENNBEFEHL-PROTON================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠊⢈ BAUWABE 
+
+ PROGRAMM ⠆⢁⠊⢐ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠊⢠ BA
+
+ BION-NR ⠆⢁⠊⣀ 043
+
+ BION-ID ⠆⢁⠌⠃ BA043
+
+ BSK ⠆⢁⠌⠅ PIMKHTSTBA-OFF-PIPE
+
+ BION ⠆⢁⠌⠉ PI002MK002HT003ST003BA043
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠊⢠ ⧓ ⠆⢁⠊⣀ Ξ ⠆⢁⠌⠃
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠌⠃ ⧑ ⠆⢁⠉⠨
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠔⢂ ⍠ ⠆⢁⠌⠊
+ AXIOM ¡ ⠆⢁⠔⢄ ⍠ ⠆⢁⠊⠒
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠌⠊ [ PI-OFF-PIPE-START
+ EINHEIT ⠆⢁⠊⠒ ] PI-OFF-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠊⠔ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢁⠊⠘ BXMK
+ LINK ⠆⢁⠉⢐ TEMK
+ LINK ⠆⢁⠉⢠ POMK
+
+ # AXIOM | LINK COMBINATOR  
+ # BOXIS
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⡈ ⧑ ⠆⢂⣀⢠ ⧑ ⠆⢂⡈⠒ ⧑ ⠆⢂⠡⠑ ⧑ ⠆⢂⠌⠃ ⍠ ⠆⢁⠊⠨
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⢠ ⧑ ⠆⢂⣀⠅ ⧑ ⠆⢂⡄⠉ ⧑ ⠆⢂⠘⡐ ⧑ ⠆⢂⠉⢠ ⍠ ⠆⢁⠊⠰
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠔ ⧑ ⠆⢂⢐⢈ ⧑ ⠆⢂⡂⢐ ⧑ ⠆⢂⠘⠑ ⧑ ⠆⢂⠊⠨ ⍠ ⠆⢁⠊⡁
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠉⠰ ⧑ ⠆⢂⢐⡄ ⧑ ⠆⢂⡁⡐ ⧑ ⠆⢂⠔⢁ ⧑ ⠆⢂⠉⠢ ⍠ ⠆⢁⠊⡂
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⢈ ⧑ ⠆⢂⢈⠨ ⧑ ⠆⢂⡁⠢ ⧑ ⠆⢂⠔⠘ ⧑ ⠆⢂⠅⢄ ⍠ ⠆⢁⠊⡄
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠑ ⧑ ⠆⢂⢈⠒ ⧑ ⠆⢂⡁⠊ ⧑ ⠆⢂⠒⢁ ⧑ ⠆⢂⠅⠨ ⍠ ⠆⢁⠊⡈
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐ ⍠ ⠆⢁⠉⡠
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⢁ ⧑ ⠆⢂⡠⣀ ⧑ ⠆⢂⠤⢄ ⧑ ⠆⢂⠑⡈ ⧑ ⠆⢁⣀⢂ ⍠ ⠆⢁⠉⢂
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠃ ⧑ ⠆⢂⡠⡐ ⧑ ⠆⢂⠤⡈ ⧑ ⠆⢂⠑⠰ ⧑ ⠆⢂⠃⠢ ⍠ ⠆⢁⠊⠑
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢂⣀⡈ ⧑ ⠆⢂⡐⠰ ⧑ ⠆⢂⠢⠰ ⧑ ⠆⢂⠌⢠ ⧑ ⠆⢁⣀⠡ ⍠ ⠆⢁⠉⢄
+ AXIOM ¡ ⠆⢁⠊⠘ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠃⠢ ⧑ ⠆⢂⡐⠘ ⧑ ⠆⢂⠢⠔ ⧑ ⠆⢂⠌⠨ ⧑ ⠆⢁⢠⢂ ⍠ ⠆⢁⠉⢈
+ # TRENNBEFEHL
+ AXIOM ¡ ⠆⢁⠉⢐ ⑅ ⠆⢄⠨⠡ ⧑ ⠆⢄⠤⡐ ⧑ ⠆⢄⠤⠒ ⧑ ⠆⢄⠢⣀ ⍠ ⠆⢁⠉⣀
+ # PROTON
+ AXIOM ¡ ⠆⢁⠉⢠ ⑅ ⠆⢄⠢⡐ ⧑ ⠆⢄⠢⠃ ⧑ ⠆⢄⠡⠉ ⧑ ⠆⢄⠒⢠ ⧑ ⠆⢄⠒⡐ ⧑ ⠆⢄⠌⣀ ⧑ ⠆⢄⠊⡄ ⧑ ⠆⢄⠌⡠ ⍠ ⠆⢁⠊⠃
+
+ # AXIOM | RAM 
+ # BOXIS
+ EINHEIT ⠆⢁⠊⠨ ": <IO> :" BX-PRINT-KOMPLETT
+ EINHEIT ⠆⢁⠊⠰ ×: <IO> :× BX-ALU
+ EINHEIT ⠆⢁⠊⡁ ,: <IO> :, BX-SYSCALL
+ EINHEIT ⠆⢁⠊⡂ Ħ: <IO> :Ħ BX-ABI
+ EINHEIT ⠆⢁⠊⡄ ': <IO> :' BX-SHELL
+ EINHEIT ⠆⢁⠊⡈ ¥: <IO> :¥ BX-EINGABE
+ EINHEIT ⠆⢁⠉⡠ ~: <IO> :~ BX-MCD
+ EINHEIT ⠆⢁⠉⢂ $: <IO> :$ BX-PFAD
+ EINHEIT ⠆⢁⠊⠑ §: <IO> :§ BX-NET
+ EINHEIT ⠆⢁⠉⢄ º: <IO> :º BX-OPCODE 
+ EINHEIT ⠆⢁⠉⢈ ºº: <IO> :ºº BX-MASCHINENCODE
+ # TRENNBEFEHL
+ EINHEIT ⠆⢁⠉⣀ | TE-WAND
+ # PROTON
+ EINHEIT ⠆⢁⠊⠃ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠊⠅ PI-OFF-PIPE-BXMK-TEMK-POMK
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢁⠌⠊ ⧓ ⠆⢁⠊⠘ ⧓ ⠆⢁⠉⢐ ⧓ ⠆⢁⠉⢠ Ξ ⠆⢁⠊⠌
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠊⠌ ⥓ ⠆⢁⠊⠅ ⍠ ⠆⢁⠉⠔
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠉⠔ [<BXMK><TEMK><POMK> PI-OFF-PIPE-BXMK-TEMK-POMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠌⠃ ⦳ ⠆⢁⠉⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠉⠘ BAUWABE 
+
+ PROGRAMM ⠆⢁⠉⠡ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠉⠢ BA
+
+ BION-NR ⠆⢁⠉⠤ 044
+
+ BION-ID ⠆⢁⠉⠨ BA044
+
+ BSK ⠆⢁⠉⠰ PIMKHTSTBABA-OFF-PIPE
+
+ BION ⠆⢁⠉⡁ PI002MK002HT003ST003BA043BA044
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠉⠢ ⧓ ⠆⢁⠉⠤ Ξ ⠆⢁⠉⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠉⠨ ⧑ ⠆⢁⠉⠅
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠉⠔ ⍠ ⠆⢁⠉⡂
+ AXIOM ¡ ⠆⢁⠔⢄ ⍠ ⠆⢁⠉⡄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠉⡂ [<BXMK><TEMK><POMK> PI-OFF-PIPE-BXMK-TEMK-POMK
+ EINHEIT ⠆⢁⠉⡄ ] PI-OFF-PIPE-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠅⢂ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢁⠉⡂ ⧓ ⠆⢁⠉⡄ Ξ ⠆⢁⠅⢈
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠉⡐ PI-OFF-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠅⢈ ⥓ ⠆⢁⠉⡐ ⍠ ⠆⢁⠅⢄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠅⢄ [<BXMK><TEMK><POMK>] PI-OFF-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠉⠨ ⦳ ⠆⢁⠉⠅
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠅⢐ ENDWABE 
+
+ PROGRAMM ⠆⢁⠅⢠ OFF-PIPE
+
+ WABEN-ID ⠆⢁⠅⣀ ED
+
+ BION-NR ⠆⢁⠉⠃ 025
+
+ BION-ID ⠆⢁⠉⠅ ED025
+
+ BSK ⠆⢁⠉⠊ PIMKHTSTBABAED-OFF-PIPE
+
+ BION ⠆⢁⠉⠌ PI002MK002HT003ST003BA043BA044ED025
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠅⣀ ⧓ ⠆⢁⠉⠃ Ξ ⠆⢁⠉⠅
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⠉⠅ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠅⢄ ⍠ ⠆⢁⠉⠑
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠉⠑ [<BXMK><TEMK><POMK>] PI-OFF-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠉⠒ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠅⠘ PI-OFF-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠉⠑ ⥓ ⠆⢁⠅⠘ ⍠ ⠆⢁⠅⠡
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠅⠡ [<BXMK><TEMK><POMK>] PI-OFF-PIPE-BXMK-TEMK-POMK-KOMPLETT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠉⠅ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = ON-PIPE
+ PFAD-SYSTEM-ID  = ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠
+ PFAD-SYSTEM-ID  = ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠔ ⧑ ⠆⢁⡠⢈ ⧑ ⠆⢁⡐⠢
+ PFAD-SYSTEM-ID  = ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢄⠅ ⧑ ⠆⢁⡠⠡ ⧑ ⠆⢁⡈⢐
+ PFAD-BION-ID    = MK002 ⧑ HT002 ⧑ ST002 ⧑ BA003 ⧑ BA032 ⧑ ED002
+ PFAD-BION-ID    = MK002 ⧑ HT002 ⧑ ST002 ⧑ BA030 ⧑ BA033 ⧑ ED003
+ PFAD-BION-ID    = MK002 ⧑ HT002 ⧑ ST002 ⧑ BA031 ⧑ BA034 ⧑ ED018
+ PFAD-BION       = PI002MK002HT002ST002BA003BA032ED002
+ PFAD-BION       = PI002MK002HT002ST002BA030BA033ED003
+ PFAD-BION       = PI002MK002HT002ST002BA031BA034ED018
+
+ PFAD-PROGRAMM   = OFF-PIPE
+ PFAD-SYSTEM-ID  = ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂
+ PFAD-SYSTEM-ID  = ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠑⠔ ⧑ ⠆⢁⠌⢠ ⧑ ⠆⢁⠌⡁
+ PFAD-SYSTEM-ID  = ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠌⠃ ⧑ ⠆⢁⠉⠨ ⧑ ⠆⢁⠉⠅
+ PFAD-BION-ID    = MK002  HT003  ST003  BA039  BA040  ED023
+ PFAD-BION-ID    = MK002  HT003  ST003  BA041  BA042  ED024
+ PFAD-BION-ID    = MK002  HT003  ST003  BA043  BA044  ED025
+ PFAD-BION       = PI002MK002HT003ST003BA039BA040ED023
+ PFAD-BION       = PI002MK002HT003ST003BA041BA042ED024
+ PFAD-BION       = PI002MK002HT003ST003BA043BA044ED025
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

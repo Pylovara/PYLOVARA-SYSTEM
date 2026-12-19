@@ -1,0 +1,44 @@
+#waben-nr: 28 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MUTTERMODUL================================###
+
+MUTTERMODUL  SUPERLIZENZWABE
+
+ LIZENZ-KOMPONENTE  
+
+ WABEN-ID  SU
+
+ BION-NR 
+
+ BION-ID  
+
+ BSK  
+
+ BION  
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡  ⧓  Ξ 
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡  ͼ 
+
+ DATENBANK  
+ PROGRAMM-ANZAHL  X
+ AUSFÜHRUNGS-FREIGABE  X
+
+ # AXIOM | DATENFREIGABE
+ AXIOM ¡ 
+
+ # PROZESS LINK
+ MASTERLINK 
+
+ # AXIOM | PROZESSLINK
+ AXIOM ¡   
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡  ⑅ (KOPFWABE SYSTEM-ID-KENNUNG) 
+
+###==============================INFORMATIONEN==============================###
+
+ MASTER INTERN, SYSTEM.
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

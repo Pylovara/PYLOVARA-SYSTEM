@@ -1,0 +1,2078 @@
+#kernel-nr: 07 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #        REX = THE CONTROL FILE AND PROCESS MANAGEMENT SYSTEM               #
+###===========================WICHTIGER-HINWEIS=============================###
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡈⠡ KOPFWABE
+
+ KOMPONENTE ⠆⢁⡈⠢ REX
+
+ KOMPONENTEN-ID ⠆⢁⡈⠤ RX
+
+ BION-NR ⠆⢁⡈⠨ 007
+
+ BION-ID ⠆⢁⡈⠰ RX007
+
+ MASTER-ID ⠆⢁⡈⡁ MA046SU007
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢁⡈⠢ ⏍ ⠆⢁⡈⠢
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡈⠤ ⧓ ⠆⢁⡈⠨ Ξ ⠆⢁⡈⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡈⠰ ⧑ ⠆⢁⡄⢂
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡄⡈ MASTERKERNWABE
+
+ WABEN-ID ⠆⢁⡄⡐ MK 
+
+ BION-NR ⠆⢁⡄⡠ 007
+
+ BION-ID ⠆⢁⡄⢂ MK007
+
+ BSK ⠆⢁⡄⢄ RXMK
+
+ BION ⠆⢁⡄⢈ RX007MK007
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡄⡐ ⧓ ⠆⢁⡄⡠ Ξ ⠆⢁⡄⢂
+ # BION-ID FOLGEVERBINDUNG
+ # DATENKANAL | HT018
+ AXIOM ¡ ⠆⢁⡄⢂ ⧑ ⠆⡠⠒⠡
+ # DATENKANALINTERN | HT026
+ AXIOM ¡ ⠆⢁⡄⢂ ⧑ ⠆⡠⠅⢄
+ # DATENKANALEXTERN | HT027
+ AXIOM ¡ ⠆⢁⡄⢂ ⧑ ⠆⡐⡠⢄
+
+###====================================|====================================###
+
+WABENHÄRTER # VERTEILERHÄRTER
+
+ # AXIOM | VERTEILERHÄRTER TRAGENDE SYSTEM-ID ÜBERGREIFEND
+ AXIOM ¡ ⍿ ⠆⢁⠰⡂ 
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ ⠆⢁⡄⢂
+
+ # AXIOM | VERTEILERHÄRTER ID PORT ZU VERBINDUNGSWABE BION-ID 
+ AXIOM ¡ ⠆⢁⡄⢂ ⑀ ⠆⢁⠰⡂
+
+###====================================|====================================###
+###============================= REX-ICTUS-KERN ============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠒⠌ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⠒⠑ DATENKANAL
+
+ WABEN-ID ⠆⡠⠒⠔ HT
+
+ BION-NR ⠆⡠⠒⠘ 018
+
+ BION-ID ⠆⡠⠒⠡ HT018
+
+ BSK ⠆⡠⠒⠢ RXMKHT-DATENKANAL
+
+ BION ⠆⡠⠒⠤ RX007MK007HT018
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠒⠔ ⧓ ⠆⡠⠒⠘ Ξ ⠆⡠⠒⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠒⠡ ⧑ ⠆⡠⠒⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠒⠨ STARTWABE 
+
+ PROGRAMM ⠆⡠⠒⠰ DATENKANAL 
+
+ WABEN-ID ⠆⡠⠒⡁ ST
+
+ BION-NR ⠆⡠⠒⡂ 018
+
+ BION-ID ⠆⡠⠒⡄ ST018
+
+ BSK ⠆⡠⠑⡐ RXMKHTST-DATENKANAL
+
+ BION ⠆⡠⠑⢁ RX007MK007HT018ST018
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠒⡁ ⧓ ⠆⡠⠒⡂ Ξ ⠆⡠⠒⡄
+ # BION-ID FOLGEVERBINDUNG
+ # BA035 KERN 1
+ AXIOM ¡ ⠆⡠⠒⡄ ⧑ ⠆⡠⠑⠒
+ # BA036 KERN 2
+ AXIOM ¡ ⠆⡠⠒⡄ ⧑ ⠆⡠⠌⢠
+ # BA037 KERN 3
+ AXIOM ¡ ⠆⡠⠒⡄ ⧑ ⠆⡠⠌⠰
+ # BA038 KERN 4
+ AXIOM ¡ ⠆⡠⠒⡄ ⧑ ⠆⡠⠌⠅
+
+ TASTENCODE ⠆⡠⠑⢂ ALTGR
+ TASTENCODE ⠆⡠⠑⢄ 6
+
+ SYMBOLE ⠆⡠⠑⢈ ¬
+
+ PRÄFIX ⠆⡠⠑⢐ RX-DATENKANAL
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⠑⢂ ⦻ ⠆⡠⠑⢄ Ξ ⠆⡠⠑⢈
+ AXIOM ¡ ⠆⡠⠑⢈ Ξ ⠆⡠⠑⢠
+
+ PRODUKT ⠆⡠⠑⢠ ¬
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⠑⢠ ⥓ ⠆⡠⠑⢐
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⠑⢠ ⥗ ⠆⡠⠑⢐ ⍠ ⠆⡠⠑⣀
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠑⣀ ¬ RX-DATENKANAL
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # BA035 KERN 1
+ AXIOM ¡ ⠆⡠⠒⡄ ⦳ ⠆⡠⠑⠒
+ # BA036 KERN 2
+ AXIOM ¡ ⠆⡠⠒⡄ ⦳ ⠆⡠⠌⢠
+ # BA037 KERN 3
+ AXIOM ¡ ⠆⡠⠒⡄ ⦳ ⠆⡠⠌⠰
+ # BA038 KERN 4
+ AXIOM ¡ ⠆⡠⠒⡄ ⦳ ⠆⡠⠌⠅
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠒⠃ BAUWABE 
+
+ PROGRAMM ⠆⡠⠒⠅ DATENKANAL
+
+ WABEN-ID ⠆⡠⠒⠉ BA
+
+ BION-NR ⠆⡠⠒⠊ 035
+
+ BION-ID ⠆⡠⠑⠒ BA035
+
+ BSK ⠆⡠⠑⠔ RXMKHTSTBA-DATENKANAL
+
+ BION ⠆⡠⠑⠘ RX007MK007HT018ST018BA035
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠒⠉ ⧓ ⠆⡠⠒⠊ Ξ ⠆⡠⠑⠒
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠑⠒ ⧑ ⠆⡠⠊⡄
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠑⣀ ⍠ ⠆⡠⠑⠡
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠑⠡ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠑⡈ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⠑⠤ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⠑⠤ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⢂ ⍠ ⠆⡠⠑⠨
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠑⠨ · IC-KERN-1
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠑⠰ RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠑⠡ ⧓ ⠆⡠⠑⠨ Ξ ⠆⡠⠑⡁
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠑⡁ ⥓ ⠆⡠⠑⠰ ⍠ ⠆⡠⠑⡂
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠑⡂ ¬· RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠑⠒ ⦳ ⠆⡠⠊⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠌⢂ BAUWABE 
+
+ PROGRAMM ⠆⡠⠌⢄ DATENKANAL
+
+ WABEN-ID ⠆⡠⠌⢈ BA
+
+ BION-NR ⠆⡠⠌⢐ 036
+
+ BION-ID ⠆⡠⠌⢠ BA036
+
+ BSK ⠆⡠⠌⣀ RXMKHTSTBA-DATENKANAL
+
+ BION ⠆⡠⠑⠃ RX007MK007HT018ST018BA036
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠌⢈ ⧓ ⠆⡠⠌⢐ Ξ ⠆⡠⠌⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠌⢠ ⧑ ⠆⡠⠊⠉
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠑⣀ ⍠ ⠆⡠⠑⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠑⠅ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠑⠉ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⠑⡄ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⠑⡄ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⠒ ⍠ ⠆⡠⠑⠊
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠑⠊ ·· IC-KERN-2
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠑⠌ RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠑⠅ ⧓ ⠆⡠⠑⠊ Ξ ⠆⡠⠌⠔
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠌⠔ ⥓ ⠆⡠⠑⠌ ⍠ ⠆⡠⠌⠘
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠌⠘ ¬·· RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠌⢠ ⦳ ⠆⡠⠊⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠌⠡ BAUWABE 
+
+ PROGRAMM ⠆⡠⠌⠢ DATENKANAL
+
+ WABEN-ID ⠆⡠⠌⠤ BA
+
+ BION-NR ⠆⡠⠌⠨ 037
+
+ BION-ID ⠆⡠⠌⠰ BA037
+
+ BSK ⠆⡠⠌⡁ RXMKHTSTBA-DATENKANAL
+
+ BION ⠆⡠⠌⡂ RX007MK007HT018ST018BA037
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠌⠤ ⧓ ⠆⡠⠌⠨ Ξ ⠆⡠⠌⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠌⠰ ⧑ ⠆⡠⠉⡂
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠑⣀ ⍠ ⠆⡠⠌⡄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠌⡄ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠌⡈ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⠌⢁ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⠌⢁ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⡠ ⍠ ⠆⡠⠌⡐
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠌⡐ ··· IC-KERN-3
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠊⢂ RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠌⡄ ⧓ ⠆⡠⠌⡐ Ξ ⠆⡠⠊⢄
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠊⢄ ⥓ ⠆⡠⠊⢂ ⍠ ⠆⡠⠊⢈
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠊⢈ ¬··· RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠌⠰ ⦳ ⠆⡠⠉⡂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠊⢐ BAUWABE 
+
+ PROGRAMM ⠆⡠⠊⢠ DATENKANAL
+
+ WABEN-ID ⠆⡠⠊⣀ BA
+
+ BION-NR ⠆⡠⠌⠃ 038
+
+ BION-ID ⠆⡠⠌⠅ BA038
+
+ BSK ⠆⡠⠌⠉ RXMKHTSTBA-DATENKANAL
+
+ BION ⠆⡠⠌⠊ RX007MK007HT018ST018BA038
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠊⣀ ⧓ ⠆⡠⠌⠃ Ξ ⠆⡠⠌⠅
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠌⠅ ⧑ ⠆⡠⠉⠅
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠑⣀ ⍠ ⠆⡠⠌⠑
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠌⠑ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠌⠒ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⠌⢁ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⠌⢁ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⠑ ⍠ ⠆⡠⠊⠘
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠊⠘ ···· IC-KERN-4
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠊⠡ RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠌⠑ ⧓ ⠆⡠⠊⠘ Ξ ⠆⡠⠊⠢
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠊⠢ ⥓ ⠆⡠⠊⠡ ⍠ ⠆⡠⠊⠤
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠊⠤ ¬···· RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠌⠅ ⦳ ⠆⡠⠉⠅
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠊⠨ ENDWABE 
+
+ PROGRAMM ⠆⡠⠊⠰ DATENKANAL
+
+ WABEN-ID ⠆⡠⠊⡁ ED
+
+ BION-NR ⠆⡠⠊⡂ 026
+
+ BION-ID ⠆⡠⠊⡄ ED026 
+
+ BSK ⠆⡠⠊⡈ RXMKHTSTBAED-DATENKANAL
+
+ BION ⠆⡠⠊⡐ RX007MK007HT018ST018BA035ED026
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠊⡁ ⧓ ⠆⡠⠊⡂ Ξ ⠆⡠⠊⡄
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠊⡄ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠑⡂ ⍠ ⠆⡠⠊⢁
+
+ EINHEIT ⠆⡠⠊⢁ ¬· RX-DATENKANAL-IC-KERN-1
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠉⢄ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠉⢈ RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠊⢁ ⥓ ⠆⡠⠉⢈ ⍠ ⠆⡠⠉⢐ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠉⢐ ¬· RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠊⡄ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠉⢠ ENDWABE 
+
+ PROGRAMM ⠆⡠⠉⣀ DATENKANAL
+
+ WABEN-ID ⠆⡠⠊⠃ ED
+
+ BION-NR ⠆⡠⠊⠅ 027
+
+ BION-ID ⠆⡠⠊⠉ ED027
+
+ BSK ⠆⡠⠊⠌ RXMKHTSTBAED-DATENKANAL
+
+ BION ⠆⡠⠊⠑ RX007MK007HT018ST018BA036ED027
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠊⠃ ⧓ ⠆⡠⠊⠅ Ξ ⠆⡠⠊⠉
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠊⠉ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠌⠘ ⍠ ⠆⡠⠊⠒
+
+ EINHEIT ⠆⡠⠊⠒ ¬·· RX-DATENKANAL-IC-KERN-2
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠊⠔ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠉⠡ RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠊⠒ ⥓ ⠆⡠⠉⠡ ⍠ ⠆⡠⠉⠢ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠉⠢ ¬·· RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠊⠉ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠉⠤ ENDWABE 
+
+ PROGRAMM ⠆⡠⠉⠨ DATENKANAL
+
+ WABEN-ID ⠆⡠⠉⠰ ED
+
+ BION-NR ⠆⡠⠉⡁ 028
+
+ BION-ID ⠆⡠⠉⡂ ED028
+
+ BSK ⠆⡠⠉⡄ RXMKHTSTBAED-DATENKANAL
+
+ BION ⠆⡠⠉⡈ RX007MK007HT018ST018BA037ED028
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠉⠰ ⧓ ⠆⡠⠉⡁ Ξ ⠆⡠⠉⡂
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠉⡂ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠊⢈ ⍠ ⠆⡠⠉⡐
+
+ EINHEIT ⠆⡠⠉⡐ ¬··· RX-DATENKANAL-IC-KERN-3
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠉⢁ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠉⢂ RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠉⡐ ⥓ ⠆⡠⠉⢂ ⍠ ⠆⡠⠅⢈ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠅⢈ ¬··· RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠉⡂ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠅⢐ ENDWABE 
+
+ PROGRAMM ⠆⡠⠅⢠ DATENKANAL
+
+ WABEN-ID ⠆⡠⠅⣀ ED 
+
+ BION-NR ⠆⡠⠉⠃ 029
+
+ BION-ID ⠆⡠⠉⠅ ED029 
+
+ BSK ⠆⡠⠉⠊ RXMKHTSTBAED-DATENKANAL
+
+ BION ⠆⡠⠉⠌ RX007MK007HT018ST018BA038ED029
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠅⣀ ⧓ ⠆⡠⠉⠃ Ξ ⠆⡠⠉⠅
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠉⠅ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠊⠤ ⍠ ⠆⡠⠉⠑
+
+ EINHEIT ⠆⡠⠉⠑ ¬···· RX-DATENKANAL-IC-KERN-4
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠉⠒ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠉⠔ RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠉⠑ ⥓ ⠆⡠⠉⠔ ⍠ ⠆⡠⠉⠘ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠉⠘ ¬···· RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠉⠅ ⦱ 
+
+###====================================|====================================###
+###========================= REX-ICTUS-KERN-INTERN =========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠅⠢ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⠅⠤ DATENKANALINTERN 
+
+ WABEN-ID ⠆⡠⠅⠨ HT
+
+ BION-NR ⠆⡠⠅⠰ 026
+
+ BION-ID ⠆⡠⠅⡁ HT026
+
+ BSK ⠆⡠⠅⡂ RXMKHT-DATENKANALINTERN
+
+ BION ⠆⡠⠅⡄ RX007MK007HT026
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠅⠨ ⧓ ⠆⡠⠅⠰ Ξ ⠆⡠⠅⡁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠅⡁ ⧑ ⠆⡠⠅⢄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠅⡈ STARTWABE 
+
+ PROGRAMM ⠆⡠⠅⡐ DATENKANALINTERN
+
+ WABEN-ID ⠆⡠⠅⢁ ST
+
+ BION-NR ⠆⡠⠅⢂ 026 
+
+ BION-ID ⠆⡠⠅⢄ ST026 
+
+ BSK ⠆⡠⠃⢐ RXMKHTST-DATENKANALINTERN
+
+ BION ⠆⡠⠃⢠ RX007MK007HT026ST026 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠅⢁ ⧓ ⠆⡠⠅⢂ Ξ ⠆⡠⠅⢄
+ # BION-ID FOLGEVERBINDUNG
+ # BA052
+ AXIOM ¡ ⠆⡠⠅⢄ ⧑ ⠆⡠⠃⡐
+ # BA054
+ AXIOM ¡ ⠆⡠⠅⢄ ⧑ ⠆⡐⣀⠔
+ # BA056
+ AXIOM ¡ ⠆⡠⠅⢄ ⧑ ⠆⡐⢐⢂
+ # BA058
+ AXIOM ¡ ⠆⡠⠅⢄ ⧑ ⠆⡐⢈⠤
+
+ TASTENCODE ⠆⡠⠃⣀ ALTGR
+ TASTENCODE ⠆⡠⠅⠃ 6
+ TASTENCODE ⠆⡠⠅⠉ SHIFT
+ TASTENCODE ⠆⡠⠅⠊ 4
+
+ SYMBOLE ⠆⡠⠅⠌ ¬
+ SYMBOLE ⠆⡠⠅⠑ ¤
+
+ PRÄFIX ⠆⡠⠅⠒ RX-DATENKANAL
+ PRÄFIX ⠆⡠⠅⠔ RX-INTERN
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⠃⣀ ⦻ ⠆⡠⠅⠃ Ξ ⠆⡠⠅⠌
+ AXIOM ¡ ⠆⡠⠃⣀ ⦻ ⠆⡠⠅⠉ ⦻ ⠆⡠⠅⠊ Ξ ⠆⡠⠅⠑
+ AXIOM ¡ ⠆⡠⠅⠌ Ξ ⠆⡠⠅⠘
+ AXIOM ¡ ⠆⡠⠅⠑ Ξ ⠆⡠⠅⠡
+
+ PRODUKT ⠆⡠⠅⠘ ¬ 
+ PRODUKT ⠆⡠⠅⠡ ¤
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⠅⠘ ⥓ ⠆⡠⠅⠒
+ AXIOM ¡ ⠆⡠⠅⠡ ⥓ ⠆⡠⠅⠔
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⠅⠘ ⥗ ⠆⡠⠅⠒ ⍠ ⠆⡠⠃⠤
+ AXIOM ¡ ⠆⡠⠅⠡ ⥗ ⠆⡠⠅⠔ ⍠ ⠆⡠⠃⠨
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠃⠤ ¬ RX-DATENKANAL
+ EINHEIT ⠆⡠⠃⠨ ¤ RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # BA052
+ AXIOM ¡ ⠆⡠⠅⢄ ⦳ ⠆⡠⠃⡐
+ # BA054
+ AXIOM ¡ ⠆⡠⠅⢄ ⦳ ⠆⡐⣀⠔
+ # BA056
+ AXIOM ¡ ⠆⡠⠅⢄ ⦳ ⠆⡐⢐⢂
+ # BA058
+ AXIOM ¡ ⠆⡠⠅⢄ ⦳ ⠆⡐⢈⠤
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠃⡁ BAUWABE 
+
+ PROGRAMM ⠆⡠⠃⡂ DATENKANALINTERN
+
+ WABEN-ID ⠆⡠⠃⡄ BA
+
+ BION-NR ⠆⡠⠃⡈ 052
+
+ BION-ID ⠆⡠⠃⡐ BA052
+
+ BSK ⠆⡠⠃⢂ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡠⠃⢄ RX007MK007HT026ST026BA052
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠃⡄ ⧓ ⠆⡠⠃⡈ Ξ ⠆⡠⠃⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠃⡐ ⧑ ⠆⡠⠃⠡
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠃⠤ ⍠ ⠆⡠⠃⢈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠃⢈ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⣀⢐ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⣀⢠ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⣀⢠ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⢂ ⍠ ⠆⡠⠃⠅
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠃⠅ · IC-KERN-1
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠃⠉ RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠃⢈ ⧓ ⠆⡠⠃⠅ Ξ ⠆⡠⠃⠊
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠃⠊ ⥓ ⠆⡠⠃⠉ ⍠ ⠆⡠⠃⠌
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠃⠌ ¬· RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠃⡐ ⦳ ⠆⡠⠃⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠃⠑ BAUWABE 
+
+ PROGRAMM ⠆⡠⠃⠒ DATENKANALINTERN
+
+ WABEN-ID ⠆⡠⠃⠔ BA
+
+ BION-NR ⠆⡠⠃⠘ 053
+
+ BION-ID ⠆⡠⠃⠡ BA053
+
+ BSK ⠆⡠⠃⠢ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⣀⠤ RX007MK007HT026ST026BA052BA053
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠃⠔ ⧓ ⠆⡠⠃⠘ Ξ ⠆⡠⠃⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠃⠡ ⧑ ⠆⡐⢂⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠃⠌ ⍠ ⠆⡐⣀⠨
+ AXIOM ¡ ⠆⡠⠃⠨ ⍠ ⠆⡐⣀⡁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⣀⠨ ¬· RX-DATENKANAL-IC-KERN-1
+ EINHEIT ⠆⡐⣀⡁ ¤ RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⣀⠰ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⣀⠨ ⧓ ⠆⡐⣀⡁ Ξ ⠆⡐⣀⡂
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⣀⡄ RX-DATENKANAL-IC-KERN-1-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⣀⡂ ⥓ ⠆⡐⣀⡄ ⍠ ⠆⡐⣀⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⣀⡈ ¬·¤ RX-DATENKANAL-IC-KERN-1-RX-INTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⣀⡠ INTERNWABE
+
+ HONIGTROPFEN ⠆⡐⣀⢁ <AUSGABE>
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⣀⢈ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⣀⢈ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⣀⠃
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⢠⣀ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⢠⣀ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⣀⠅
+ AXIOM ¡ ⠆⡐⢠⣀ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⣀⠅
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⣀⠃ ⟗ ⠆⡐⣀⠅ ⧖⧖ ⠆⡐⣀⢂
+
+ AUSGABE ⠆⡐⣀⢂ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⣀⡈ ⍠ ⠆⡐⣀⢄
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⣀⢄ ¬·¤ RX-DATENKANAL-IC-KERN-1-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠃⠡ ⦳ ⠆⡐⢂⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⣀⠊ BAUWABE 
+
+ PROGRAMM ⠆⡐⣀⠌ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⣀⠑ BA
+
+ BION-NR ⠆⡐⣀⠒ 054
+
+ BION-ID ⠆⡐⣀⠔ BA054
+
+ BSK ⠆⡐⣀⠘ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⣀⠡ RX007MK007HT026ST026BA054
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⣀⠑ ⧓ ⠆⡐⣀⠒ Ξ ⠆⡐⣀⠔
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⣀⠔ ⧑ ⠆⡐⢠⢐
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠃⠤ ⍠ ⠆⡐⣀⠢
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⣀⠢ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢠⡂ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⢠⠨ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⢠⠨ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⠒ ⍠ ⠆⡐⢠⠰
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⢠⠰ ·· IC-KERN-2
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢠⡁ RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⣀⠢ ⧓ ⠆⡐⢠⠰ Ξ ⠆⡐⢠⡄
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢠⡄ ⥓ ⠆⡐⢠⡁ ⍠ ⠆⡐⢠⡈
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢠⡈ ¬·· RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⣀⠔ ⦳ ⠆⡐⢠⢐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢠⢁ BAUWABE 
+
+ PROGRAMM ⠆⡐⢠⢂ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⢠⢄ BA
+
+ BION-NR ⠆⡐⢠⢈ 055
+
+ BION-ID ⠆⡐⢠⢐ BA055
+
+ BSK ⠆⡐⢠⠅ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⢠⠃ RX007MK007HT026ST026BA054BA055
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢠⢄ ⧓ ⠆⡐⢠⢈ Ξ ⠆⡐⢠⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⢠⢐ ⧑ ⠆⡐⢂⠡
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⢠⡈ ⍠ ⠆⡐⢠⡠
+ AXIOM ¡ ⠆⡠⠃⠨ ⍠ ⠆⡐⢠⠉
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢠⡠ ¬·· RX-DATENKANAL-IC-KERN-2
+ EINHEIT ⠆⡐⢠⠉ ¤ RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢠⠊ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⢠⡠ ⧓ ⠆⡐⢠⠉ Ξ ⠆⡐⢠⠌
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢠⠑ RX-DATENKANAL-IC-KERN-2-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢠⠌ ⥓ ⠆⡐⢠⠑ ⍠ ⠆⡐⢠⠒
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢠⠒ ¬··¤ RX-DATENKANAL-IC-KERN-2-RX-INTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⢠⠔ INTERNWABE
+
+ HONIGTROPFEN ⠆⡐⢠⠘ <AUSGABE>
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⢠⠡ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⢠⠡ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⢠⠤
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⢠⠢ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⢠⠢ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⢐⠰
+ AXIOM ¡ ⠆⡐⢠⠢ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⢐⠰
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⢠⠤ ⟗ ⠆⡐⢐⠰ ⧖⧖ ⠆⡐⢐⡁
+
+ AUSGABE ⠆⡐⢐⡁ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢠⠒ ⍠ ⠆⡐⢐⡂
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⢐⡂ ¬··¤ RX-DATENKANAL-IC-KERN-2-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢠⢐ ⦳ ⠆⡐⢂⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢐⡄ BAUWABE 
+
+ PROGRAMM ⠆⡐⢐⡈ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⢐⡠ BA
+
+ BION-NR ⠆⡐⢐⢁ 056
+
+ BION-ID ⠆⡐⢐⢂ BA056
+
+ BSK ⠆⡐⢐⢄ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⢐⢈ RX007MK007HT026ST026BA056
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢐⡠ ⧓ ⠆⡐⢐⢁ Ξ ⠆⡐⢐⢂
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⢐⢂ ⧑ ⠆⡐⢐⠢
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠃⠤ ⍠ ⠆⡐⢐⢠
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢐⢠ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢐⣀ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⢐⠅ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⢐⠅ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⡠ ⍠ ⠆⡐⢐⠉
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⢐⠉ ··· IC-KERN-3
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢐⠊ RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⢐⢠ ⧓ ⠆⡐⢐⠉ Ξ ⠆⡐⢐⠌
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢐⠌ ⥓ ⠆⡐⢐⠊ ⍠ ⠆⡐⢐⠑
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢐⠑ ¬··· RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢐⢂ ⦳ ⠆⡐⢐⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢐⠒ BAUWABE 
+
+ PROGRAMM ⠆⡐⢐⠔ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⢐⠘ BA
+
+ BION-NR ⠆⡐⢐⠡ 057
+
+ BION-ID ⠆⡐⢐⠢ BA057
+
+ BSK ⠆⡐⢐⠤ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⢐⠨ RX007MK007HT026ST026BA056BA057
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢐⠘ ⧓ ⠆⡐⢐⠡ Ξ ⠆⡐⢐⠢
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⢐⠢ ⧑ ⠆⡐⢁⢈
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⢐⠑ ⍠ ⠆⡐⢈⡁
+ AXIOM ¡ ⠆⡠⠃⠨ ⍠ ⠆⡐⢈⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢈⡁ ¬··· RX-DATENKANAL-IC-KERN-3
+ EINHEIT ⠆⡐⢈⡂ ¤ RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢈⡄ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⢈⡁ ⧓ ⠆⡐⢈⡂ Ξ ⠆⡐⢈⡈
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢈⡠ RX-DATENKANAL-IC-KERN-3-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢈⡈ ⥓ ⠆⡐⢈⡠ ⍠ ⠆⡐⢈⢁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢈⢁ ¬···¤ RX-DATENKANAL-IC-KERN-3-RX-INTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⢈⢂ INTERNWABE
+
+ HONIGTROPFEN ⠆⡐⢈⢄ <AUSGABE>
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⢈⢐ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⢈⢐ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⢈⣀
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⢈⢠ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⢈⢠ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⢐⠃
+ AXIOM ¡ ⠆⡐⢈⢠ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⢐⠃
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⢈⣀ ⟗ ⠆⡐⢐⠃ ⧖⧖ ⠆⡐⢈⠉
+
+ AUSGABE ⠆⡐⢈⠉ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢈⢁ ⍠ ⠆⡐⢈⠊
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⢈⠊ ¬···¤ RX-DATENKANAL-IC-KERN-3-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢐⠢ ⦳ ⠆⡐⢁⢈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢈⠌ BAUWABE 
+
+ PROGRAMM ⠆⡐⢈⠑ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⢈⠒ BA
+
+ BION-NR ⠆⡐⢈⠔ 058
+
+ BION-ID ⠆⡐⢈⠤ BA058
+
+ BSK ⠆⡐⢈⠡ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⢈⠢ RX007MK007HT026ST026BA058
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢈⠒ ⧓ ⠆⡐⢈⠔ Ξ ⠆⡐⢈⠤
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⢈⠤ ⧑ ⠆⡐⢄⣀
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠃⠤ ⍠ ⠆⡐⢈⠨
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢈⠨ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢈⠰ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⢄⡂ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⢄⡂ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⠑ ⍠ ⠆⡐⢄⡄
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⢄⡄ ···· IC-KERN-4
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢄⡈ RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⢈⠨ ⧓ ⠆⡐⢄⡄ Ξ ⠆⡐⢄⡠
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢄⡠ ⥓ ⠆⡐⢄⡈ ⍠ ⠆⡐⢄⢁
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢄⢁ ¬···· RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢈⠤ ⦳ ⠆⡐⢄⣀
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢄⢂ BAUWABE 
+
+ PROGRAMM ⠆⡐⢄⢈ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⢄⢐ BA
+
+ BION-NR ⠆⡐⢄⢠ 059
+
+ BION-ID ⠆⡐⢄⣀ BA059
+
+ BSK ⠆⡐⢈⠃ RXMKHTSTBA-DATENKANALINTERN
+
+ BION ⠆⡐⢈⠅ RX007MK007HT026ST026BA058BA059
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢄⢐ ⧓ ⠆⡐⢄⢠ Ξ ⠆⡐⢄⣀
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⢄⣀ ⧑ ⠆⡐⢁⠘
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⢄⢁ ⍠ ⠆⡐⢄⠊
+ AXIOM ¡ ⠆⡠⠃⠨ ⍠ ⠆⡐⢄⠌
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢄⠊ ¬···· RX-DATENKANAL-IC-KERN-4
+ EINHEIT ⠆⡐⢄⠌ ¤ RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢄⠑ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⢄⠊ ⧓ ⠆⡐⢄⠌ Ξ ⠆⡐⢄⠒
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢄⠔ RX-DATENKANAL-IC-KERN-4-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢄⠒ ⥓ ⠆⡐⢄⠔ ⍠ ⠆⡐⢄⠘
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⢄⠘ ¬····¤ RX-DATENKANAL-IC-KERN-4-RX-INTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⢄⠡ INTERNWABE
+
+ HONIGTROPFEN ⠆⡐⢄⠢ <AUSGABE>
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⢄⠤ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⢄⠤ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⢄⠰
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⢄⠨ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⢄⠨ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⢄⡁
+ AXIOM ¡ ⠆⡐⢄⠨ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⢄⡁
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⢄⠰ ⟗ ⠆⡐⢄⡁ ⧖⧖ ⠆⡐⢂⡄
+
+ AUSGABE ⠆⡐⢂⡄ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢄⠘ ⍠ ⠆⡐⢂⡈
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⢂⡈ ¬····¤ RX-DATENKANAL-IC-KERN-4-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢄⣀ ⦳ ⠆⡐⢁⠘
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢂⢁ ENDWABE 
+
+ PROGRAMM ⠆⡐⢂⢄ DATENKANALINTERN
+
+ WABEN-ID ⠆⡐⢂⢈ ED 
+
+ BION-NR ⠆⡐⢂⢐ 036
+
+ BION-ID ⠆⡐⢂⢠ ED036
+
+ BSK ⠆⡐⢂⣀ RXMKHTSTBABAED-DATENKANALINTERN
+
+ BION ⠆⡐⢄⠃ RX007MK007HT018ST018BA052BA053ED036
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢂⢈ ⧓ ⠆⡐⢂⢐ Ξ ⠆⡐⢂⢠
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⢂⢠ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⣀⢄ ⍠ ⠆⡐⢄⠅
+
+ EINHEIT ⠆⡐⢄⠅ ¬·¤ RX-DATENKANAL-IC-KERN-1-RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢂⠌ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢄⠉ ¬·¤ RX-DATENKANAL-IC-KERN-1-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢄⠅ ⥓ ⠆⡐⢄⠉ ⍠ ⠆⡐⢂⠑ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢂⠑ ¬·¤ RX-DATENKANAL-IC-KERN-1-RX-INTERN 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢂⢠ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE # ENDWABE 
+
+ PROGRAMM ⠆⡐⢂⠒ DATENKANALINTERN 
+
+ WABEN-ID ⠆⡐⢂⠔ ED 
+
+ BION-NR ⠆⡐⢂⠘ 037
+
+ BION-ID ⠆⡐⢂⠡ ED037
+
+ BSK ⠆⡐⢂⠢ RXMKHTSTBABAED-DATENKANALINTERN
+
+ BION ⠆⡐⢂⠤ RX007MK007HT018ST018BA054BA055ED037
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢂⠔ ⧓ ⠆⡐⢂⠘ Ξ ⠆⡐⢂⠡
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⢂⠡ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⢐⡂ ⍠ ⠆⡐⢂⠨
+
+ EINHEIT ⠆⡐⢂⠨ ¬··¤ RX-DATENKANAL-IC-KERN-2-RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢂⠰ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢂⡁ RX-DATENKANAL-IC-KERN-2-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢂⠨ ⥓ ⠆⡐⢂⡁ ⍠ ⠆⡐⢂⡂ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢂⡂ ¬··¤ RX-DATENKANAL-IC-KERN-2-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢂⠡ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢁⡈ ENDWABE 
+
+ PROGRAMM ⠆⡐⢁⡠ DATENKANALINTERN 
+
+ WABEN-ID ⠆⡐⢁⢂ ED 
+
+ BION-NR ⠆⡐⢁⢄ 038
+
+ BION-ID ⠆⡐⢁⢈ ED038
+
+ BSK ⠆⡐⢁⢐ RXMKHTSTBABAED-DATENKANALINTERN 
+
+ BION ⠆⡐⢁⢠ RX007MK007HT018ST018BA056BA057ED038
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢁⢂ ⧓ ⠆⡐⢁⢄ Ξ ⠆⡐⢁⢈
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⢁⢈ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⢈⠊ ⍠ ⠆⡐⢁⣀
+
+ EINHEIT ⠆⡐⢁⣀ ¬···¤ RX-DATENKANAL-IC-KERN-3-RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢂⠃ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢂⠅ RX-DATENKANAL-IC-KERN-3-RX-INTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢁⣀ ⥓ ⠆⡐⢂⠅ ⍠ ⠆⡐⢂⠉ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢂⠉ ¬···¤ RX-DATENKANAL-IC-KERN-3-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢁⢈ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢂⠊ ENDWABE 
+
+ PROGRAMM ⠆⡐⢁⠑ DATENKANALINTERN 
+
+ WABEN-ID ⠆⡐⢁⠒ ED 
+
+ BION-NR ⠆⡐⢁⠔ 039
+
+ BION-ID ⠆⡐⢁⠘ ED039
+
+ BSK ⠆⡐⢁⠡ RXMKHTSTBABAED-DATENKANALINTERN
+
+ BION ⠆⡐⢁⠢ RX007MK007HT018ST018BA058BA059ED039
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢁⠒ ⧓ ⠆⡐⢁⠔ Ξ ⠆⡐⢁⠘
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⢁⠘ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⢂⡈ ⍠ ⠆⡐⢁⠤
+
+ EINHEIT ⠆⡐⢁⠤ ¬····¤ RX-DATENKANAL-IC-KERN-4-RX-INTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⢁⠨ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⢁⠰ RX-DATENKANAL-IC-KERN-4-RX-INTERN 
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⢁⠤ ⥓ ⠆⡐⢁⠰ ⍠ ⠆⡐⢁⡁ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⢁⡁ ¬····¤ RX-DATENKANAL-IC-KERN-4-RX-INTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⢁⠘ ⦱ 
+
+###====================================|====================================###
+###========================= REX-ICTUS-KERN-EXTERN =========================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⢁⡂ HAUPTWABE 
+
+ PROGRAMM ⠆⡐⢁⡄ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡠⢁ HT
+
+ BION-NR ⠆⡐⡠⢂ 027
+
+ BION-ID ⠆⡐⡠⢄ HT027
+
+ BSK ⠆⡐⡠⢈ RXMKHT-DATENKANALEXTERN
+
+ BION ⠆⡐⡠⢐ RX007MK007HT027
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡠⢁ ⧓ ⠆⡐⡠⢂ Ξ ⠆⡐⡠⢄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡠⢄ ⧑ ⠆⡐⢁⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡠⢠ STARTWABE 
+
+ PROGRAMM ⠆⡐⡠⣀ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⢁⠃ ST
+
+ BION-NR ⠆⡐⢁⠅ 027
+
+ BION-ID ⠆⡐⢁⠉ ST027
+
+ BSK ⠆⡐⢁⠊ RXMKHTST-DATENKANALEXTERN
+
+ BION ⠆⡐⢁⠌ RX007MK007HT027ST027
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⢁⠃ ⧓ ⠆⡐⢁⠅ Ξ ⠆⡐⢁⠉
+ # BION-ID FOLGEVERBINDUNG
+ # BA060
+ AXIOM ¡ ⠆⡐⢁⠉ ⧑ ⠆⡐⡈⢠
+ # BA062
+ AXIOM ¡ ⠆⡐⢁⠉ ⧑ ⠆⡐⡄⠰
+ # BA064
+ AXIOM ¡ ⠆⡐⢁⠉ ⧑ ⠆⡐⡂⢐
+ # BA066
+ AXIOM ¡ ⠆⡐⢁⠉ ⧑ ⠆⡐⡂⢈
+
+ TASTENCODE ⠆⡐⡠⠒ ALTGR
+ TASTENCODE ⠆⡐⡠⠔ 6
+ TASTENCODE ⠆⡐⡠⠘ SHIFT
+ TASTENCODE ⠆⡐⡠⠡ 4
+
+ SYMBOLE ⠆⡐⡠⠢ ¬
+ SYMBOLE ⠆⡐⡠⠤ ¤
+
+ PRÄFIX ⠆⡐⡠⠨ RX-DATENKANAL
+ PRÄFIX ⠆⡐⡠⠰ RX-EXTERN
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡐⡠⠒ ⦻ ⠆⡐⡠⠔ Ξ ⠆⡐⡠⠢
+ AXIOM ¡ ⠆⡐⡠⠒ ⦻ ⠆⡐⡠⠘ ⦻ ⠆⡐⡠⠡ Ξ ⠆⡐⡠⠤
+ AXIOM ¡ ⠆⡐⡠⠢ Ξ ⠆⡐⡠⡁
+ AXIOM ¡ ⠆⡐⡠⠤ ⧓ ⠆⡐⡠⠤ Ξ ⠆⡐⡠⡂
+
+ PRODUKT ⠆⡐⡠⡁ ¬
+ PRODUKT ⠆⡐⡠⡂ ¤¤
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡐⡠⡁ ⥓ ⠆⡐⡠⠨
+ AXIOM ¡ ⠆⡐⡠⡂ ⥓ ⠆⡐⡠⡂
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡐⡠⡁ ⥗ ⠆⡐⡠⠨ ⍠ ⠆⡐⡠⡄
+ AXIOM ¡ ⠆⡐⡠⡂ ⥗ ⠆⡐⡠⡂ ⍠ ⠆⡐⡠⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡠⡄ ¬ RX-DATENKANAL
+ EINHEIT ⠆⡐⡠⡈ ¤¤ RX-EXTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # BA060
+ AXIOM ¡ ⠆⡐⢁⠉ ⦳ ⠆⡐⡈⢠
+ # BA062
+ AXIOM ¡ ⠆⡐⢁⠉ ⦳ ⠆⡐⡄⠰
+ # BA064
+ AXIOM ¡ ⠆⡐⢁⠉ ⦳ ⠆⡐⡂⢐
+ # BA066
+ AXIOM ¡ ⠆⡐⢁⠉ ⦳ ⠆⡐⡂⢈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡈⢂ BAUWABE
+
+ PROGRAMM ⠆⡐⡈⢄ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡈⢈ BA 
+
+ WABEN-NR ⠆⡐⡈⢐ 060 
+
+ BION-ID ⠆⡐⡈⢠ BA060
+
+ BSK ⠆⡐⡈⣀ RXMKHTSTBA-DATENKANALEXTERN
+
+ BION ⠆⡐⡠⠃ RX007MK007HT027ST027BA060
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡈⢈ ⧓ ⠆⡐⡈⢐ Ξ ⠆⡐⡈⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡈⢠ ⧑ ⠆⡐⡈⡁
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡠⡄ ⍠ ⠆⡐⡠⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡠⠅ ¬
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⡠⠉ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⡠⠌ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⡠⠌ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⠑ ⍠ ⠆⡐⡠⠑
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⡠⠑ · IC-KERN-1
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⡈⠔ RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⡠⠅ ⧓ ⠆⡐⡠⠑ Ξ ⠆⡐⡈⠘
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡈⠘ ⥓ ⠆⡐⡈⠔ ⍠ ⠆⡐⡈⠡
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⡈⠡ ¬· RX-DATENKANAL-IC-KERN-1
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡈⢠ ⦳ ⠆⡐⡈⡁
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡈⠢ BAUWABE
+
+ PROGRAMM ⠆⡐⡈⠤ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡈⠨ BA 
+
+ WABEN-NR ⠆⡐⡈⠰ 061
+
+ BION-ID ⠆⡐⡈⡁ BA061
+
+ BSK ⠆⡐⡈⡂ RXMKHTSTBABA-DATENKANALEXTERN
+
+ BION ⠆⡐⡈⡄ RX007MK007HT027ST027BA060BA061
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡈⠨ ⧓ ⠆⡐⡈⠰ Ξ ⠆⡐⡈⡁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡈⡁ ⧑ ⠆⡐⠨⠉
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡈⠡ ⍠ ⠆⡐⡈⡠
+ AXIOM ¡ ⠆⡐⡠⡈ ⍠ ⠆⡐⡈⢁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡈⡠ ¬· RX-DATENKANAL-IC-KERN-1
+ EINHEIT ⠆⡐⡈⢁ ¤¤ RX-EXTERN 
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⡄⢄ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⡈⡠ ⧓ ⠆⡐⡈⢁ Ξ ⠆⡐⡄⢈
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⡄⢐ RX-DATENKANAL-IC-KERN-1-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡄⢈ ⥓ ⠆⡐⡄⢐ ⍠ ⠆⡐⡄⢠
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡄⢠ ¬·¤¤ RX-DATENKANAL-IC-KERN-1-RX-EXTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⡄⣀ EXTERNWABE
+
+ HONIGTROPFEN ⠆⡐⡈⠃ <AUSGABE>
+
+ # INTERN | AUSGABE ABGREIFEN | IDENTISCHE INTERNWABE-AUSGABEN-SYSTEM-ID
+ # SYSTEM-ID PORT VON RX-DATENKANAL-IC-KERN-1-RX-INTERN | BA053
+ INTERN ⠆⡐⣀⢂ 
+
+ # AXIOM | INTERN | AUSGABE RÜBERHOLEN
+ AXIOM ¡ ⠆⡐⣀⢂ ⑀ ⠆⡐⡈⠅
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⡈⠉ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⡈⠉ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⡈⠑
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⡈⠊ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⡈⠊ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⡈⠌
+ AXIOM ¡ ⠆⡐⡈⠊ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⡈⠌
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⡈⠑ ⟗ ⠆⡐⡈⠌ ⧖⧖ ⠆⡐⣀⢂ ⧖⧖ ⠆⡐⡈⠒
+
+ AUSGABE ⠆⡐⡈⠒ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡄⢠ ⍠ ⠆⡐⡄⠘
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⡄⠘ ¬·¤¤ RX-DATENKANAL-IC-KERN-1-RX-EXTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡈⡁ ⦳ ⠆⡐⠨⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡄⠡ BAUWABE
+
+ PROGRAMM ⠆⡐⡄⠢ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡄⠤ BA 
+
+ WABEN-NR ⠆⡐⡄⠨ 062
+
+ BION-ID ⠆⡐⡄⠰ BA062
+
+ BSK ⠆⡐⡄⡁ RXMKHTSTBA-DATENKANALEXTERN
+
+ BION ⠆⡐⡄⡂ RX007MK007HT027ST027BA062
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡄⠤ ⧓ ⠆⡐⡄⠨ Ξ ⠆⡐⡄⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡄⠰ ⧑ ⠆⡐⡂⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡠⡄ ⍠ ⠆⡐⡄⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡄⡈ ¬ RX-DATENKANAL
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⡄⡠ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⡄⢁ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⡄⢁ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⠒ ⍠ ⠆⡐⡄⢂
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⡄⢂ ·· IC-KERN-2
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⡂⣀ RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⡄⡈ ⧓ ⠆⡐⡄⢂ Ξ ⠆⡐⡄⠃
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡄⠃ ⥓ ⠆⡐⡂⣀ ⍠ ⠆⡐⡄⠅
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⡄⠅ ¬·· RX-DATENKANAL-IC-KERN-2
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡄⠰ ⦳ ⠆⡐⡂⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡄⠉ BAUWABE
+
+ PROGRAMM ⠆⡐⡄⠊ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡄⠌ BA 
+
+ WABEN-NR ⠆⡐⡄⠑ 063
+
+ BION-ID ⠆⡐⡂⢠ BA063
+
+ BSK ⠆⡐⡄⠒ RXMKHTSTBABA-DATENKANALEXTERN
+
+ BION ⠆⡐⡄⠔ RX007MK007HT027ST027BA062BA063
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡄⠌ ⧓ ⠆⡐⡄⠑ Ξ ⠆⡐⡂⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡂⢠ ⧑ ⠆⡐⠤⡂
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡄⠅ ⍠ ⠆⡐⡂⠡
+ AXIOM ¡ ⠆⡐⡠⡈ ⍠ ⠆⡐⡂⠢
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡂⠡ ¬·· RX-DATENKANAL-IC-KERN-2
+ EINHEIT ⠆⡐⡂⠢ ¤¤ RX-EXTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⡂⠤ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⡂⠡ ⧓ ⠆⡐⡂⠢ Ξ ⠆⡐⡂⠨
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⡂⠰ RX-DATENKANAL-IC-KERN-2-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡂⠨ ⥓ ⠆⡐⡂⠰ ⍠ ⠆⡐⡂⡁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡂⡁ ¬··¤¤ RX-DATENKANAL-IC-KERN-2-RX-EXTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⡂⡄ EXTERNWABE
+
+ HONIGTROPFEN ⠆⡐⡂⡈ <AUSGABE>
+
+ # INTERN | AUSGABE ABGREIFEN | IDENTISCHE INTERNWABE-AUSGABEN-SYSTEM-ID
+ # SYSTEM-ID PORT VON RX-DATENKANAL-IC-KERN-2-RX-INTERN | BA055 
+ INTERN ⠆⡐⢐⡁
+
+ # AXIOM | INTERN | AUSGABE RÜBERHOLEN
+ AXIOM ¡ ⠆⡐⢐⡁ ⑀ ⠆⡐⡂⡠
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⡂⢂ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⡂⢂ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⡂⢄
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⡁⢐ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⡁⢐ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⡁⢠
+ AXIOM ¡ ⠆⡐⡁⢐ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⡁⢠
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⡂⢄ ⟗ ⠆⡐⡁⢠ ⧖⧖ ⠆⡐⢐⡁ ⧖⧖ ⠆⡐⡂⡠
+
+ AUSGABE ⠆⡐⡂⡠ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡂⡁ ⍠ ⠆⡐⡂⢁
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⡂⢁ ¬··¤¤ RX-DATENKANAL-IC-KERN-2-RX-EXTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡂⢠ ⦳ ⠆⡐⠤⡂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡁⣀ BAUWABE
+
+ PROGRAMM ⠆⡐⡂⠃ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡂⠅ BA 
+
+ WABEN-NR ⠆⡐⡂⠉ 064
+
+ BION-ID ⠆⡐⡂⢐ BA064
+
+ BSK ⠆⡐⠤⠌ RXMKHTSTBA-DATENKANALEXTERN
+
+ BION ⠆⡐⠤⠑ RX007MK007HT027ST027BA064
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡂⠅ ⧓ ⠆⡐⡂⠉ Ξ ⠆⡐⡂⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡂⢐ ⧑ ⠆⡐⡁⢁
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡠⡄ ⍠ ⠆⡐⡂⠊
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡂⠊ ¬ RX-DATENKANAL 
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⡂⠌ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⡂⠑ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⡂⠒ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⡠ ⍠ ⠆⡐⡂⠔
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⡂⠔ ··· IC-KERN-3
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⡂⠘ RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⡂⠊ ⧓ ⠆⡐⡂⠔ Ξ ⠆⡐⡁⠢
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡁⠢ ⥓ ⠆⡐⡂⠘ ⍠ ⠆⡐⡁⠤
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⡁⠤ ¬··· RX-DATENKANAL-IC-KERN-3
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡂⢐ ⦳ ⠆⡐⡁⢁
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡁⡂ BAUWABE
+
+ PROGRAMM ⠆⡐⡁⡄ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⡁⡈ BA 
+
+ WABEN-NR ⠆⡐⡁⡠ 065
+
+ BION-ID ⠆⡐⡁⢁ BA065
+
+ BSK ⠆⡐⡁⢄ RXMKHTSTBABA-DATENKANALEXTERN
+
+ BION ⠆⡐⡁⢈ RX007MK007HT027ST027BA064BA065
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⡁⡈ ⧓ ⠆⡐⡁⡠ Ξ ⠆⡐⡁⢁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡁⢁ ⧑ ⠆⡐⠤⠅
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡁⠤ ⍠ ⠆⡐⡁⠨
+ AXIOM ¡ ⠆⡐⡠⡈ ⍠ ⠆⡐⡁⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡁⠨ ¬··· RX-DATENKANAL-IC-KERN-3
+ EINHEIT ⠆⡐⡁⠰ ¤¤ RX-EXTERN  
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⡁⢂ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⡁⠨ ⧓ ⠆⡐⡁⠰ Ξ ⠆⡐⠰⢠
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠰⣀ RX-DATENKANAL-IC-KERN-3-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠰⢠ ⥓ ⠆⡐⠰⣀ ⍠ ⠆⡐⡁⠃
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⡁⠃ ¬···¤¤ RX-DATENKANAL-IC-KERN-3-RX-EXTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⡁⠅ EXTERNWABE
+
+ HONIGTROPFEN ⠆⡐⡁⠉ <AUSGABE>
+
+ # INTERN | AUSGABE ABGREIFEN | IDENTISCHE INTERNWABE-AUSGABEN-SYSTEM-ID
+ # SYSTEM-ID PORT VON RX-DATENKANAL-IC-KERN-3-RX-INTERN | BA057
+ INTERN ⠆⡐⢈⠉
+
+ # AXIOM | INTERN | AUSGABE RÜBERHOLEN
+ AXIOM ¡ ⠆⡐⢈⠉ ⑀ ⠆⡐⡁⠊
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⡁⠌ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⡁⠌ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⡁⠔
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⡁⠑ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⡁⠑ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⡁⠒
+ AXIOM ¡ ⠆⡐⡁⠑ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⡁⠒
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⡁⠔ ⟗ ⠆⡐⡁⠒ ⧖⧖ ⠆⡐⢈⠉ ⧖⧖ ⠆⡐⡁⠊
+
+ AUSGABE ⠆⡐⡁⠊ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⡁⠃ ⍠ ⠆⡐⡁⠘
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⡁⠘ ¬···¤¤ RX-DATENKANAL-IC-KERN-3-RX-EXTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡁⢁ ⦳ ⠆⡐⠤⠅
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⡁⠡ BAUWABE
+
+ PROGRAMM ⠆⡐⠰⠤ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⠰⠨ BA 
+
+ WABEN-NR ⠆⡐⠰⡁ 066
+
+ BION-ID ⠆⡐⡂⢈ BA066
+
+ BSK ⠆⡐⠰⡂ RXMKHTSTBA-DATENKANALEXTERN
+
+ BION ⠆⡐⠰⡄ RX007MK007HT027ST027BA066
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠰⠨ ⧓ ⠆⡐⠰⡁ Ξ ⠆⡐⡂⢈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⡂⢈ ⧑ ⠆⡐⠨⢁
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡠⡄ ⍠ ⠆⡐⠰⡈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠰⡈ ¬ RX-DATENKANALEXTERN 
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⠰⡠ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡐⠰⢁ ICMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡐⠰⢁ ⑅ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⠑ ⍠ ⠆⡐⠰⢂
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡐⠰⢂ ···· IC-KERN-4
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠰⢄ RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡐⠰⡈ ⧓ ⠆⡐⠰⢂ Ξ ⠆⡐⠰⢈
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠰⢈ ⥓ ⠆⡐⠰⢄ ⍠ ⠆⡐⠰⢐
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⠰⢐ ¬···· RX-DATENKANAL-IC-KERN-4
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⡂⢈ ⦳ ⠆⡐⠨⢁
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠨⡂ BAUWABE
+
+ PROGRAMM ⠆⡐⠨⡄ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⠨⡈ BA 
+
+ WABEN-NR ⠆⡐⠨⡠ 067
+
+ BION-ID ⠆⡐⠨⢁ BA067
+
+ BSK ⠆⡐⠨⢄ RXMKHTSTBABA-DATENKANALEXTERN
+
+ BION ⠆⡐⠨⢈ RX007MK007HT027ST027BA066BA067
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠨⡈ ⧓ ⠆⡐⠨⡠ Ξ ⠆⡐⠨⢁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠨⢁ ⧑ ⠆⡐⠢⡄
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⠰⢐ ⍠ ⠆⡐⠨⣀
+ AXIOM ¡ ⠆⡐⡠⡈ ⍠ ⠆⡐⠰⠃
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠨⣀ ¬···· RX-DATENKANAL-IC-KERN-4
+ EINHEIT ⠆⡐⠰⠃ ¤¤ RX-EXTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⠰⠅ COMBOPLUSWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⡐⠨⣀ ⧓ ⠆⡐⠰⠃ Ξ ⠆⡐⠰⠉
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠰⠊ RX-DATENKANAL-IC-KERN-4-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠰⠉ ⥓ ⠆⡐⠰⠊ ⍠ ⠆⡐⠰⠌
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠰⠌ ¬····¤¤ RX-DATENKANAL-IC-KERN-4-RX-EXTERN
+
+KINDERWABEN-KATEGORIE ⠆⡐⠰⠑ EXTERNWABE
+
+ HONIGTROPFEN ⠆⡐⠰⠒ <AUSGABE>
+
+ # INTERN | AUSGABE ABGREIFEN | IDENTISCHE INTERNWABE-AUSGABEN-SYSTEM-ID
+ # SYSTEM-ID PORT VON RX-DATENKANAL-IC-KERN-4-RX-INTERN | BA059
+ INTERN ⠆⡐⢂⡄
+
+ # AXIOM | INTERN | AUSGABE RÜBERHOLEN
+ AXIOM ¡ ⠆⡐⢂⡄ ⑀ ⠆⡐⠰⠔
+
+ # LINK KOMPONENTE | MASTERKERNWABE | INPUT
+ LINK ⠆⡐⠰⠘ PIMK
+
+ # AXIOM | LINK FOLGE | ON-PIPE-BXMK
+ AXIOM ¡ ⠆⡐⠰⠘ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⠨⠰
+
+ # LINK KOMPONENTE | MASTERKERNWABE | OUTPUT
+ LINK ⠆⡐⠰⠡ PIMK
+
+ # AXIOM | LINK FOLGE | ON & OFFPIPE-BXMK
+ AXIOM ¡ ⠆⡐⠰⠡ ⑅ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂ Ξ ⠆⡐⠰⠢
+ AXIOM ¡ ⠆⡐⠰⠡ ⑅ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ Ξ ⠆⡐⠰⠢
+
+ # AXIOM | AUSGABE ÜBERGEBEN
+ AXIOM ¡ ⠆⡐⠨⠰ ⟗ ⠆⡐⠰⠢ ⧖⧖ ⠆⡐⢂⡄ ⧖⧖ ⠆⡐⠰⠔
+
+ AUSGABE ⠆⡐⠰⠔ <AUSGABE>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠰⠌ ⍠ ⠆⡐⠨⡁
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡐⠨⡁ ¬····¤¤ RX-DATENKANAL-IC-KERN-4-RX-EXTERN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠨⢁ ⦳ ⠆⡐⠢⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠨⢐ ENDWABE 
+
+ PROGRAMM ⠆⡐⠨⢠ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⠨⠃ ED 
+
+ BION-NR ⠆⡐⠨⠅ 040
+
+ BION-ID ⠆⡐⠨⠉ ED040
+
+ BSK ⠆⡐⠨⠊ RXMKHTSTBABAED-DATENKANALEXTERN
+
+ BION ⠆⡐⠨⠌ RX007MK007HT027ST027BA060BA061ED040
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠨⠃ ⧓ ⠆⡐⠨⠅ Ξ ⠆⡐⠨⠉
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⠨⠉ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡄⠘ ⍠ ⠆⡐⠨⠑
+
+ EINHEIT ⠆⡐⠨⠑ ¬·¤¤ RX-DATENKANAL-IC-KERN-1-RX-EXTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⠨⠒ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠨⠔ RX-DATENKANAL-IC-KERN-1-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠨⠑ ⥓ ⠆⡐⠨⠔ ⍠ ⠆⡐⠨⠘ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⠨⠘ ¬·¤¤ RX-DATENKANAL-IC-KERN-1-RX-EXTERN 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠨⠉ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠨⠡ ENDWABE 
+
+ PROGRAMM ⠆⡐⠨⠢ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⠨⠤ ED 
+
+ BION-NR ⠆⡐⠤⡁ 041
+
+ BION-ID ⠆⡐⠤⡂ ED041
+
+ BSK ⠆⡐⠤⡄ RXMKHTSTBABAED-DATENKANALEXTERN
+
+ BION ⠆⡐⠤⡈ RX007MK007HT027ST027BA062BA063ED041
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠨⠤ ⧓ ⠆⡐⠤⡁ Ξ ⠆⡐⠤⡂
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⠤⡂ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡂⢁ ⍠ ⠆⡐⠤⡠
+
+ EINHEIT ⠆⡐⠤⡠ ¬··¤¤ RX-DATENKANAL-IC-KERN-2-RX-EXTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⠤⢁ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠤⢂ RX-DATENKANAL-IC-KERN-2-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠤⡠ ⥓ ⠆⡐⠤⢂ ⍠ ⠆⡐⠤⢄ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⠤⢄ ¬··¤¤ RX-DATENKANAL-IC-KERN-2-RX-EXTERN 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠤⡂ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠤⢈ ENDWABE 
+
+ PROGRAMM ⠆⡐⠤⢐ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⠤⢠ ED 
+
+ BION-NR ⠆⡐⠤⣀ 042
+
+ BION-ID ⠆⡐⠤⠅ ED042
+
+ BSK ⠆⡐⠤⠉ RXMKHTSTBABAED-DATENKANALEXTERN
+
+ BION ⠆⡐⠤⠊ RX007MK007HT027ST027BA064BA065ED042
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠤⢠ ⧓ ⠆⡐⠤⣀ Ξ ⠆⡐⠤⠅
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⠤⠅ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⡁⠘ ⍠ ⠆⡐⠤⠒
+
+ EINHEIT ⠆⡐⠤⠒ ¬···¤¤ RX-DATENKANAL-IC-KERN-3-RX-EXTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⠤⠔ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠤⠘ RX-DATENKANAL-IC-KERN-3-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠤⠒ ⥓ ⠆⡐⠤⠘ ⍠ ⠆⡐⠤⠡ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⠤⠡ ¬···¤¤ RX-DATENKANAL-IC-KERN-3-RX-EXTERN 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠤⠅ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠤⠢ ENDWABE 
+
+ PROGRAMM ⠆⡐⠤⠨ DATENKANALEXTERN
+
+ WABEN-ID ⠆⡐⠤⠰ ED 
+
+ BION-NR ⠆⡐⠢⡂ 043
+
+ BION-ID ⠆⡐⠢⡄ ED043
+
+ BSK ⠆⡐⠢⡈ RXMKHTSTBABAED-DATENKANALEXTERN
+
+ BION ⠆⡐⠢⡠ RX007MK007HT027ST027BA066BA067ED043
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠤⠰ ⧓ ⠆⡐⠢⡂ Ξ ⠆⡐⠢⡄
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡐⠢⡄ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡐⠨⡁ ⍠ ⠆⡐⠢⢁
+
+ EINHEIT ⠆⡐⠢⢁ ¬····¤¤ RX-DATENKANAL-IC-KERN-4-RX-EXTERN
+
+TOCHTERWABEN-KATEGORIE ⠆⡐⠢⢂ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡐⠢⢄ RX-DATENKANAL-IC-KERN-4-RX-EXTERN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡐⠢⢁ ⥓ ⠆⡐⠢⢄ ⍠ ⠆⡐⠢⢈ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡐⠢⢈ ¬····¤¤ RX-DATENKANAL-IC-KERN-4-RX-EXTERN 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠢⡄ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   =  
+ PFAD-SYSTEM-ID  = 
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

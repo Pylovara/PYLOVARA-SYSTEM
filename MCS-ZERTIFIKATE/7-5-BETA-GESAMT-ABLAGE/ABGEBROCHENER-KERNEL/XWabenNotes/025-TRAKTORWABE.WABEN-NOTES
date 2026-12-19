@@ -1,0 +1,80 @@
+#waben-nr: 25 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MUTTERMODUL================================###
+
+!!!!!!!!!!!!!! BAUSTELLE 
+
+MUTTERMODUL # TRAKTORWABE
+
+ PROGRAMM #
+
+ WABEN-ID # TT
+
+ BION-NR # 
+
+ BION-ID # 
+
+ BSK # 
+
+ BION # 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡  ⧓  Ξ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡  ⧑ 
+
+ # VERLINKT MASTERKERNWABEN BSK
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+
+ # AXIOM | MK-BSK LINK AUF HAUPTWABEN SETZEN
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+
+ # ANSCHLUSS | UND HAUPTWABEN BINDEN 
+ AI-ZYTRON # 
+ AI-NITROX #
+ AIO-PROTEIN #
+ AO-NITROX # 
+ AO-ZYTRON # 
+ AO-REX # 
+ AO-SENTIATOR #
+
+ # AXIOM | PIPELINE BESTIMMEN
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+
+TOCHTERWABEN-KATEGORIE
+
+###==============================INFORMATIONEN==============================###
+ 
+ DER TRAKTOR AUFBAU WIRD KEIN PROZESS BEENDIGUNGS MECHANISMUS 
+ HABEN, WEIL ES DIE TRAGENDE SÄULE DER WABENSTRUKTUR ALS ANSCHLUSS 
+ ANKER - DIE PIPELINE AUFRECHTERHÄLT.
+
+###==========================VERWENDETE-WABEN===============================###
+
+ PL052 = TT001
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

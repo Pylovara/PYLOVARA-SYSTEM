@@ -1,0 +1,161 @@
+#kernel-nr: 05 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #             BINDUNGSBEFEHL =  THE PROTON HARDWARE BINDING                 #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠢⠊ KOPFWABE
+
+ KOMPONENTE ⠆⢄⠢⠌ BINDUNGSBEFEHL
+
+ KOMPONENTEN-ID ⠆⢄⠢⠑ BI
+
+ BION-NR ⠆⢄⠡⠔ 005 
+
+ BION-ID ⠆⢄⠡⠘ BI005
+
+ MASTER-ID ⠆⢄⠡⠢ MA005SU005
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢄⠢⠌ ⏍ ⠆⢄⠢⠌
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠢⠑ ⧓ ⠆⢄⠡⠔ Ξ ⠆⢄⠡⠘
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠡⠘ ⧑ ⠆⢄⠡⡁
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠡⠤ MASTERKERNWABE
+
+ WABEN-ID ⠆⢄⠡⠨ MK
+
+ BION-NR ⠆⢄⠡⠰ 005
+
+ BION-ID ⠆⢄⠡⡁ MK005
+
+ BSK ⠆⢄⠡⡂ BIMK
+
+ BION ⠆⢄⠡⡄ BI005MK005
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠡⠨ ⧓ ⠆⢄⠡⠰ Ξ ⠆⢄⠡⡁
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠡⡁ ⧑ ⠆⢄⠘⡠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠘⡂ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠘⡄ BIND
+
+ WABEN-ID ⠆⢄⠘⡈ HT
+
+ BION-NR ⠆⢄⠘⡐ 006
+
+ BION-ID ⠆⢄⠘⡠ HT006
+
+ BSK ⠆⢄⠘⢁ BIMKHT-BIND
+
+ BION ⠆⢄⠔⢈ BI005MK005HT006
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠘⡈ ⧓ ⠆⢄⠘⡐ Ξ ⠆⢄⠘⡠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠘⡠ ⧑ ⠆⢄⠘⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠡⠒ STARTWABE 
+
+ PROGRAMM ⠆⢄⠘⠡ BIND
+
+ WABEN-ID ⠆⢄⠘⠢ ST
+
+ BION-NR ⠆⢄⠘⠤ 006
+
+ BION-ID ⠆⢄⠘⠨ ST006
+
+ BSK ⠆⢄⠘⠰ BIMKHTST-BIND
+
+ BION ⠆⢄⠘⡁ BI005MK005HT006ST006
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠘⠢ ⧓ ⠆⢄⠘⠤ Ξ ⠆⢄⠘⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠘⠨ ⧑ ⠆⢄⠔⠰
+
+ TASTENCODE ⠆⢄⠔⢐ SHIFT
+ TASTENCODE ⠆⢄⠔⢠ ,
+
+ SYMBOLE ⠆⢄⠔⣀ ;
+
+ PRÄFIX ⠆⢄⠘⠅ BI-BIND
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢄⠔⢐ ⦻ ⠆⢄⠔⢠ Ξ ⠆⢄⠔⣀
+ AXIOM ¡ ⠆⢄⠔⣀ Ξ ⠆⢄⠘⠃
+
+ PRODUKT ⠆⢄⠘⠃ ;
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢄⠘⠃ ⥓ ⠆⢄⠘⠅
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢄⠘⠃ ⥗ ⠆⢄⠘⠅ ⍠ ⠆⢄⠘⠉
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠘⠉ ; BI-BIND
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠘⠨ ⦳ ⠆⢄⠔⠰
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠘⠔ ENDWABE 
+
+ PROGRAMM ⠆⢄⠒⠌ BIND
+
+ WABEN-ID ⠆⢄⠒⠑ ED
+
+ BION-NR ⠆⢄⠒⠔ 006
+
+ BION-ID ⠆⢄⠒⠘ ED006
+
+ BSK ⠆⢄⠒⠡ BIMKHTSTED-BIND
+
+ BION ⠆⢄⠒⠢ BI005MK005HT006ST006ED006
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠒⠑ ⧓ ⠆⢄⠒⠔ Ξ ⠆⢄⠒⠘
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢄⠒⠘ ⫯ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠘⠉ ⍠ ⠆⢄⠑⠨
+
+ EINHEIT ⠆⢄⠑⠨ ; BI-BIND
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠑⠰ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⡂⣀ BI-BIND-FINISH 
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠑⠨ ⥓ ⠆⢄⡂⣀ ⍠ ⠆⢄⡄⠘ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢄⡄⠘ ; BI-BIND-FINISH
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠒⠘ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   =  
+ PFAD-SYSTEM-ID  = 
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

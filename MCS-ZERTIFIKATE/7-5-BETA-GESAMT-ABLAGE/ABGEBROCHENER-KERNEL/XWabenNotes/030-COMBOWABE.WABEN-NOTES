@@ -1,0 +1,38 @@
+#waben-nr: 30 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###=============================TOCHTERMODUL================================###
+
+TOCHTERMODUL # COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX #
+
+ # AXIOM | RAM 
+ AXIOM ¡ # ⥓ # ⍠ #
+
+ # EINHEIT | RAM
+ EINHEIT #
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ # ⦳ #
+
+###==============================INFORMATIONEN==============================###
+
+ BAUT KOMPONENTE WEITER . 
+
+###==========================VERWENDETE-WABEN===============================###
+
+ # WIRD AN BAUWABEN GEBUNDEN , HIER NUR WO TOCHTERWABEN EINGESETZT WURDEN :
+
+ TA = 1 | PI =  | PO = 1 |  BX = 
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

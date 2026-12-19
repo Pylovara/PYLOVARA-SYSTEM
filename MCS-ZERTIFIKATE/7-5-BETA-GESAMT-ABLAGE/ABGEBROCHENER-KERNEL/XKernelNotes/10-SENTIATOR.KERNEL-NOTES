@@ -1,0 +1,743 @@
+#kernel-nr: 10 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #        SENTIATOR = LOGIC ROUTING DECISION CONTROL MANAGMENT SYSTEM        #
+###===========================WICHTIGER-HINWEIS=============================### 
+ #    DER SENTIATOR NEIN WIRD SPÄTER AN VIELE KLEINERE MCS GESCHRIEBENE      #
+ #    SPEZIALISIERTE FEHLER BEHANDLUNGSMETHODEN GEKOPPELT.                   #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠒⡈ KOPFWABE
+
+ KOMPONENTE ⠆⡠⠒⡐ SENTIATOR
+
+ KOMPONENTEN-ID ⠆⡠⠒⢁ SE
+
+ BION-NR ⠆⡠⠒⢂ 010
+
+ BION-ID ⠆⡠⠒⢄ SE010
+
+ MASTER-ID ⠆⡠⠒⢈ MA046SU010
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⡠⠒⡐ ⏍ ⠆⡠⠒⡐
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠒⢁ ⧓ ⠆⡠⠒⢂ Ξ ⠆⡠⠒⢄
+ # BION-ID FOLGESCHALTUNG 
+ AXIOM ¡ ⠆⡠⠒⢄ ⧑ ⠆⡠⠔⠃
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠒⢐ MASTERKERNWABE
+
+ WABEN-ID ⠆⡠⠒⢠ MK
+
+ BION-NR ⠆⡠⠒⣀ 010
+
+ BION-ID ⠆⡠⠔⠃ MK010
+
+ BSK ⠆⡠⠔⠅ SEMK
+
+ BION ⠆⡠⠔⠉ SE010MK010
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠒⢠ ⧓ ⠆⡠⠒⣀ Ξ ⠆⡠⠔⠃
+ # BION-ID FOLGEVERBINDUNG
+ # SEMKHT-PROZESS-WEITER
+ AXIOM ¡ ⠆⡠⠔⠃ ⧑ ⠆⡐⠢⠌
+ # SEMKHT-PROZESS-FEHLER
+ AXIOM ¡ ⠆⡠⠔⠃ ⧑ ⠆⡐⠢⠨
+ # SEMKHT-WENN-KANN
+ AXIOM ¡ ⠆⡠⠔⠃ ⧑ ⠆⡐⠡⢂
+ # SEMKHT-WENN-NICHT
+ AXIOM ¡ ⠆⡠⠔⠃ ⧑ ⠆⡐⠢⠅
+
+###====================================|====================================###
+
+WABENHÄRTER # VERTEILERHÄRTER
+
+ # AXIOM | VERTEILERHÄRTER TRAGENDE SYSTEM-ID ÜBERGREIFEND
+ AXIOM ¡ ⍿ ⠆⢁⠰⡂ 
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ ⠆⡠⠔⠃
+
+ # AXIOM | VERTEILERHÄRTER ID PORT ZU VERBINDUNGSWABE BION-ID 
+ AXIOM ¡ ⠆⡠⠔⠃ ⑀ ⠆⢁⠰⡂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠢⣀ HAUPTWABE 
+
+ PROGRAMM ⠆⡐⠤⠃ PROZESS-WEITER
+
+ WABEN-ID ⠆⡐⠢⠉ HT
+
+ BION-NR ⠆⡐⠢⠊ 028
+
+ BION-ID ⠆⡐⠢⠌ HT028
+
+ BSK ⠆⡐⠢⠑ SEMKHT-PROZESS-WEITER
+
+ BION ⠆⡐⠢⠒ SE010MK010HT028 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠢⠉ ⧓ ⠆⡐⠢⠊ Ξ ⠆⡐⠢⠌
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠢⠌ ⧑ ⠆⡐⠡⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠡⠑ STARTWABE 
+
+ PROGRAMM ⠆⡐⠡⠒ PROZESS-WEITER
+
+ WABEN-ID ⠆⡐⠡⠔ ST
+
+ BION-NR ⠆⡐⠡⠘ 028
+
+ BION-ID ⠆⡐⠡⠢ HT028 
+
+ BSK ⠆⡐⠡⠤ SEMKHTST-PROZESS-WEITER
+
+ BION ⠆⡐⠡⠨ SE010MK010HT028ST028
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠡⠔ ⧓ ⠆⡐⠡⠘ Ξ ⠆⡐⠡⠢
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠡⠢ ⧑ #
+
+ TASTENCODE ⠆⡐⠡⠰ ALTGR
+ TASTENCODE ⠆⡐⠡⡁ R
+
+ SYMBOLE ⠆⡐⠡⡂ ¶
+
+ PRÄFIX ⠆⡐⠘⡈ SE-PROZESS-WEITER
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡐⠡⠰ ⦻ ⠆⡐⠡⡁ Ξ ⠆⡐⠡⡂
+ AXIOM ¡ ⠆⡐⠡⡂ Ξ ⠆⡐⠘⡠
+
+ PRODUKT ⠆⡐⠘⡠ ¶
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡐⠘⡠ ⥓ ⠆⡐⠘⡈
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡐⠘⡠ ⥗ ⠆⡐⠘⡈ ⍠ ⠆⡐⠘⢁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠘⢁ ¶ SE-PROZESS-WEITER
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠡⠢ ⦳ #
+
+###====================================|====================================###
+
+ ¶ WEITER
+ # BAUWABE 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠢⠔ HAUPTWABE 
+
+ PROGRAMM ⠆⡐⠢⠘ PROZESS-FEHLER
+
+ WABEN-ID ⠆⡐⠢⠡ HT
+
+ BION-NR ⠆⡐⠢⠤ 029
+
+ BION-ID ⠆⡐⠢⠨ HT029
+
+ BSK ⠆⡐⠢⠰ SEMKHT-PROZESS-FEHLER
+
+ BION ⠆⡐⠢⡁ SE010MK010HT029
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠢⠡ ⧓ ⠆⡐⠢⠤ Ξ ⠆⡐⠢⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠢⠨ ⧑ ⠆⡐⠘⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠘⢂ STARTWABE 
+
+ PROGRAMM ⠆⡐⠘⢄ PROZESS-FEHLER
+
+ WABEN-ID ⠆⡐⠘⢈ ST
+
+ BION-NR ⠆⡐⠘⢐ 029
+
+ BION-ID ⠆⡐⠘⢠ ST029 
+
+ BSK ⠆⡐⠘⣀ SEMKHTST-PROZESS-FEHLER
+
+ BION ⠆⡐⠡⠃ SE010MK010HT029ST029 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠘⢈ ⧓ ⠆⡐⠘⢐ Ξ ⠆⡐⠘⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠘⢠ ⧑ #
+
+ TASTENCODE ⠆⡐⠡⠅ ALTGR
+ TASTENCODE ⠆⡐⠡⠉ R
+
+ SYMBOLE ⠆⡐⠘⠑ ¶
+
+ PRÄFIX ⠆⡐⠘⠌ SE-PROZESS-FEHLER
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡐⠡⠅ ⦻ ⠆⡐⠡⠉ Ξ ⠆⡐⠘⠑
+ AXIOM ¡ ⠆⡐⠘⠑ ⧓ ⠆⡐⠘⠑ Ξ ⠆⡐⠘⠒
+
+ PRODUKT ⠆⡐⠘⠒ ¶¶
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡐⠘⠒ ⥓ ⠆⡐⠘⠌
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡐⠘⠒ ⥗ ⠆⡐⠘⠌ ⍠ ⠆⡐⠘⠔
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠘⠔ ¶¶ SE-PROZESS-FEHLER
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠘⢠ ⦳ #
+
+###====================================|====================================###
+
+ ¶¶ WEITER 
+ # BAUWABE 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠡⡄ HAUPTWABE 
+
+ PROGRAMM ⠆⡐⠡⡈ WENN-KANN
+
+ WABEN-ID ⠆⡐⠡⡠ HT
+
+ BION-NR ⠆⡐⠡⢁ 030
+
+ BION-ID ⠆⡐⠡⢂ HT030
+
+ BSK ⠆⡐⠡⢄ SEMKHT-WENN-KANN
+
+ BION ⠆⡐⠡⢈ SE010MK010HT030 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠡⡠ ⧓ ⠆⡐⠡⢁ Ξ ⠆⡐⠡⢂
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠡⢂ ⧑ ⠆⡐⠘⠰
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠘⠡ STARTWABE 
+
+ PROGRAMM ⠆⡐⠘⠢ WENN-KANN
+
+ WABEN-ID ⠆⡐⠘⠤ ST
+
+ BION-NR ⠆⡐⠘⠨ 030
+
+ BION-ID ⠆⡐⠘⠰ ST030
+
+ BSK ⠆⡐⠘⡁ SEMKHTST-WENN-KANN
+
+ BION ⠆⡐⠘⡂ SE010MK010HT030ST030 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠘⠤ ⧓ ⠆⡐⠘⠨ Ξ ⠆⡐⠘⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠘⠰ ⧑ #
+
+ TASTENCODE ⠆⡐⠘⡄ ALTGR
+ TASTENCODE ⠆⡐⠔⡠ SHIFT
+ TASTENCODE ⠆⡐⠔⢁ Q
+
+ SYMBOLE ⠆⡐⠔⢂ Ω
+
+ PRÄFIX ⠆⡐⠔⢄ SE-WENN-KANN
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡐⠘⡄ ⦻ ⠆⡐⠔⡠ ⦻ ⠆⡐⠔⢁ Ξ ⠆⡐⠔⢂
+ AXIOM ¡ ⠆⡐⠔⢂ Ξ ⠆⡐⠔⢈
+
+ PRODUKT ⠆⡐⠔⢈ Ω
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡐⠔⢈ ⥓ ⠆⡐⠔⢄
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡐⠔⢈ ⥗ ⠆⡐⠔⢄ ⍠ ⠆⡐⠔⢐
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠔⢐ Ω SE-WENN-KANN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠘⠰ ⦳ #
+
+###====================================|====================================###
+
+ Ω WEITER
+ # BAUWABE 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠡⢐ HAUPTWABE 
+
+ PROGRAMM ⠆⡐⠡⢠ WENN-NICHT 
+
+ WABEN-ID ⠆⡐⠡⣀ HT
+
+ BION-NR ⠆⡐⠢⠃ 031
+
+ BION-ID ⠆⡐⠢⠅ HT031 
+
+ BSK ⠆⡐⠡⠊ SEMKHT-WENN-NICHT 
+
+ BION ⠆⡐⠡⠌ SE010MK010HT031 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠡⣀ ⧓ ⠆⡐⠢⠃ Ξ ⠆⡐⠢⠅
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠢⠅ ⧑ ⠆⡐⠘⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡐⠔⢠ STARTWABE 
+
+ PROGRAMM ⠆⡐⠔⣀ WENN-NICHT
+
+ WABEN-ID ⠆⡐⠘⠃ ST
+
+ BION-NR ⠆⡐⠘⠅ 031
+
+ BION-ID ⠆⡐⠘⠉ ST031 
+
+ BSK ⠆⡐⠘⠊ SEMKHTST-WENN-NICHT
+
+ BION ⠆⡐⠔⠑ SE010MK010HT031ST031 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡐⠘⠃ ⧓ ⠆⡐⠘⠅ Ξ ⠆⡐⠘⠉
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡐⠘⠉ ⧑ #
+
+ TASTENCODE ⠆⡐⠔⠒ ALTGR
+ TASTENCODE ⠆⡐⠔⠘ SHIFT
+ TASTENCODE ⠆⡐⠔⠡ Q
+
+ SYMBOLE ⠆⡐⠔⠢ Ω
+
+ PRÄFIX ⠆⡐⠔⠰ SE-WENN-NICHT
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡐⠔⠒ ⦻ ⠆⡐⠔⠘ ⦻ ⠆⡐⠔⠡ Ξ ⠆⡐⠔⠢
+ AXIOM ¡ ⠆⡐⠔⠢ ⧓ ⠆⡐⠔⠢ Ξ ⠆⡐⠔⠨
+
+ PRODUKT ⠆⡐⠔⠨ ΩΩ
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡐⠔⠨ ⥓ ⠆⡐⠔⠰
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡐⠔⠨ ⥗ ⠆⡐⠔⠰ ⍠ ⠆⡐⠔⡁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡐⠔⡁ ΩΩ SE-WENN-NICHT
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡐⠘⠉ ⦳ #
+
+###====================================|====================================###
+
+ ΩΩ WEITER
+ # BAUWABE 
+
+###====================================|====================================###
+
+ NEUE NOTIZ : 
+
+ ¶       # WENN-PROZESS-KANN | PROZESS CHECK
+ ¶¶      # WENN-PROZESS-FEHLER-SOLL | PROZESS CHECK
+ Ω       # WENN-KANN | 
+ ΩΩ      # WENN-SOLL | NEGATION
+
+!!!!!!!! ALTER BEREICH ↓↓↓↓↓↓↓↓↓ FERTIG !!!!!!!
+###====================================|====================================###
+###===========================SENTIATOR WEITERLEITUNG=======================###
+###====================================|====================================###
+###====================================|====================================###
+###====================================|====================================###
+###====================================|====================================###
+###====================================|====================================###
+###====================================|====================================###
+###====================================|====================================###
+###====================================|====================================###
+WABEN-KATEGORIE Ð HAUPTWABE 
+
+ PROGRAMM ¡ JA
+
+ WABEN-ID ¡ HT
+
+ BION-NR ¡ 21
+
+ BION-ID ¡ HT21
+
+ BSK ¡ SEMKHT-JA
+
+ BION ¡ SE10MK10HT21
+
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð STARTWABE 
+
+ PROGRAMM ¡ JA
+
+ WABEN-ID ¡ ST
+
+ BION-NR ¡ 21
+
+ BION-ID ¡ ST21
+
+ BSK ¡ SEMKHTST-JA
+
+ BION ¡ SE10MK10HT21ST21
+
+ PROGRAMMIERUNGSBEREICH ↓
+ 
+ # BAUT DIE SYMBOLE 
+ AXIOM ¡ ZEICHEN-BAUM ≠ ^ <TASTENCODE> = *
+ AXIOM ¡ ^ <TASTENCODE> = ¶
+ AXIOM ¡ ^ ¶ ≠ * ≠ ¶ = SE-JA-START
+ 
+ # LIEGT IM RAM
+ GEBAUTE-EINHEIT ¡ ¶ = SE-JA-START 
+
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð PIPEWABE 
+
+ PROGRAMM ¡ JA
+
+ WABEN-ID ¡ PP
+
+ BION-NR ¡ 01
+
+ BION-ID ¡ PP01
+
+ BSK ¡ SEMKHTSTPP-JA
+
+ BION ¡ SE10MK10HT21ST21PP01
+
+ PROGRAMMIERUNGSBEREICH ↓
+
+ # BINDET RAM GEBAUTE-EINHEIT 
+ EINHEIT ¡ ¶ = SE-JA-START 
+
+ # BSK | BEENDET VOR PROZESS 
+ WABEN-RESET ¡ SEMKHTST-JA
+
+ LINK ¡ REMK
+
+ # FIXPUNKT VERARBEITUNGS PIPELINE
+ AXIOM ¡ SYNTAX-ERLAUBNIS ≠ PIBK-ON-PIPE ≠ ≠ ^ *: <*>
+ AXIOM ¡ ^      SENTIATOR-JA: <SEMK>+<REMK>
+
+ # VERARBEITUNGS PIPELINE
+ AXIOM ¡ SYNTAX-BAUM ≠ ^ *: <*>
+ AXIOM ¡ ^         ZYKLUS-IN: <ZYMK>
+ AXIOM ¡ ^      SYNC-ON-PIPE: <SYMK>
+ AXIOM ¡ ^     KOPF-INJEKTOR: <NIMK>
+ AXIOM ¡ ^        START-PIPE: <ON-PIPE-START>
+ AXIOM ¡ ^    FOOD-EXTRAKTOR: <NIMK>
+ AXIOM ¡ ^        ZYKLUS-OUT: <ZYMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^      SENTIATOR-JA: <SEMK>+<REMK>
+ AXIOM ¡ ^    SENTIATOR-NEIN: <SEMK>+<REMK>
+
+ # AXIOM SIGNAL
+ AXIOM ¡ SIGNAL-NUMMER ≠ ** ≠ <ZAHL>
+ AXIOM ¡ 01        DATENKANAL: <REMK>
+ AXIOM ¡ 02        DATENKANAL: <REMK>
+ AXIOM ¡ 03        DATENKANAL: <REMK>
+ AXIOM ¡ 04        DATENKANAL: <REMK>
+ AXIOM ¡ 05        DATENKANAL: <REMK>
+ AXIOM ¡ 06        DATENKANAL: <REMK>
+ AXIOM ¡ 07        DATENKANAL: <REMK>
+ AXIOM ¡ 08        DATENKANAL: <REMK>
+ AXIOM ¡ 09        DATENKANAL: <REMK>
+ AXIOM ¡ 10        DATENKANAL: <REMK>
+ AXIOM ¡ 11        DATENKANAL: <REMK>
+ AXIOM ¡ 12        DATENKANAL: <REMK>
+ AXIOM ¡ 13        DATENKANAL: <REMK>
+ AXIOM ¡ 14        DATENKANAL: <REMK>
+ AXIOM ¡ 15        DATENKANAL: <REMK>
+ AXIOM ¡ 16        DATENKANAL: <REMK>
+ AXIOM ¡ 17        DATENKANAL: <REMK>
+ AXIOM ¡ 18        DATENKANAL: <REMK>
+ AXIOM ¡ 19        DATENKANAL: <REMK>
+ AXIOM ¡ 20        DATENKANAL: <REMK>
+
+ # AXIOM 
+ AXIOM ¡ SIGNAL-NUMMER ≠ NR ABFRAGE ≠ <NR> DATENKANAL ≠ BESTÄTIGUNGEN ABFRAGEN 
+ AXIOM ¡ BESTÄTIGUNGS ABFRAGE ≠ ZÄHLUNG ≠ ABFRAGEN BESTÄTIGT
+
+ # PIPE-IN (ABFRAGE VOM FERTIGEN REX PROZESSEN & SENTIATOR)
+ PIPE-IN  ¡ ABFRAGEN BESTÄTIGT ≠ DATENKANAL OK
+
+ # PIPE-OUT JA | (RELAY ZUM NÄCHSTEN PIPELINE SCHRITT)
+ PIPE-0UT ¡ DATENKANAL OK ≠ DATENKANAL OK
+
+ # AXIOM SIGNAL LOGIK JA | ENTSCHEIDUNGS-GATTER | WEITER IM KONTEXT
+ AXIOM ¡ DATENKANAL OK ≠ SE-JA-START = SE-JA-OK ≠ ¶ = SE-JA-OK
+
+ # EINHEIT
+ EINHEIT ¡ ¶ = SE-JA-OK
+
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð LINKENDWABE 
+
+ PROGRAMM ¡ JA
+
+ WABEN-ID ¡ LD
+
+ BION-NR ¡ 34
+
+ BION-ID ¡ LD34
+
+ BSK ¡ SEMKHTSTPPLD-JA
+
+ BION ¡ SE10MK10HT21ST21PP01LD34
+
+ PROGRAMMIERUNGSBEREICH ↓
+
+ # BINDET RAM GEBAUTE-EINHEIT 
+ EINHEIT ¡ ¶ = SE-JA-OK
+
+ # BEENDET VOR PROZESS
+ WABEN-BSK-RESET ¡ SEMKHTSTPP-JA
+
+ # AXIOM
+ AXIOM ¡ SE-JA-OK ≠ LINK-OUT 
+ AXIOM ¡ LINK-OUT ≠ REMK 
+
+ # FERTIGE EINHEIT RAUS
+ LINK-OUT ¡ RXMKHT-MANAGER
+
+###====================================|====================================###
+###===================SENTIATOR DATENKANAL FEHLERBEHANDLUNG=================###
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð HAUPTWABE 
+
+ PROGRAMM ¡ NEIN
+
+ WABEN-ID ¡ HT
+
+ BION-NR ¡ 22
+
+ BION-ID ¡ HT22
+
+ BSK ¡ SEMKHT-NEIN
+
+ BION ¡ SE10MK10HT22
+
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð STARTWABE 
+
+ PROGRAMM ¡ NEIN
+
+ WABEN-ID ¡ ST
+
+ BION-NR ¡ 22
+
+ BION-ID ¡ ST22
+
+ BSK ¡ SEMKHTST-NEIN
+
+ BION ¡ SE10MK10HT22ST22
+
+ PROGRAMMIERUNGSBEREICH ↓
+
+ # BAUT DIE SYMBOLE 
+ AXIOM ¡ ZEICHEN-BAUM ≠ ^ <TASTENCODE> = *
+ AXIOM ¡ ^ <TASTENCODE> = ¶
+ AXIOM ¡ ^ <TASTENCODE> = ¶
+ AXIOM ¡ ^ ¶ + ¶ ≠ ** ≠ ¶¶ = SE-NEIN-START
+ 
+ # LIEGT IM RAM
+ GEBAUTE-EINHEIT ¡ ¶¶ = SE-NEIN-START
+
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð PIPEWABE 
+
+ PROGRAMM ¡ NEIN
+
+ WABEN-ID ¡ PP
+
+ BION-NR ¡ 02
+
+ BION-ID ¡ PP02
+
+ BSK ¡ SEMKHTSTPP-NEIN
+
+ BION ¡ SE10MK10HT22ST22PP02
+
+ PROGRAMMIERUNGSBEREICH ↓
+
+ # BINDET RAM GEBAUTE-EINHEIT 
+ EINHEIT ¡ ¶¶ = SE-NEIN-START 
+
+ # BSK | BEENDET VOR PROZESS 
+ WABEN-RESET ¡ SEMKHTST-NEIN
+
+ # HOLE KOMPONENTEN
+ LINK ¡ REMK 
+ LINK ¡ BXMK
+
+ # FIXPUNKT VERARBEITUNGS PIPELINE
+ AXIOM ¡ SYNTAX-ERLAUBNIS ≠ PIBK-ON-PIPE ≠ ≠ ^ *: <*>
+ AXIOM ¡ ^      SENTIATOR-JA: <SEMK>+<REMK>
+ AXIOM ¡ ^    SENTIATOR-NEIN: <SEMK>+<REMK>
+
+ # VERARBEITUNGS PIPELINE
+ AXIOM ¡ SYNTAX-BAUM ≠ ^ *: <*>
+ AXIOM ¡ ^         ZYKLUS-IN: <ZYMK>
+ AXIOM ¡ ^      SYNC-ON-PIPE: <SYMK>
+ AXIOM ¡ ^     KOPF-INJEKTOR: <NIMK>
+ AXIOM ¡ ^        START-PIPE: <ON-PIPE-START>
+ AXIOM ¡ ^    FOOD-EXTRAKTOR: <NIMK>
+ AXIOM ¡ ^        ZYKLUS-OUT: <ZYMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK> 
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^        DATENKANAL: <REMK>
+ AXIOM ¡ ^      SENTIATOR-JA: <SEMK>+<REMK>
+ AXIOM ¡ ^    SENTIATOR-NEIN: <SEMK>+<REMK>
+
+ # AXIOM SIGNAL
+ AXIOM ¡ SIGNAL-NUMMER ≠ ** ≠ <ZAHL>
+ AXIOM ¡ 01        DATENKANAL: <REMK>
+ AXIOM ¡ 02        DATENKANAL: <REMK>
+ AXIOM ¡ 03        DATENKANAL: <REMK>
+ AXIOM ¡ 04        DATENKANAL: <REMK>
+ AXIOM ¡ 05        DATENKANAL: <REMK>
+ AXIOM ¡ 06        DATENKANAL: <REMK>
+ AXIOM ¡ 07        DATENKANAL: <REMK>
+ AXIOM ¡ 08        DATENKANAL: <REMK>
+ AXIOM ¡ 09        DATENKANAL: <REMK>
+ AXIOM ¡ 10        DATENKANAL: <REMK>
+ AXIOM ¡ 11        DATENKANAL: <REMK>
+ AXIOM ¡ 12        DATENKANAL: <REMK>
+ AXIOM ¡ 13        DATENKANAL: <REMK>
+ AXIOM ¡ 14        DATENKANAL: <REMK>
+ AXIOM ¡ 15        DATENKANAL: <REMK>
+ AXIOM ¡ 16        DATENKANAL: <REMK>
+ AXIOM ¡ 17        DATENKANAL: <REMK>
+ AXIOM ¡ 18        DATENKANAL: <REMK>
+ AXIOM ¡ 19        DATENKANAL: <REMK>
+ AXIOM ¡ 20        DATENKANAL: <REMK>
+
+ # AXIOM 
+ AXIOM ¡ SIGNAL-NUMMER ≠ NR ABFRAGE ≠ <NR> DATENKANAL ≠ BESTÄTIGUNGEN ABFRAGEN 
+ AXIOM ¡ BESTÄTIGUNGS ABFRAGE ≠ ZÄHLUNG ≠ FEHLER
+
+ # PIPE-IN (ABFRAGE VOM FERTIGEN REX PROZESSEN & SENTIATOR)
+ PIPE-IN  ¡ FEHLER ≠ <NR> DATENKANAL ≠ SPEICHER IN ≠ ¶¶ = SE-NEIN-START
+
+ # PIPE-OUT JA | (RELAY ZUM NÄCHSTEN PIPELINE SCHRITT)
+ PIPE-0UT ¡ SPEICHER ≠ RXMK + PIMKHT-ON-PIPE + BXMK ≠ BXMKHT-PRINT ≠ <NR> DATENKANAL FEHLER
+
+ # AXIOM SIGNAL LOGIK JA | ENTSCHEIDUNGS-GATTER | WEITER IM KONTEXT
+ AXIOM ¡ SE-NEIN-START = SE-NEIN-FEHLER ≠ ¶¶ = SE-NEIN-FEHLER
+
+ # EINHEIT
+ EINHEIT ¡ ¶¶ = SE-NEIN-FEHLER
+
+###====================================|====================================###
+
+WABEN-KATEGORIE Ð LINKENDWABE 
+
+ PROGRAMM ¡ NEIN
+
+ WABEN-ID ¡ LD
+
+ BION-NR ¡ 35
+
+ BION-ID ¡ LD35
+
+ BSK ¡ SEMKHTSTPPLD-NEIN
+
+ BION ¡ SE10MK10HT22ST22PP02LD35
+
+ PROGRAMMIERUNGSBEREICH ↓
+
+ # BINDET RAM GEBAUTE-EINHEIT 
+ EINHEIT ¡ ¶¶ = SE-NEIN-FEHLER
+
+ # BEENDET VOR PROZESS
+ WABEN-BSK-RESET ¡ SEMKHTSTPP-NEIN
+
+ # AXIOM
+ AXIOM ¡ LINK ≠ REMK
+
+ # FERTIG GEBAUTE EINHEIT
+ LINK-OUT ¡ REMK
+
+###====================================|====================================###
+###=====================KOMPONENTEN-GENERAL-SCHALTUNG=======================###
+ # MASTERWORT = 
+ # BION-ID-PFAD (SE-JA)   → SE10+MK10+HT21+ST21+PP01+LD34
+ # BION-ID-PFAD (SE-NEIN) → SE10+MK10+HT22+ST22+PP02+LD35
+ # BION-ID-VPFAD → SE10MK10HT21HT22ST21ST22PP01PP02LD34LD35
+ # BION-ID-RPFAD → SE10+MK10
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

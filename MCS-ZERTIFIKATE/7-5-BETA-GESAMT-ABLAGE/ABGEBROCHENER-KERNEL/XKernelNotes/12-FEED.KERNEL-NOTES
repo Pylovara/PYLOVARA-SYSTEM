@@ -1,0 +1,651 @@
+#kernel-nr: 12 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #       FEED = THE NOMADIC MASTER AND SLAVE CACHE MANAGEMENT SYSTEM         #
+###===========================WICHTIGER-HINWEIS=============================###
+ #              FEED FÜHREND = MEISTER | FEED TRAGEND = SKLAVE               #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢁⢂ KOPFWABE
+
+ KOMPONENTE ⠆⡠⢁⢄ FEED
+
+ KOMPONENTEN-ID ⠆⡠⢁⢈ FE
+
+ BION-NR ⠆⡠⢁⢐ 012
+
+ BION-ID ⠆⡠⢁⢠ FE012
+
+ MASTER-ID ⠆⡠⢁⣀ MA046SU012
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⡠⢁⢄ ⏍ ⠆⡠⢁⢄
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢁⢈ ⧓ ⠆⡠⢁⢐ Ξ ⠆⡠⢁⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢁⢠ ⧑ ⠆⡠⢁⠑
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡐⢈ MASTERKERNWABE
+
+ WABEN-ID ⠆⡠⢂⠃ MK
+
+ BION-NR ⠆⡠⢂⠅ 012
+
+ BION-ID ⠆⡠⢁⠑ MK012
+
+ BSK ⠆⡠⢁⠒ FE012MK012
+
+ BION ⠆⡠⢁⠔ FEMK
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢂⠃ ⧓ ⠆⡠⢂⠅ Ξ ⠆⡠⢁⠑
+
+ # BION-ID FOLGEVERBINDUNG
+ # FÜHREND
+ AXIOM ¡ ⠆⡠⢁⠑ ⧑ ⠆⡠⡈⡐
+ # TRAGEND
+ AXIOM ¡ ⠆⡠⢁⠑ ⧑ ⠆⡠⡈⣀
+
+###====================================|====================================###
+###================================FE-FÜHREND===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡐⠨ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⡐⠰ FÜHREND
+
+ WABEN-ID ⠆⡠⡐⡁ HT
+
+ BION-NR ⠆⡠⡐⡂ 024
+
+ BION-ID ⠆⡠⡈⡐ HT024
+
+ BSK ⠆⡠⡈⢁ FEMKHT-FÜHREND
+
+ BION ⠆⡠⡈⢂ FE012MK012HT024
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡐⡁ ⧓ ⠆⡠⡐⡂ Ξ ⠆⡠⡈⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡈⡐ ⧑ ⠆⡠⡄⠰
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠰⢈ STARTWABE 
+
+ PROGRAMM ⠆⡠⡄⠢ FÜHREND
+
+ WABEN-ID ⠆⡠⡄⠤ ST
+
+ BION-NR ⠆⡠⡄⠨ 024
+
+ BION-ID ⠆⡠⡄⠰ ST024
+
+ BSK ⠆⡠⡄⡁ FEMKHTST-FÜHREND
+
+ BION ⠆⡠⡄⡂ FE012MK012HT024ST024
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡄⠤ ⧓ ⠆⡠⡄⠨ Ξ ⠆⡠⡄⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡄⠰ ⧑ ⠆⡠⠡⢄
+
+ TASTENCODE ⠆⡠⡄⡈ ALTGR
+ TASTENCODE ⠆⡠⡄⡐ SHIFT
+ TASTENCODE ⠆⡠⡂⢂ O
+ TASTENCODE ⠆⡠⡂⢄ 8
+ TASTENCODE ⠆⡠⡂⢈ 9
+ TASTENCODE ⠆⡠⡂⢐ -
+ TASTENCODE ⠆⡠⡂⢠ .
+
+ SYMBOLE ⠆⡠⡂⠑ Ø
+ SYMBOLE ⠆⡠⡂⠒ (
+ SYMBOLE ⠆⡠⡁⠘ )
+ SYMBOLE ⠆⡠⡁⡐ :
+ SYMBOLE ⠆⡠⡁⢁ —
+
+ PRÄFIX ⠆⡠⡂⣀ FE-FÜHREND-RAM-NR
+ PRÄFIX ⠆⡠⡁⠰ FE-FÜHREND-RAM-SPEICHER
+ PRÄFIX ⠆⡠⡁⡂ FE-FÜHREND-RAM-SPEICHER-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⡄⡈ ⦻ ⠆⡠⡄⡐ ⦻ ⠆⡠⡂⢂ Ξ ⠆⡠⡂⠑
+ AXIOM ¡ ⠆⡠⡄⡐ ⦻ ⠆⡠⡂⢄ Ξ ⠆⡠⡂⠒
+ AXIOM ¡ ⠆⡠⡄⡐ ⦻ ⠆⡠⡂⢈ Ξ ⠆⡠⡁⠘
+ AXIOM ¡ ⠆⡠⡄⡐ ⦻ ⠆⡠⡂⢠ Ξ ⠆⡠⡁⡐
+ AXIOM ¡ ⠆⡠⡄⡈ ⦻ ⠆⡠⡄⡐ ⦻ ⠆⡠⡂⢐ Ξ ⠆⡠⡁⢁
+ AXIOM ¡ ⠆⡠⡂⠑ ⧓ ⠆⡠⡁⢁ ⧓ ⠆⡠⡂⠒ Ξ ⠆⡠⡄⠃
+ AXIOM ¡ ⠆⡠⡁⠘ ⧓ ⠆⡠⡁⡐ Ξ ⠆⡠⡁⠡
+ AXIOM ¡ ⠆⡠⡁⡐ ⧓ ⠆⡠⡂⠑ Ξ ⠆⡠⡁⠢
+
+ PRODUKT ⠆⡠⡄⠃ Ø—(
+ PRODUKT ⠆⡠⡁⠡ ):
+ PRODUKT ⠆⡠⡁⠢ :Ø
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⡄⠃ ⥓ ⠆⡠⡂⣀
+ AXIOM ¡ ⠆⡠⡁⠡ ⥓ ⠆⡠⡁⠰
+ AXIOM ¡ ⠆⡠⡁⠢ ⥓ ⠆⡠⡁⡂
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⡄⠃ ⥗ ⠆⡠⡂⣀ ⍠ ⠆⡠⡄⠅
+ AXIOM ¡ ⠆⡠⡁⠡ ⥗ ⠆⡠⡁⠰ ⍠ ⠆⡠⡁⠤
+ AXIOM ¡ ⠆⡠⡁⠢ ⥗ ⠆⡠⡁⡂ ⍠ ⠆⡠⡁⠨
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⡄⠅ Ø—( FE-FÜHREND-RAM-NR
+ EINHEIT ⠆⡠⡁⠤ ): FE-FÜHREND-RAM-NR-SPEICHER
+ EINHEIT ⠆⡠⡁⠨ :Ø FE-FÜHREND-RAM-NR-SPEICHER-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⡄⠰ ⦳ ⠆⡠⠡⢄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠡⡈ BAUWABE 
+
+ PROGRAMM ⠆⡠⠡⡐ FÜHREND
+
+ WABEN-ID ⠆⡠⠡⢁ BA
+
+ BION-NR ⠆⡠⠡⢂ 049
+
+ BION-ID ⠆⡠⠡⢄ BA049
+
+ BSK ⠆⡠⠡⢈ FEMKHTSTBA-FÜHREND
+
+ BION ⠆⡠⠡⢐ FE012MK012HT024ST024BA049
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠡⢁ ⧓ ⠆⡠⠡⢂ Ξ ⠆⡠⠡⢄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠡⢄ ⧑ ⠆⡠⠘⢈
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⡄⠅ ⍠ ⠆⡠⠡⢠
+ AXIOM ¡ ⠆⡠⡁⠤ ⍠ ⠆⡠⠡⣀
+ AXIOM ¡ ⠆⡠⡁⠨ ⍠ ⠆⡠⠡⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠡⢠ Ø—( FE-FÜHREND-RAM-NR
+ EINHEIT ⠆⡠⠡⣀ ): FE-FÜHREND-RAM-NR-SPEICHER
+ EINHEIT ⠆⡠⠡⠅ :Ø FE-FÜHREND-RAM-NR-SPEICHER-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠡⠉ EINGABEWABE
+
+ EINGABE ⠆⡠⠡⠊ <NR>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⡠⠡⢠ ⧓ ⠆⡠⠡⠊ Ξ ⠆⡠⠡⠌
+
+ PRODUKT ⠆⡠⠡⠌ Ø—(<NR> FE-FÜHREND-RAM-NR
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠡⠌ ⍠ ⠆⡠⠡⠑
+
+ EINHEIT ⠆⡠⠡⠑ Ø—(<NR> FE-FÜHREND-RAM-NR
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⡠⠡⠊ Ξ ⠆⡠⠡⠒
+ 
+ EINGABEHALTEN ⠆⡠⠡⠒ <NR>
+
+KINDERWABEN-KATEGORIE ⠆⡠⠡⠔ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⡠⠡⠘ <ZUSTAND>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⡠⠡⠒ ⟗ ⧖⧖ ⠆⡠⠡⠘ Ξ ⠆⡠⠡⠢
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⡠⠡⠢ ⧑ ⠆⡠⠡⠑ ⍠ ⠆⡠⠡⠤
+
+ AUSGABE ⠆⡠⠡⠤ <NR> FE-FÜHREND-RAM-NR
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⡠⠡⠒ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠡⠤ ⍠ ⠆⡠⠡⠨
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡠⠡⠨ Ø—(<NR> FE-FÜHREND-RAM-NR
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠡⢄ ⦳ ⠆⡠⠘⢈
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠘⡐ BAUWABE 
+
+ PROGRAMM ⠆⡠⠘⢁ FÜHREND
+
+ WABEN-ID ⠆⡠⠘⢂ BA
+
+ BION-NR ⠆⡠⠘⢄ 050
+
+ BION-ID ⠆⡠⠘⢈ BA050
+
+ BSK ⠆⡠⠘⢐ FEMKHTSTBABA-FÜHREND
+
+ BION ⠆⡠⠘⢠ FE012MK012HT024ST024BA049BA050
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠘⢂ ⧓ ⠆⡠⠘⢄ Ξ ⠆⡠⠘⢈
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠘⢈ ⧑ ⠆⡠⠘⡁
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠡⠨ ⍠ ⠆⡠⠡⠰
+ AXIOM ¡ ⠆⡠⡁⠤ ⍠ ⠆⡠⠘⡂
+ AXIOM ¡ ⠆⡠⡁⠨ ⍠ ⠆⡠⠘⡄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠡⠰ Ø—(<NR> FE-FÜHREND-RAM-NR
+ EINHEIT ⠆⡠⠘⡂ ): FE-FÜHREND-RAM-NR-SPEICHER
+ EINHEIT ⠆⡠⠘⡄ :Ø FE-FÜHREND-RAM-NR-SPEICHER-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠘⡈ EINGABEWABE
+
+ EINGABE ⠆⡠⠘⣀ <SPEICHER>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⡠⠡⠰ ⧓ ⠆⡠⠘⡂ ⧖⧖ ⧓ ⠆⡠⠘⣀ Ξ ⠆⡠⠡⠃
+
+ PRODUKT ⠆⡠⠡⠃ Ø—(<NR>): <SPEICHER> FE-FÜHREND-RAM-NR-SPEICHER
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠡⠃ ⍠ ⠆⡠⠘⠉
+
+ EINHEIT ⠆⡠⠘⠉ Ø—(<NR>): <SPEICHER> FE-FÜHREND-RAM-NR-SPEICHER
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⡠⠘⣀ Ξ ⠆⡠⠘⠊
+ 
+ EINGABEHALTEN ⠆⡠⠘⠊ <SPEICHER>
+
+KINDERWABEN-KATEGORIE ⠆⡠⠘⠑ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⡠⠘⠌ <ZUSTAND>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⡠⠘⠊ ⟗ ⧖⧖ ⠆⡠⠘⠌ Ξ ⠆⡠⠘⠒
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⡠⠘⠒ ⧑ ⠆⡠⠘⠔ 
+
+ AUSGABE ⠆⡠⠘⠔ <SPEICHER>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⡠⠘⠊ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠘⠉ ⍠ ⠆⡠⠘⠡
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡠⠘⠡ Ø—(<NR>): <SPEICHER> FE-FÜHREND-RAM-NR-SPEICHER
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠘⢈ ⦳ ⠆⡠⠘⡁
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠘⠢ ENDWABE
+
+ PROGRAMM ⠆⡠⠘⠤ FÜHREND
+
+ WABEN-ID ⠆⡠⠘⠨ ED
+
+ BION-NR ⠆⡠⠘⠰ 034
+
+ BION-ID ⠆⡠⠘⡁ ED034
+
+ BSK ⠆⡠⠔⡄ FEMKHTSTBABAED-FÜHREND
+
+ BION ⠆⡠⠔⡈ FE012MK012HT024ST024BA049BA050ED034
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠘⠨ ⧓ ⠆⡠⠘⠰ Ξ ⠆⡠⠘⡁ 
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠘⡁ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠘⠡ ⍠ ⠆⡠⠔⡐
+ AXIOM ¡ ⠆⡠⡁⠨ ⍠ ⠆⡠⠔⢁
+
+ EINHEIT ⠆⡠⠔⡐ Ø—(<NR>): <SPEICHER> FE-FÜHREND-RAM-NR-SPEICHER
+ EINHEIT ⠆⡠⠔⢁ :Ø FE-FÜHREND-RAM-NR-SPEICHER-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠔⢂ AUSFÜHRUNGSLINKWABE
+
+ # PROZESS LINK
+ LINKPROZESS ⠆⡠⠔⢄ NIMK
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⡠⠔⡐ ⧓ ⠆⡠⠔⢁ Ξ ⠆⡠⠔⢈
+
+ # AXIOM | PROZESSLINK
+ AXIOM ¡ ⠆⡠⠔⢄ ⑅ ⠆⡠⡐⢁ ⧑ ⠆⡠⡐⠡ ⧑ ⠆⡠⡄⣀ ⧑ ⠆⡠⠢⠡ ⧑ ⠆⡠⠔⠡ 
+
+ # NAME SETZEN  
+ PRÄFIX ⠆⡠⠔⢐ FE-FÜHREND-RAM-NR-SPEICHER-ENDE
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠔⢈ ⥓ ⠆⡠⠔⢐ ⍠ ⠆⡠⠔⢠
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠔⢠ Ø—(<NR>): <SPEICHER> :Ø FE-FÜHREND-RAM-NR-SPEICHER-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠘⡁ ⑅ ⠆⡠⠔⢄ ⑅ ⠆⡠⡈⣀ ⦱
+
+###====================================|====================================###
+###================================FE-TRAGEND===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡈⢄ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⡈⢈ TRAGEND
+
+ WABEN-ID ⠆⡠⡈⢐ HT
+
+ BION-NR ⠆⡠⡈⢠ 025
+
+ BION-ID ⠆⡠⡈⣀ HT025
+
+ BSK ⠆⡠⡐⠃ FEMKHT-TRAGEND
+
+ BION ⠆⡠⡐⠅ FE012MK012HT025
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡈⢐ ⧓ ⠆⡠⡈⢠ Ξ ⠆⡠⡈⣀
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡈⣀ ⧑ ⠆⡠⡂⠔
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡄⠉ STARTWABE 
+
+ PROGRAMM ⠆⡠⡄⠊ TRAGEND
+
+ WABEN-ID ⠆⡠⡄⠌ ST
+
+ BION-NR ⠆⡠⡄⠑ 025
+
+ BION-ID ⠆⡠⡂⠔ ST025
+
+ BSK ⠆⡠⡂⠘ FEMKHTST-TRAGEND
+
+ BION ⠆⡠⡂⠡ FE012MK012HT025ST025
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡄⠌ ⧓ ⠆⡠⡄⠑ Ξ ⠆⡠⡂⠔
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡂⠔ ⧑ ⠆⡠⠰⠨
+
+ TASTENCODE ⠆⡠⡂⠢ ALTGR
+ TASTENCODE ⠆⡠⡂⠤ SHIFT
+ TASTENCODE ⠆⡠⡂⠨ O
+ TASTENCODE ⠆⡠⡂⠰ 8
+ TASTENCODE ⠆⡠⡂⠉ 9
+ TASTENCODE ⠆⡠⡂⠊ -
+ TASTENCODE ⠆⡠⡂⠌ .
+
+ SYMBOLE ⠆⡠⡂⡁ Ø
+ SYMBOLE ⠆⡠⡂⡄ (
+ SYMBOLE ⠆⡠⡂⡈ )
+ SYMBOLE ⠆⡠⡁⡄ :
+ SYMBOLE ⠆⡠⡁⡈ —
+
+ PRÄFIX ⠆⡠⡂⡐ FE-TRAGEND-RAM-SPEICHER
+ PRÄFIX ⠆⡠⡂⢁ FE-TRAGEND-RAM-SPEICHER-NR
+ PRÄFIX ⠆⡠⡁⢄ FE-TRAGEND-RAM-SPEICHER-NR-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⡂⠢ ⦻ ⠆⡠⡂⠤ ⦻ ⠆⡠⡂⠨ Ξ ⠆⡠⡂⡁
+ AXIOM ¡ ⠆⡠⡂⠤ ⦻ ⠆⡠⡂⠰ Ξ ⠆⡠⡂⡄
+ AXIOM ¡ ⠆⡠⡂⠤ ⦻ ⠆⡠⡂⠉ Ξ ⠆⡠⡂⡈
+ AXIOM ¡ ⠆⡠⡂⠤ ⦻ ⠆⡠⡂⠌ Ξ ⠆⡠⡁⡄
+ AXIOM ¡ ⠆⡠⡂⠢ ⦻ ⠆⡠⡂⠤ ⦻ ⠆⡠⡂⠊ Ξ ⠆⡠⡁⡈
+ AXIOM ¡ ⠆⡠⡂⡁ ⧓ ⠆⡠⡁⡄ Ξ ⠆⡠⡁⢈ 
+ AXIOM ¡ ⠆⡠⡁⡄ ⧓ ⠆⡠⡂⡄ Ξ ⠆⡠⡁⢐
+ AXIOM ¡ ⠆⡠⡂⡈ ⧓ ⠆⡠⡁⡈ ⧓ ⠆⡠⡂⡁ Ξ ⠆⡠⡁⢠
+
+ PRODUKT ⠆⡠⡁⢈ Ø:
+ PRODUKT ⠆⡠⡁⢐ :(
+ PRODUKT ⠆⡠⡁⢠ )—Ø
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⡁⢈ ⥓ ⠆⡠⡂⡐
+ AXIOM ¡ ⠆⡠⡁⢐ ⥓ ⠆⡠⡂⢁
+ AXIOM ¡ ⠆⡠⡁⢠ ⥓ ⠆⡠⡁⢄
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⡁⢈ ⥗ ⠆⡠⡂⡐ ⍠ ⠆⡠⡁⣀
+ AXIOM ¡ ⠆⡠⡁⢐ ⥗ ⠆⡠⡂⢁ ⍠ ⠆⡠⡂⠃
+ AXIOM ¡ ⠆⡠⡁⢠ ⥗ ⠆⡠⡁⢄ ⍠ ⠆⡠⡂⠅
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⡁⣀ Ø: FE-TRAGEND-RAM-SPEICHER
+ EINHEIT ⠆⡠⡂⠃ :( FE-TRAGEND-RAM-SPEICHER-NR
+ EINHEIT ⠆⡠⡂⠅ )—Ø FE-TRAGEND-RAM-SPEICHER-NR-ENDE 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⡂⠔ ⦳ ⠆⡠⠰⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠰⢠ BAUWABE 
+
+ PROGRAMM ⠆⡠⠰⠡ TRAGEND
+
+ WABEN-ID ⠆⡠⠰⠢ BA
+
+ BION-NR ⠆⡠⠰⠤ 046
+
+ BION-ID ⠆⡠⠰⠨ BA046
+
+ BSK ⠆⡠⠰⡁ FEMKHTSTBA-TRAGEND
+
+ BION ⠆⡠⠰⡂ FE012MK012HT025ST025BA046
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠰⠢ ⧓ ⠆⡠⠰⠤ Ξ ⠆⡠⠰⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠰⠨ ⧑ ⠆⡠⠨⡐
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⡁⣀ ⍠ ⠆⡠⠰⢄
+ AXIOM ¡ ⠆⡠⡂⠃ ⍠ ⠆⡠⠨⢐
+ AXIOM ¡ ⠆⡠⡂⠅ ⍠ ⠆⡠⠨⢠ 
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠰⢄ Ø: FE-TRAGEND-RAM-SPEICHER
+ EINHEIT ⠆⡠⠨⢐ :( FE-TRAGEND-RAM-SPEICHER-NR
+ EINHEIT ⠆⡠⠨⢠ )—Ø FE-TRAGEND-RAM-SPEICHER-NR-ENDE 
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠨⣀ EINGABEWABE
+
+ EINGABE ⠆⡠⠰⠅ <AKTUALISIEREN>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⡠⠰⢄ ⧓ ⠆⡠⠰⠅ Ξ ⠆⡠⠰⠉
+
+ PRODUKT ⠆⡠⠰⠉ Ø: <AKTUALISIEREN> 
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠰⠉ ⍠ ⠆⡠⠰⠊
+
+ EINHEIT ⠆⡠⠰⠊ Ø: <AKTUALISIEREN> FE-TRAGEND-RAM-SPEICHER
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⡠⠰⠅ Ξ ⠆⡠⠰⠌
+ 
+ EINGABEHALTEN ⠆⡠⠰⠌ <AKTUALISIEREN>
+
+KINDERWABEN-KATEGORIE ⠆⡠⠰⠑ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⡠⠰⠒ <ZUSTAND>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⡠⠰⠌ ⟗ ⧖⧖ ⠆⡠⠰⠒ Ξ ⠆⡠⠰⠔
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⡠⠰⠔ ⧑ ⠆⡠⠰⠊ ⍠ ⠆⡠⠨⠢
+
+ AUSGABE ⠆⡠⠨⠢ <AKTUALISIEREN> FE-TRAGEND-RAM-SPEICHER
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⡠⠰⠌ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠨⠢ ⍠ ⠆⡠⠨⠤
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡠⠨⠤ Ø: <AKTUALISIEREN> FE-TRAGEND-RAM-SPEICHER
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠰⠨ ⦳ ⠆⡠⠨⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠨⡁ BAUWABE 
+
+ PROGRAMM ⠆⡠⠨⡂ TRAGEND
+
+ WABEN-ID ⠆⡠⠨⡄ BA
+
+ BION-NR ⠆⡠⠨⡈ 047
+
+ BION-ID ⠆⡠⠨⡐ BA047
+
+ BSK ⠆⡠⠨⢁ FEMKHTSTBABA-TRAGEND
+
+ BION ⠆⡠⠨⢂ FE012MK012HT025ST025BA046BA047
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠨⡄ ⧓ ⠆⡠⠨⡈ Ξ ⠆⡠⠨⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠨⡐ ⧑ ⠆⡠⠤⠨
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠨⠤ ⍠ ⠆⡠⠨⠰
+ AXIOM ¡ ⠆⡠⡂⠃ ⍠ ⠆⡠⠨⢐
+ AXIOM ¡ ⠆⡠⡂⠅ ⍠ ⠆⡠⠨⢠ 
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠨⠰ Ø: <AKTUALISIEREN> FE-TRAGEND-RAM-SPEICHER
+ EINHEIT ⠆⡠⠨⢐ :( FE-TRAGEND-RAM-SPEICHER-NR
+ EINHEIT ⠆⡠⠨⢠ )—Ø FE-TRAGEND-RAM-SPEICHER-NR-ENDE 
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠨⢄ EINGABEWABE
+
+ EINGABE ⠆⡠⠨⢈ <NR>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⡠⠨⠰ ⧓ ⠆⡠⠨⢐ ⧖⧖ ⧓ ⠆⡠⠨⢈ Ξ ⠆⡠⠤⢠
+
+ PRODUKT ⠆⡠⠤⢠ Ø: <AKTUALISIEREN> :(<NR> 
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠤⢠ ⍠ ⠆⡠⠤⣀
+
+ EINHEIT ⠆⡠⠤⣀ Ø: <AKTUALISIEREN> :(<NR> FE-TRAGEND-RAM-SPEICHER-NR
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⡠⠨⢈ Ξ ⠆⡠⠨⠃
+ 
+ EINGABEHALTEN ⠆⡠⠨⠃ <NR>
+
+KINDERWABEN-KATEGORIE ⠆⡠⠨⠅ SYSTEMWABE
+
+ HONIGTROPFEN ⠆⡠⠨⠉ <ZUSTAND>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⡠⠨⠃ ⟗ ⧖⧖ ⠆⡠⠨⠉ Ξ ⠆⡠⠨⠊
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⡠⠨⠊ ⧑ ⠆⡠⠨⠌ 
+
+ AUSGABE ⠆⡠⠨⠌ <NR>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⡠⠨⠃ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠤⣀ ⍠ ⠆⡠⠨⠑
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⡠⠨⠑ Ø: <AKTUALISIEREN> :(<NR> FE-TRAGEND-RAM-SPEICHER-NR 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠨⡐ ⦳ ⠆⡠⠤⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠨⠒ ENDWABE
+
+ PROGRAMM ⠆⡠⠨⠔ TRAGEND
+
+ WABEN-ID ⠆⡠⠨⠘ ED
+
+ BION-NR ⠆⡠⠨⠡ 032
+
+ BION-ID ⠆⡠⠤⠨ ED032 
+
+ BSK ⠆⡠⠤⠰ FEMKHTSTBABAED-TRAGEND
+
+ BION ⠆⡠⠤⡁ FE012MK012HT025ST025BA046BA047ED032
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠨⠘ ⧓ ⠆⡠⠨⠡ Ξ ⠆⡠⠤⠨ 
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠤⠨ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠨⠑ ⍠ ⠆⡠⠤⡂
+ AXIOM ¡ ⠆⡠⡂⠅ ⍠ ⠆⡠⠤⡄
+
+ EINHEIT ⠆⡠⠤⡂ Ø: <AKTUALISIEREN> :(<NR> FE-TRAGEND-RAM-SPEICHER-NR
+ EINHEIT ⠆⡠⠤⡄ )—Ø FE-TRAGEND-RAM-SPEICHER-NR-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠤⢄ AUSFÜHRUNGSLINKWABE
+
+ # PROZESS LINK
+ LINKPROZESS ⠆⡠⠤⢈ NIMK
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⡠⠤⡂ ⧓ ⠆⡠⠤⡄ Ξ ⠆⡠⠤⡐
+
+ # AXIOM | PROZESSLINK
+ AXIOM ¡ ⠆⡠⠤⢈ ⑅ ⠆⡠⡐⢁ ⧑ ⠆⡠⢁⠅ ⧑ ⠆⡠⡈⠡ ⧑ ⠆⡠⠤⠑ ⧑ ⠆⡠⠢⢄ 
+
+ # NAME SETZEN  
+ PRÄFIX ⠆⡠⠤⢂ FE-TRAGEND-RAM-SPEICHER-NR-ENDE
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠤⡐ ⥓ ⠆⡠⠤⢂ ⍠ ⠆⡠⠤⢁
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠤⢁ Ø: <AKTUALISIEREN> :(<NR>)—Ø FE-TRAGEND-RAM-SPEICHER-NR-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠤⠨ ⑅ ⠆⡠⠤⢈ ⦱
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = 
+ PFAD-SYSTEM-ID  =  
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+ PFAD-PROGRAMM   = 
+ PFAD-SYSTEM-ID  =  
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

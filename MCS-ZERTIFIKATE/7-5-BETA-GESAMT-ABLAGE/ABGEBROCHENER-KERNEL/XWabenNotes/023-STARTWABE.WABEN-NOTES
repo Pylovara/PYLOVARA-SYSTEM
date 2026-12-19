@@ -1,0 +1,102 @@
+#waben-nr: 23 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MUTTERMODUL================================###
+
+MUTTERMODUL # STARTWABE 
+
+ PROGRAMM # 
+
+ WABEN-ID # ST
+
+ BION-NR # 
+
+ BION-ID # 
+
+ BSK #
+
+ BION # 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ # ⧓ # Ξ #
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ # ⧑ #
+
+ TASTENCODE #
+ TASTENCODE #
+ TASTENCODE #
+ TASTENCODE #
+
+ SYMBOLE #
+ SYMBOLE #
+ SYMBOLE #
+ SYMBOLE #
+
+ PRÄFIX #
+ PRÄFIX #
+ PRÄFIX #
+ PRÄFIX #
+
+ # PRODUKT
+ AXIOM ¡  ⦻  Ξ 
+ AXIOM ¡  ⦻  Ξ 
+ AXIOM ¡  ⧓  Ξ 
+ AXIOM ¡  ⧓  Ξ 
+
+ PRODUKT #
+ PRODUKT #
+ PRODUKT #
+ PRODUKT #
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡  ⥓ 
+ AXIOM ¡  ⥓ 
+
+ # RAM AXIOM 
+ AXIOM ¡  ⥗  ⍠ 
+ AXIOM ¡  ⥗  ⍠ 
+
+ # EINHEIT | RAM
+ EINHEIT #
+ EINHEIT #
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ # ⦳ #
+
+###==============================INFORMATIONEN==============================###
+
+ DIE STARTWABE DEFINIERT DIE MCS ISA DER JEWEILIGEN KOMPONENTE UND DEREN 
+ DEFINITIONEN.
+
+ INFO : 
+
+ DIESER WABEN TYP IST EIGENSTÄNDIG.
+ DER TEIL DER TASTENCODES|PRODUKTION|PRÄFIXES|PRODUKT|EINHEITEN 
+ SIND ANZUPASSEN, JE NACH BENÖTIGUNG.
+
+###==========================VERWENDETE-WABEN-NR============================###
+
+ TA001 = ST001 |
+ PI002 = ST002 - ST003 |
+ PO003 = ST004 |
+ TE004 = ST005 |
+ BI005 = ST006 |
+ BX009 = ST007 - ST017 |
+ RX007 = ST018 | ST026 - ST027 |
+ IC008 = ST019 |
+ AK006 = ST020 - ST021 |
+ NI011 = ST022 - ST023 |
+ FE012 = ST024 - ST025 |
+ SE010 = HT028 - HT031 |
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+ # BION-ID
+ AXIOM ¡ ⠆⢄⢈⢂ ⧓ ⠆⢄⢈⢐ Ξ ⠆⢄⢈⢠
+
+### GRUNDSTRUKTUR:
+<OPERAND1> ⧓ <OPERAND2> Ξ <ERGEBNIS>
+
+# ⧓ = VERBINDE (KOMBINIERE OPERAND1 UND OPERAND2)
+# Ξ = ISTGLEICH (WEISE DAS ERGEBNIS ZU)
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

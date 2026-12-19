@@ -1,0 +1,392 @@
+#kernel-nr: 06 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #                 AKTIONSDRAHT = THE PROTEIN EXECUTE LAW                    #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢠⠅ KOPFWABE
+
+ KOMPONENTE ⠆⡠⢠⠉ AKTIONSDRAHT
+
+ KOMPONENTEN-ID ⠆⡠⢠⠊ AK
+
+ BION-NR ⠆⡠⢠⠌ 006
+
+ BION-ID ⠆⡠⢠⠑ AK006
+
+ MASTER-ID ⠆⡠⢠⠒ MA046SU006
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⡠⢠⠉ ⏍ ⠆⡠⢠⠉
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢠⠊ ⧓ ⠆⡠⢠⠌ Ξ ⠆⡠⢠⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢠⠑ ⧑ ⠆⡠⢐⠤
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢠⠔ MASTERKERNWABE
+
+ WABEN-ID ⠆⡠⢠⠘ MK
+
+ BION-NR ⠆⡠⢠⠡ 006
+
+ BION-ID ⠆⡠⢐⠤ MK006
+
+ BSK ⠆⡠⢐⠨ AKMK
+
+ BION ⠆⡠⢐⠰ AK006MK006
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢠⠘ ⧓ ⠆⡠⢠⠡ Ξ ⠆⡠⢐⠤
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢐⠤ ⧑ ⠆⡠⢐⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢐⡁ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⢐⡂ IMPULS
+
+ WABEN-ID ⠆⡠⢐⡄ HT
+
+ BION-NR ⠆⡠⢐⡈ 020
+
+ BION-ID ⠆⡠⢐⡐ HT020
+
+ BSK ⠆⡠⢐⢁ AKMKHT-IMPULS
+
+ BION ⠆⡠⢐⢂ AK006MK006HT020
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢐⡄ ⧓ ⠆⡠⢐⡈ Ξ ⠆⡠⢐⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢐⡐ ⧑ ⠆⡠⢐⠅
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢐⢄ STARTWABE 
+
+ PROGRAMM ⠆⡠⢐⢈ IMPULS
+
+ WABEN-ID ⠆⡠⢈⣀ ST
+
+ BION-NR ⠆⡠⢐⠃ 020
+
+ BION-ID ⠆⡠⢐⠅ ST020
+
+ BSK ⠆⡠⢐⠉ AKMKHTST-IMPULS
+
+ BION ⠆⡠⢐⠊ AK006MK006HT020ST020
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢈⣀ ⧓ ⠆⡠⢐⠃ Ξ ⠆⡠⢐⠅ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢐⠅ ⧑ ⠆⡠⢈⢂
+
+ TASTENCODE ⠆⡠⢐⠌ ALTGR
+ TASTENCODE ⠆⡠⢐⠑ Y
+ TASTENCODE ⠆⡠⢐⠒ X
+
+ SYMBOLE ⠆⡠⢐⠔ »
+ SYMBOLE ⠆⡠⢐⠘ «
+
+ PRÄFIX ⠆⡠⢐⠡ AK-IMPULS-START
+ PRÄFIX ⠆⡠⢐⠢ AK-IMPULS-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⢐⠌ ⦻ ⠆⡠⢐⠑ Ξ ⠆⡠⢐⠔
+ AXIOM ¡ ⠆⡠⢐⠌ ⦻ ⠆⡠⢐⠒ Ξ ⠆⡠⢐⠘
+ AXIOM ¡ ⠆⡠⢐⠔ Ξ ⠆⡠⢈⠨
+ AXIOM ¡ ⠆⡠⢐⠘ Ξ ⠆⡠⢈⠰
+
+ PRODUKT ⠆⡠⢈⠨ »
+ PRODUKT ⠆⡠⢈⠰ «
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⢈⠨ ⥓ ⠆⡠⢐⠡
+ AXIOM ¡ ⠆⡠⢈⠰ ⥓ ⠆⡠⢐⠢
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⢈⠨ ⥗ ⠆⡠⢐⠡ ⍠ ⠆⡠⢈⡁
+ AXIOM ¡ ⠆⡠⢈⠰ ⥗ ⠆⡠⢐⠢ ⍠ ⠆⡠⢈⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⢈⡁ » AK-IMPULS-START
+ EINHEIT ⠆⡠⢈⡂ « AK-IMPULS-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⢐⠅ ⦳ ⠆⡠⢈⢂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢈⡄ ENDWABE 
+
+ PROGRAMM ⠆⡠⢈⢐ IMPULS
+
+ WABEN-ID ⠆⡠⢈⢄ ED
+
+ BION-NR ⠆⡠⢈⢁ 030
+
+ BION-ID ⠆⡠⢈⢂ ED030
+
+ BSK ⠆⡠⢈⡐ AKMKHTSTED-IMPULS
+
+ BION ⠆⡠⢈⡈ AK006MK006HT020ST020ED030
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢈⢄ ⧓ ⠆⡠⢈⢁ Ξ ⠆⡠⢈⢂
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢈⢂ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⢈⡁ ⍠ ⠆⡠⢈⠅
+ AXIOM ¡ ⠆⡠⢈⡂ ⍠ ⠆⡠⢈⠉
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⢈⠅ » AK-IMPULS-START
+ EINHEIT ⠆⡠⢈⠉ « AK-IMPULS-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⢈⢠ PROZESSRASTERWABE
+
+ # PROZESS 
+ PROZESS ⠆⢄⡄⠊ PIMK 
+ PROZESS ⠆⢄⡄⠌ PIMK 
+
+ # AXIOM | PROZESS
+ # ON-PIPE
+ AXIOM ¡ ⠆⢄⡄⠊ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ 
+ AXIOM ¡ ⠆⢄⡄⠊ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠔ ⧑ ⠆⢁⡠⢈ ⧑ ⠆⢁⡐⠢
+ AXIOM ¡ ⠆⢄⡄⠊ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢄⠅ ⧑ ⠆⢁⡠⠡ ⧑ ⠆⢁⡈⢐
+ # OFF-PIPE
+ AXIOM ¡ ⠆⢄⡄⠌ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂
+ AXIOM ¡ ⠆⢄⡄⠌ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠑⠔ ⧑ ⠆⢁⠌⢠ ⧑ ⠆⢁⠌⡁
+ AXIOM ¡ ⠆⢄⡄⠌ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠌⠃ ⧑ ⠆⢁⠉⠨ ⧑ ⠆⢁⠉⠅
+
+ # AXIOM | COMBINIERE AKTIONSDRAHT IMPULS PROTEIN ON/OFF-PIPE
+ AXIOM ¡ ⠆⡠⢈⠅ ⧖⧖ ⧓ ⠆⢄⡄⠊ ⧖⧖ ⧓ ⠆⡠⢈⠉ Ξ ⠆⡠⢈⠌
+ AXIOM ¡ ⠆⡠⢈⠉ ⧖⧖ ⧓ ⠆⢄⡄⠌ ⧖⧖ ⧓ ⠆⡠⢈⠉ Ξ ⠆⡠⢈⠌
+
+KINDERWABEN-KATEGORIE ⠆⡠⢈⠃ FREIGABEWABE
+
+ HONIGTROPFEN ⠆⡠⢈⠊ <CORE-ART>
+
+ # AXIOM | PROZESS FREIGABE
+ AXIOM ¡ ⠆⡠⢈⠊ ⮀ ⠆⡠⢈⠌ ͽ
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⢈⢂ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢈⠑ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⢈⠒ PLUSIMPULS
+
+ WABEN-ID ⠆⡠⢈⠔ HT
+
+ BION-NR ⠆⡠⢈⠘ 021
+
+ BION-ID ⠆⡠⢈⠡ HT021
+
+ BSK ⠆⡠⢈⠢ AKMKHT-PLUSIMPULS
+
+ BION ⠆⡠⢈⠤ AK006MK006HT021
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢈⠔ ⧓ ⠆⡠⢈⠘ Ξ ⠆⡠⢈⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢈⠡ ⧑ ⠆⡠⢄⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢐⢄ STARTWABE 
+
+ PROGRAMM ⠆⡠⢄⠰ PLUSIMPULS
+
+ WABEN-ID ⠆⡠⢄⡁ ST
+
+ BION-NR ⠆⡠⢄⡂ 021
+
+ BION-ID ⠆⡠⢄⡄ ST021
+
+ BSK ⠆⡠⢄⡈ AKMKHTST-IMPULS
+
+ BION ⠆⡠⢄⡐ AK006MK006HT021ST021
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢄⡁ ⧓ ⠆⡠⢄⡂ Ξ ⠆⡠⢄⡄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢄⡄ ⧑ ⠆⡠⢂⡂
+
+ TASTENCODE ⠆⡠⢄⢁ ALTGR
+ TASTENCODE ⠆⡠⢄⢂ Y
+ TASTENCODE ⠆⡠⢄⢈ X
+
+ SYMBOLE ⠆⡠⢄⢐ »
+ SYMBOLE ⠆⡠⢄⠒ «
+
+ PRÄFIX ⠆⡠⢄⣀ AK-PLUS-IMPULS-START
+ PRÄFIX ⠆⡠⢄⠅ AK-PLUS-IMPULS-MCD
+ PRÄFIX ⠆⡠⢄⠔ AK-PLUS-IMPULS-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⢄⢁ ⦻ ⠆⡠⢄⢂ Ξ ⠆⡠⢄⢐
+ AXIOM ¡ ⠆⡠⢄⢁ ⦻ ⠆⡠⢄⢈ Ξ ⠆⡠⢄⠒
+ AXIOM ¡ ⠆⡠⢄⢐ Ξ ⠆⡠⢄⠉
+ AXIOM ¡ ⠆⡠⢄⠒ ⧓ ⠆⡠⢄⠒ ⧓ ⠆⡠⢄⠒ Ξ ⠆⡠⢄⢠
+ AXIOM ¡ ⠆⡠⢄⠒ Ξ ⠆⡠⢄⠊
+
+ PRODUKT ⠆⡠⢄⠉ »
+ PRODUKT ⠆⡠⢄⢠ «««
+ PRODUKT ⠆⡠⢄⠊ «
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⢄⠉ ⥓ ⠆⡠⢄⣀
+ AXIOM ¡ ⠆⡠⢄⢠ ⥓ ⠆⡠⢄⠅
+ AXIOM ¡ ⠆⡠⢄⠊ ⥓ ⠆⡠⢄⠔
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⢄⠉ ⥗ ⠆⡠⢄⣀ ⍠ ⠆⡠⢄⠌
+ AXIOM ¡ ⠆⡠⢄⢠ ⥗ ⠆⡠⢄⠅ ⍠ ⠆⡠⢄⠑
+ AXIOM ¡ ⠆⡠⢄⠊ ⥗ ⠆⡠⢄⠔ ⍠ ⠆⡠⢄⠡
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⢄⠌ » AK-PLUS-IMPULS-START
+ EINHEIT ⠆⡠⢄⠑ ««« AK-PLUS-IMPULS-MCD
+ EINHEIT ⠆⡠⢄⠡ « AK-PLUS-IMPULS-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⢄⡄ ⦳ ⠆⡠⢂⡂
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢄⠢ BAUWABE 
+
+ PROGRAMM ⠆⡠⢄⠤ PLUSIMPULS
+
+ WABEN-ID ⠆⡠⢄⠨ BA
+
+ BION-NR ⠆⡠⢂⡁ 045
+
+ BION-ID ⠆⡠⢂⡂ BA045
+
+ BSK ⠆⡠⢂⡄ AKMKHTSTBA-PLUSIMPULS
+
+ BION ⠆⡠⢂⡈ AK006MK006HT021ST021BA045
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢄⠨ ⧓ ⠆⡠⢂⡁ Ξ ⠆⡠⢂⡂
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢂⡂ ⧑ ⠆⡠⢂⠡
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⢄⠌ ⍠ ⠆⡠⢂⡐
+ AXIOM ¡ ⠆⡠⢄⠑ ⍠ ⠆⡠⢂⢄
+ AXIOM ¡ ⠆⡠⢄⠡ ⍠ ⠆⡠⢂⢈
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⢂⡐ » AK-PLUS-IMPULS-START
+ EINHEIT ⠆⡠⢂⢄ ««« AK-PLUS-IMPULS-MCD
+ EINHEIT ⠆⡠⢂⢈ « AK-PLUS-IMPULS-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⢂⢁ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⢂⢐ BXMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⢂⢐ ⑅ ⠆⢄⠊⠘ ⧑ ⠆⢄⠅⠨ ⧑ ⠆⢂⢄⠉ ⧑ ⠆⢂⠰⠃ ⧑ ⠆⢂⠒⠤ ⧑ ⠆⢂⠃⢐ ⍠ ⠆⡠⢂⢠
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⢂⢠ ~: <IO> :~
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⢂⣀ AK-PLUS-IMPULS-MCD-ENDE
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⢂⢄ ⧓ ⠆⡠⢂⢠ ⧓ ⠆⡠⢂⢈ Ξ ⠆⡠⢄⠃
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⢄⠃ ⥓ ⠆⡠⢂⣀ ⍠ ⠆⡠⢂⠉
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⢂⠉ «««~: <IO> :~« AK-PLUS-IMPULS-MCD-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⢂⡂ ⦳ ⠆⡠⢂⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢂⠑ ENDWABE 
+
+ PROGRAMM ⠆⡠⢂⠒ PLUSIMPULS
+
+ WABEN-ID ⠆⡠⢂⠔ ED
+
+ BION-NR ⠆⡠⢂⠘ 031
+
+ BION-ID ⠆⡠⢂⠡ ED031
+
+ BSK ⠆⡠⢂⠢ AKMKHTSTBAED-PLUSIMPULS
+
+ BION ⠆⡠⢂⠤ AK006MK006HT021ST021BA045ED031
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢂⠔ ⧓ ⠆⡠⢂⠘ Ξ ⠆⡠⢂⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢂⠡ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⢂⡐ ⍠ ⠆⡠⢂⠨
+ AXIOM ¡ ⠆⡠⢂⠉ ⍠ ⠆⡠⢂⠰
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⢂⠨ » AK-PLUS-IMPULS-START
+ EINHEIT ⠆⡠⢂⠰ «««~: <IO> :~« AK-PLUS-IMPULS-MCD-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⢁⡂ PROZESSRASTERWABE
+
+ # PROZESS 
+ PROZESS ⠆⡠⢂⠊ PIMK 
+ PROZESS ⠆⡠⢂⠌ PIMK 
+
+ # AXIOM | PROZESS
+ # ON-PIPE
+ AXIOM ¡ ⠆⡠⢂⠊ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠰ ⧑ ⠆⢁⢂⠔ ⧑ ⠆⢁⡐⢠ 
+ AXIOM ¡ ⠆⡠⢂⠊ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢈⠔ ⧑ ⠆⢁⡠⢈ ⧑ ⠆⢁⡐⠢
+ AXIOM ¡ ⠆⡠⢂⠊ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢄⡂⠘ ⧑ ⠆⢄⡁⡈ ⧑ ⠆⢁⢄⠅ ⧑ ⠆⢁⡠⠡ ⧑ ⠆⢁⡈⢐
+ # OFF-PIPE
+ AXIOM ¡ ⠆⡠⢂⠌ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠔⠊ ⧑ ⠆⢁⠒⠑ ⧑ ⠆⢁⠑⢂
+ AXIOM ¡ ⠆⡠⢂⠌ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠑⠔ ⧑ ⠆⢁⠌⢠ ⧑ ⠆⢁⠌⡁
+ AXIOM ¡ ⠆⡠⢂⠌ ⑆ ⠆⢄⡄⡁ ⧑ ⠆⢁⠘⢐ ⧑ ⠆⢁⠘⠑ ⧑ ⠆⢁⠌⠃ ⧑ ⠆⢁⠉⠨ ⧑ ⠆⢁⠉⠅
+
+ # AXIOM | COMBINIERE AKTIONSDRAHT IMPULS PROTEIN ON/OFF-PIPE
+ AXIOM ¡ ⠆⡠⢂⠨ ⧖⧖ ⧓ ⠆⡠⢂⠊ ⧖⧖ ⧓ ⠆⡠⢂⠰ Ξ ⠆⡠⢁⡄
+ AXIOM ¡ ⠆⡠⢂⠨ ⧖⧖ ⧓ ⠆⡠⢂⠌ ⧖⧖ ⧓ ⠆⡠⢂⠰ Ξ ⠆⡠⢁⡄
+
+KINDERWABEN-KATEGORIE ⠆⡠⢁⡐ FREIGABEWABE
+
+ HONIGTROPFEN ⠆⡠⢁⡈ <CORE-ART>
+
+ # AXIOM | PROZESS FREIGABE
+ AXIOM ¡ ⠆⡠⢁⡈ ⮀ ⠆⡠⢁⡄ ͽ
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⢂⠡ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = IMPULS
+ PFAD-SYSTEM-ID  = ⠆⡠⢐⡐ ⧑ ⠆⡠⢐⠅ ⧑ ⠆⡠⢈⢂ 
+ PFAD-BION-ID    = HT020 ⧑ ST020 ⧑ ED030
+ PFAD-BION       = AK006MK006HT020ST020ED030
+
+ PFAD-PROGRAMM   = PLUSIMPULS
+ PFAD-SYSTEM-ID  = ⠆⡠⢈⠡ ⧑ ⠆⡠⢄⡄ ⧑ ⠆⡠⢂⡂ ⧑ ⠆⡠⢂⠡ 
+ PFAD-BION-ID    = HT021 ⧑ ST021 ⧑ BA045 ⧑ ED031
+ PFAD-BION       = AK006MK006HT021ST021BA045ED031
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

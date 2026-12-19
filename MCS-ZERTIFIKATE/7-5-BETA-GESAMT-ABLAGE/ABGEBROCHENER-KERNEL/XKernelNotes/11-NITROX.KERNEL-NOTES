@@ -1,0 +1,424 @@
+#kernel-nr: 11 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #               NITROX = THE I/O FEED CACHE MANAGEMENT SYSTEM               #
+###===========================WICHTIGER-HINWEIS=============================### 
+ # NITROX SPEIST CACHE DATEN IN DAS FEED SYSTEM UND DIENT ALS IN UND OUTPUT  #
+ # KANAL DER DIE DATEN ENTWEDER ABGREIFT ODER HINZUGIBT, IM ISTZUSTAND.      #
+ # ER SPEICHERT NICHT IN BOXIS, SONDERN HAT SEINEN EIGENEN RAUM DAFÜR.       #
+ # HIER WURDE , MIT FEED IN COMBINATION DIE L1/L2-CACHE LOGIK EINER CPU      #
+ # VOLLSTÄNDIG IM PYLOVARA-SYSTEM EINGEBETTET - PERFORMANCE GARANTIE         #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢁⠘ KOPFWABE
+
+ KOMPONENTE ⠆⡠⢁⠡ NITROX
+
+ KOMPONENTEN-ID ⠆⡠⢁⠢ NI
+
+ BION-NR ⠆⡠⢁⠤ 011
+
+ BION-ID ⠆⡠⢁⠨ NI011
+
+ MASTER-ID ⠆⡠⢁⠰ MA046SU011
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⡠⢁⠡ ⏍ ⠆⡠⢁⠡
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⢁⠢ ⧓ ⠆⡠⢁⠤ Ξ ⠆⡠⢁⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢁⠨ ⧑ ⠆⡠⡐⢁
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⢁⡁ MASTERKERNWABE
+
+ WABEN-ID ⠆⡠⡐⡄ MK
+
+ BION-NR ⠆⡠⡐⡈ 011
+
+ BION-ID ⠆⡠⡐⢁ MK011
+
+ BSK ⠆⡠⡐⢂ NIMK
+
+ BION ⠆⡠⡐⢄ NI011MK011
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡐⡄ ⧓ ⠆⡠⡐⡈ Ξ ⠆⡠⡐⢁
+
+ # BION-ID FOLGEVERBINDUNG
+ # INJEKTOR
+ AXIOM ¡ ⠆⡠⡐⢁ ⧑ ⠆⡠⢁⠅
+ # EXTRAKTOR
+ AXIOM ¡ ⠆⡠⡐⢁ ⧑ ⠆⡠⡐⠡
+
+###====================================|====================================###
+
+WABENHÄRTER # VERTEILERHÄRTER
+
+ # AXIOM | VERTEILERHÄRTER TRAGENDE SYSTEM-ID ÜBERGREIFEND
+ AXIOM ¡ ⍿ ⠆⢁⠰⡂ 
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ ⠆⡠⡐⢁
+
+ # AXIOM | VERTEILERHÄRTER ID PORT ZU VERBINDUNGSWABE BION-ID 
+ AXIOM ¡ ⠆⡠⡐⢁ ⑀ ⠆⢁⠰⡂
+
+###====================================|====================================###
+###===============================NI-INJEKTOR===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡐⢐ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⡐⢠ INJEKTOR
+
+ WABEN-ID ⠆⡠⡐⣀ HT
+
+ BION-NR ⠆⡠⢁⠃ 022
+
+ BION-ID ⠆⡠⢁⠅ HT022
+
+ BSK ⠆⡠⢁⠉ NIMKHT-INJEKTOR
+
+ BION ⠆⡠⡐⠌ NI011MK011HT022
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡐⣀ ⧓ ⠆⡠⢁⠃ Ξ ⠆⡠⢁⠅
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⢁⠅ ⧑ ⠆⡠⡈⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡈⠑ STARTWABE 
+
+ PROGRAMM ⠆⡠⡈⠒ INJEKTOR
+
+ WABEN-ID ⠆⡠⡈⠔ ST
+
+ BION-NR ⠆⡠⡈⠘ 022 
+
+ BION-ID ⠆⡠⡈⠡ ST022
+
+ BSK ⠆⡠⡈⠢ NIMKHTST-INJEKTOR
+
+ BION ⠆⡠⡈⠤ NI011MK011HT022ST022
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡈⠔ ⧓ ⠆⡠⡈⠘ Ξ ⠆⡠⡈⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡈⠡ ⧑ ⠆⡠⠤⠑
+
+ TASTENCODE ⠆⡠⡈⠨ ALTGR
+ TASTENCODE ⠆⡠⡈⡁ SHIFT
+ TASTENCODE ⠆⡠⡈⡂ 9
+
+ SYMBOLE ⠆⡠⡈⡄ ±
+
+ PRÄFIX ⠆⡠⡄⢁ NI-INJEKTOR
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⡈⠨ ⦻ ⠆⡠⡈⡁ ⦻ ⠆⡠⡈⡂ Ξ ⠆⡠⡈⡄
+ AXIOM ¡ ⠆⡠⡈⡄ Ξ ⠆⡠⡄⢂ 
+
+ PRODUKT ⠆⡠⡄⢂ ±
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⡄⢂ ⥓ ⠆⡠⡄⢁
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⡄⢂ ⥗ ⠆⡠⡄⢁ ⍠ ⠆⡠⡄⢄
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⡄⢄ ± NI-INJEKTOR
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⡈⠡ ⦳ ⠆⡠⠤⠑
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠤⠅ BAUWABE 
+
+ PROGRAMM ⠆⡠⠤⠉ INJEKTOR
+
+ WABEN-ID ⠆⡠⠤⠊ BA
+
+ BION-NR ⠆⡠⠤⠌ 048
+
+ BION-ID ⠆⡠⠤⠑ BA048
+
+ BSK ⠆⡠⠤⠒ NIMKHTSTBA-INJEKTOR
+
+ BION ⠆⡠⠤⠔ NI011MK011HT022ST022BA048
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠤⠊ ⧓ ⠆⡠⠤⠌ Ξ ⠆⡠⠤⠑
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠤⠑ ⧑ ⠆⡠⠢⢄
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⡄⢄ ⍠ ⠆⡠⠤⠘
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠤⠘ ± NI-INJEKTOR
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠤⠢ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⠤⠡ FEMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⠤⠡ ⑅ ⠆⡠⢁⠑ ⧑ ⠆⡠⡈⣀ ⧑ ⠆⡠⡂⠔ ⧑ ⠆⡠⠰⠨ ⧑ ⠆⡠⠨⡐ ⧑ ⠆⡠⠤⠨ ⍠ ⠆⡠⠢⠰
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠢⠰ Ø: <AKTUALISIEREN> :(<NR>)—Ø FE-TRAGEND-RAM-RAUS-INJEKTOR 
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠢⡁ NI-INJEKTOR-RAM-REIN-TRAGEND
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠤⠘ ⧓ ⠆⡠⠢⠰ Ξ ⠆⡠⠢⡄
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠢⡄ ⥓ ⠆⡠⠢⡁ ⍠ ⠆⡠⠢⡂
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠢⡂ ± Ø: <AKTUALISIEREN> :(<NR>)—Ø NI-INJEKTOR-RAM-REIN-TRAGEND
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠤⠑ ⦳ ⠆⡠⠢⢄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠢⡈ ENDWABE 
+
+ PROGRAMM ⠆⡠⠢⡐ INJEKTOR
+
+ WABEN-ID ⠆⡠⠢⢁ ED
+
+ BION-NR ⠆⡠⠢⢂ 033
+
+ BION-ID ⠆⡠⠢⢄ ED033
+
+ BSK ⠆⡠⠢⢈ NIMKHTSTBAED-INJEKTOR 
+
+ BION ⠆⡠⠢⢠ NI011MK011HT022ST022BA048ED033
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠢⢁ ⧓ ⠆⡠⠢⢂ Ξ ⠆⡠⠢⢄
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠢⢄ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠢⡂ ⍠ ⠆⡠⠢⠃
+
+ EINHEIT ⠆⡠⠢⠃ ± Ø: <AKTUALISIEREN> :(<NR>)—Ø NI-INJEKTOR-RAM-REIN-TRAGEND
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠢⠉ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠢⠅ NI-INJEKTOR-RAM-REIN-TRAGEND-RAUS
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠢⠃ ⥓ ⠆⡠⠢⠅ ⍠ ⠆⡠⠢⠊ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠢⠊ ± Ø: <AKTUALISIEREN> :(<NR>)—Ø NI-INJEKTOR-RAM-REIN-TRAGEND-RAUS
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠢⢄ ⦱ 
+
+###====================================|====================================###
+# BAUBEREICH | SPÄTER | NACH DEM ERNEUERN | HIER ANSCHLIEẞEN |
+WABENHÄRTER # VERTEILERHÄRTER
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ #
+
+ # PIPLINE-LINK
+ TEIL-LINK ¡ # ⍠ #
+
+ # PIPELINE CONNECTOR
+ AXIOM ¡ 
+
+ # AXIOM WABEN SYSTEM-ID 
+ AXIOM ¡ # ⑀ #
+
+###====================================|====================================###
+###==============================NI-EXTRAKTOR===============================###
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⡐⠑ HAUPTWABE 
+
+ PROGRAMM ⠆⡠⡐⠒ EXTRAKTOR
+
+ WABEN-ID ⠆⡠⡐⠔ HT
+
+ BION-NR ⠆⡠⡐⠘ 023
+
+ BION-ID ⠆⡠⡐⠡ HT023
+
+ BSK ⠆⡠⡐⠢ NIMKHT-EXTRAKTOR
+
+ BION ⠆⡠⡐⠤ NI011MK011HT023
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡐⠔ ⧓ ⠆⡠⡐⠘ Ξ ⠆⡠⡐⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡐⠡ ⧑ ⠆⡠⡄⣀
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE  STARTWABE 
+
+ PROGRAMM ⠆⡠⡄⢈ EXTRAKTOR
+
+ WABEN-ID ⠆⡠⡄⢐ ST
+
+ BION-NR ⠆⡠⡄⢠ 023
+
+ BION-ID ⠆⡠⡄⣀ ST023
+
+ BSK ⠆⡠⡈⠃ NIMKHTST-EXTRAKTOR
+
+ BION ⠆⡠⡈⠅ NI011MK011HT023ST023
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⡄⢐ ⧓ ⠆⡠⡄⢠ Ξ ⠆⡠⡄⣀
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⡄⣀ ⧑ ⠆⡠⠢⠡
+
+ TASTENCODE ⠆⡠⡈⠉ ALTGR
+ TASTENCODE ⠆⡠⡈⠊ SHIFT
+ TASTENCODE ⠆⡠⡈⠌ .
+
+ SYMBOLE ⠆⡠⡄⠒ ÷
+
+ PRÄFIX ⠆⡠⡄⠔ NI-EXTRAKTOR
+
+ # PRODUKT
+ AXIOM ¡ ⠆⡠⡈⠉ ⦻ ⠆⡠⡈⠊ ⦻ ⠆⡠⡈⠌ Ξ ⠆⡠⡄⠒
+ AXIOM ¡ ⠆⡠⡄⠒ Ξ ⠆⡠⡄⠘ 
+
+ PRODUKT ⠆⡠⡄⠘ ÷
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⡠⡄⠘ ⥓ ⠆⡠⡄⠔
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⡠⡄⠘ ⥗ ⠆⡠⡄⠔ ⍠ ⠆⡠⡄⠡
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⡄⠡ ÷ NI-EXTRAKTOR
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⡐⠡ ⦳ ⠆⡠⠢⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠢⠑ BAUWABE 
+
+ PROGRAMM ⠆⡠⠢⠒ EXTRAKTOR
+
+ WABEN-ID ⠆⡠⠢⠔ BA
+
+ BION-NR ⠆⡠⠢⠘ 051
+
+ BION-ID ⠆⡠⠢⠡ BA051
+
+ BSK ⠆⡠⠢⠤ NIMKHTSTBA-EXTRAKTOR
+
+ BION ⠆⡠⠢⠨ NI011MK011HT023ST023BA051
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠢⠔ ⧓ ⠆⡠⠢⠘ Ξ ⠆⡠⠢⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⡠⠢⠡ ⧑ ⠆⡠⠔⠡
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⡄⠡ ⍠ ⠆⡠⠡⡁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⡠⠡⡁ ÷ NI-EXTRAKTOR
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠡⡂ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⡠⠡⡄ FEMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⡠⠡⡄ ⑅ ⠆⡠⢁⠑ ⧑ ⠆⡠⡈⡐ ⧑ ⠆⡠⡄⠰ ⧑ ⠆⡠⠡⢄ ⧑ ⠆⡠⠘⢈ ⧑ ⠆⡠⠘⡁ ⍠ ⠆⡠⠔⣀
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⡠⠔⣀ Ø—(<NR>): <SPEICHER> :Ø FE-FÜHREND-RAM-RAUS
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠘⠃ NI-EXTRAKTOR-RAM-RAUS-FÜHREND
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⡠⠡⡁ ⧓ ⠆⡠⠔⣀ Ξ ⠆⡠⠘⠅
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠘⠅ ⥓ ⠆⡠⠘⠃ ⍠ ⠆⡠⠔⠊
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠔⠊ ÷ Ø—(<NR>): <SPEICHER> :Ø NI-EXTRAKTOR-RAM-RAUS-FÜHREND
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠢⠡ ⦳ ⠆⡠⠔⠡
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⡠⠔⠌ ENDWABE 
+
+ PROGRAMM ⠆⡠⠔⠑ EXTRAKTOR
+
+ WABEN-ID ⠆⡠⠔⠒ ED
+
+ BION-NR ⠆⡠⠔⠘ 035
+
+ BION-ID ⠆⡠⠔⠡ ED035
+
+ BSK ⠆⡠⠔⠢ NIMKHTSTBAED-EXTRAKTOR
+
+ BION ⠆⡠⠔⠤ NI011MK011HT023ST023BA051ED035
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⡠⠔⠒ ⧓ ⠆⡠⠔⠘ Ξ ⠆⡠⠔⠡
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⡠⠔⠡ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⡠⠔⠊ ⍠ ⠆⡠⠔⠨
+
+ EINHEIT ⠆⡠⠔⠨ ÷ Ø—(<NR>): <SPEICHER> :Ø NI-EXTRAKTOR-RAM-RAUS-FÜHREND
+
+TOCHTERWABEN-KATEGORIE ⠆⡠⠔⠰ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⡠⠔⡁ NI-EXTRAKTOR-RAM-RAUS-FÜHREND-REIN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⡠⠔⠨ ⥓ ⠆⡠⠔⡁ ⍠ ⠆⡠⠔⡂ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⡠⠔⡂ ÷ Ø—(<NR>): <SPEICHER> :Ø NI-EXTRAKTOR-RAM-RAUS-FÜHREND-REIN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⡠⠔⠡ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = 
+ PFAD-SYSTEM-ID  =  
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+ PFAD-PROGRAMM   = 
+ PFAD-SYSTEM-ID  = 
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

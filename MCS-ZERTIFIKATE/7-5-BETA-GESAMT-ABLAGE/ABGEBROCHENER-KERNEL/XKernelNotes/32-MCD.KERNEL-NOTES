@@ -1,0 +1,168 @@
+#kernel-nr: 32 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #           MCD = THE FUTURE PYLOVARA SYSTEM MASTER CONTROL COMMANDO LINE   #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢠⡁ KOPFWABE
+
+ KOMPONENTE ⠆⢁⢠⡂
+
+ KOMPONENTEN-ID ⠆⢁⢠⡄
+
+ BION-NR 
+
+ BION-ID 
+
+ MASTER-ID 
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡  ⏍  
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡  ⧓  Ξ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡  ⧑ #
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE MASTERKERNWABE
+
+ WABEN-ID  MK
+
+ BION-NR  
+
+ BION-ID  
+
+ BSK 
+
+ BION 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡  ⧓  Ξ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡  ⧑ 
+
+###====================================|====================================###
+
+notiz : 
+
+ BAUMDODUS : 
+
+ 1. BAUMODUS 
+ 2.          FUNKTION 
+ 3.                    SPEICHER 
+ 4.                                EINGANG 
+ 4.                                AUSGANG 
+ 4.                                TESTLAUF
+ 4.                                ABRUF
+
+---------------------------------------------------------
+
+ 1. BAUMODUS 
+ 2.           AUSWAHL
+ 3.                    KOMPONENTE 
+ 4.                               <EINHEIT-PRÄFIX>
+ 5.                                                 ERSTELLE
+---------------------------------------------------------
+
+ 1. TASTATUR 
+ 2.          EINGABE
+ 2.          AUSGABE
+ 3.                  LÖSCHEN
+
+---------------------------------------------------------
+
+ 1. TEXT 
+ 2.      KOPIEREN
+ 2.      SPEICHERN
+ 2.      LÖSCHEN
+ 2.      ÜBERSCHREIBEN
+ 2.      ÜBERTRAGEN
+ 3.                     RAM
+ 3.                     RAM ZU RAM
+
+---------------------------------------------------------
+
+ 1. INHALT 
+ 2.        KOPIEREN
+ 2.        SPEICHERN
+ 2.        LÖSCHEN
+ 2.        ÜBERSCHREIBEN
+ 3.                      RAM
+ 3.                      RAM ZU RAM
+
+###====================================|====================================###
+
+
+######### ALTER BLOCK ANSÄTZE
+
+BION-MCMDWABE Ð BESTÄTIGUNG
+
+ MORPHIC-ID ¡ MCD
+
+ BION-ID ¡ 
+
+ AXIOM ¡ 
+
+ ABSK ¡ MK+MCD-BESTÄTIGUNG
+
+ BIND ¡ BOXHT-BOXI-MCMD
+
+ BEFEHL ¡ OK
+
+ SYSTEM-INPUT ¡
+
+BION-HAUPTWABE Ð EXTRAWABE-EXTRAS
+
+ MORPHIC-ID ¡ MCDX-EXTRAS
+
+ BION-ID ¡ MC00X01
+
+ AXIOM ¡ MCDX-EXTRAS
+
+ ABSK ¡ MCDK+MCDX-EXTRAS
+
+BION-HAUPTWABE Ð EXTRAWABE-CONTROL
+
+ MORPHIC-ID ¡ MCDX-CONTROL
+
+ BION-ID ¡ MC00X02
+
+ AXIOM ¡ MCDX-CONTROL =
+
+ ABSK ¡ MCDK+MCDX-CONTROL
+
+BION-HAUPTWABE Ð GENERIERE
+
+ MORPHIC-ID ¡ MCDX-GENERIERE
+
+ BION-ID ¡ MC00X03
+
+ AXIOM ¡ MCDX-GENERIERE = 
+
+ ABSK ¡ MCDK+MCDX-GENERIERE
+
+BION-HAUPTWABE Ð REGISTER
+
+ MORPHIC-ID ¡ MCDX-REGISTER
+
+ BION-ID ¡ MC00X04
+
+ AXIOM ¡ MCDX-REGISTER =
+
+ ABSK ¡ MCDK+MCDX-REGISTER
+!!!!!!!!!!!!!!
+DENK AN DIE DAMALIGEN ARGUMENTEN :
+    EQUIVALENT ««Ω ««S ««M ««N ««P SEKUNDEN UND LOOP
+ ALS COMMANDO BLOCK
+
+########## ALTER BLOCK ANSÄTZE
+
+###====================================|====================================###
+###=====================KOMPONENTEN-GENERAL-SCHALTUNG=======================###
+ #  
+ # 
+ # 
+ #  
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

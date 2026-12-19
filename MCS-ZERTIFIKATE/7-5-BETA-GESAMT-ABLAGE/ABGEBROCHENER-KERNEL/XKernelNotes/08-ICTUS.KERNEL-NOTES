@@ -1,0 +1,362 @@
+#kernel-nr: 08 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #                  ICTUS = THE WORKPOINT FOR PROZESSING                     #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡁⡠ KOPFWABE
+
+ KOMPONENTE ⠆⢁⡁⢂ ICTUS
+
+ KOMPONENTEN-ID ⠆⢁⡁⢄ IC
+
+ BION-NR ⠆⢁⡁⢈ 008
+
+ BION-ID ⠆⢁⡁⢐ IC008
+
+ MASTER-ID ⠆⢁⡁⢠ MA046SU008
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢁⡁⢂ ⏍ ⠆⢁⡁⢂
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡁⢄ ⧓ ⠆⢁⡁⢈ Ξ ⠆⢁⡁⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡁⢐ ⧑ ⠆⢁⡂⠉
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡁⣀ MASTERKERNWABE
+
+ WABEN-ID ⠆⢁⡂⠃ MK
+
+ BION-NR ⠆⢁⡂⠅ 008
+
+ BION-ID ⠆⢁⡂⠉ MK008
+
+ BSK ⠆⢁⡂⠊ ICMK
+
+ BION ⠆⢁⡂⠌ IC008MK008
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡂⠃ ⧓ ⠆⢁⡂⠅ Ξ ⠆⢁⡂⠉
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡁⠒ HAUPTWABE 
+
+ PROGRAMM ⠆⢁⡁⠔ KERN
+
+ WABEN-ID ⠆⢁⡁⠘ HT
+
+ BION-NR ⠆⢁⡁⠡ 019
+
+ BION-ID ⠆⢁⡁⠢ HT019
+
+ BSK ⠆⢁⡁⠤ ICMKHT-KERN
+
+ BION ⠆⢁⡁⠨ IC008MK008HT018
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡁⠘ ⧓ ⠆⢁⡁⠡ Ξ ⠆⢁⡁⠢
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⡁⠰ STARTWABE 
+
+ PROGRAMM ⠆⢁⡁⡂ KERN 
+
+ WABEN-ID ⠆⢁⡁⡄ ST
+
+ BION-NR ⠆⢁⡁⡈ 019 
+
+ BION-ID ⠆⢁⡁⡐ ST019
+
+ BSK ⠆⢁⠰⢂ ICMKHTST-KERN
+
+ BION ⠆⢁⠰⢄ IC008MK008HT019ST019
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⡁⡄ ⧓ ⠆⢁⡁⡈ Ξ ⠆⢁⡁⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⡁⡐ ⧑ ⠆⢁⠰⠉
+
+ TASTENCODE ⠆⢁⠰⢈ ALTGR
+ TASTENCODE ⠆⢁⠰⢐ ,
+
+ SYMBOLE ⠆⢁⠰⢠ ·
+
+ PRÄFIX ⠆⢁⡁⠃ IC-KERN-1
+ PRÄFIX ⠆⢁⡁⠅ IC-KERN-2
+ PRÄFIX ⠆⢁⡁⠉ IC-KERN-3
+ PRÄFIX ⠆⢁⡁⠊ IC-KERN-4
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢁⠰⢈ ⦻ ⠆⢁⠰⢐ Ξ ⠆⢁⠰⢠
+ AXIOM ¡ ⠆⢁⠰⢠ Ξ ⠆⢁⡁⠌
+ AXIOM ¡ ⠆⢁⠰⢠ ⧓ ⠆⢁⠰⢠ Ξ ⠆⢁⡁⠑
+ AXIOM ¡ ⠆⢁⠰⢠ ⧓ ⠆⢁⠰⢠ ⧓ ⠆⢁⠰⢠ Ξ ⠆⢁⠰⠔
+ AXIOM ¡ ⠆⢁⠰⢠ ⧓ ⠆⢁⠰⢠ ⧓ ⠆⢁⠰⢠ ⧓ ⠆⢁⠰⢠ Ξ ⠆⢁⠰⠘
+
+ PRODUKT ⠆⢁⡁⠌ ·
+ PRODUKT ⠆⢁⡁⠑ ··
+ PRODUKT ⠆⢁⠰⠔ ···
+ PRODUKT ⠆⢁⠰⠘ ····
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢁⡁⠌ ⥓ ⠆⢁⡁⠃
+ AXIOM ¡ ⠆⢁⡁⠑ ⥓ ⠆⢁⡁⠅
+ AXIOM ¡ ⠆⢁⠰⠔ ⥓ ⠆⢁⡁⠉
+ AXIOM ¡ ⠆⢁⠰⠘ ⥓ ⠆⢁⡁⠊
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢁⡁⠌ ⥗ ⠆⢁⡁⠃ ⍠ ⠆⢁⠰⠡
+ AXIOM ¡ ⠆⢁⡁⠑ ⥗ ⠆⢁⡁⠅ ⍠ ⠆⢁⠰⠢
+ AXIOM ¡ ⠆⢁⠰⠔ ⥗ ⠆⢁⡁⠉ ⍠ ⠆⢁⠰⠤
+ AXIOM ¡ ⠆⢁⠰⠘ ⥗ ⠆⢁⡁⠊ ⍠ ⠆⢁⠰⠨
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢁⠰⠡ · IC-KERN-1
+ EINHEIT ⠆⢁⠰⠢ ·· IC-KERN-2
+ EINHEIT ⠆⢁⠰⠤ ··· IC-KERN-3
+ EINHEIT ⠆⢁⠰⠨ ···· IC-KERN-4
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ # KERN 1
+ AXIOM ¡ ⠆⢁⡁⡐ ⦳ ⠆⢁⠨⢂
+ # KERN 2
+ AXIOM ¡ ⠆⢁⡁⡐ ⦳ ⠆⢁⠨⠒
+ # KERN 3
+ AXIOM ¡ ⠆⢁⡁⡐ ⦳ 
+ # KERN 4
+ AXIOM ¡ ⠆⢁⡁⡐ ⦳ 
+
+###====================================|====================================###
+# FREILASSEN | VORGEMERKT 
+WABENHÄRTER ⠆⢁⠰⡠ CPUHÄRTER
+
+ CPU-KERN-1 ⠆⢁⠨⢄ <ADD>
+ CPU-KERN-2 ⠆⢁⠨⢈ <ADD>
+ CPU-KERN-3 ⠆⢁⠨⢐ <ADD>
+ CPU-KERN-4 ⠆⢁⠨⢠ <ADD>
+
+ # AXIOM | CPU ADRESSIERUNG
+ AXIOM ¡ ( ST EINHEIT ZU CPU-KERN-X )
+
+ # AXIOM | ANSCHLUSS MASTERKERNWABE
+ AXIOM ¡ ⍿ ⠆⢁⡂⠉
+
+ # REX-LINK O. ICTUS-LINK
+ TEIL-LINK ¡  ⍠ 
+ TEIL-LINK ¡  ⍠
+ TEIL-LINK ¡  ⍠
+ TEIL-LINK ¡  ⍠
+
+ # CPU CONNECTOR
+ AXIOM ¡ 
+
+ # AXIOM WABEN SYSTEM-ID 
+ AXIOM ¡  ⑀ 
+ AXIOM ¡  ⑀ 
+ AXIOM ¡  ⑀ 
+ AXIOM ¡  ⑀ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠰⠑ ENDWABE 
+
+ PROGRAMM ⠆⢁⠨⡈ KERN
+
+ WABEN-ID ⠆⢁⠨⡐ ED
+
+ BION-NR ⠆⢁⠨⡠ 019
+
+ BION-ID ⠆⢁⠨⢂ ED019
+
+ BSK ⠆⢁⠤⢈ ICMKHTSTED-KERN
+
+ BION ⠆⢁⠤⢐ IC008MK008HT019ST019ED019
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠨⡐ ⧓ ⠆⢁⠨⡠ Ξ ⠆⢁⠨⢂
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢁⠨⢂ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠰⠡ ⍠ ⠆⢁⠤⢠
+
+ EINHEIT ⠆⢁⠤⢠ · IC-KERN-1
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠤⣀ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠨⠃ IC-KERN-1
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠤⢠ ⥓ ⠆⢁⠨⠃ ⍠ ⠆⢁⠨⠅ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠨⠅ · IC-KERN-1
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠨⢂ ⦱ 
+
+###====================================|====================================###
+
+ # noch eine bauwabe mit combolinkwabe mit modularisiert'en endwaben verbindungen
+ # und der combolink geht richtung retron ... der fängt die 4 kerne auf die er 
+ # leitend als PROZESS MANAGER die kerne eintelt aber paralell hält ... 
+ # das heißt alle 4 kerne sind paralell geschalten . 
+ # man ist also durch aus in der lage pro tausend operationen pro kern in 
+ # einem chip über 8 bit bestens vorbereitet ..... 8 bit pro clock intervale 
+ # der cpu , gibt gleich ergebnis würd ich sagen ... 
+ # ich mein einer der besten spiele wurde auch auf einem kern programmiert 
+ # aber die möglichkeit alle 4 kerne als wurzel leiter zu sehen und 
+ # 4 kerne zu nutzen statts nur einen .... wäre schon basis service ...
+ # das ich es erst auf 4 beschränke , liegt nicht daran das es auch 8 seien 
+ # können oder 16+ ....... es liegt daran das der tws so EFFEKTIV laufen wird 
+ # das es eine vorläufige drossel darstellt , bevor ich den hahnen richtig 
+ # aufdrehe . 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠨⠉ ENDWABE 
+
+ PROGRAMM ⠆⢁⠨⠊ KERN
+
+ WABEN-ID ⠆⢁⠨⠌ ED
+
+ BION-NR ⠆⢁⠨⠑ 020
+
+ BION-ID ⠆⢁⠨⠒ ED020
+
+ BSK ⠆⢁⠨⠔ ICMKHTSTED-KERN
+
+ BION ⠆⢁⠤⠡ IC008MK008HT019ST019ED020
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠨⠌ ⧓ ⠆⢁⠨⠑ Ξ ⠆⢁⠨⠒
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢁⠨⠒ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠰⠢ ⍠ ⠆⢁⠤⠢
+
+ EINHEIT ⠆⢁⠤⠢ ·· IC-KERN-2
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠤⠨ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠤⠰ IC-KERN-2
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠤⠢ ⥓ ⠆⢁⠤⠰ ⍠ ⠆⢁⠤⡁ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠤⡁ ·· IC-KERN-2
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠨⠒ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠤⡂ ENDWABE 
+
+ PROGRAMM ⠆⢁⠤⡄ KERN
+
+ WABEN-ID ⠆⢁⠤⡈ ED
+
+ BION-NR ⠆⢁⠤⡐ 021
+
+ BION-ID ⠆⢁⠤⡠ ED021
+
+ BSK ⠆⢁⠤⢂ ICMKHTSTED-KERN
+
+ BION ⠆⢁⠤⢄ IC008MK008HT019ST019ED021
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠤⡈ ⧓ ⠆⢁⠤⡐ Ξ ⠆⢁⠤⡠
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢁⠤⡠ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠰⠤ ⍠ ⠆⢁⠢⢐
+
+ EINHEIT ⠆⢁⠢⢐ ··· IC-KERN-3
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠢⢠ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠢⣀ IC-KERN-3
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠢⢐ ⥓ ⠆⢁⠢⣀ ⍠ ⠆⢁⠤⠃ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠤⠃ ··· IC-KERN-3
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠤⡠ ⦱ 
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⠤⠅ ENDWABE 
+
+ PROGRAMM ⠆⢁⠤⠉ KERN
+
+ WABEN-ID ⠆⢁⠤⠊ ED
+
+ BION-NR ⠆⢁⠤⠌ 022
+
+ BION-ID ⠆⢁⠤⠑ ED022
+
+ BSK ⠆⢁⠤⠒ ICMKHTSTED-KERN
+
+ BION ⠆⢁⠤⠔ IC008MK008HT019ST019ED022
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠤⠊ ⧓ ⠆⢁⠤⠌ Ξ ⠆⢁⠤⠑
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢁⠤⠑ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢁⠰⠨ ⍠ ⠆⢁⠤⠘
+
+ EINHEIT ⠆⢁⠤⠘ ···· IC-KERN-4
+
+TOCHTERWABEN-KATEGORIE ⠆⢁⠢⠤ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢁⠢⠨ IC-KERN-4
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢁⠤⠘ ⥓ ⠆⢁⠢⠨ ⍠ ⠆⢁⠢⠰ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢁⠢⠰ ···· IC-KERN-4
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢁⠤⠑ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = KERN
+ PFAD-SYSTEM-ID  = ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⢂ 
+ PFAD-SYSTEM-ID  = ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠨⠒
+ PFAD-SYSTEM-ID  = ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⡠
+ PFAD-SYSTEM-ID  = ⠆⢁⡂⠉ ⧑ ⠆⢁⡁⠢ ⧑ ⠆⢁⡁⡐ ⧑ ⠆⢁⠤⠑
+ PFAD-BION-ID    = MK008 ⧑ HT019 ⧑ ST019 ⧑ ED019
+ PFAD-BION-ID    = MK008 ⧑ HT019 ⧑ ST019 ⧑ ED020
+ PFAD-BION-ID    = MK008 ⧑ HT019 ⧑ ST019 ⧑ ED021
+ PFAD-BION-ID    = MK008 ⧑ HT019 ⧑ ST019 ⧑ ED022
+ PFAD-BION       = IC008MK008HT019ST019ED019
+ PFAD-BION       = IC008MK008HT019ST019ED020
+ PFAD-BION       = IC008MK008HT019ST019ED021
+ PFAD-BION       = IC008MK008HT019ST019ED022
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================### 
+###================================ENDPUNKT=================================###

@@ -1,0 +1,231 @@
+!!!!!!!!!!!!!! THEO.EIGENSTÄNDIGER AUFBAU .... DEVWORKSPACE
+#kernel-nr: 52 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #                   PIPELINE = KOORDINATIONSMANAGEMENT                      #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢠⠊ KOPFWABE
+
+ KOMPONENTE ⠆⢁⢠⠌ PIPELINE
+
+ KOMPONENTEN-ID ⠆⢁⢠⠑ PL
+
+ BION-NR ⠆⢁⢠⠒ 052
+
+ BION-ID ⠆⢁⢠⠔ PL052
+
+ MASTER-ID ⠆⢁⢐⠡ MA046SU052
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢁⢠⠌ ⏍ ⠆⢁⢠⠌
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢠⠑ ⧓ ⠆⢁⢠⠒ Ξ ⠆⢁⢠⠔
+ # BION-ID FOLGESCHALTUNG 
+ AXIOM ¡ ⠆⢁⢠⠔ ⧑ ⠆⢁⢐⠤
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE MASTERKERNWABE
+
+ WABEN-ID ⠆⢁⢐⠢ MK
+
+ BION-NR ⠆⢁⢐⠤ 052
+
+ BION-ID ⠆⢁⢐⠨ MK052
+
+ BSK ⠆⢁⢐⠰ PLMK
+
+ BION ⠆⢁⢐⡁ PL052MK052
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢐⠢ ⧓ ⠆⢁⢐⠤ Ξ ⠆⢁⢐⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⢐⠤ ⧑ ⠆⢁⢐⡠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢁⢐⡂ TRAKTORWABE
+
+ PROGRAMM ⠆⢁⢐⡄ PIPLINE
+
+ WABEN-ID ⠆⢁⢐⡈ TT
+
+ BION-NR ⠆⢁⢐⡐ 001
+
+ BION-ID ⠆⢁⢐⡠ TT001
+
+ BSK ⠆⢁⢐⢂ PLMKTT-PIPELINE
+
+ BION ⠆⢁⢈⢐ PL052MK052TT001
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⢐⡈ ⧓ ⠆⢁⢐⡐ Ξ ⠆⢁⢐⡠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢁⢐⡠ ⧑ 
+
+ # AXIOM | VERTEILERHÄRTER TRAGENDE SYSTEM-ID ÜBERGREIFEND
+ AXIOM ¡ ⍿ ⠆⢁⠰⡂ 
+
+ # LINK | VERLINKTE ANSCHLUSS MASTERKERNWABE
+ LINK ⠆⢄⡄⡁ PIMK 
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+ LINK #
+
+ # AXIOM | PRÄZISIEREN : MASTERKERNWABE DURCHSCHALTUNG SETZEN
+ AXIOM ¡ < PIMK ON-PIPE DURCHSCHALTUNG  = SYSTEM-ID ZUR PIPELINE>
+ AXIOM ¡ ⠆⢄⡄⡁ ⧑ <haupt> ⧑ <start> ⧑ ⧑ ⧑ ⧑ Ξ <protein>
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+
+ # PIPELINE | SCHALTUNGSVERBINDUNGEN 
+ ZYTRON-OUT #
+ SYNAPTOR #
+ NITROX-IN #
+ PROTEIN #
+ NITROX-EX #
+ ZYTRON-IN #
+ REX-IN #
+ REX-OUT
+ SENTIATOR-KANN #
+ SENTIATOR-NICHT #
+
+###########-------------------------------------------------------------------
+
+ ↓↓↓ DARAUF HIN DIE DATENFLUSS BESTIMMUNG 
+
+ # AXIOM | PIPELINE BESTIMMEN
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+
+ # VERARBEITUNGS BAUM
+ KANAL-I-INPUT   #
+ KANAL-S-LAST    #
+ KANAL-D-INPUT   #
+ KANAL-V-PROZESS #
+ KANAL-D-OUTPUT  #
+ KANAL-N-PROZESS # 
+ KANAL-A-REFLEX  #
+
+ # AXIOM | BAUM (RETRON-SPÄTER)
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+ AXIOM ¡ 
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡  ⦳ 
+
+
+ ↓↓ AB HIER DEN WEITEREN SCHLEIFEN ANSCHLUSS FÜR WEITERE VERDAHTUNG 
+
+
+
+KINDERWABEN-KATEGORIE !!!!!!!!!!!!!!!!!
+
+ # !!!!!
+ # WIEDERZUSCHLUSS ¡
+
+
+
+ FÜR DIE TAGE : 
+
+ TRAKTOR EINHEITLICH .. TOCHTER KOORDINATION .. KIND WIEDER ANSCHLUSS 
+
+ BEI KIND : WARSCHEINS NUR BENÖTIGT FÜR HONIGTROPFEN ODER SCHALTDURCHLAUF 
+
+
+###====================================|====================================###
+
+ SCHMIERBEREICH PORT VON REX | WICHTIGER HINWEIS | ESELSBRÜCKE : 
+
+ ich mach es anders .... smarter aber dafür punktueller 
+ ich bau hier ohne verlinkung zu on oder off pipes .. 
+
+ ich bau das in der pipeline ... 
+
+ das wird zwar die pipeline etwas mehr code bescheren aber dafür 
+ hab ich das dann präziser am ort wo ich es brauche .. 
+
+ die off pipes ebenfalls ... 
+
+ hab nochmal lange dafür gegrübel heute sekundär ... 
+
+ ich fang also erst gar nicht an etwas vom fuß ab weiter zu verlinken 
+ sondern bau die pipeline als traktor auf .. wie vorgesehen war .. 
+
+ dann komm ich aus dem ausbau dilemma von der on-pipe heraus , weil die 
+ pipeline vom on pipe mit getragen wurde , und kann nach den ausbau zur eigenständigen 
+ komponente dafür sorgen das es denoch ein gebündeltes teil bleibt ... 
+
+ der hand nerv der durch die verdammte rüttel maschine entzündet ist , lässt langsam 
+ vom schmerzfaktor nach .... kann zwar den unterarm nicht lange auf dem tisch liegen 
+ haben aber der couldown geht richtung , erträglich ... ohne ibus zu schlucken .. 
+
+ ich würde behaupten , heute war wieder zu hell , bis vor 22 uhr zu warm unter blech dach .. 
+ ich lass den abend jetzt noch ausklingen und gehe dann morgen an die arbeit .. 
+
+ soweit ich das sehe nimmt die panik auf dem gesamten markt zu ... keiner hat 
+ auch nur ansatzweise eine gescheite lösung ... mich zu copieren wäre lizenz bruch 
+
+ also muss ich so langsam in die gänge kommen .... 
+
+ sobald ich den rex auf pipeline abgestimmt habe und die pipeline vernümpftig 
+ gebaut ist , gehe ich dann gleich zum register über 046 ... und beende 
+ das durcheinander in den kopf verbindungen ... und setze die auch noch gescheit 
+
+ da die ganze welt mit dem schrott der alten welt rum hantiert und nichts davon 
+ wirklich gut ist , sollte ich den fertigungs termin für die 00-83 auf den dezember 
+ wirklich festnageln ... damit ich dann auf den januar die patches für 0.4 lostreten 
+ kann , die nicht lange dauern ... 
+
+ und ich danach dann die honig tropfen und arbeiter bienen hochziehe .. für den 
+ first boot ... 
+
+ aber jetzt erstmal auf das einwaben vom neuen system durchziehen und dann weiter 
+ denken .... davor ma chts kein sinn ... 
+
+ —[]— # pipeline bauen 
+ ¬· # anschluss in pipeline bauen 
+    [] # off pipe ebenfalls 
+
+ # sentiatoren zytronen wie synaptoren ebenfalls .. 
+
+
+###====================================|====================================###
+
+###====================================|====================================###
+###=====================KOMPONENTEN-GENERAL-SCHALTUNG=======================###
+ #  
+ # 
+ # 
+ #  
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###
+
+
+###======================REGEL DER SPALTEN-SYNCHRONITÄT=====================###
+ # ALLE FOLGE-KOMPONENTEN MÜSSEN ZENTRAL IM ABSATZ DARUNTER EINRASTEN.
+ # EINRASTMÖGLICHKEITEN BEI COMBOWABE JE NACH BEREICH :
+ # - SYMK  = SYNCHRONITÄT
+ # - ZYMK  = RÜCKKOPPLUNGSSCHLEIFE 
+ # - NIMK  = FÜR DATENTRANSPORTE ÜBER FF UND FT 
+ # - REMK  = ARBEITSFLÄCHEN VERTEILUNG (REX-LOGIK)
+ # - SEMK  = SENTIATOR-SCHNITTSTELLE (BEDINGUNGEN)

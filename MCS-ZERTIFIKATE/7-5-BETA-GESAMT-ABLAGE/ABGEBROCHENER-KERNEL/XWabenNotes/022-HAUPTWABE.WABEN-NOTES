@@ -1,0 +1,55 @@
+#waben-nr: 22 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MUTTERMODUL================================###
+
+MUTTERMODUL # HAUPTWABE 
+
+ PROGRAMM # 
+
+ WABEN-ID # HT
+
+ BION-NR # 
+
+ BION-ID # 
+
+ BSK # 
+
+ BION # 
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ # ⧓ # Ξ #
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ # ⧑ #
+
+###==============================INFORMATIONEN==============================###
+
+ HAUPTWABEN SIND PROGRAMME DIE IM GESAMTEN BIS ZUR ENDWABE EINE VOLLSTÄNDIGE 
+ KOMPONENTEN NUTZUNG PROGRAMMIEREN UND AUSFÜHREN.
+
+###==========================VERWENDETE-WABEN-NR============================###
+
+ TA001 = HT001 |
+ PI002 = HT002 - HT003 |
+ PO003 = HT004 |
+ TE004 = HT005 |
+ BI005 = HT006 |
+ BX009 = HT007 - HT017 |
+ RX007 = HT018 | HT026 - HT027 |  
+ IC008 = HT019 |
+ AK006 = HT020 - HT021 |
+ SE010 = HT028 - HT031 |
+ NI011 = HT022 - HT023 |
+ FE012 = HT024 - HT025 |
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+ # BION-ID
+ AXIOM ¡ ⠆⢄⢐⠰ ⧓ ⠆⢄⢐⡁ Ξ ⠆⢄⢐⡂
+
+### GRUNDSTRUKTUR:
+<OPERAND1> ⧓ <OPERAND2> Ξ <ERGEBNIS>
+
+# ⧓ = VERBINDE (KOMBINIERE OPERAND1 UND OPERAND2)
+# Ξ = ISTGLEICH (WEISE DAS ERGEBNIS ZU)
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

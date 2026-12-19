@@ -1,0 +1,269 @@
+#kernel-nr: 01 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #       TRANSAKTIONSRAHMEN =  THE PROGRAMMING LANGUAGE DATA EXECUTE LAW     #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⢁⠔ KOPFWABE
+
+ KOMPONENTE ⠆⢄⢁⠒ TRANSAKTIONSRAHMEN
+
+ KOMPONENTEN-ID ⠆⢄⢁⠑ TA
+
+ BION-NR ⠆⢄⡠⠡ 001 
+
+ BION-ID ⠆⢄⡠⠢ TA001
+
+ MASTER-ID ⠆⢄⡠⠤ MA046SU001
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢄⢁⠒ ⏍ ⠆⢄⢁⠒
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⢁⠑ ⧓ ⠆⢄⡠⠡ Ξ ⠆⢄⡠⠢
+ # BION-ID FOLGESCHALTUNG 
+ AXIOM ¡ ⠆⢄⡠⠢ ⧑ ⠆⢄⡐⢐
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡠⡐ MASTERKERNWABE
+
+ WABEN-ID ⠆⢄⡠⢁ MK
+
+ BION-NR ⠆⢄⡠⢂ 01
+
+ BION-ID ⠆⢄⡐⢐ MK01
+
+ BSK ⠆⢄⡐⢠ TAMK
+
+ BION ⠆⢄⡐⣀ TA01MK01
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡠⢁ ⧓ ⠆⢄⡠⢂ Ξ ⠆⢄⡐⢐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡐⢐ ⧑ ⠆⢄⡠⠌
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡠⠃ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⡠⠅ RUNTIME
+
+ WABEN-ID ⠆⢄⡠⠉ HT
+
+ BION-NR ⠆⢄⡠⠊ 001
+
+ BION-ID ⠆⢄⡠⠌ HT001
+
+ BSK ⠆⢄⡠⠑ TAMKHT-RUNTIME
+
+ BION ⠆⢄⡠⠒ TA01MK01HT01
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡠⠉ ⧓ ⠆⢄⡠⠊ Ξ ⠆⢄⡠⠌
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡠⠌ ⧑ ⠆⢄⡐⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡠⠔ STARTWABE 
+
+ PROGRAMM ⠆⢄⡠⠘ RUNTIME
+
+ WABEN-ID ⠆⢄⡐⠢ ST
+
+ BION-NR ⠆⢄⡐⠤ 001
+
+ BION-ID ⠆⢄⡐⠨ ST001
+
+ BSK ⠆⢄⡐⠰ TAMKHTST-RUNTIME
+
+ BION ⠆⢄⡐⡁ TA001MK001HT001ST001
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡐⠢ ⧓ ⠆⢄⡐⠤ Ξ ⠆⢄⡐⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡐⠨ ⧑ #NEXTBION
+
+ TASTENCODE ⠆⢄⡐⡂ ALT GR
+ TASTENCODE ⠆⢄⡐⠉ C
+ TASTENCODE ⠆⢄⡐⡄ SCHIFT
+ TASTENCODE ⠆⢄⡐⠊ 1
+
+ SYMBOLE ⠆⢄⡐⡈ ¢
+ SYMBOLE ⠆⢄⡐⡠ !
+
+ PRÄFIX ⠆⢄⡐⢁ TA-RUNTIME-START
+ PRÄFIX ⠆⢄⡐⢂ TA-RUNTIME-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢄⡐⡂ ⦻ ⠆⢄⡐⠉ Ξ ⠆⢄⡐⡈
+ AXIOM ¡ ⠆⢄⡐⡄ ⦻ ⠆⢄⡐⠊ Ξ ⠆⢄⡐⡠
+ AXIOM ¡ ⠆⢄⡐⡈ ⧓ ⠆⢄⡐⡠ Ξ ⠆⢄⡐⢈
+ AXIOM ¡ ⠆⢄⡐⡠ ⧓ ⠆⢄⡐⡈ Ξ ⠆⢄⡈⢠
+
+ PRODUKT ⠆⢄⡐⢈ ¢!
+ PRODUKT ⠆⢄⡈⢠ !¢
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢄⡐⢈ ⥓ ⠆⢄⡐⢁
+ AXIOM ¡ ⠆⢄⡈⢠ ⥓ ⠆⢄⡐⢂
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢄⡐⢈ ⥗ ⠆⢄⡐⢁ ⍠ ⠆⢄⡈⣀
+ AXIOM ¡ ⠆⢄⡈⢠ ⥗ ⠆⢄⡐⢂ ⍠ ⠆⢄⡐⠌
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⡈⣀ ¢! TA-RUNTIME-START
+ EINHEIT ⠆⢄⡐⠌ !¢ TA-RUNTIME-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⡠⠔ ⦳ ⠆⢄⡈⠨
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡐⠑ BAUWABE
+
+ PROGRAMM ⠆⢄⡐⠘ COMBILINK
+
+ WABEN-ID ⠆⢄⡐⠡ BA
+
+ BION-NR ⠆⢄⡈⠤ 001
+
+ BION-ID ⠆⢄⡈⠨ BA001
+
+ BSK ⠆⢄⡈⠰ TAMKHTSTBA-COMBILINK
+
+ BION ⠆⢄⡈⡁ TA001MK001HT001ST001BA001
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡐⠡ ⧓ ⠆⢄⡈⠤ Ξ ⠆⢄⡈⠨
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡈⠨ ⧑ ⠆⢄⡂⡄
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⡈⣀ ⍠ ⠆⢄⢂⠉
+ AXIOM ¡ ⠆⢄⡐⠌ ⍠ ⠆⢄⡈⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⢂⠉ ¢! TA-RUNTIME-START
+ EINHEIT ⠆⢄⡈⡂ !¢ TA-RUNTIME-ENDE
+
+TOCHTERWABE-KATEGORIE ⠆⢄⡈⡄ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢄⡈⠑ PIMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⢄⡈⠑ ⍠ ⠆⢄⡄⡂
+
+ # AXIOM | SETZEN : ¢! <PIMK>
+ AXIOM ¡ ⠆⢄⢂⠉ ⍿ ⠆⢄⡄⡂ Ξ ⠆⢄⢂⠉ ⠆⢄⡄⡂ 
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⡄⡐ TA-RUNTIME-PIMK
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⢂⠉ ⠆⢄⡄⡂ ⥓ ⠆⢄⡄⡐ ⍠ ⠆⢄⡈⠉
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢄⡈⠉ ¢! <PIMK> TA-RUNTIME-PIMK
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⡈⠨ ⦳ ⠆⢄⡂⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⡄⠡ BAUWABE 
+
+ PROGRAMM ⠆⢄⡄⠤ SCHLIEẞEN
+
+ WABEN-ID ⠆⢄⡂⠰ BA
+
+ BION-NR ⠆⢄⡂⡁ 002
+
+ BION-ID ⠆⢄⡂⡄ BA002
+
+ BSK ⠆⢄⡂⡈ TAMKHTSTBABA-SCHLIEẞEN
+
+ BION ⠆⢄⡂⡐ TA001MK001HT001ST001BA001BA002
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡂⠰ ⧓ ⠆⢄⡂⡁ Ξ ⠆⢄⡂⡄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⡂⡄ ⧑ ⠆⢄⡄⢠
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⡈⠉ ⍠ ⠆⢄⡂⡠
+ AXIOM ¡ ⠆⢄⡐⠌ ⍠ ⠆⢄⡂⢂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⡂⡠ ¢! <PIMK> TA-RUNTIME-PIMK
+ EINHEIT ⠆⢄⡂⢂ !¢ TA-RUNTIME-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⡂⢁ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢄⡂⡠ ⧓ ⠆⢄⡂⢂ Ξ ⠆⢄⡄⠢
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⡂⢈ TA-RUNTIME-PIMK-ENDE
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⡄⠢ ⥓ ⠆⢄⡂⢈ ⍠ ⠆⢄⡄⠢
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⡄⠢ ¢! <PIMK> !¢ TA-RUNTIME-PIMK-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⡂⡄ ⦳ ⠆⢄⡄⢠
+
+###====================================|====================================###
+ 
+MUTTERWABEN-KATEGORIE ⠆⢄⡄⢁ ENDWABE 
+
+ PROGRAMM ⠆⢄⡄⢂ BEENDIGUNG
+
+ WABEN-ID ⠆⢄⡄⢈ ED
+
+ BION-NR ⠆⢄⡄⢐ 001
+
+ BION-ID ⠆⢄⡄⢠ ED001
+
+ BSK ⠆⢄⡄⠅ TAMKHTSTBABAED-SCHLIEẞEN
+
+ BION ⠆⢄⡄⠉ TA001MK001HT001ST001BA001BA002ED001
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⡄⢈ ⧓ ⠆⢄⡄⢐ Ξ ⠆⢄⡄⢠
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢄⡄⢈ ⫯
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⡄⠢ ⍠ ⠆⢄⡂⠉
+
+ EINHEIT ⠆⢄⡂⠉ ¢! <PIMK> !¢ TA-RUNTIME-PIMK-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⡄⠃ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⡂⠊ TA-RUNTIME-FINISH
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⡂⠉ ⥓ ⠆⢄⡂⠊ ⍠ ⠆⢄⠤⠊ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢄⠤⠊ ¢! <PIMK> !¢ TA-RUNTIME-FINISH
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⡄⢠ ⦱ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   =  
+ PFAD-SYSTEM-ID  = 
+ PFAD-BION-ID    = 
+ PFAD-BION       = 
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================### 
+###================================ENDPUNKT=================================###

@@ -1,0 +1,155 @@
+#waben-nr: 27 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MUTTERMODUL================================###
+
+MUTTERMODUL ⠆⢁⠅⠢ MASTERLIZENZWABE
+
+ WABEN-ID ⠆⢁⠅⠨ MA
+
+ BION-NR ⠆⢁⠅⡁ 046
+
+ BION-ID ⠆⢁⠅⡂ MA046
+
+ BSK ⠆⢁⠅⡄ MA
+
+ BION ⠆⢁⠅⡈ MA046
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢁⠅⠨ ⧓ ⠆⢁⠅⡁ Ξ ⠆⢁⠅⡂
+
+ MASTER ⠆⢁⠅⠔ MASTER
+ MASTER ⠆⢁⠅⠃ KOPFWABE
+ MASTER ⠆⢁⠅⠉ KOMPONENTE 
+ MASTER ⠆⢁⠃⠢ LIZENZ-KOMPONENTE
+ MASTER ⠆⢁⠅⠊ KOMPONENTEN-ID 
+ MASTER ⠆⢁⠅⠌ BION-NR 
+ MASTER ⠆⢁⠅⠑ BION-ID 
+ MASTER ⠆⢁⠅⠒ MASTER-ID 
+ MASTER ⠆⢁⠃⠡ AXIOM ¡  
+ MASTER ⠆⢁⠃⠤ DATENBANK
+ MASTER ⠆⢁⠃⠨ PROGRAMM-ANZAHL
+ MASTER ⠆⢁⠃⠰ AUSFÜHRUNGS-FREIGABE
+ MASTER ⠆⢁⠃⡁ MASTERLINK
+
+ # AXIOM | MASTER 
+ AXIOM ¡ 
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+ AXIOM ¡
+
+ # BION-ID FOLGESCHLUSS | SUPERLIZENZWABE
+ # TRANSAKTIONSRAHMEN
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑ 
+
+ # PROTEIN
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # PROTON
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # TRENNBEFEHL
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # BINDUNGSBEFEHL
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+ 
+ # AKTIONSDRAHT
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # REX
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # ICTUS
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # BOXIS
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # SENTIATOR
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # NITROX
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # FEED
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # SYNAPTOR
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # ZYTRON
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # RETRON
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # VATRON
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # MCD
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # DATENTYPEN
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # NAVIGATOR
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # KKIS
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # DATEITYPEN
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # ABSOLULATOR
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # WABINATOR
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # PIPELINE
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # BIENENKÖNIGIN
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # HERZSCHLAG
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # IDENTIFIKATION
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # LO_PATTERN_ARITHMETIC_MANDAT
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # L1_CORE_KERNELMANDAT
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # L2_AUTHORRIGHTS
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # L3_COMMERCIALLICENSING
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # L4_AI_ADMINISTRATIONSMANDATE
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # L5_POST_MORTEM_CONTROL
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # L6_IMMUTABLE_CORES_DEFINITION
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+ # LIZENZ-MANIFEST
+ AXIOM ¡ ⠆⢁⠅⡂ ⧑
+
+###==============================INFORMATIONEN==============================###
+
+ MASTER INTERN, SYSTEM.
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

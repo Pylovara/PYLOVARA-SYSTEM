@@ -1,0 +1,418 @@
+#kernel-nr: 03 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #         PROTON = THE PROTEIN HARDWARE MANAGEMENT CONTROL SYSTEM           # 
+###===========================WICHTIGER-HINWEIS=============================###
+ # STATUS: EXPERIMENTELL / ON THE FLY                                        #
+ # BESCHREIBUNG: HARDWARE-VERSORGUNG (NOCH IN ENTWICKLUNG)                   #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠢⠘ KOPFWABE
+
+ KOMPONENTE ⠆⢄⠢⠡ PROTON
+
+ KOMPONENTEN-ID ⠆⢄⠢⠤ PO
+
+ BION-NR ⠆⢄⠢⠨ 003
+
+ BION-ID ⠆⢄⠢⠰ PO003
+
+ MASTER-ID ⠆⢄⠢⡁ MA046SU003
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢄⠢⠡ ⏍ ⠆⢄⠢⠡
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠢⠤ ⧓ ⠆⢄⠢⠨ Ξ ⠆⢄⠢⠰
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠢⠰ ⧑ ⠆⢄⠢⡐
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠢⡂ MASTERKERNWABE
+
+ WABEN-ID ⠆⢄⠢⡄ MK
+
+ BION-NR ⠆⢄⠢⡈ 003
+
+ BION-ID ⠆⢄⠢⡐ MK003
+
+ BSK ⠆⢄⠡⢁ POMK
+
+ BION ⠆⢄⠡⢂ PO003MK003
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠢⡄ ⧓ ⠆⢄⠢⡈ Ξ ⠆⢄⠢⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠢⡐ ⧑ ⠆⢄⠢⠃
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠡⢈ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠡⢐ HARDWARE
+
+ WABEN-ID ⠆⢄⠡⢠ HT
+
+ BION-NR ⠆⢄⠡⣀ 004
+
+ BION-ID ⠆⢄⠢⠃ HT004
+
+ BSK ⠆⢄⠢⠅ POMKHT-HARDWARE
+
+ BION ⠆⢄⠢⠉ PO003MK003HT004
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠡⢠ ⧓ ⠆⢄⠡⣀ Ξ ⠆⢄⠢⠃
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠢⠃ ⧑ ⠆⢄⠡⠉
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠡⡈ STARTWABE 
+
+ PROGRAMM ⠆⢄⠘⣀ HARDWARE
+
+ WABEN-ID ⠆⢄⠡⠃ ST
+
+ BION-NR ⠆⢄⠡⠅ 004
+
+ BION-ID ⠆⢄⠡⠉ ST004
+
+ BSK ⠆⢄⠡⠊ POMKHTST-HARDWARE
+
+ BION ⠆⢄⠡⠌ PO003MK003HT004ST004
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠡⠃ ⧓ ⠆⢄⠡⠅ Ξ ⠆⢄⠡⠉ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠡⠉ ⧑ ⠆⢄⠒⢠
+
+ TASTENCODE ⠆⢄⠘⠊ ALT GR
+ TASTENCODE ⠆⢄⠘⠌ 7
+ TASTENCODE ⠆⢄⠘⠑ 0
+
+ SYMBOLE ⠆⢄⠡⡐ {
+ SYMBOLE ⠆⢄⠡⡠ }
+
+ PRÄFIX ⠆⢄⠘⢂ PO-START
+ PRÄFIX ⠆⢄⠘⢈ PO-ENDE
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢄⠘⠊ ⦻ ⠆⢄⠘⠌ Ξ ⠆⢄⠘⢐
+ AXIOM ¡ ⠆⢄⠘⠊ ⦻ ⠆⢄⠘⠑ Ξ ⠆⢄⠘⢠
+
+ PRODUKT ⠆⢄⠘⢐ {
+ PRODUKT ⠆⢄⠘⢠ }
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢄⠘⢐ ⥓ ⠆⢄⠘⢂
+ AXIOM ¡ ⠆⢄⠘⢠ ⥓ ⠆⢄⠘⢈
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢄⠘⢐ ⥗ ⠆⢄⠘⢂ ⍠ ⠆⢄⠡⠑
+ AXIOM ¡ ⠆⢄⠘⢠ ⥗ ⠆⢄⠘⢈ ⍠ ⠆⢄⠘⠒
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠡⠑ { PO-START
+ EINHEIT ⠆⢄⠘⠒ } PO-ENDE
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠡⠉ ⦳ ⠆⢄⠒⢠
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠔⡐ BAUWABE 
+
+ PROGRAMM ⠆⢄⠔⢁ EINGABE1
+
+ WABEN-ID ⠆⢄⠔⢂ BA
+
+ BION-NR ⠆⢄⠒⢐ 004
+
+ BION-ID ⠆⢄⠒⢠ BA004
+
+ BSK ⠆⢄⠒⣀ POMKHTSTBA-EINGABE1
+
+ BION ⠆⢄⠔⠃ PO003MK003HT004ST004BA004
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠔⢂ ⧓ ⠆⢄⠒⢐ Ξ ⠆⢄⠒⢠
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠒⢠ ⧑ ⠆⢄⠒⡐
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠡⠑ ⍠ ⠆⢄⠔⠅
+ AXIOM ¡ ⠆⢄⠘⠒ ⍠ ⠆⢄⠔⠉
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠔⠅ { PO-START
+ EINHEIT ⠆⢄⠔⠉ } PO-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠔⠡ EINGABEWABE
+
+ EINGABE ⠆⢄⠔⠊ <NAME>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢄⠔⠅ ⧖⧖ ⧓ ⠆⢄⠔⠒ Ξ ⠆⢄⠒⠤
+
+ PRODUKT ⠆⢄⠒⠤ {<NAME>
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠒⠤ ⍠ ⠆⢄⠒⠨
+
+ EINHEIT ⠆⢄⠒⠨ {<NAME>
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢄⠔⠊ Ξ ⠆⢄⠔⠌
+ 
+ EINGABEHALTEN ⠆⢄⠔⠌ 
+
+KINDERWABEN-KATEGORIE ⠆⢄⠔⡠ HARDWAREWABE
+
+ HONIGTROPFEN ⠆⢄⠔⠑ HARDWARE-TYPE
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢄⠔⠌ ⟗ ⧖⧖ ⠆⢄⠔⠑ Ξ ⠆⢄⠔⠌
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢄⠔⠌ ⧑ ⠆⢄⠔⠒
+
+ AUSGABE ⠆⢄⠔⠒ <NAME>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢄⠔⠌ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠒⠨ ⍠ ⠆⢄⠔⠘
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢄⠔⠘ {<NAME>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠒⢠ ⦳ ⠆⢄⠒⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠒⡁ BAUWABE 
+
+ PROGRAMM ⠆⢄⠒⡂ COMBOLINK
+
+ WABEN-ID ⠆⢄⠒⡄ BA
+
+ BION-NR ⠆⢄⠒⡈ 005
+
+ BION-ID ⠆⢄⠒⡐ BA005
+
+ BSK ⠆⢄⠒⡠ POMKHTSTBABA-COMBOLINK
+
+ BION ⠆⢄⠒⢁ PO003MK003HT004ST004BA004BA005
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠒⡄ ⧓ ⠆⢄⠒⡈ Ξ ⠆⢄⠒⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠒⡐ ⧑ ⠆⢄⠌⣀
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠔⠘ ⍠ ⠆⢄⠒⢂
+ AXIOM ¡ ⠆⢄⠔⠉ ⍠ ⠆⢄⠑⠢
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠒⢂ {<NAME>  
+ EINHEIT ⠆⢄⠑⠢ } PO-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠒⢈ COMBOLINKWABE
+
+ # LINK KOMPONENTE | MASTERKERNWABE 
+ LINK ⠆⢄⠑⢠ BIMK
+
+ # AXIOM | LINK COMBINATOR  
+ AXIOM ¡ ⠆⢄⠑⢠ ⑅ ⠆⢄⠡⡁ ⧑ ⠆⢄⠡⡂ ⧑ ⠆⢄⠘⡠ ⧑ ⠆⢄⠘⠨ ⧑ ⠆⢄⠒⠘ ⧑ ⠆⢄⠑⠨ ⍠ ⠆⢄⠑⡈
+
+ # AXIOM | RAM 
+ EINHEIT ⠆⢄⠑⡈ ; BI-BIND
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⠒⠊ PO-NAME-BIND
+
+ PRODUKT ⠆⢄⠑⡐ {<NAME};
+
+ # AXIOM | COMBINIERE  
+ AXIOM ¡ ⠆⢄⠒⢂ ⧓ ⠆⢄⠑⡈ Ξ ⠆⢄⠑⡠
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠑⡠ ⥓ ⠆⢄⠒⠊ ⍠ ⠆⢄⠒⠉
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢄⠒⠉ {<NAME}; PO-NAME-BIND
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠒⡐ ⦳ ⠆⢄⠌⣀
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠑⢁ BAUWABE 
+
+ PROGRAMM ⠆⢄⠑⢂ EINGABE2
+
+ WABEN-ID ⠆⢄⠑⢈ BA
+
+ BION-NR ⠆⢄⠑⢐ 006
+
+ BION-ID ⠆⢄⠌⣀ BA006
+
+ BSK ⠆⢄⠑⠃ POMKHTSTBABABA-EINGABE2
+
+ BION ⠆⢄⠑⠅ PO03MK03HT004ST004BA004BA005BA006
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠑⢈ ⧓ ⠆⢄⠑⢐ Ξ ⠆⢄⠌⣀
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠌⣀ ⧑ #
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠒⠉ ⍠ ⠆⢄⠑⠉
+ AXIOM ¡ ⠆⢄⠑⠢ ⍠ ⠆⢄⠑⠊
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠑⠉ {<NAME}; PO-NAME-BIND
+ EINHEIT ⠆⢄⠑⠊ } PO-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠌⠉ EINGABEWABE
+
+ EINGABE ⠆⢄⠑⠌ <WERT>
+
+ # AXIOM | VORBAU 
+ AXIOM ¡ ⠆⢄⠑⠉ ⧖⧖ ⧓ ⠆⢄⠑⠌ Ξ ⠆⢄⠑⠒
+
+ PRODUKT ⠆⢄⠑⠒ {<NAME;
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠑⠒ ⍠ ⠆⢄⠑⠔
+
+ EINHEIT ⠆⢄⠑⠔ 
+
+ # AXIOM | (EINGABE COPIE)
+ AXIOM ¡ ⠆⢄⠑⠔ Ξ ⠆⢄⠑⠘
+ 
+ EINGABEHALTEN ⠆⢄⠑⠘ {<NAME;<WERT>
+
+KINDERWABEN-KATEGORIE ⠆⢄⠑⠡ STROMWABE
+
+ HONIGTROPFE ⠆⢄⠌⠰ <STROM-ART>
+
+ # AXIOM | (EINGABE ABGLEICHEN)
+ AXIOM ¡ ⠆⢄⠑⠘ ⟗ ⧖⧖ ⠆⢄⠌⠰ Ξ ⠆⢄⠑⠘
+
+ # AXIOM | ABGLEICH BEENDET | AUSGABE
+ AXIOM ¡ ⠆⢄⠑⠘ ⧑ ⠆⢄⠌⡁
+
+ AUSGABE ⠆⢄⠌⡁ {<NAME;<WERT>
+
+ # AXIOM | EINGABEBEHALTEN LÖSCHEN
+ AXIOM ¡ ⠆⢄⠑⠘ ⎚
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠑⠘ ⍠ ⠆⢄⠌⡂
+
+ # RAM GEBAUTE EINHEIT
+ EINHEIT ⠆⢄⠌⡂ {<NAME;<WERT>
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠌⣀ ⦳ ⠆⢄⠊⡄
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠌⠘ BAUWABE 
+
+ PROGRAMM ⠆⢄⠌⠨ HARDWARE-SCHLIEẞEN
+
+ WABEN-ID ⠆⢄⠌⠤ BA
+
+ BION-NR ⠆⢄⠊⡂ 007
+
+ BION-ID ⠆⢄⠊⡄ BA007
+
+ BSK ⠆⢄⠊⡈ PMKHTSTBABABABA-HARDWARE-SCHLIEẞEN
+
+ BION ⠆⢄⠊⡐ PO03MK03HT004ST004BA004BA005BA006BA007
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠌⠤ ⧓ ⠆⢄⠊⡂ Ξ ⠆⢄⠊⡄
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠊⡄ ⧑ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠌⡂ ⍞ ⠆⢄⠊⡠
+ AXIOM ¡ ⠆⢄⠑⠢ ⍞ ⠆⢄⠊⢁
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠊⡠ {<NAME;<WERT>  
+ EINHEIT ⠆⢄⠊⢁ } PO-ENDE
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⢂⠌ COMBOWABE
+
+ # AXIOM | KOMPONENTE BAUEN  
+ AXIOM ¡ ⠆⢄⠊⡠ ⧓ ⠆⢄⠊⢁ Ξ ⠆⢄⠌⠢
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⠌⠡ PO-NAME-BIND-WERT-SCHLIEẞEN
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠌⠢ ⥓ ⠆⢄⠌⠡ ⍞ ⠆⢄⠌⠢
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠌⠢ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠊⡄ ⦳ #NEXT BION
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠌⠅ ENDWABE 
+
+ PROGRAMM ⠆⢄⠌⡄ HARDWARE-ENDE
+
+ WABEN-ID ⠆⢄⠌⡈ ED
+
+ BION-NR ⠆⢄⠌⡐ 004
+
+ BION-ID ⠆⢄⠌⡠ ED004
+
+ BSK ⠆⢄⠌⢁ PMKHTSTBABABABAED-HARDWARE-ENDE
+
+ BION ⠆⢄⠌⢂ PO03MK03HT004ST004BA004BA005BA006ED004
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠌⡈ ⧓ ⠆⢄⠌⡐ Ξ ⠆⢄⠌⡠
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢄⠌⡠ ͼ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠌⠢ ⍠ ⠆⢄⠌⢈
+
+ EINHEIT ⠆⢄⠌⢈ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠌⢐ AUSFÜHRUNGSWABE
+
+ # AXIOM | NAME SETZEN  
+ PRÄFIX ⠆⢄⠊⢈ PO-NAME-BIND-WERT-SCHLIEẞEN-FINISH
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠌⢈ ⥓ ⠆⢄⠊⢈ ⍠ ⠆⢄⠊⢂ 
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢄⠊⢂ {<NAME;<WERT>} PO-NAME-BIND-WERT-SCHLIEẞEN-FINISH
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡  ͼ 
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = HARDWARE 
+ PFAD-SYSTEM-ID  = ⠆⢄⠢⠃ ⧑ ⠆⢄⠡⠉ ⧑ ⠆⢄⠒⢠ ⧑ ⠆⢄⠒⡐ ⧑ ⠆⢄⠌⣀ ⧑ ⠆⢄⠊⡄ ⧑ ⠆⢄⠌⡠
+ PFAD-BION-ID    = HT004 ⧑ ST004 ⧑ BA004 ⧑ BA005 ⧑ BA006 ⧑ BA007 ⧑ ED004
+ PFAD-BION       = PO03MK03HT004ST004BA004BA005BA006ED004
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

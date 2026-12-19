@@ -1,0 +1,174 @@
+#kernel-nr: 04 ==================LEXIKON NAVIGATION TERMINAL = kernel <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+ #                TRENNBEFEHL = THE PROTEIN CONTAINER WALL                   #
+###===========================WICHTIGER-HINWEIS=============================###
+ #     DER TRENNBEFEHL BLEIBT ERSTMAL OFFLINE , WIRD SPÄTER EINGEPFLEGT      #
+ #     PROTEINE SIND OHNE POMK|POMK AUSGERÜSTET ...                          #
+ #############################################################################
+ # SENKRECHTSTRICH WIRD IN PROTEIN/E NICHT WIE IN BOXIS VERWENDET            #
+ #     BOXIS TRAGEN GRUNDLOGIK VON LEGACY OPERATIONS SYSTEMEN:               #
+ # | WINDOWS | MACOS | LINUX | BSD | UNIX | GNU | UEFI | BIOS | ETC          #
+###===============================STARTPUNKT================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠨⢠ KOPFWABE
+
+ KOMPONENTE ⠆⢄⠨⣀ TRENNBEFEHL
+
+ KOMPONENTEN-ID ⠆⢄⠰⠅ TE
+
+ BION-NR ⠆⢄⠰⠉ 004
+
+ BION-ID ⠆⢄⠨⠌ TE004
+
+ MASTER-ID ⠆⢄⠨⠑ MA046SU004
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ ⠆⢄⠨⣀ ⏍ ⠆⢄⠨⣀
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠰⠅ ⧓ ⠆⢄⠰⠉ Ξ ⠆⢄⠨⠌
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠨⠌ ⧑ ⠆⢄⠨⠡
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠨⠒ MASTERKERNWABE
+
+ WABEN-ID ⠆⢄⠨⠔ MK
+
+ BION-NR ⠆⢄⠨⠘ 004
+
+ BION-ID ⠆⢄⠨⠡ MK004
+
+ BSK ⠆⢄⠨⠢ TEMK
+
+ BION ⠆⢄⠨⠤ TE004MK004
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠨⠔ ⧓ ⠆⢄⠨⠘ Ξ ⠆⢄⠨⠡
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠨⠡ ⧑ ⠆⢄⠤⡐
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠨⠰ HAUPTWABE 
+
+ PROGRAMM ⠆⢄⠨⡁ WAND
+
+ WABEN-ID ⠆⢄⠨⡂ HT
+
+ BION-NR ⠆⢄⠨⡄ 005
+
+ BION-ID ⠆⢄⠤⡐ HT005
+
+ BSK ⠆⢄⠤⡠ TEMKHT-WAND
+
+ BION ⠆⢄⠤⢁ TE004MK004HT005
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠨⡂ ⧓ ⠆⢄⠨⡄ Ξ ⠆⢄⠤⡐
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠤⡐ ⧑ ⠆⢄⠤⠒
+
+###====================================|====================================###
+
+MUTTERWABEN-KATEGORIE ⠆⢄⠤⢂ STARTWABE 
+
+ PROGRAMM ⠆⢄⠨⠉ WAND
+
+ WABEN-ID ⠆⢄⠨⠊ ST
+
+ BION-NR ⠆⢄⠤⠑ 005
+
+ BION-ID ⠆⢄⠤⠒ ST005
+
+ BSK ⠆⢄⠤⠔ TEMKHTST-WAND
+
+ BION ⠆⢄⠤⠘ TE004MK004HT005ST005
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠨⠊ ⧓ ⠆⢄⠤⠑ Ξ ⠆⢄⠤⠒
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ ⠆⢄⠤⠒ ⧑ ⠆⢄⠢⣀
+
+ TASTENCODE ⠆⢄⠤⠡ ALT GR
+ TASTENCODE ⠆⢄⠤⠢ <
+
+ SYMBOLE ⠆⢄⠤⠨ |
+
+ PRÄFIX ⠆⢄⠤⠰ TE-WAND
+
+ # PRODUKT
+ AXIOM ¡ ⠆⢄⠤⠡ ⦻ ⠆⢄⠤⠢ Ξ ⠆⢄⠤⠨
+ AXIOM ¡ ⠆⢄⠤⠨ Ξ ⠆⢄⠤⡁
+
+ PRODUKT ⠆⢄⠤⡁ |
+
+ # TAGGEN PRÄFIX
+ AXIOM ¡ ⠆⢄⠤⡁ ⥓ ⠆⢄⠤⠰
+
+ # RAM AXIOM 
+ AXIOM ¡ ⠆⢄⠤⡁ ⥗ ⠆⢄⠤⠰ ⍠ ⠆⢄⠤⡂
+
+ # EINHEIT | RAM
+ EINHEIT ⠆⢄⠤⡂ | TE-WAND
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠤⠒ ⦳ ⠆⢄⠢⣀
+
+###====================================|====================================###
+MUTTERWABEN-KATEGORIE ⠆⢄⠤⡄ ENDWABE 
+
+ PROGRAMM ⠆⢄⠢⢈ WAND
+
+ WABEN-ID ⠆⢄⠢⢐ ED
+
+ BION-NR ⠆⢄⠢⢠ 005
+
+ BION-ID ⠆⢄⠢⣀ ED005
+
+ BSK ⠆⢄⠤⠃ TEMKHTSTED-WAND
+
+ BION ⠆⢄⠤⠅ TE004MK004HT005ST005ED005
+
+ # AXIOM | WABEN+NUR=BION-ID
+ AXIOM ¡ ⠆⢄⠢⢐ ⧓ ⠆⢄⠢⢠ Ξ ⠆⢄⠢⣀
+ # BION-ID FOLGESCHLUSS
+ AXIOM ¡ ⠆⢄⠢⣀ ⫯ 
+
+ # AXIOM | HOLE RAM EINHEIT 
+ AXIOM ¡ ⠆⢄⠤⡂ ⍠ ⠆⢄⠤⠌
+
+ EINHEIT ⠆⢄⠤⠌ | TE-WAND
+
+TOCHTERWABEN-KATEGORIE ⠆⢄⠤⡈ AUSFÜHRUNGSLINKWABE
+
+ # PROZESS LINK
+ LINKPROZESS ⠆⢄⠢⡠ PIMK
+
+ # AXIOM | PROZESSLINK
+ AXIOM ¡ ### SPÄTER BEIDE HAUPTWABEN ALS EXPLITER PLATZ 
+ # BEISPIEL : PIMK -> PIMKHT 1 UND 2   
+ 
+ # NAME SETZEN
+ PRÄFIX ⠆⢄⠢⢁ TE-WAND-FINISH
+
+ # AXIOM | RAM 
+ AXIOM ¡ ⠆⢄⠤⠌ ⥓ ⠆⢄⠢⢁ ⍠ ⠆⢄⠢⢂
+
+ # EINHEIT | RAM | VERLINKT FERTIG
+ EINHEIT ⠆⢄⠢⢂ | TE-WAND-FINISH
+
+ # AXIOM WABEN SYSTEM-ID | PROZESS STOP
+ AXIOM ¡ ⠆⢄⠢⢂ ⑅ ⠆⢄⠢⡠
+
+###====================================|====================================###
+###===========================KOMPAKTE-WABEN-PFADE==========================###
+
+ PFAD-PROGRAMM   = WAND 
+ PFAD-SYSTEM-ID  = ⠆⢄⠤⡐ ⧑ ⠆⢄⠤⠒ ⧑ ⠆⢄⠢⣀
+ PFAD-BION-ID    = HT005 ⧑ ST005 ⧑ ED005
+ PFAD-BION       = TE004MK004HT005ST005ED005
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
+###================================ENDPUNKT=================================###

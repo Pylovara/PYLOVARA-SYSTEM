@@ -1,0 +1,44 @@
+#waben-nr: 20 =====================LEXIKON NAVIGATION TERMINAL = wabi <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MUTTERMODUL================================###
+
+MUTTERMODUL # KOPFWABE
+
+ KOMPONENTE # <NAME>
+
+ KOMPONENTEN-ID # <PRÄFIX>
+
+ BION-NR # <NR> 
+
+ BION-ID # <BION-ID>
+
+ MASTER-ID # <MASTER>
+
+ # AXIOM | KOMPONENTEN NAMEN
+ AXIOM ¡ # ⏍ #
+ # AXIOM | KOMPONENTEN+NUR=BION-ID
+ AXIOM ¡ # ⧓ # Ξ 
+ # BION-ID FOLGEVERBINDUNG
+ AXIOM ¡ # ⧑ #
+ # AXIOM ¡ MASTER-ID : (MASTERKERNWABE MIT SUPERREGISTER MIT KOMPONENTE  ⠆⢄⡠⠡)
+
+###==============================INFORMATIONEN==============================###
+
+ DIE KOPFWABE TRÄGT DIE KOMPONENTE.
+
+###==========================VERWENDETE-WABEN-NR============================###
+
+ GLEICHE SEITEN NR, FERTIG 
+
+###===================ENTWICKLER-PROGRAMMIERUNGSBEREICH=====================###
+
+ # BION-ID
+ AXIOM ¡ ⠆⢄⢐⢁ ⧓ ⠆⢄⢐⢂ Ξ ⠆⢄⢐⢈
+
+### GRUNDSTRUKTUR:
+<OPERAND1> ⧓ <OPERAND2> Ξ <ERGEBNIS>
+
+# ⧓ = VERBINDE (KOMBINIERE OPERAND1 UND OPERAND2)
+# Ξ = ISTGLEICH (WEISE DAS ERGEBNIS ZU)
+
+###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###

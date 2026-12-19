@@ -1,0 +1,226 @@
+#mcs-nr: 41 ==================LEXIKON NAVIGATION TERMINAL ======= mcs <NR> =###
+###============================PYLOVARA-SYSTEM==============================###
+###==============================MCS-ERKLÄRUNG==============================###
+
+ WICHTIGE INFORMATION : DIESE SEITE IST EIN PROTOTYP UND KANN FEHLER HABEN
+
+ <S-ID> BUCHSTABEN-NUTZUNG
+ —————————————————————
+
+ STANDART-BIBLIOTHEK : COMBI-FUNKTIONEN 
+
+ BESCHREIBUNG : BUCHSTABEN-NUTZUNG 
+
+ ERKLÄRUNG :
+
+ UM ZU VERSTEHEN WAS BUCHSTABEN BEWIRKEN KÖNNEN, MUSS DEMONSTRIERT WERDEN 
+ WIE EINE FUNKTION ZUSTANDE KOMMT , DIE WÖRTER VERBINDET.
+
+ MAN GEHT ZUERST MAL HER UND BAUT EINE COMBI FUNKTION AUF DIE ALLE 
+ BASIS FUNKTIONEN MIT BRINGEN WÜRDEN - FÜR DAS VERSTÄNDNIS HOCHGRADIG 
+ WICHTIG .
+
+ WIR ZEIGEN EINMAL DEN GESAMTEN CODE VERLAUF UND ZEICHEN EXPLIZIT WAS ABGERUFEN
+ WIRD, FÜR DIE PRÄZISION DES VERSTÄNDNISES .
+
+ EINMAL DER EINBLICK :
+
+ ¢!
+ »—[¥: TEST :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+  ¬· »—[¥: H :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: H :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(8): * :Ø
+
+                  ± Ø: * :(8)—Ø
+              ¬· »—[ (8) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(8): * :Ø
+
+  ¬· »—[¥: A :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: A :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(1): * :Ø
+
+                  ± Ø: * :(1)—Ø
+              ¬· »—[ (1) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(1): * :Ø
+
+  ¬· »—[¥: L :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: L :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(12): * :Ø
+
+                  ± Ø: * :(12)—Ø
+              ¬· »—[ (12) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(12): * :Ø
+
+  ¬· »—[¥: O :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: O :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(15): * :Ø
+
+                  ± Ø: * :(15)—Ø
+              ¬· »—[ (15) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(15): * :Ø
+
+  ¬· »—[¥: W :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: W :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(23): * :Ø
+
+                  ± Ø: * :(23)—Ø
+              ¬· »—[ (23) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(23): * :Ø
+ 
+  ¬· »—[¥: E :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: E :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(5): * :Ø
+
+                  ± Ø: * :(5)—Ø
+              ¬· »—[ (5) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(5): * :Ø
+
+  ¬· »—[¥: T :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[¥: T :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+          ¬· »—[Ħ: EFI_SIMPLE_TEXT_INPUT_PROTOCOL.ReadKeyStroke() :Ħ]—«
+              ¬· »—[ * ]—«
+                  ÷ Ø—(20): * :Ø
+
+                  ± Ø: * :(20)—Ø
+              ¬· »—[ (20) ]—«
+                  ¬·¤ »—[ * ]—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                       ¬·¤¤ »—[ * ]—«
+                             ÷ Ø—(20): * :Ø
+
+  ¬· »—[¥: PRINT :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬· »—[~: BAUMODUS AUSWAHL KOMPONENTE BX-PRINT ERSTELLEN :~]—« 
+          ¬·¤ »—[":  :"]—«
+               ÷ Ø—(45): ":  :" :Ø 
+
+              ± Ø: ":  :" :(45)—Ø
+          ¬· »—[(45)]—«
+              ¬·¤ »—[":  :"]–«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+                   ¬·¤¤ »—[":  :"]–«
+                         ÷ Ø—(45): ":  :" :Ø
+
+      ± Ø: * :(8)—Ø
+      ± Ø: * :(1)—Ø
+      ± Ø: * :(12)—Ø
+      ± Ø: * :(15)—Ø
+      ± Ø: * :(23)—Ø
+      ± Ø: * :(5)—Ø
+      ± Ø: * :(20)—Ø
+      ± Ø: ":  :" :(45)—Ø     
+  ¬· »—[(45 (8)(1)(12)(12)(15) (23)(5)(12)(20) )]—«
+      ¬·¤ »[": HALLO WELT :"]«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+
+ !¢
+
+ DAS WÄRE EINE NATIVE, NACHVOLLZIEHBARE MCS SCHALTUNG, GEKOPPELT AN DAS 
+ WAS ES TUN SOLL : PRINT ( DRUCK ) : HALLO WELT . 
+
+ NATÜRLICH SAGT DER IMPULS OB JA ODER NEIN ABER WIR NAHMEN EIN SENARIO
+ AN WO JA ERSTMAL OKEY KLINGT .
+
+ DAS HALLO WELT WIRD INTERN AUSGEGEBEN , DA WIR IN DER TEST FUNKTION NUR 
+ DIE DURCH VERVOLLSTÄNDIGTE FUNKTION ABRUFEN , DIE VOLLSTÄNDIG ALLES ZEIGT .
+
+ „ DAS KANN MAN MIT GUTEM GEWISSEN DEN HEILIGEN GRAL DER INFORMATIK NENNEN “
+
+
+ DAHER KOMMEN WIR JETZT ZU DER ABRUF COMBI-FUNKTION SELBST UND VERZICHTEN 
+ DARAUF DAS HALLO UND DAS WELT, VON EINANDER ZU SEPARIEREN : 
+
+
+¢!
+ »—[¥: TEST :¥]—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+  ¬· »—[¥: H :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(8): * :Ø
+
+  ¬· »—[¥: A :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(1): * :Ø
+
+  ¬· »—[¥: L :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(12): * :Ø
+
+  ¬· »—[¥: O :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(15): * :Ø
+
+  ¬· »—[¥: W :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(23): * :Ø
+
+  ¬· »—[¥: E :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(5): * :Ø
+
+  ¬· »—[¥: T :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[ * ]—«
+            ÷ Ø—(20): * :Ø
+
+  ¬· »—[¥: PRINT :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      ¬·¤¤ »—[":  :"]—«
+            ÷ Ø—(45): ":  :" :Ø
+
+      ± Ø: * :(8)—Ø
+      ± Ø: * :(1)—Ø
+      ± Ø: * :(12)—Ø
+      ± Ø: * :(15)—Ø
+      ± Ø: * :(23)—Ø
+      ± Ø: * :(5)—Ø
+      ± Ø: * :(20)—Ø
+      ± Ø: ":  :" :(45)—Ø     
+  ¬· »—[(45 (8)(1)(12)(12)(15) (23)(5)(12)(20) )]—«
+      ¬·¤ »[": HALLO WELT :"]«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+
+!¢
+
+ WIR RUFEN HIER WORT WÖRTLICH NUR NOCH AB UND WISSEN ABER JETZT WAS WELCHE 
+ FUNKTION MACHT ... UND BAUEN IN TEST DAS HALLO WELT EINMAL AUF .
+
+ JETZT WÄREN WIR IN DER LAGE DIE FUNKTION DIE WIR AUFGEBAUT HABEN MIT 
+ BUCHSTABEN DIREKT ZU NUTZEN : 
+
+
+ ¢!
+
+ »—[¥: TEST :¥]—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+  ¬·¤¤ »[": HALLO WELT :"]«
+
+ !¢
+
+
+ UND NATIV MIT AKTIONSDRAHT UND OFF-PIPE PROTEIN DANN : 
+
+ ¢!
+ »[" HALLO WELT "]«
+ !¢
+
+ 
+ DURCH BUCHSTABEN LASSEN SICH , WIE IN DER WEITER FOLGENDEN LEKTÜRE FÜR 
+ VERSCHIEDENE EINSATZMÖGLICHKEITEN ERDENKEN.
+
+###================================ENDPUNKT=================================###
