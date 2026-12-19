@@ -272,7 +272,7 @@ KINDERWABEN-KATEGORIE ⠆⢂⠅⠒ SYSTEMWABE
  AUSGABE ⠆⢂⠅⠢ ^
 
  # AXIOM | PLATZIERUNGS LOGIK
- AXIOM ¡ 𖭰⠆⢂⠉⠅⮡⠆⢂⠅⠢⮠𖭱 ⭾ Ξ ⠆⢂⠅⠤
+ AXIOM ¡ 𓀣⠆⢂⠉⠅𓁝⠆⢂⠅⠢𓁜𓀢 𓁨 Ξ ⠆⢂⠅⠤
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢂⠉⠌ ⎚
@@ -535,7 +535,7 @@ KINDERWABEN-KATEGORIE ⠆⢂⠃⠨ SYSTEMWABE
  AUSGABE ⠆⢂⠃⠰ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢂⠃⠢⮡⠆⢂⠃⠰⮠𖭱 ⭾ Ξ ⠆⢂⠃⡂
+ AXIOM ¡ 𓀣⠆⢂⠃⠢𓁝⠆⢂⠃⠰𓁜𓀢 𓁨 Ξ ⠆⢂⠃⡂
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢂⠃⠤ ⎚
@@ -797,7 +797,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⣀ SYSTEMWABE
  AUSGABE ⠆⢁⣀⠔ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢂⠃⠑⮡⠆⢁⣀⠔⮠𖭱 ⭾ Ξ ⠆⢁⣀⠘
+ AXIOM ¡ 𓀣⠆⢂⠃⠑𓁝⠆⢁⣀⠔𓁜𓀢 𓁨 Ξ ⠆⢁⣀⠘
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢂⠃⠒ ⎚
@@ -1060,7 +1060,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⢈ SYSTEMWABE
  AUSGABE ⠆⢁⣀⡄ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⣀⡁⮡⠆⢁⣀⡄⮠𖭱 ⭾ Ξ ⠆⢁⣀⡈
+ AXIOM ¡ 𓀣⠆⢁⣀⡁𓁝⠆⢁⣀⡄𓁜𓀢 𓁨 Ξ ⠆⢁⣀⡈
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⣀⡂ ⎚
@@ -1323,7 +1323,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢠⡐ SYSTEMWABE
  AUSGABE ⠆⢁⢠⡁ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢠⠤⮡⠆⢁⢠⡁⮠𖭱 ⭾ Ξ ⠆⢁⢠⡂
+ AXIOM ¡ 𓀣⠆⢁⢠⠤𓁝⠆⢁⢠⡁𓁜𓀢 𓁨 Ξ ⠆⢁⢠⡂
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢠⠨ ⎚
@@ -1586,7 +1586,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢐⡂ SYSTEMWABE
  AUSGABE ⠆⢁⢐⠢ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢠⠒⮡⠆⢁⢐⠢⮠𖭱 ⭾ Ξ ⠆⢁⢐⠤
+ AXIOM ¡ 𓀣⠆⢁⢠⠒𓁝⠆⢁⢐⠢𓁜𓀢 𓁨 Ξ ⠆⢁⢐⠤
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢐⠡ ⎚
@@ -1848,7 +1848,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢈⠢ SYSTEMWABE
  AUSGABE ⠆⢁⢐⠌ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢐⠉⮡⠆⢁⢐⠌⮠𖭱 ⭾ Ξ ⠆⢁⢐⠑
+ AXIOM ¡ 𓀣⠆⢁⢐⠉𓁝⠆⢁⢐⠌𓁜𓀢 𓁨 Ξ ⠆⢁⢐⠑
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢐⠊ ⎚
@@ -2110,7 +2110,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢈⠌ SYSTEMWABE
  AUSGABE ⠆⢁⢄⢠ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢈⢂⮡⠆⢁⢄⢠⮠𖭱 ⭾ Ξ ⠆⢁⢄⣀
+ AXIOM ¡ 𓀣⠆⢁⢈⢂𓁝⠆⢁⢄⢠𓁜𓀢 𓁨 Ξ ⠆⢁⢄⣀
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢈⢄ ⎚
@@ -2373,7 +2373,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢄⡐ SYSTEMWABE
  AUSGABE ⠆⢁⢄⡠ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢄⡈⮡⠆⢁⢄⡠⮠𖭱 ⭾ Ξ ⠆⢁⢄⢂
+ AXIOM ¡ 𓀣⠆⢁⢄⡈𓁝⠆⢁⢄⡠𓁜𓀢 𓁨 Ξ ⠆⢁⢄⢂
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢄⡄ ⎚
@@ -2636,7 +2636,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⢂⡐ SYSTEMWABE
  AUSGABE ⠆⢁⢄⠊ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢄⠃⮡⠆⢁⢄⠊⮠𖭱 ⭾ Ξ ⠆⢁⢄⠌
+ AXIOM ¡ 𓀣⠆⢁⢄⠃𓁝⠆⢁⢄⠊𓁜𓀢 𓁨 Ξ ⠆⢁⢄⠌
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢄⠉ ⎚
@@ -2899,7 +2899,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡠⠰ SYSTEMWABE
  AUSGABE ⠆⢁⢂⠔ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⢂⠑⮡⠆⢁⢂⠔⮠𖭱 ⭾ Ξ ⠆⢁⢂⠢
+ AXIOM ¡ 𓀣⠆⢁⢂⠑𓁝⠆⢁⢂⠔𓁜𓀢 𓁨 Ξ ⠆⢁⢂⠢
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⢂⠒ ⎚
@@ -3162,7 +3162,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡠⠌ SYSTEMWABE
  AUSGABE ⠆⢁⡠⠉ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡠⣀⮡⠆⢁⡠⠉⮠𖭱 ⭾ Ξ ⠆⢁⡠⠊
+ AXIOM ¡ 𓀣⠆⢁⡠⣀𓁝⠆⢁⡠⠉𓁜𓀢 𓁨 Ξ ⠆⢁⡠⠊
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡠⠅ ⎚
@@ -3425,7 +3425,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡐⠉ SYSTEMWABE
  AUSGABE ⠆⢁⡐⢈ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡐⢂⮡⠆⢁⡐⢈⮠𖭱 ⭾ Ξ ⠆⢁⡐⢐
+ AXIOM ¡ 𓀣⠆⢁⡐⢂𓁝⠆⢁⡐⢈𓁜𓀢 𓁨 Ξ ⠆⢁⡐⢐
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡐⢄ ⎚
@@ -3687,7 +3687,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡈⢐ SYSTEMWABE
  AUSGABE ⠆⢁⡈⡄ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡐⠰⮡⠆⢁⡈⡄⮠𖭱 ⭾ Ξ ⠆⢁⡈⡐
+ AXIOM ¡ 𓀣⠆⢁⡐⠰𓁝⠆⢁⡈⡄𓁜𓀢 𓁨 Ξ ⠆⢁⡈⡐
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡈⡂ ⎚
@@ -3949,7 +3949,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡁⢠ SYSTEMWABE
  AUSGABE ⠆⢁⡈⠤ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡈⠢⮡⠆⢁⡈⠤⮠𖭱 ⭾ Ξ ⠆⢁⡈⠨
+ AXIOM ¡ 𓀣⠆⢁⡈⠢𓁝⠆⢁⡈⠤𓁜𓀢 𓁨 Ξ ⠆⢁⡈⠨
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡈⠡ ⎚
@@ -4212,7 +4212,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡂⠃ SYSTEMWABE
  AUSGABE ⠆⢁⡄⠌ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡈⠅⮡⠆⢁⡄⠌⮠𖭱 ⭾ Ξ ⠆⢁⡄⠑
+ AXIOM ¡ 𓀣⠆⢁⡈⠅𓁝⠆⢁⡄⠌𓁜𓀢 𓁨 Ξ ⠆⢁⡄⠑
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡈⠉ ⎚
@@ -4474,7 +4474,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡄⠃ SYSTEMWABE
  AUSGABE ⠆⢁⡂⢐ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡂⢄⮡⠆⢁⡂⢐⮠𖭱 ⭾ Ξ ⠆⢁⡂⢠
+ AXIOM ¡ 𓀣⠆⢁⡂⢄𓁝⠆⢁⡂⢐𓁜𓀢 𓁨 Ξ ⠆⢁⡂⢠
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡂⢈ ⎚
@@ -4737,7 +4737,7 @@ KINDERWABEN-KATEGORIE ⠆⢁⡂⡈ SYSTEMWABE
  AUSGABE ⠆⢁⡁⡠ ^
 
  # AXIOM | PLATZIERUNGS-LOGIK  
- AXIOM ¡ 𖭰⠆⢁⡂⡁⮡⠆⢁⡁⡠⮠𖭱 ⭾ Ξ ⠆⢁⡁⢂
+ AXIOM ¡ 𓀣⠆⢁⡂⡁𓁝⠆⢁⡁⡠𓁜𓀢 𓁨 Ξ ⠆⢁⡁⢂
 
  # AXIOM | EINGABEBEHALTEN LÖSCHEN
  AXIOM ¡ ⠆⢁⡂⡄ ⎚
