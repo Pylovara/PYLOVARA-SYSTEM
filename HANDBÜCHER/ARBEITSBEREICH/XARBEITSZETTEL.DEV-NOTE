@@ -345,6 +345,87 @@
  bedenk pause ... 
 
 
+ gut ich hab die lösung ... 
+
+
+ aber dennoch kurz ... 
+
+ die axiomprogrammierung ist so oder so 
+ noch nicht im kernel integriert ... sie steht 
+ zur zeit nur auf dem tws lexikon ... 
+
+ die operatoren selbst sind noch nicht gefüttert .. 
+ aber schon lange klar das sie gehen würden .. 
+
+ was ich muss ist die seite heraus arbeiten 
+ und das passiert im laufe des prozesses und wird 
+ dann ab der nächsten ausgabe glatt gezogen , weil ich dann 
+ weis was davon doppelt existiert , was davon welchen namen bekommt 
+ und die seite muss dann schließlich auch im kernel vollwertig 
+ als eigene komponente vorliegen ... 
+
+ das es nur sekundär existiert ist eigenschutzt ... 
+ 
+
+ also ... ich hab grundsätzlich noch keine 
+ mcs symbole mit logik gefüttert .. 
+
+ lediglich die einsatzgebiete geklärt .. 
+ die logik kommt später nativ in mcs 
+ in die mcs-bibliothek selbst ... das ist nicht das ding .. 
+
+ der tws muss nur wissen wie und wo was wann gezündet wird .. 
+ das ist das ganze geheimnis .. 
+
+ alles andere wäre dann isa bezogene tabellen hochzimmern 
+ um den kasten baremetal style , lauffähig zu bekommen .. 
+
+ er wird dann standart mässig im blackscreen installiert 
+ und von dort aus dann gesteuert mit mcs code selbst .. 
+
+ sobald der erste editor existiert , kann man in ansteuern .. 
+ und das eingabe feld selbst wie in der shell 
+ die das mcd als kommando line nutzt ... 
+
+ wird nicht anders aussehen wie bei allen anderen ... 
+
+ nur das der kernel eben nur eine sprache spricht 
+ und diese alles emulieren kann , was emuliert werden kann .. 
+
+ dinge die die cpu alleine in beanspruchung nehmen , sind 
+ da außen vor .. 
+
+ müsste dann intern als transaktionsrahmen als umsetzung 
+ geschrieben werden .. 
+
+ das ist dann der markt ... 
+
+ das heißt für mich ... 
+
+ nicht verbinden ... wenn ich unterhalb der startwaben 
+ die mcs symbole verbinde ... 
+
+ kann ich später nicht die einheiten grundsätzlich 
+ über die startwabe dann füttern mit der logik dessen was 
+ es tun soll .. 
+
+ wäre dann ein fehler ... 
+
+ also .... frei halten ... 
+
+ gut ... 
+
+
+ den ich kann auch nicht den operator mit dem symbol 
+ verbinden , das symbol gleich vom speicher 
+ aus als operator für den tws nutzen und dann 
+ den angesteuerten speicher auch noch überschreiben 
+ wollen ... das ist falsch ... 
+
+ also mach ich es jetzt richtig in der sektion .. 
+ 
+
+
 
 
 
