@@ -176,6 +176,8 @@
 
 ### kurze rücklage für rückwirkende änderungen im kernel verbaute bereiche 
 
+ TWS LEXIKON GEÄNDERT | BOXIS GEÄNDERT | PROTEIN GEÄNDERT |
+
 ### PLATZIERUNGS-LOGIK 
  𖭰  = PLAZIERUNGS BEREICH BLOCK ANFANG
  𖭱  = PLAZIERUNGS BEREICH BLOCK ENDE
@@ -186,11 +188,15 @@
  ⭾  = HALTE B UND GEBE A WEITER ALS ANSCHLUSS FÜR A 
 (NOCH IN DER VERSION AUSTAUSCHEN BEI ZEIT MIT AGYPTISCHEN ZEICHEN )
 
+ SUCH RESTE ! 
+
 ########## OPTISCHE RÜCKLAGE ↓↓↓ 
 
  —|{BXMK:BXHT-ALU}|—
  @|{BXMK:BXHT-ALU}|@
  @|{BXMK:BXHT-ALU}|—
+
+ ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ GRUNDLOGIK 
 
  #→→→→→→→→→→
  ↓ —|    |@
