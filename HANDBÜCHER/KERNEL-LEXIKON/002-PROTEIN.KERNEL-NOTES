@@ -708,9 +708,9 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  
  # AXIOM | AXIOMBAUM-VERKNÜPFUNG 
  AXIOM ¡ ⠆⡐⠌⢐ ⌬ 
---------------------------------------------------------------------------------
+
  # AXIOMBAUM | PLATZIERUNGS-LOGIK | MOL MAXIMUM 4
- # ALLE 18 BOXIS + PONTIFEX
+ # ALLE BOXIS + PONTIFEX
 
  # MAXIMUM 1 BOXIS
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -809,8 +809,32 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  PRÄFIX PR #
  PRÄFIX PR #
  PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
+ PRÄFIX PR #
 
  # AXIOM | BSK-PF
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
@@ -821,14 +845,50 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  BSK-PF BSFX #
  BSK-PF BSFX #
  BSK-PF BSFX #
-
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+ BSK-PF BSFX #
+--------------------------------------------------------------------------------
  # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
 
  # EINHEIT | RAM 
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
+ EINHEIT RA #
  EINHEIT RA #
  EINHEIT RA #
  EINHEIT RA #
