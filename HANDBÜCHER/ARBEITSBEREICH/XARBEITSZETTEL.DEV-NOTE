@@ -54,6 +54,65 @@
  https://www.youtube.com/watch?v=wlDEC0Ln4vI&t=278s
 ###====================================|====================================###
 #==================# TAGES NARICHT SEKTION 
+
+
+
+
+
+
+
+
+—|": ᴹᶜˢ ˢʰᵉˡˡ :"|—
+<· —|$: /PYLOVARA-SYSTEM :$|—
+   <· —|Æ: vis lex
+bash: vis: Kommando nicht gefunden
+
+—|": ᴹᶜˢ ˢʰᵉˡˡ :"|—
+<· —|$: /PYLOVARA-SYSTEM :$|—
+   <· —|Æ: shell lex
+bash: shell: Kommando nicht gefunden
+
+ notiz : beide sucher noch bauen , nicht jetzt aber nicht vergessen .. 
+         sollten auch so heißen ... 
+
+         ich glaub linux hat da sein eigenes lexika --help etc oder so 
+
+########## OPTISCHE RÜCKLAGE ↓↓↓ 
+
+ —|{BXMK:BXHT-ALU}|—
+ @|{BXMK:BXHT-ALU}|@
+ @|{BXMK:BXHT-ALU}|—
+
+ ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ GRUNDLOGIK 
+
+ #→→→→→→→→→→
+ ↓ —|    |@
+ ↓ @|    |@
+ ↓ @|    |—
+
+ —| protein start 
+ |— protein ende 
+
+
+ @| molekulator 
+ |@ molekulator
+
+ ¢!
+ »—|    |@
+  @|    |@
+  @|    |—«««~:  :~«
+
+ ¢!
+
+ »—|    |@
+  @|    |@
+  @|    |—«««~:  :~«
+
+  <· »—|    |@
+      @|    |@
+      @|    |—«««~:  :~«
+
+ !¢
  #→→→→→→→→→→→→→→→→→→→→→→
  ¢!
  —|×: 01 ×× 10 == ? :×|—
@@ -123,113 +182,7 @@
  ↓ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  ↓ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|—
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-—|": ᴹᶜˢ ˢʰᵉˡˡ :"|—
-<· —|$: /PYLOVARA-SYSTEM :$|—
-   <· —|Æ: vis lex
-bash: vis: Kommando nicht gefunden
-
-—|": ᴹᶜˢ ˢʰᵉˡˡ :"|—
-<· —|$: /PYLOVARA-SYSTEM :$|—
-   <· —|Æ: shell lex
-bash: shell: Kommando nicht gefunden
-
- notiz : beide sucher noch bauen , nicht jetzt aber nicht vergessen .. 
-         sollten auch so heißen ... 
-
-         ich glaub linux hat da sein eigenes lexika --help etc oder so 
-
-### kurze rücklage für rückwirkende änderungen im kernel verbaute bereiche 
-
- TWS LEXIKON GEÄNDERT | BOXIS GEÄNDERT | PROTEIN GEÄNDERT |
-
-### PLATZIERUNGS-LOGIK 
- 𖭰  = PLAZIERUNGS BEREICH BLOCK ANFANG
- 𖭱  = PLAZIERUNGS BEREICH BLOCK ENDE
- 𖣇  = SCHREIBPUNKT
- ⮡  = LEERZEICHEN A | SUCHE ANSCHLUS B
- ꔀ  = VERSCHWINDENDES LEERZEICHEN | GÜLTIG NUR FÜR S-ID,
- ⮠  = LEERZEICHEN B | VERBINDEN ANSCHLUSS A 
- ⭾  = HALTE B UND GEBE A WEITER ALS ANSCHLUSS FÜR A 
-(NOCH IN DER VERSION AUSTAUSCHEN BEI ZEIT MIT AGYPTISCHEN ZEICHEN )
-
- SUCH RESTE ! 
-
-########## OPTISCHE RÜCKLAGE ↓↓↓ 
-
- —|{BXMK:BXHT-ALU}|—
- @|{BXMK:BXHT-ALU}|@
- @|{BXMK:BXHT-ALU}|—
-
- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ GRUNDLOGIK 
-
- #→→→→→→→→→→
- ↓ —|    |@
- ↓ @|    |@
- ↓ @|    |—
-
- —| protein start 
- |— protein ende 
-
-
- @| molekulator 
- |@ molekulator
-
- ¢!
- »—|    |@
-  @|    |@
-  @|    |—«««~:  :~«
-
- ¢!
-
- »—|    |@
-  @|    |@
-  @|    |—«««~:  :~«
-
-  <· »—|    |@
-      @|    |@
-      @|    |—«««~:  :~«
-
- !¢
+### VERMERK MOL | BIT 
 
  ¢!
  »—|": HELLO COFFE:"|—«««~: DRUCK MONITOR :~«
@@ -265,7 +218,6 @@ als einzelne char-Buchstaben.
   „ private vorarbeit für sich selbst , darf mit fremden sprachen stattfinden 
    um einen test kernel für mcs zu bauen , der aber local gehalten werden muss 
    und nirgends hochgeladen werden darf  “
-
 
 ###====================================|====================================###
 ###====================================|====================================###
