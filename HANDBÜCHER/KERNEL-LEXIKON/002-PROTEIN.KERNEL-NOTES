@@ -726,7 +726,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠌⠰
 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -805,9 +805,9 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 --------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
- PRÄFIX ⠆⡐⠌⣀ MPROTEIN1
- PRÄFIX ⠆⡐⠑⠌ MPROTEIN2
- PRÄFIX PR #
+ PRÄFIX ⠆⡐⠌⣀ MPROTEIN11
+ PRÄFIX ⠆⡐⠑⠌ MPROTEIN12
+ PRÄFIX ⠆⡐⠌⠤ MPROTEIN13
  PRÄFIX PR #
  PRÄFIX PR #
  PRÄFIX PR #
@@ -825,7 +825,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # AXIOM | BSK-PF
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⣀ Ξ ⠆⡐⠑⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠑⠌ Ξ ⠆⡐⠑⠒
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠤ Ξ ⠆⡐⠌⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
@@ -841,9 +841,9 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
- BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN1
- BSK-PF ⠆⡐⠑⠒ PIMP-MPROTEIN2
- BSK-PF BSFX #
+ BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN11
+ BSK-PF ⠆⡐⠑⠒ PIMP-MPROTEIN12
+ BSK-PF ⠆⡐⠌⠨ PIMP-MPROTEIN13
  BSK-PF BSFX #
  BSK-PF BSFX #
  BSK-PF BSFX #
@@ -861,7 +861,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # AXIOM | RAM KENNUNG ERNEUERN  
  AXIOM ¡ ⠆⡐⠌⢠ ⥓ ⠆⡐⠑⠃ ⍠ ⠆⡐⠑⠅
  AXIOM ¡ ⠆⡐⠑⠊ ⥓ ⠆⡐⠑⠒ ⍠ ⠆⡐⠑⠔
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ⠆⡐⠌⠰ ⥓ ⠆⡐⠌⠨ ⍠ ⠆⡐⠌⠡
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
@@ -885,25 +885,25 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # EINHEIT | RAM 
  EINHEITM ⠆⡐⠑⠅ —|{BXMK}|@
  EINHEITM ⠆⡐⠑⠅ @|{BXMK}|@
- EINHEITM ⠆⡐⠑⠅ @|{BXMK}|— PIMP-MPROTEIN1
+ EINHEITM ⠆⡐⠑⠅ @|{BXMK}|— PIMP-MPROTEIN11
 
- EINHEITM ⠆⡐⠑⠔ —|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠑⠔ @|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠑⠔ @|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠑⠔ @|{BXMK}{POMK}{BXMK}|—
+ EINHEITM ⠆⡐⠑⠔ —|{BXMK}|@
+ EINHEITM ⠆⡐⠑⠔ @|{BXMK}|@
+ EINHEITM ⠆⡐⠑⠔ @|{BXMK}|@
+ EINHEITM ⠆⡐⠑⠔ @|{BXMK}|— PIMP-MPROTEIN12
 
+ EINHEITM ⠆⡐⠌⠡ —|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠡ @|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠡ @|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠡ @|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠡ @|{BXMK}|— PIMP-MPROTEIN13
 
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
- EINHEITM RA #
+ EINHEITM ⠆⡐⠌⠢ —|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
+ EINHEITM ⠆⡐⠌⠢ @|{BXMK}
+ EINHEITM ⠆⡐⠌⠢ #
+ EINHEITM ⠆⡐⠌⠢ #
 
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⠘⡂ ⦳ NEBIID

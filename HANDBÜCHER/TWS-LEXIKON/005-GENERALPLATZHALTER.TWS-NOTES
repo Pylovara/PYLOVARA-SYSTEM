@@ -77,10 +77,21 @@
  R       = RAM EINHEIT
  E       = ENDPUNKT
  M       = MOLEKÜL
+
+ # ANZAHL GILT IMMER NUR FÜR SICH, NICHT FOLGEND ZUSAMMEN
  1       = ANZAHL
  2       = ANZAHL
  3       = ANZAHL
  4       = ANZAHL
+ 5       = ANZAHL
+ 6       = ANZAHL
+ 7       = ANZAHL
+ 8       = ANZAHL
+ 9       = ANZAHL
+
+ # ANZAHL AB 10 
+
+
 
 ###=====================INDUSTRIE-STANDARD-DER-ZUKUNFT======================###
 ###================================ENDPUNKT=================================###
