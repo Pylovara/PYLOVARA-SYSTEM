@@ -182,7 +182,53 @@
 
  aber gut ... dann den rest noch ... bis hin zu meinem minimal liblink bzw blank 
 
+ ja ... ohne interne und externe ausgabe ... 
 
+ das bezieht sich ja nur auf die funktions abruf mechanismen innerhalb des kernel 
+ im code .... alles andere wäre mcd 
+
+ und der druck befehl muss so oder so noch designed werden und die präfix 
+ anker für shell z.b unterlegt mit der jeweiligen installierten shell selbst 
+ als mcs code unterlegt ... auch ohne aktionsdraht weil das ja nicht ausführbar ist 
+ und rein monitoring ... 
+
+ da es in der shell selbst ist , wird das schon klar sein denke ich mal .. 
+ und damit das ganze auch im fenster gut darstellbar ist , lieber so .. 
+
+ ich bin zwar tilling user , bei mir is der bildschirm das maßstab .. 
+
+ aber andere nutzen vielleicht kde ... oder andere derivate .. 
+
+ das ding ist voll und ganz am linux kernel orientiert , also anbieter unabhängig 
+
+ funktioniert mit allem was ein linux kernel hat und bash ... bei zsh selbst auch 
+
+ müsste rein theorätisch auch auf android laufen , wenn adb die bash/zsh/fish oder 
+ sonnstige shell nutzt ... 
+
+ kitty sowieso , weil König ! ich mag kitty :-) .... gpu und glyphen beschleunigung .. 
+ genau was so ein scheiß ding brauch ... gerade bei cli sachen .... sehr fine .. 
+
+ niewieder was anderes ... ahu .. 
+
+ passt auch ... soll ich den leuten noch die dna trigger da rein schreiben ? 
+
+ hmm .... hab mich lange darum nicht mehr gekümmert , nutze es aber selbst .. 
+
+ nee ... lass mal .... pylo muss auch repariert werden 
+
+ **/**/- command usw ... der war fehlerhaft .. 
+ hat die shell geschlossen bei nutzung ... leider ... 
+ wobei das system sogar besseer war als die standart nutzung ... 
+
+
+ sollte ich vielleicht bei lust und laune neu aufsetzen ... 
+
+ damit das wieder irgendwer klauen kann XD lach 
+
+ man kennt ja die schlingel ... 
+
+ aber ist auch bash , was willste machen .... nicht mein werk .. 
 
 
 
