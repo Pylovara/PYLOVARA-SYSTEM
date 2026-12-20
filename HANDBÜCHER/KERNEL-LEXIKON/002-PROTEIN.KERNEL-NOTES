@@ -707,7 +707,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ⠆⡐⠌⢐ AXIOMBAUM 
  
  # AXIOM | AXIOMBAUM-VERKNÜPFUNG 
- AXIOM ¡ ⠆⡐⠌⢐ ⌬ 
+ AXIOM ¡ ⠆⡐⠌⢐ ⌬ ⥛ 𓀨 ⠆⡐⠌⢐ 𓁉
 
  # AXIOMBAUM | PLATZIERUNGS-LOGIK | MOL MAXIMUM 4
  # ALLE BOXIS + PONTIFEX
@@ -715,7 +715,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # MAXIMUM 1 BOXIS
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠌⢠
 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -805,7 +805,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 --------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
- PRÄFIX PR #
+ PRÄFIX ⠆⡐⠌⣀ MPROTEIN1
  PRÄFIX PR #
  PRÄFIX PR #
  PRÄFIX PR #
@@ -823,7 +823,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  PRÄFIX PR #
 
  # AXIOM | BSK-PF
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⣀ Ξ ⠆⡐⠑⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
@@ -841,7 +841,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
- BSK-PF BSFX #
+ BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN1
  BSK-PF BSFX #
  BSK-PF BSFX #
  BSK-PF BSFX #
@@ -859,6 +859,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  BSK-PF BSFX #
 --------------------------------------------------------------------------------
  # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ⠆⡐⠌⢠ ⥓ ⠆⡐⠑⠃ ⍠ ⠆⡐⠑⠅
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
@@ -874,25 +875,33 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+--------------------------------------------------------------------------------
+ # EINHEITSBAUM | EINHEITSM-VERKNÜPFUNG
+ EINHEITM ⠆⡐⠑⠉ EINHEITM
+
+ # AXIOM | AXIOMBAUM-VERKNÜPFUNG 
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠅ 𓁉
 
  # EINHEIT | RAM 
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
- EINHEIT RA #
+ EINHEITM ⠆⡐⠑⠅ —|{BXMK}|@
+ EINHEITM ⠆⡐⠑⠅ @|{BXMK}|@
+ EINHEITM ⠆⡐⠑⠅ @|{BXMK}|—
+
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
+ EINHEITM RA #
 
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⠘⡂ ⦳ NEBIID
