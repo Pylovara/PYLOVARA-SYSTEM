@@ -675,13 +675,15 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEIT ⠆⡐⠒⣀ &: ^ :& BXCB-EINGABESIE
  EINHEIT ⠆⡐⠔⠃ Æ: ^ :Æ BXCB-TWSSIE
 
- # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG 
+ # AXIOM | SCHALTUNGSFREIGABE UND ZURODNUNG
+
+ # PONTIFEX
  AXIOM ¡ ⠆⡐⠔⠅ ⭄ ⠆⡐⠘⠅ Ξ ⠆⡐⠒⠡
  AXIOM ¡ ⠆⡐⠒⠤ ⭄ ⠆⡐⠘⠉ Ξ ⠆⡐⠒⠡
  AXIOM ¡ ⠆⡐⠒⠨ ⭄ ⠆⡐⠘⠊ Ξ ⠆⡐⠒⠡
  AXIOM ¡ ⠆⡐⠒⠰ ⭄ ⠆⡐⠔⠑ Ξ ⠆⡐⠒⠡
  AXIOM ¡ ⠆⡐⠒⡂ ⭄ ⠆⡐⠔⠒ Ξ ⠆⡐⠒⠡
-
+ # BOXIS
  AXIOM ¡ ⠆⡐⠒⡄ ⭄ ⠆⡐⠔⠘ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠒⡈ ⭄ ⠆⡐⠔⠡ Ξ ⠆⡐⠒⠢
  AXIOM ¡ ⠆⡐⠒⡠ ⭄ ⠆⡐⠔⠢ Ξ ⠆⡐⠒⠢
@@ -734,30 +736,30 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
  # MAXIMUM 2 BOXIS + 1 PONITIFEX 
- AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
  # MAXIMUM 2 BOXIS + 1 PONITIFEX 
- AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
  # MAXIMUM 2 BOXIS + 1 PONITIFEX 
- AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
  # MAXIMUM 2 BOXIS + 1 PONITIFEX 
- AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦0000𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
 
 
