@@ -135,9 +135,9 @@
 
 
 
- 𓀈 = KOPIE
+ 𓀈 = KOPIEREN
  𓀇 = EINFÜGEN
- 𓂿 𓀆 = LÖSCHEN
+ 𓄐 = LÖSCHEN
  𓀨 = EINLESEN
  𓁉 = BEHALTEN 
  𓊧  = ZEILENBRUCH
@@ -154,7 +154,7 @@
 
 
 
-𓀀𓀁𓀂𓀃𓀄𓀅𓀉𓀊𓀋𓀌𓀍𓀎𓀏𓀐
+𓀀𓀁𓀂𓀃𓀄𓀅𓀉𓀊𓀋𓀌𓀍𓀎𓀏𓀐𓀆
 𓀑𓀒𓀓𓀔𓀕𓀖𓀗𓀘𓀙𓀚𓀛𓀜𓀝𓀞𓀟𓀠𓀡𓀤𓀥
 𓀧𓀩𓀪𓀫𓀬
 𓀻𓀼𓀽𓀾𓀿𓁀𓁁𓁂𓁃𓁄𓁅𓁆𓁇𓁈𓁊𓁋
@@ -275,10 +275,9 @@
 
 𓁶𓁷𓁸𓁹𓁺𓁻𓁼𓁽𓁾𓁿𓂀𓂁𓂂𓂃𓂄𓂅𓂆
 𓂇𓂈𓂉𓂊𓂋𓂌𓂍𓂎𓂏𓂐𓂑𓂒𓂓𓂔𓂕𓂖𓂗𓂘𓂙
-𓂚𓂛𓂜𓂝𓂞𓂟𓂠𓂡𓂢𓂣𓂤𓂥
-𓂦𓂧𓂨𓂩𓂪𓂫𓂬
-𓂷𓂸𓂺𓂼𓂾𓃀𓃁𓃂
-𓃃𓃄𓃅𓃆𓃇𓃈
+𓂚𓂛𓂧𓂨𓂩𓂪𓂫𓂬
+𓂸𓂺𓂼𓂾𓃀𓃁𓃂
+𓃃𓃄𓃅𓃆𓃇𓃈𓂿 
 
 𓃒𓃓𓃔𓃕𓃖𓃗𓃘𓃙𓃚𓃛𓃜𓃝𓃞
 𓃟𓃠𓃡𓃢𓃣𓃤𓃥𓃦𓃧𓃨𓃩𓃪𓃫𓃬𓃭
@@ -286,8 +285,8 @@
 𓃽𓃾𓃿𓄀𓄁𓄂𓄃𓄄𓄅𓄆𓄇
 
 𓄈𓄉𓄊𓄋𓄌𓄍𓄎𓄏
-𓄐𓄑𓄒𓄓𓄔𓄕𓄖𓄗𓄘𓄙𓄚𓄛𓄜𓄝𓄞𓄟𓄠𓄡𓄢
-𓄤𓄥𓄦𓄧𓄨𓄩𓄪𓄫𓄬𓄭𓄮𓄯𓄰𓄱𓄸𓄹𓄺𓄻𓄼𓄽𓄾
+𓄑𓄒𓄓𓄔𓄕𓄖𓄗𓄘𓄙𓄚𓄛𓄜𓄝𓄞𓄟𓄠𓄡𓄢
+𓄤𓄥𓄦𓄧𓄨𓄩𓄪𓄫𓄬𓄭𓄮𓄯𓄰𓄱𓄹𓄺𓄻𓄼𓄽𓄾
 
 𓄿
 𓅂𓅃𓅆𓅇𓅈𓅉𓅊𓅋𓅌𓅍𓅏𓅐
@@ -301,14 +300,20 @@
  
 𓅵𓅕 = FÜTTERN
 
-𓉦𓅴𓅖𓇘𓊣𓐤 𓎛𓎜 = erlaubt|eigentum|mit der hand|tragen|schutz 
+𓉦𓅴𓅖𓇘𓊣𓐤 𓎛𓎜 𓂜𓂝𓂞𓂟𓂠𓂡𓂢𓂣𓂤𓂥𓂦 = erlaubt|eigentum|mit der hand|tragen|schutz 
+
+
+
 
 𓆱𓆲𓆮 = natur | frei | wild
 𓆯𓊥𓍚 = langsam | geduld | frei 
 
-𓋴𓋵𓋶𓂹𓌯𓌭 = nicht erlaubt | schutz | lassen
+𓋴𓋵𓋶𓂹𓌯𓌭𓄸 = nicht erlaubt | schutz | lassen
 
 𓌳(generell)𓌴(schnell)𓌵(nach auge)𓌶(wenig)𓌷(hälfte)𓅶(vogel) = abbau | ernte | erlaubt
+
+𓂷 = FINGER SPITZE | MIT GEFÜHL | WENIG 
+
 
 
 𓅷𓅸𓅹𓅺𓅻𓅼𓅽𓅾𓅿𓆀𓆁𓆂𓆃
