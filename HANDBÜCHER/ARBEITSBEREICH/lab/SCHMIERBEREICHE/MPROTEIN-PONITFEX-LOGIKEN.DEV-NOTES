@@ -111,6 +111,21 @@
         @|×: ? = ZAHL :×|@
         @|×: ZAHL = ¤ :×|—
         <·¤ »—|": ^ :"|—«««~: DRUCK :~«
+ ¢!
+ »—|¥: + :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+  <· —|×: - :×|&|×: | :×|—
+     <·¤ —| + |—
+         <· —|×: + = != = ?:×|&|×: + = =! = ? :×|@
+            @|×: ? = ZAHL :×|@
+            @|×: ZAHL = ¤ :×|—
+            <·¤ »—|": ^ :"|—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+ !¢
+ »—|×: 01 + 01 :×|—«
+  <· »—|¥: + :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+      <·¤¤ »—|": 02 :"|—«««~: DRUCK :~«
+
+
+
 
 
 
