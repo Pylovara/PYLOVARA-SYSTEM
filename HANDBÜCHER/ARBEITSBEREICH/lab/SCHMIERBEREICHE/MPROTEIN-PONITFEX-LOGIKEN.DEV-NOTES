@@ -198,7 +198,7 @@
  |&| POST-UNDS
  |?| POST-ODERS
  |!| POST-TRENNS
- |=| POST-GLEICHS
+ |=| POST-GLEICHS !- bezug auf boxis inhalt , kein istgleich als lösung 
  |;| POST-BINDS
 
  LZ = LINKEZAHL
