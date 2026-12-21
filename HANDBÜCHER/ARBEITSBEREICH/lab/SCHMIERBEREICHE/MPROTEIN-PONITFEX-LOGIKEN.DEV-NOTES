@@ -1,7 +1,156 @@
 ### MPROTEIN MÖGLICHKEITEN DURCHGEHEN .. 
 
-
  1 - GERADE 
  2 - UNGERADE 
  3 - MEHRFACH LÖSUNGEN 
  4 - MEHRFACH RECHENWEGE 
+
+ GRUNDSATZ = ORIENTIERE DICH GLEICH AN DER PMMA LOGIK 
+ UND LASSE SO GUT WIE MÖGLICH GLEITKOMMA RAUS .. 
+
+ NUTZE NUR GLEITKOMMA WENN DADURCH EINE IDEE ENTSTEHEN KÖNNTE 
+
+################################################################################
+
+### RÜCKLAGE
+
+ —|{BXMK:BXHT-ALU}|—
+ @|{BXMK:BXHT-ALU}|@
+ @|{BXMK:BXHT-ALU}|—
+
+ ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ GRUNDLOGIK 
+
+ #→→→→→→→→→→
+ ↓ —|    |@
+ ↓ @|    |@
+ ↓ @|    |—
+
+ —| protein start 
+ |— protein ende 
+
+
+ @| molekulator 
+ |@ molekulator
+
+ ¢!
+ »—|    |@
+  @|    |@
+  @|    |—«««~:  :~«
+
+ ¢!
+ »—|    |@
+  @|    |@
+  @|    |—«««~:  :~«
+
+  <· »—|    |@
+      @|    |@
+      @|    |—«««~:  :~«
+
+ !¢
+ #→→→→→→→→→→→→→→→→→→→→→→
+ ¢!
+ —|×: 01 ×× 10 == ? :×|—
+ @|×: ? -- 9 == ¤   :×|—
+ <·¤ —|×: 01 :×|—
+     ÷ Ø(01): 01 :Ø
+ !¢
+
+ #→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
+ ¢!
+ —|×: 01 ×× 10 == ? :×|?|×: 05 ++ 05 == ?:×|—
+ @|×: ? -- 9 == ¤   :×|!|": ERGEBNIS IST EINS  :"|—
+ <·¤ —|×: 01 :×|!|": ERGEBNIS IST EINS  :"|—
+     ÷ Ø(02): 01 ERGEBNIS IST EINS :Ø
+ !¢
+
+ #→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
+ ¢!
+ —|×: 01 ×× 10 == ? :×|?|×: 05 ++ 05 == ?:×|?|×: 10 >> 01 =! ? :×|—
+ @|×: ? -- 9 == ¤   :×|!|": ERGEBNIS IST EINS  :"|—
+ <·¤ —|×: 01 :×|!|": ERGEBNIS IST EINS  :"|—
+     ÷ Ø(02): 01 ERGEBNIS IST EINS :Ø
+ !¢
+
+
+ VERMERK ALU : =! !=
+                ↑ ↑
+                1 2
+
+ ×: 10 >> 01 =! ? :×
+              ↑
+              1
+
+ ×: 10 >> 01 != ? :×
+             ↑
+             2
+
+ ×: 10 >> 01 =! ? :×
+           ↑
+           1
+
+ ×: 10 >> 01 != ? :×
+     ↑
+     2
+
+ #→→→→→→→→→→→
+ ↓ —|{BXMK}|@
+ ↓ @|{BXMK}|@
+ ↓ @|{BXMK}|—
+
+ #→→→→→→→→→→→→→→→→→→→→→→→
+ ↓ —|{BXMK}{POMK}{BXMK}|@
+ ↓ @|{BXMK}{POMK}{BXMK}|@
+ ↓ @|{BXMK}{POMK}{BXMK}|—
+
+ #→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
+ ↓ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
+ ↓ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
+ ↓ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|—
+
+ #→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→→
+ ↓ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
+ ↓ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
+ ↓ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— 
+
+################################################################################
+
+### SCHMIERBEREICH 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
