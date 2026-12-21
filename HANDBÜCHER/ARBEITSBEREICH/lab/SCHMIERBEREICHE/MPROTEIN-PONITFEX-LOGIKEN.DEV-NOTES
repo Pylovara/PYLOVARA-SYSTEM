@@ -168,12 +168,14 @@
  »—|¥: KOORDINIERTE-PLUS-RECHNUNG :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG:~«
   <· »—|×: - - = ¤ :×|—«««Æ: BI053 (PMMA 1D) :Æ«
       <·¤ »—|×: + :×|—«
-           Ø(56): + :Ø
+           ÷ Ø(56): + :Ø
 
            <· »—|¥: RZ :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
            <· »—|¥: LZ :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
-               <· —|×: !* + *! = !* = LZ + RZ :×|—
 
+                  ± Ø: + :(56)Ø     
+               <· —|×: !* (56) *! = ¤ :×|—
+                  <·¤ —|×: LZ + RZ :×|—
 
 
 
