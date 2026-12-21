@@ -893,22 +893,27 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # AXIOM | AXIOMBAUM-VERKNÜPFUNG 
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠅ 𓁉
- # GLEICH DANN 
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠔ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠡ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠢ 𓁉
+
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⢈ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠅ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠒ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⠰ 𓁉
+
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⡈ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⢂ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⠅ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⠘ 𓁉
+
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⠰ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⡈ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⢄ 𓁉
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⠃ 𓁉
+--------------------------------------
+↓↓↓ für die ungerade dann 
+--------------------------------------
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
@@ -1011,12 +1016,18 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN44
 
+--------------------------------------------------------------------------------
 
+ # UNGERADE VARIANTEN 
 
+ EINHEITM ####
+ EINHEITM ####
+ EINHEITM ####
+ EINHEITM ####
+ EINHEITM ####
+ EINHEITM ####
 
-
-
-
+--------------------------------------------------------------------------------
 
  # AXIOM | STOP UND WEITER 
  AXIOM ¡ ⠆⡐⠘⡂ ⦳ NEBIID
