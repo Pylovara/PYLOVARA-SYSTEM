@@ -154,7 +154,7 @@
  |;| POST-BINDS
 
   —|¥: KOORDINIERTE-PLUS-RECHNUNG :¥|;|~: BAUMODUS FUNKTION SPEICHER EINGANG :~|@
-  @|×: - :×|&|×: - :×|=|×: + :×|=|Æ: BI053 (PMMA 1D) :Æ|@
+  @|×: - :×|&|×: - :×|=|×: + :×|;|Æ: BI053 (PMMA 1D) :Æ|@
   @|×: !* + *! :×|=|×: !* = LZAHL :×|&|×: *! = RZAHL :×|@
   @|×: RZAHL = + LZAHL = ? :×|?| RZAHL + LZAHL = !* + *! |@
   @|×: = = = :×|=|×: ? :×|—
