@@ -784,7 +784,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # MAXIMUM 4 BOXIS + 3 PONTIFEX
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠊⠡
 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -820,7 +820,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  PRÄFIX ⠆⡐⠊⠉ MPROTEIN33
  PRÄFIX ⠆⡐⠊⠔ MPROTEIN34
 
- PRÄFIX PR #
+ PRÄFIX ⠆⡐⠉⠤ MPROTEIN41
  PRÄFIX PR #
  PRÄFIX PR #
  PRÄFIX PR #
@@ -841,7 +841,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠉ Ξ ⠆⡐⠉⣀
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠔ Ξ ⠆⡐⠊⠒
 
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⠤ Ξ ⠆⡐⠉⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
@@ -862,7 +862,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  BSK-PF ⠆⡐⠉⣀ PIMP-MPROTEIN33
  BSK-PF ⠆⡐⠊⠒ PIMP-MPROTEIN34
 
- BSK-PF BSFX #
+ BSK-PF ⠆⡐⠉⠨ PIMP-MPROTEIN41
  BSK-PF BSFX #
  BSK-PF BSFX #
  BSK-PF BSFX #
@@ -883,7 +883,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠉⢠ ⥓ ⠆⡐⠉⣀ ⍠ ⠆⡐⠊⠅
  AXIOM ¡ ⠆⡐⠊⠑ ⥓ ⠆⡐⠊⠒ ⍠ ⠆⡐⠊⠘
 
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ⠆⡐⠊⠡ ⥓ ⠆⡐⠉⠨ ⍠ ⠆⡐⠉⠰
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ZW ⥓ BSFX ⍠ RA
@@ -967,9 +967,9 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN34
 
-
-
-
+ EINHEITM ⠆⡐⠉⠰ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
+ EINHEITM ⠆⡐⠉⠰ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
+ EINHEITM ⠆⡐⠉⠰ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN41
 
 
 
