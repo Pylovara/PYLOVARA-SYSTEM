@@ -153,9 +153,12 @@
  |=| POST-GLEICHS
  |;| POST-BINDS
 
+ LZ = LINKEZAHL
+ RZ = RECHTEZAHL
+
   —|¥: KOORDINIERTE-PLUS-RECHNUNG :¥|;|~: BAUMODUS FUNKTION SPEICHER EINGANG :~|@
   @|×: - :×|&|×: - :×|=|×: + :×|;|Æ: BI053 (PMMA 1D) :Æ|@
-  @|×: !* + *! :×|=|×: !* = LZAHL :×|&|×: *! = RZAHL :×|@
+  @|×: !* + *! :×|=|×: !* = LZ :×|&|×: *! = RZ :×|@
   @|×: RZAHL = + LZAHL = ? :×|?| RZAHL + LZAHL = !* + *! |@
   @|×: = = = :×|=|×: ? :×|—
  
