@@ -155,7 +155,10 @@
 
   —|¥: KOORDINIERTE-PLUS-RECHNUNG :¥|;|~: BAUMODUS FUNKTION SPEICHER EINGANG :~|@
   @|×: !* + *! :×|=|×: !* = LZAHL :×|&|×: *! = RZAHL :×|@
-  @|×: RZAHL = = = ==! :×|&|×: LZAHL = = = !== :×|?| RZAHL + LZAHL = !=! |—
+  @|×: RZAHL = + LZAHL = ? :×|?| RZAHL + LZAHL = !* + *! |@
+  @|×: = = = :×|=|×: ? :×|—
+ 
+
 
 
    ×: + = != = ? :×|&|×: + = =! = ? :×
