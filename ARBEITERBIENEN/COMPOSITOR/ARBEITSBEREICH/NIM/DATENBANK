@@ -1,3 +1,84 @@
 ### NIM ALS VORLAGE DAFÜR 
 
- DOKUMENTATION : https://nim-lang.org/documentation.html
+ DOKUMENTATION : https://nim-lang.org/documentation.html 
+
+
+Nim installieren
+Nim bietet fertige Distributionen für alle drei großen Betriebssysteme 
+und es gibt mehrere Möglichkeiten, Nim zu installieren.
+
+Sie können der offiziellen Installationsprozedur folgen , 
+um die neueste stabile Version zu installieren, oder Sie 
+können ein Tool namens choosenim verwenden , mit dem Sie 
+einfach zwischen der stabilen Version und der neuesten 
+Entwicklungsversion wechseln können, wenn Sie an den 
+neuesten Funktionen und Fehlerbehebungen interessiert sind.
+
+Egal welchen Weg Sie wählen, folgen Sie einfach der 
+Installationsanleitung in den jeweiligen Links, dann 
+sollte Nim installiert sein. In einem späteren Kapitel 
+überprüfen wir, ob die Installation erfolgreich war.
+
+Wenn Sie Linux verwenden, ist die Wahrscheinlichkeit hoch, 
+dass Nim in Ihrer Distribution im Paketmanager enthalten ist. 
+Falls Sie es auf diesem Weg installieren, stellen Sie sicher, 
+dass es sich um die aktuellste Version handelt 
+(die neueste Version finden Sie auf der Website). 
+Andernfalls installieren Sie es mit einer der beiden 
+oben genannten Methoden.
+
+In diesem Tutorial verwenden wir die stabile Version. 
+Ursprünglich wurde dieses Tutorial für Nim 0.19 
+(veröffentlicht im September 2018) geschrieben und 
+sollte auch für alle neueren Versionen, einschließlich 
+Nim 1.x und Nim 2.x, funktionieren.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
