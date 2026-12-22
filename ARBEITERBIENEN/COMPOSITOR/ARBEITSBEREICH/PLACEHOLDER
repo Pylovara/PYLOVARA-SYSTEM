@@ -22,12 +22,12 @@
    - DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE
    - GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm
    # darüber sinnvoll 
+   - udev / eudev
+   - kernel build
+   - Seat-/Session-Verwaltung (alternativ seatd/libseat) ( logind erst prüfen | keine user daten | nur driver )
+   - 
    -
-   -
-   -
-   -
-   -
-   
+
 
 
  vorübergehender abgleich , ki output : 
