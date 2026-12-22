@@ -41,9 +41,12 @@ TOOLS=(
   tree
   wc
   xz
-  which    
+  which
   waybar
   rofi
+  nim
+  nimble
+  gcc
 )
 
 # Paketnamen (sofern abweichend)
@@ -85,6 +88,9 @@ declare -A PKG_OVERRIDE=(
   [which]="which"
   [waybar]="waybar"
   [rofi]="rofi"
+  [nim]="nim"
+  [nimble]="nim"
+  [gcc]="base-devel"
 )
 
 # Installiere Pakete falls nicht vorhanden
@@ -97,13 +103,16 @@ for tool in "${TOOLS[@]}"; do
   fi
 done
 
-# Pakete sammeln, die installiert werden müssen
+# Pakete sammeln, die installiert werden müssen (ohne Duplikate)
+declare -A SEEN_PKGS=()
 PKGS_TO_INSTALL=()
 for tool in "${TOOLS[@]}"; do
   if [[ ${INSTALLED[$tool]} -eq 0 ]]; then
-    # Sichere Abfrage mit Default-Fallback (verhindert 'nounset'-Fehler)
     pkg="${PKG_OVERRIDE[$tool]:-$tool}"
-    PKGS_TO_INSTALL+=("$pkg")
+    if [[ -z "${SEEN_PKGS[$pkg]:-}" ]]; then
+      SEEN_PKGS[$pkg]=1
+      PKGS_TO_INSTALL+=("$pkg")
+    fi
   fi
 done
 
@@ -126,6 +135,5 @@ for tool in "${TOOLS[@]}"; do
     echo "Warnung: Tool '$tool' nicht gefunden oder nicht ausführbar."
   fi
 done
-
 
 echo "Fertig. Alle Tools sind unter $Vara_Dir mit .vara Endung verfügbar."
