@@ -14,8 +14,8 @@
 
  - AUFLISTUNG ALLER BENÖTIGTEN LINUX PROGRAMME 
 
-   - TTY / VT | CONFIG_VT, CONFIG_TTY
-   -
+   - TTY / VT    | CONFIG_VT, CONFIG_TTY
+   - Input-Core  | CONFIG_INPUT, EVDEV, HID
    -
    -
    - 
@@ -57,7 +57,7 @@ Kernel-Subsystem     | Kconfig / Bereich (sinngemäß)       | Warum für ALLE z
 DRM / KMS            | CONFIG_DRM, FB_CORE                 | Modesetting, CRTC/Planes, /dev/dri/card*
 DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE | Buffer-Sharing zwischen GPU, Display & Compositor
 GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm| Fallback (simpledrm/efifb) + AMD/Intel/NV-Basis
-Input-Core           | CONFIG_INPUT, EVDEV, HID            | Tastatur, Maus, Touch, /dev/input/event*
+-> standart - > Input-Core           | CONFIG_INPUT, EVDEV, HID            | Tastatur, Maus, Touch, /dev/input/event*
 -> standart - > TTY / VT             | CONFIG_VT, CONFIG_TTY               | Notfall-Konsole & Session-Übergabe
 
 
