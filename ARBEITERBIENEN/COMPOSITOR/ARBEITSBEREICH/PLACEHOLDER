@@ -21,6 +21,14 @@
    # speziell 
    - DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE
    - GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm
+   # darüber sinnvoll 
+   -
+   -
+   -
+   -
+   -
+   
+
 
  vorübergehender abgleich , ki output : 
 
