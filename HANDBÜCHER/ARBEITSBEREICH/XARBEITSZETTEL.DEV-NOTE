@@ -130,7 +130,47 @@
  würde aber auch bedeuten das ich das noch dulden muss mit dem jungen . 
 
  ich tu mich schwer ein funktionierendes system einfach neu aufzusetzen ... 
- 
+
+
+ ich denke ich werde mit den prinzipien von ARCH einen Schnitt machen ! 
+
+
+ Arch JA .... aber keine Automations Übetragungen ! 
+
+ Wenn ich den Hyrpaldn gegen Sway z.b Tausche ... 
+
+
+ Dann nehme ich Sway als Packet auf ... 
+
+ Sway wird aktualisiert .... aber das Setup vom Desktop bleibt beständig . 
+
+ Keine Änderungen ..... nur wenn es Sein muss .... 
+ Keine Penetration .... Nicht mal wenn es sein muss ... 
+ Tastenkürzel werden einmalig richtig eingestellt 
+ und dann eingefroren .... 
+
+ User Configs werden schon bei Update selbst , Unberührt 
+ gelassen ! 
+
+ Die Kontrolle bzw Control.pv-conf 
+
+ Wird dann auf die source datei eingetragen und unberührt 
+ übernommen ... 
+
+ Kein Hyprland mehr .... Nur grafischer animations wahnsinn ... 
+
+ frisst so oder so nur leistung ... 
+
+ Ich hab so oder so alles grafische aus .... 
+
+ mir gings immer nur um die steuerung .... nicht mehr ... 
+
+ und mehr .... hat er auch nicht zu bieten und genau das 
+ macht er kaputt ... 
+
+
+
+
 
 
 
