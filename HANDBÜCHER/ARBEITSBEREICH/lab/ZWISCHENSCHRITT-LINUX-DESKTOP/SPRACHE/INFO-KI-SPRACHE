@@ -1,0 +1,44 @@
+
+welche computer sprache ist einfacher als lua und kann nativ laufen , ich brauch sie weil ich auf den linux kernel ein eigenen  compositor schreiben will , später wird er umformatiert . wissenzusatz : ich hasse gekritzel
+
+Wenn du für einen eigenen Linux-Compositor eine Sprache suchst, die nativ kompiliert (ohne VM oder Interpreter), eine saubere Syntax ohne „Gekritzel“ (wenig Sonderzeichen, keine kryptischen Makros/Pointer-Orgien) hat und ähnlich zugänglich wie Lua ist, würde ich dir Nim empfehlen.
+
+1. Meine Top-Empfehlung: Nim
+
+Nim verbindet die saubere, Python-ähnliche Lesbarkeit ohne geschweifte Klammern {} oder Semikolons ; mit der vollen Systemleistung von C.
+• Kein Gekritzel: Struktur entsteht durch Einrückung. Statt ->, *ptr, &var oder { ... } liest sich der Code fast wie Pseudocode.
+• Nativ & C-kompatibel: Nim kompiliert direkt nach C (und dann über GCC/Clang in eine native Linux-Binary). Du kannst Linux-C-Bibliotheken wie libwayland, wlroots, DRM/KMS oder libinput direkt und ohne Reibungsverluste einbinden.
+• Leicht umzuformatieren: Weil Nim im Hintergrund C-Code erzeugt und eine extrem klare Typisierung besitzt, lässt sich ein Prototyp später problemlos in reines C, Zig oder Rust übersetzen.
+Beispiel (wie sauber Nim aussieht):
+nim
+proc berechneFenster(breite, hoehe: int): int =
+  if breite > 0 and hoehe > 0:
+    return breite * hoehe
+  return 0
+Verwende Code mit Vorsicht.
+
+2. Die Alternative mit maximaler Kontrolle: Zig
+
+Falls dir Einrückung (wie bei Python/Nim) nicht zusagt, du aber trotzdem eine moderne, glasklare System-Sprache ohne versteckte Magie willst, ist Zig aktuell die spannendste Wahl für Linux-Systemprogrammierung.
+• Klare Struktur: Zig verzichtet komplett auf Makros, Präprozessor-Tricks und versteckte Kontrollflüsse. Alles steht explizit und lesbar da.
+• Perfekt für Compositors: Es gibt bereits aktive Wayland-Compositor-Projekte in Zig (z. B. River), weil Zig C-Header (#include <wayland-server.h>) nativ ohne Zusatztools importieren kann.
+• Etwas mehr Syntax als Nim: Es nutzt geschweifte Klammern {} und explizite Fehlerbehandlung (try), bleibt aber deutlich aufgeräumter als C++ oder Rust.
+
+Vergleich für dein Compositor-Projekt
+
+
+Kriterium	Nim	Zig	Lua (Referenz)
+Lesbarkeit („Kein Gekritzel“)
+	Extrem hoch (wie Python)	Hoch (sauberes C-Feeling)	Sehr hoch
+Läuft nativ (Linux-Binary)
+	Ja (kompiliert über C)	Ja (eigener Compiler)	Nein (braucht LuaJIT/VM)
+Anbindung an Wayland / DRM
+	Direkt über C-Wrapper	Direkt (@cImport)	Nur über C-Bindings
+Lernkurve
+	Sehr flach	Mittel	Sehr flach
+
+
+Mein Rat für den Start
+
+Starte mit Nim, wenn dir maximale Lesbarkeit ohne Klammern-Chaos am wichtigsten ist. Nutze dazu die bestehende Bibliothek nim-wlroots (oder direkte libwayland-Bindings), um nicht bei Null mit dem Wayland-Protokoll anfangen zu müssen.
+Möchtest du für deinen Compositor auf Wayland (z. B. mit wlroots) oder direkt auf DRM/KMS (Linux-Framebuffer/GPU-Ebene) aufsetzen? Wenn du mir das sagst, kann ich dir ein minimales „Hello Window“-Grundgerüst in Nim oder Zig zeigen.
