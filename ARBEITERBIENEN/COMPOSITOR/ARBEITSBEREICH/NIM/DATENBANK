@@ -35,7 +35,18 @@ Nim 1.x und Nim 2.x, funktionieren.
 
 
 
+ INSTALLER | SYSTEMWEIT 
 
+set -euo pipefail
+
+# System aktualisieren + C-Toolchain (gcc/clang/make) + Nim installieren
+sudo pacman -Syu --needed base-devel nim
+
+# Prüfung
+nim --version
+which nim nimble gcc
+
+ VERMERK : DANACH IN DEN VARA PACKETEN AUFNEHMEN . 
 
 
 
