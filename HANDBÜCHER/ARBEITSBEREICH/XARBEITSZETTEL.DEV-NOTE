@@ -808,7 +808,27 @@ fehlt nur noch
 
  warte ab .... dir schneide ich den hebel ab ! 
 
+war so klar : 
 
+-- Fensterbreite / -höhe anpassen (Split verschieben)
+hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.exec_cmd("hyprctl dispatch resizeactive -80 0"), { repeating = true })
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.exec_cmd("hyprctl dispatch resizeactive 80 0"),  { repeating = true })
+hl.bind(mainMod .. " + SHIFT + up",    hl.dsp.exec_cmd("hyprctl dispatch resizeactive 0 -80"), { repeating = true })
+hl.bind(mainMod .. " + SHIFT + down",  hl.dsp.exec_cmd("hyprctl dispatch resizeactive 0 80"),  { repeating = true })
+
+entweder hat er das entfernt oder die funktion ist jetzt nicht mehr vorhanden ... 
+
+so ein arschloch ..... 
+
+erst darauf geil machen ... dann löschen ... 
+
+ vermerk : 
+
+ sei niemals ein arschloch .... 
+ wenn du configs änderts dann verdammte scheiße 
+ sorge dafür das die user einstellungen nicht überschrieben werden . 
+
+ 
 
 
 
