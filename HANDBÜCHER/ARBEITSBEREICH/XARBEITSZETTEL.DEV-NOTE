@@ -250,9 +250,131 @@
   so ... jetzt aber ... kaffe , wach werden ... los gehts ... 
 
 
+ hmm ... gut kaffe kocht ... erstmal wach werden ... 
+
+ aber was die shell angeht , gerade wegen bash ... 
 
 
+ was mich extrem am linux kernel ankotz ist die tatsache das die 
+ command programme alle samt compiliert vorliegen aber nicht offen ... 
 
+ ich kann ls oder tree oder sonnstige mini programme nicht verstehen wie sie 
+ aufgebaut sind ... wenn die dateien nicht vorliegen ... 
+
+ ich kann sie zwar unter bash bauen weil ich den sinn dahinter verstanden habe. 
+
+ aber ich kann sie eben nicht wirklich verbessern .... 
+
+ geschweigeden mit gutem gewissen tragen .... 
+
+ deswegen sind sie in den arbeiterbienen aus zwei gründen : 
+
+ drittanbieter sprache 
+ unverständliches packet 
+
+ open source sieht anders aus .... wenn man einen kernel schreibt und für 
+ den kernel die programme mit aufnimmt , ist es zwingend notwendig sie 
+ auch intern mit zu führen ... 
+
+ ich denke ausgelagert exietieren sie garantiert irgendwo ... 
+
+ aber irgendwo ist nicht offen ... 
+
+ was das thema angeht werde ich darauf achten , das mcs keine compilierte 
+ kryptografische scheiße ist ... 
+
+ sie müssen mit dem original code laufen ... veränderbar ... 
+
+ nur wenn es im sicherheits systeme geht : 
+
+ - banken 
+ - websites logik 
+ - anbieter zusätze 
+ - admin sicherheit 
+ - netzwerk sicherheit 
+
+ und zwar da wo sie sein müssen , von außerhalb zu intern ! 
+
+ da wird es den p-generator geben ! 
+
+ alles andere ist unsinn ... 
+
+ ich will , das jeder vor seinem eigenen system sitzen kann und 
+ das terminal öffnet und das lexikon für das was er braucht öffnen kann . 
+
+ ich will ... das jeder in seinem system die datei öffnen kann und sehen kann 
+ was da läuft ... 
+
+ was aber auch sein wird ist , das keiner über ein netzwerk eine datei umändern 
+ kann ... 
+
+ remote selbst wird kein freifahrtschein ! 
+
+ pc steuerung für fremde , wird kein freifahrtschein ! 
+
+ netzwerk ping in das system für anbieter , wird kein freifahrtschein ! 
+
+ und genau dafür ist der p generator extrem wichtig ... 
+
+ und das ist der grund warum das ding nur auf meine localen laptop ohne 
+ wland und bluetooth existiert ... 
+
+ alleibne nur die netzwerk lötstellen kappen , was das für ein aufwand war .. 
+
+
+ ich werde jetzt  jetzt bis neujahr rein jeden tag bis zur müdigkeit 
+ weiter schreiben ... dabei die axiomprogrammierungslogik anpassen ... 
+
+ eine regel aufsetzen ob operatoren general mit einem operator 
+ verbunden werden oder ob dieser eine schritt generell nicht vorhanden ist . 
+
+ wie operatoren verbunden werden .... 
+
+ ich gehe davon aus das es darauf hinaus läuft : 
+
+ o o = operatoren getrent 
+ oo  = operatoren zusammen 
+
+ o für operator als beispiel ... 
+
+ und das den grundsatz hlate das kein operator mehr als maximum 
+ 2 logiken besitzen darf ... 
+
+ das ist das was john von neumann damals meinte ... als er sagte 
+
+ „ die zukunft werden operatoren sein “ 
+
+ das selbe hab ich mir auch gedacht ... 
+
+ den mathematik funktioniert nach dem selben prinzip und das ist das 
+ was sie alle auch im kopf logisch gelernt haben und aufgebaut ... 
+
+
+ aber ich gehe einen schritt weiter ... 
+
+
+ ich sage : 
+
+ operatoren haben eine logik .... maximum zwei ... 
+
+ operatoren logiken werden verbunden ... 
+ durch leerzeichen wegnahme ... 
+
+ ---------------
+
+ wenn ich der logik folge und sie ist nicht falsch ! 
+
+ dann werde ich in der entwicklung bestimmt auf den punkt kommen müssen 
+ das nur eine logik pro operator gelten darf ... 
+
+
+ damit es ein bausteinkasten ist ... 
+
+ und was bietet sich besser an als ägyptische zeichen ? 
+
+ jetzt mal im ernst ? 
+
+ wenn dann eigene zeichen ketten weil utf den falschen unterbau hat ... 
 
 
 
