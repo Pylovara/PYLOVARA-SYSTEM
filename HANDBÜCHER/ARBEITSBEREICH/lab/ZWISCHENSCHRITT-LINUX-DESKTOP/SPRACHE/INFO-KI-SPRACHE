@@ -17,12 +17,14 @@ proc berechneFenster(breite, hoehe: int): int =
   return 0
 Verwende Code mit Vorsicht.
 
-2. Die Alternative mit maximaler Kontrolle: Zig
+#2. Die Alternative mit maximaler Kontrolle: Zig <-- AUSGESCHLOSSEN 
 
-Falls dir Einrückung (wie bei Python/Nim) nicht zusagt, du aber trotzdem eine moderne, glasklare System-Sprache ohne versteckte Magie willst, ist Zig aktuell die spannendste Wahl für Linux-Systemprogrammierung.
-• Klare Struktur: Zig verzichtet komplett auf Makros, Präprozessor-Tricks und versteckte Kontrollflüsse. Alles steht explizit und lesbar da.
-• Perfekt für Compositors: Es gibt bereits aktive Wayland-Compositor-Projekte in Zig (z. B. River), weil Zig C-Header (#include <wayland-server.h>) nativ ohne Zusatztools importieren kann.
-• Etwas mehr Syntax als Nim: Es nutzt geschweifte Klammern {} und explizite Fehlerbehandlung (try), bleibt aber deutlich aufgeräumter als C++ oder Rust.
+#Falls dir Einrückung (wie bei Python/Nim) nicht zusagt, du aber trotzdem eine moderne, glasklare System-Sprache ohne versteckte Magie willst, ist Zig aktuell die spannendste Wahl für Linux-Systemprogrammierung.
+#• Klare Struktur: Zig verzichtet komplett auf Makros, Präprozessor-Tricks und versteckte Kontrollflüsse. Alles steht explizit und lesbar da.
+#• Perfekt für Compositors: Es gibt bereits aktive Wayland-Compositor-Projekte in Zig (z. B. River), weil Zig C-Header (#include <wayland-server.h>) nativ ohne Zusatztools importieren kann.
+#• Etwas mehr Syntax als Nim: Es nutzt geschweifte Klammern {} und explizite Fehlerbehandlung (try), bleibt aber deutlich aufgeräumter als C++ oder Rust.
+
+
 
 Vergleich für dein Compositor-Projekt
 
