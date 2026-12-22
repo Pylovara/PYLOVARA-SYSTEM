@@ -28,14 +28,15 @@ Kernel & Session      | linux-zen               | KMS/DRM-Treiber, VT/TTY-Grundl
                       | systemd / logind        | Seat-/Session-Verwaltung (alternativ seatd/libseat)
                       | udev / eudev            | Geräteerkennung (/dev/dri, /dev/input)
 
---------------------------------------------------------------------------------
-
- hier aufpassen , muss alle berücksichtigen .... prüfen 
-
-Grafik & Input-Basis  | mesa                    | EGL / GBM / GLES2 / Vulkan-Rendering
-                      | libdrm                  | Kernel Mode Setting & Buffer-Handling
-                      | libinput                | Tastatur, Maus, Touch, Gesten
-                      | libxkbcommon            | Keymaps & Layout-Übersetzung
+Bereich              | In Tabelle       | Real auf Arch nötig / ergänzen
+---------------------|------------------|-------------------------------------------------------
+Renderer / GL        | mesa             | mesa + GPU-spezifischer Vulkan-Treiber (z. B.
+                     |                  | vulkan-radeon bei AMD/ROCm)
+Vulkan-Loader        | (fehlt)          | vulkan-icd-loader (+ optional vulkan-tools)
+Modesetting / DMA    | libdrm           | libdrm + Kernel-KMS-Treiber (amdgpu) im linux-zen
+Input-Handling       | libinput         | libinput + udev-Regeln (/dev/input/event*)
+Keymaps              | libxkbcommon     | libxkbcommon + xkeyboard-config (sonst fehlen Layouts)
+Seat / Session       | (fehlt)          | systemd-logind (oder seatd), sonst kein DRM-Master
 --------------------------------------------------------------------------------
 Protokoll & Compositor| wayland / wayland-prot. | IPC-Protokoll & Basis-Schnittstellen
                       | wlroots (oder dwl)      | Compositor-Bausteine / schlanker Referenz-Start
@@ -49,7 +50,24 @@ Session-Start/Clients | foot / terminal         | Erster Notfall-Client zum Veri
 
 
 
+ nach getragene liste : reiner linux kernel : 
 
+Kernel-Subsystem     | Kconfig / Bereich (sinngemäß)       | Warum für ALLE zwingend
+---------------------|-------------------------------------|------------------------------------------------
+DRM / KMS            | CONFIG_DRM, FB_CORE                 | Modesetting, CRTC/Planes, /dev/dri/card*
+DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE | Buffer-Sharing zwischen GPU, Display & Compositor
+GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm| Fallback (simpledrm/efifb) + AMD/Intel/NV-Basis
+Input-Core           | CONFIG_INPUT, EVDEV, HID            | Tastatur, Maus, Touch, /dev/input/event*
+TTY / VT             | CONFIG_VT, CONFIG_TTY               | Notfall-Konsole & Session-Übergabe
+
+
+ vermerkt : 
+
+ compositor dann nim suche für ihre driver beim build setup ... 
+
+ notiz : 
+
+ suche offenen compositor und schaue wie die suche dort von statten geht . 
 
 
 
