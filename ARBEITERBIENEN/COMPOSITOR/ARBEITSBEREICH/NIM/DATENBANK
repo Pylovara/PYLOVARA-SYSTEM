@@ -53,11 +53,35 @@ which nim nimble gcc
 
  - syntax studieren ... 
 
+Installation zusätzlicher Werkzeuge
+Nim-Code lässt sich in jedem beliebigen Texteditor schreiben und 
+anschließend über das Terminal kompilieren und ausführen. 
+Für Syntaxhervorhebung und Codevervollständigung stehen Plugins 
+für gängige Code-Editoren zur Verfügung.
+
+Die meisten Nim-Nutzer bevorzugen den VS Code- Editor mit der
+                                      ↑↑↑↑↑↑↑
+Nim-Erweiterung 
+↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ 
 
 
+, die Syntaxhervorhebung und Codevervollständigung bietet, 
+und der Code Runner-Erweiterung für schnelles Kompilieren und Ausführen.
 
+Der Autor selbst verwendet den NeoVim -Editor mit diesem Plugin , 
+das zusätzliche Funktionen wie Syntaxhervorhebung und Codevervollständigung bietet.
 
+Wenn Sie andere Code-Editoren verwenden, finden Sie im Wiki Informationen 
+zur verfügbaren Editorunterstützung.
 
+ FAZIT = 
+
+ - VS CODE | KITTY 
+
+ problem : codium hab ich vom netz getrennt .. 
+           weil mir die ki einmischung auf den sack ging .. 
+
+ alternativ für die arbeit : andere ide ... 
 
 
 
