@@ -14,10 +14,12 @@
 
  - AUFLISTUNG ALLER BENÖTIGTEN LINUX PROGRAMME 
 
-   - TTY / VT    | CONFIG_VT, CONFIG_TTY
-   - Input-Core  | CONFIG_INPUT, EVDEV, HID
-   - DRM / KMS   | CONFIG_DRM, FB_CORE
-   -
+   # standart
+   - TTY / VT       | CONFIG_VT, CONFIG_TTY
+   - Input-Core     | CONFIG_INPUT, EVDEV, HID
+   - DRM / KMS      | CONFIG_DRM, FB_CORE
+   # speziell 
+   - DMA-BUF & Sync | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE
    - 
 
  vorübergehender abgleich , ki output : 
@@ -55,7 +57,7 @@ Session-Start/Clients | foot / terminal         | Erster Notfall-Client zum Veri
 Kernel-Subsystem     | Kconfig / Bereich (sinngemäß)       | Warum für ALLE zwingend
 ---------------------|-------------------------------------|------------------------------------------------
 -> standart - > DRM / KMS            | CONFIG_DRM, FB_CORE                 | Modesetting, CRTC/Planes, /dev/dri/card*
-DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE | Buffer-Sharing zwischen GPU, Display & Compositor
+-> speziell - > DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE | Buffer-Sharing zwischen GPU, Display & Compositor
 GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm| Fallback (simpledrm/efifb) + AMD/Intel/NV-Basis
 -> standart - > Input-Core           | CONFIG_INPUT, EVDEV, HID            | Tastatur, Maus, Touch, /dev/input/event*
 -> standart - > TTY / VT             | CONFIG_VT, CONFIG_TTY               | Notfall-Konsole & Session-Übergabe
