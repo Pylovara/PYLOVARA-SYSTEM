@@ -58,7 +58,7 @@ DRM / KMS            | CONFIG_DRM, FB_CORE                 | Modesetting, CRTC/P
 DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE | Buffer-Sharing zwischen GPU, Display & Compositor
 GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm| Fallback (simpledrm/efifb) + AMD/Intel/NV-Basis
 Input-Core           | CONFIG_INPUT, EVDEV, HID            | Tastatur, Maus, Touch, /dev/input/event*
-TTY / VT             | CONFIG_VT, CONFIG_TTY               | Notfall-Konsole & Session-Übergabe
+-> standart - > TTY / VT             | CONFIG_VT, CONFIG_TTY               | Notfall-Konsole & Session-Übergabe
 
 
  vermerkt : 
