@@ -322,6 +322,41 @@ LIZENZBEREICH : GNU-PROJEKT
  PROGRAMM : UTIL-LINUX / PROCPS-NG
  HINWEIS           : WEITERE QUELLDATEIEN UND COPYRIGHT-VERMERKE
  DER INSTALLIERTEN VERSION PRÜFEN
- 
+
+###====================================|====================================###
+
+ LIZENZBEREICH : DRITTANBIETER
+ ———————————————————————————
+ PROGRAMM : NIM
+ BEREICH : COMPILER / NIMBLE
+ URHEBER           : ANDREAS RUMPF
+ PROJEKT           : NIM-LANG / MIT-LIZENZ
+ HINWEIS           : UMFASST IN ARCH (extra/nim) AUCH NIMBLE;
+                     QUELL- UND COPYRIGHT-DATEIEN DER
+                     INSTALLIERTEN VERSION PRÜFEN
+
+###====================================|====================================###
+
+ LIZENZBEREICH : DRITTANBIETER
+ ———————————————————————————
+ PROGRAMM : NIMBLE
+ BEREICH : PAKETMANAGER
+ URHEBER           : DOMINIK PICHETA / NIM-LANG-TEAM
+ PROJEKT           : NIMBLE / MIT-LIZENZ
+ HINWEIS           : IN ARCH (extra/nim) MITGEBÜNDELT;
+                     AUTHORS / LICENSE IM QUELLSTAND PRÜFEN
+
+###====================================|====================================###
+
+ LIZENZBEREICH : GNU-PROJEKT
+ ———————————————————————————
+ PROGRAMM : GCC (BASE-DEVEL)
+ BEREICH : C-COMPILER / TOOLCHAIN
+ URHEBER           : RICHARD M. STALLMAN
+ WEITERENTWICKLUNG : GNU-PROJEKT / GCC-TEAM
+ HINWEIS           : base-devel IST EINE ARCH-PAKETGRUPPE;
+                     EINZELNE KOMPONENTEN (BINUTILS, MAKE,
+                     LIBC-STÜTZE) EIGENSTÄNDIG PRÜFEN
+
 ###===========================DRITT-ANBIETER-LIZENZ=========================###
 ###================================ENDPUNKT=================================###
