@@ -774,6 +774,46 @@
 
  danke du arschloch ! 
 
+ immerhin konnt ich die super tasten wieder herstellen : 
+
+---------------------
+---- KEYBINDINGS ----
+---------------------
+local mainMod = "SUPER"
+
+-- Fenster & Programme (klassische Belegung)
+hl.bind(mainMod .. " + Return",    hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + Q",         hl.dsp.window.close())
+hl.bind(mainMod .. " + E",         hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + D",         hl.dsp.exec_cmd(menu))
+hl.bind(mainMod .. " + H",         hl.dsp.exec_cmd(scriptsDir .. "/KeyHints.sh"))
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = "toggle" }))
+hl.bind(mainMod .. " + V",         hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + SPACE",     hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + P",         hl.dsp.window.pseudo())
+hl.bind(mainMod .. " + J",         hl.dsp.layout("togglesplit"))
+hl.bind(mainMod .. " + M",         hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
+
+-- Screenshot per Maus-Rahmen (speichern + Zwischenablage)
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd('bash -c \'mkdir -p "$HOME/Bilder/Screenshots"; f="$HOME/Bilder/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim -g "$(slurp)" "$f" && wl-copy < "$f"\''))
+
+fehlt nur noch 
+
+ super + shift und pfeil tasten für die 
+ fenster breite .... hab mich so daran gewöhnt ey .. 
+
+ in dem zustand momentan keine links rechts breite anpassungen .. 
+
+ so eine flachzange ... das macht der nur um uns zu stressen der pisser ... 
+
+ warte ab .... dir schneide ich den hebel ab ! 
+
+
+
+
+
+
+
 
 
 
