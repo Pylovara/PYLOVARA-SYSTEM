@@ -15,12 +15,12 @@
  - AUFLISTUNG ALLER BENÖTIGTEN LINUX PROGRAMME 
 
    # standart
-   - TTY / VT       | CONFIG_VT, CONFIG_TTY
-   - Input-Core     | CONFIG_INPUT, EVDEV, HID
-   - DRM / KMS      | CONFIG_DRM, FB_CORE
+   - TTY / VT             | CONFIG_VT, CONFIG_TTY
+   - Input-Core           | CONFIG_INPUT, EVDEV, HID
+   - DRM / KMS            | CONFIG_DRM, FB_CORE
    # speziell 
-   - DMA-BUF & Sync | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE
-   - 
+   - DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE
+   - GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm
 
  vorübergehender abgleich , ki output : 
 
@@ -58,7 +58,7 @@ Kernel-Subsystem     | Kconfig / Bereich (sinngemäß)       | Warum für ALLE z
 ---------------------|-------------------------------------|------------------------------------------------
 -> standart - > DRM / KMS            | CONFIG_DRM, FB_CORE                 | Modesetting, CRTC/Planes, /dev/dri/card*
 -> speziell - > DMA-BUF & Sync       | CONFIG_DMA_SHARED_BUFFER, SYNC_FILE | Buffer-Sharing zwischen GPU, Display & Compositor
-GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm| Fallback (simpledrm/efifb) + AMD/Intel/NV-Basis
+-> speziell - > GPU-Treiber (Breite) | amdgpu, i915, xe, nouveau, simpledrm| Fallback (simpledrm/efifb) + AMD/Intel/NV-Basis
 -> standart - > Input-Core           | CONFIG_INPUT, EVDEV, HID            | Tastatur, Maus, Touch, /dev/input/event*
 -> standart - > TTY / VT             | CONFIG_VT, CONFIG_TTY               | Notfall-Konsole & Session-Übergabe
 
