@@ -88,8 +88,6 @@ declare -A PKG_OVERRIDE=(
   [which]="which"
   [waybar]="waybar"
   [rofi]="rofi"
-  [nim]="nim"
-  [nimble]="nim"
   [gcc]="base-devel"
 )
 
