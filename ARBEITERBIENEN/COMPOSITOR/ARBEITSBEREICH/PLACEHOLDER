@@ -14,11 +14,44 @@
 
  - AUFLISTUNG ALLER BENÖTIGTEN LINUX PROGRAMME 
 
-   -
+   - 
    -
    -
    -
    - 
+
+ vorübergehender abgleich , ki output : 
+
+Schicht               | Programm / Paket        | Rolle im Compositor-Setup
+----------------------|-------------------------|--------------------------------------------------------
+Kernel & Session      | linux-zen               | KMS/DRM-Treiber, VT/TTY-Grundlage
+                      | systemd / logind        | Seat-/Session-Verwaltung (alternativ seatd/libseat)
+                      | udev / eudev            | Geräteerkennung (/dev/dri, /dev/input)
+
+--------------------------------------------------------------------------------
+
+ hier aufpassen , muss alle berücksichtigen .... prüfen 
+
+Grafik & Input-Basis  | mesa                    | EGL / GBM / GLES2 / Vulkan-Rendering
+                      | libdrm                  | Kernel Mode Setting & Buffer-Handling
+                      | libinput                | Tastatur, Maus, Touch, Gesten
+                      | libxkbcommon            | Keymaps & Layout-Übersetzung
+--------------------------------------------------------------------------------
+Protokoll & Compositor| wayland / wayland-prot. | IPC-Protokoll & Basis-Schnittstellen
+                      | wlroots (oder dwl)      | Compositor-Bausteine / schlanker Referenz-Start
+X11-Brücke (optional) | xwayland                | Legacy-X11-Clients im Wayland-Betrieb
+Build & Fremdcode     | base-devel (gcc/make)   | C-Toolchain, Linker, Header
+                      | pkg-config / meson/ninja| Build-System für Fremdcode-Compositor
+                      | nim / nimble            | Bereits in VARA vorhanden (für eigene Module/Tools)
+                      | opencode (Fremdcode)    | Agent/CLI für Fremdcode-Analyse, Patches & Tests
+Session-Start/Clients | foot / terminal         | Erster Notfall-Client zum Verifizieren
+                      | waybar / rofi / wmenu   | Bar & Launcher (falls nicht direkt im Compositor)
+
+
+
+
+
+
 
 
 
