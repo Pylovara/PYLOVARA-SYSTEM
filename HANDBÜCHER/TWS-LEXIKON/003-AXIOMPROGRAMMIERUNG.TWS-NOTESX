@@ -82,7 +82,7 @@
  𓀈 = KOPIEREN
  𓀇 = EINFÜGEN
  𓊦 = LÖSCHEN
- 𓀨 = EINLESEN
+ 𓀨 = LESEN
  𓁉 = SPEICHER 
  𓊧  = ZEILENBRUCH 
 
@@ -102,8 +102,8 @@
  𓊗𓊦   = CODE LÖSCHEN
  𓊗𓂫   = CODE HALTEN
  𓂁𓂫   = LINKS HALTEN
- 𓁉𓂫  =  
-
+ 𓁉𓂫  = SPEICHER BEHALTEN 
+ 𓊗𓀨   = CODE LESEN
 
  HMM ... 
 
