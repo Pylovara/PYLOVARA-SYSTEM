@@ -627,19 +627,19 @@ DANN BAUEN ICH EINE EINHEIT
  M = MINUS | NEGATIV
  P = PLUS  | PROSITIV
 
+ DIMENSION = FÜLLSTAND | ANZAHL
+
  MINUS    A     PLUS
  ---------|+++++++++ DIMENSION
  9876543210123456789
 
   DIMENSION = 9 
 
- 9 = ###
-     ###
-     ###     
+ ZAHL = FÜLLSTAND 
 
- DIMENSION = FÜLLSTAND | FÜLLSTAND GLEICH ZAHL 
-
-
+    9 = ###
+        ###
+        ###     
 
 --------------------------------------------------------------------------------
 
