@@ -623,7 +623,7 @@ DANN BAUEN ICH EINE EINHEIT
  nachdenken ... 
 --------------------------------------------------------------------------------
 
- A  = ACHSE 
+ A  = ACHSE | ACHSE 
  D  = DIMENSION | KÖRPER
  ND = NEGATIVE DIMENSION
  PD = POSITIVE DIMENSION
@@ -635,6 +635,11 @@ DANN BAUEN ICH EINE EINHEIT
  G  = GETEILT
 
  DIMENSION = FÜLLSTAND | ANZAHL
+
+ 0 = NICHT EXISTENZ ALS GANZES 
+ 0 = NUR EXISTENZ BEI NEIGUNG     
+ 0 = NUR NACHWEIS FÜR NICHTS 
+
 
                    MINUS    A     PLUS
  NEGATIV DIMENSION ---------|+++++++++ PROSITIV DIMENSION
