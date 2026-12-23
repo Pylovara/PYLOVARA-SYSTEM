@@ -83,11 +83,11 @@
  𓀇 = EINFÜGEN
  𓊦 = LÖSCHEN
  𓀨 = EINLESEN
- 𓁉 = BEHALTEN 
+ 𓁉 = SPEICHER 
  𓊧  = ZEILENBRUCH 
 
 
- #  MÖGLICHE VARIANTEN
+ #  MÖGLICHE VARIANTEN | TEST | DNACH WEG 
  𓂁𓂓    = LINKS TRENNEN
  𓂓𓂄    = RECHTS TRENNEN
  𓂁𓂗    = LINKS BINDEN
@@ -98,8 +98,12 @@
  𓂁𓂫   = LINKS HALTEN
  𓂫𓂄   = HALTEN RECHTS
  𓂖𓂫   = BINDUNG HALTEN 
- 𓐚𓊗   =  TASTEN CODE
+ 𓐚𓊗   = TASTEN CODE
  𓊗𓊦   = CODE LÖSCHEN
+ 𓊗𓂫   = CODE HALTEN
+ 𓂁𓂫   = LINKS HALTEN
+ 𓁉𓂫  =  
+
 
  HMM ... 
 
