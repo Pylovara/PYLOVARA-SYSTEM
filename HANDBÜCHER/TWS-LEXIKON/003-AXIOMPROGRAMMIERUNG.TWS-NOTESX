@@ -77,6 +77,7 @@
  𓂫  = HALTEN
  𓃆  = .........
  𓐚   = TASTE
+ 𓊗   = CODE 
  𓐆   = ZUWEISUNG
  
 
@@ -92,7 +93,7 @@
  𓂁𓂫   = LINKS HALTEN
  𓂫𓂄   = HALTEN RECHTS
  𓂖𓂫   = BINDUNG HALTEN 
-
+ 𓐚𓊗   =  TASTEN CODE
 
  HMM ... 
 
