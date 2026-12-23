@@ -239,6 +239,85 @@
  handicaps ... ist das alles nicht so dolle ... 
 
  
+ ich muss darauf achten das ich keine doppelten 
+ deutungen zulassen .... erst kurz die bestehenden durch gehen 
+
+ das konzept macht auf jedenfall sinn 
+ aber ich sehe doppelte operatoren , die 
+ ich im laufe der schreibarbeiten stehen gelassen habe ... 
+
+
+ die frage ist natürlich erstmal generell 
+ ob das bare metal durch geht ... 
+
+ die operatoren logiken müsste ich dann selbst bei 
+ der findung der zusammenhängen erstmal setzen ... 
+
+ und dazu brauch dann eindeutige benennungen .. 
+
+ der weg ist richtig .... aber aufpassen ... 
+
+ es muss smarter gehen als vorher ... 
+
+ wichtig ! 
+
+ in mcs wird programmiert , der tws muss 
+ die schaltung verstehen ... 
+ die abfolge .... 
+
+ der twas selbst rechnet nicht ... 
+
+ rechnen tut mcs in der alu .. 
+
+ ob protein oder m protein später ist 
+ egal ,.... aber ich muss die dinge auseinander halten ... 
+
+
+ von einem protein mit boxi inhalt ... 
+ muss es in die nächsten protein ebene gehen wo 
+ die daten liegen ... 
+
+  sonnst verzettel ich mich ... 
+
+  aber einiges ist richtig ... 
+
+  erstmal ausmistebn was doppelt vorliegt ... 
+
+  aber ich werde müde .... warum ? ... 
+
+  ich gehe nochmal kurz durch was gebraucht wird .. 
+
+  danach setze ich sie auf neue blatt darunter 
+
+  danach gehe ich durch aber erst nach dem schlafen 
+
+
+  nach dem durch gehen setze ich erst alles neu um .. 
+
+  wenn das dann steht kann ich bereinigen ... 
+
+  nach dem bereinigen dann alle möglichkeiten die 
+  benötigt werden gleich mit aufschreiben ... 
+
+  berücksichtigung der bestehenden waben ... 
+
+  da ist sehr viel richtig ... 
+
+  was gerade noch schwankt sind die neuen punkte 
+
+  und die regel ... aber aus dem  kopf heraus viel richtig ... 
+
+  ich werde das gefühl nicht los das ich nochmal die utf tabelle 
+  durch gehen sollte und die bitbreite prüfen sollte ,.... 
+
+  die 32 bit breite pro zeichen machen mir kopf schmerzen ,,, 
+
+  ich brauch symbole die das besser abbilden ... 
+
+  aber gleichbleibend sind ... 
+
+
+  
 
 
 
