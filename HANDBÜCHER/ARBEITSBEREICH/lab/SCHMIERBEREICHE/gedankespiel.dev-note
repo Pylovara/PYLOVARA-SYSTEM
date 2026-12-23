@@ -627,17 +627,18 @@ DANN BAUEN ICH EINE EINHEIT
  M = MINUS | NEGATIV
  P = PLUS  | PROSITIV
 
-          A
- ---------|--------- DIMENSION
-          0
- MINUS          PLUS
+ MINUS    A     PLUS
+ ---------|+++++++++ DIMENSION
+ 9876543210123456789
 
-
- DIMENSION = 9 
+  DIMENSION = 9 
 
  9 = ###
      ###
-     ###
+     ###     
+
+--------------------------------------------------------------------------------
+
 
 
 
