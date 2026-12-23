@@ -73,8 +73,11 @@
  𓂄   = RECHTS
  𓂓   = TRENNEN
  𓂗   = BINDEN
+ 𓂫  = HALTEN
+ 𓃆 = .........
+ 𓐚   = TASTE
  𓐆   = ZUWEISUNG
-
+ 
 
 
  #  MÖGLICHE VARIANTEN
@@ -84,6 +87,8 @@
  𓂗𓂄    = BINDE RECHTS
  𓂁𓂓𓂄   = LINKS TRENNEN RECHTS
  𓂁𓂗𓂄   = LINKS BINDEN RECHTS
+ 𓐚𓂫   = TASTE HALTEN 
+
 
  HMM ... 
 
