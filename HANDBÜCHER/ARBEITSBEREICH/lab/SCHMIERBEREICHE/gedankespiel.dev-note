@@ -945,3 +945,19 @@ DANN BAUEN ICH EINE EINHEIT
  ###
  ###
  ###  <-- der lutscher 
+
+ jetzt haben wir aber ein problem das gleitkomma in der maschine 
+ nur über umwege beheben kann .... 
+
+ das ist das thema der problematik , auch was die performance angeht 
+
+
+ also brauchen wir für 50% eine verschachtelung und diese muss 
+ grunsatzfähig überall vorhanden sein und zwar punkt genau ! 
+
+
+ ###
+ #!#
+ ### <--- verschachtelungsbeispiel ... 
+
+ 
