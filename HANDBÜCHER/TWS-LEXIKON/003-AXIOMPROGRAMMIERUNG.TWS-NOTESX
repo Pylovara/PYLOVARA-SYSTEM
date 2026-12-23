@@ -79,7 +79,12 @@
  𓐚   = TASTE
  𓊗   = CODE 
  𓐆   = ZUWEISUNG
- 
+ 𓀈 = KOPIEREN
+ 𓀇 = EINFÜGEN
+ 𓊦 = LÖSCHEN
+ 𓀨 = EINLESEN
+ 𓁉 = BEHALTEN 
+ 𓊧  = ZEILENBRUCH 
 
 
  #  MÖGLICHE VARIANTEN
@@ -94,6 +99,7 @@
  𓂫𓂄   = HALTEN RECHTS
  𓂖𓂫   = BINDUNG HALTEN 
  𓐚𓊗   =  TASTEN CODE
+ 𓊗𓊦   = CODE LÖSCHEN
 
  HMM ... 
 
