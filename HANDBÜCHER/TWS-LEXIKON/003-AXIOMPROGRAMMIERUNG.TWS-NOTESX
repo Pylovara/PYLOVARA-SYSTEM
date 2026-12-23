@@ -72,7 +72,8 @@
  𓂁   = LINKS
  𓂄   = RECHTS
  𓂓   = TRENNEN
- 𓂗   = BINDEN
+ 𓂗   = VERBINDEN
+ 𓂖   = BINDUNG
  𓂫  = HALTEN
  𓃆  = .........
  𓐚   = TASTE
@@ -88,6 +89,9 @@
  𓂁𓂓𓂄   = LINKS TRENNEN RECHTS
  𓂁𓂗𓂄   = LINKS BINDEN RECHTS
  𓐚𓂫   = TASTE HALTEN 
+ 𓂁𓂫   = LINKS HALTEN
+ 𓂫𓂄   = HALTEN RECHTS
+ 𓂖𓂫   = BINDUNG HALTEN 
 
 
  HMM ... 
