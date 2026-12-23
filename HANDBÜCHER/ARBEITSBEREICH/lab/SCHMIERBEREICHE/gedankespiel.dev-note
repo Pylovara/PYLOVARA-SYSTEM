@@ -623,10 +623,16 @@ DANN BAUEN ICH EINE EINHEIT
  nachdenken ... 
 --------------------------------------------------------------------------------
 
- A = ACHSE 
- D = DIMENSION | KÖRPER
- M = MINUS | NEGATIV
- P = PLUS  | PROSITIV
+ A  = ACHSE 
+ D  = DIMENSION | KÖRPER
+ ND = NEGATIVE DIMENSION
+ PD = POSITIVE DIMENSION
+
+ N  = MINUS | NEGATIV
+ P  = PLUS  | PROSITIV
+
+ L  = MAL 
+ G  = GETEILT
 
  DIMENSION = FÜLLSTAND | ANZAHL
 
@@ -640,7 +646,20 @@ DANN BAUEN ICH EINE EINHEIT
 
     9 = ###
         ###
-        ###     
+        ###    
+
+ - = -   =  EINE NEGATIVE DIMENSION
+ + = +   =  EINE PROSITIVE DIMENSION 
+ - - = × =  ZWEI NEGATIVE DIMENSIONEN 
+ + + = × =  ZWEI PROSITIVE DIMENSIONEN 
+ - + = ÷ =  EINE NEGATIVE DIMENSION | EINE PROSITIVE DIMENSION 
+
+ N = N
+ P = P 
+ NN = LNDD
+ PP = LPDD
+ NP = GNDPD
+
 --------------------------------------------------------------------------------
 
  WÜRDE BEDEUTEN DIE 9 IST KEINE VOR DER 10 
@@ -689,8 +708,12 @@ DANN BAUEN ICH EINE EINHEIT
 
  HMM ... 
 
+ N = N
+ P = P 
+ NN = LNDD
+ PP = LPDD
+ NP = GNDPD
 
-
-
+ SO.... MOMENT ... DAS GEHT IN DIE RICHTIGE RICHTUNG ... 
 
 
