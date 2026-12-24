@@ -15,8 +15,6 @@
  - BAU NACH DEM MCS-BOARD FIRST LAYER ALLES AUF !
  - MPROTEIN TESTWEISE KLEIN HALTEN | ERWEITERUNG SPÄTER 
 
- - SEITE AXIOMPROGRAMIERUNG ( GESCHEITE NAMEN FÜR DIE OPERATOREN DEMNÄCHST HERAUS ARBEITEN , FÜR 00-84 )
-   ( BAUE IN 00-84 ALLE OPERATOREN MIT ÄGYPTISCHE SCHRIFT , IDEALER ALS DER REST )
 
  PRIO = PROTEIN BOXIS PONTIFEX
 
@@ -55,460 +53,120 @@
 ###====================================|====================================###
 #==================# TAGES NARICHT SEKTION 
 
- so und jetzt will ich noch wissen warum die tastatur stellenweise hängt 
- und die buchstaben verdreht .... der rest ist aus gedanklicher schreibweise 
- geschrieben falsch gewesen .... weil ich nicht an grammatik und rechtschreibung 
- denke , sondern an das was in meinem kopf auf papier muss ... 
+ ich hab gründlich darüber nach gedacht und ich muss die axiomprogrammierung 
+ auf die 00-84 verlegen ... 
 
- und jetzt will sie wieder .... hmmm ... usb ? .... xwayland ? 
+ ich bereinige jetzt die daten , bündel sie auf einem blatt .. 
 
- hmm ... akku ? 
+ gehe kurz die axiombaum und die einheitm programmierungen durch .. 
+
+ und gehe dann zurück an die ungerade mproteine .. 
+
+ ich hab davor abgecheckt ob die jetzige variante in assembly umsetzbar wäre 
+ und bis auf verdoppelte operatoren , die sich in grenzen halten 
+ ist sie umsetzbar ... 
+
+ sogar extrem verblüffend gut ... 
+
+ die verdoppelten operatoren halten sich in grenzen .... kann später 
+ auch als zwei symbole verknüpfung , problemlos übernommen werden .. 
+
+ gründe für die entscheidung : 
+
+ - nicht gebnügend strom 
+ - kimco 4 takt roller gj6 momentan nicht reparier bar , der nötig ist 
+   um die powerstationen bei der familie im keller zu laden , abwechselnd 
+
+ - blockierung der jetzigen arbeit durch vorziehen der axiomprogrammierung selbst . 
+
+ ----------------------
+
+ ohne strom keine arbeit ! 
+
+ ich muss mit dem klar kommen was ich habe ... 
 
 
- wfhp3478iopc 13u45tzpu134op89tvnpo24viäcm13ozofb8qw .... hmmmm 
 
- erstmal kurz gucken was das ist dann weiter ... 
+
+ ich reduziere jetzt den laptop nochmals auf das absolute minimum ... 
+
+ ich lass mir dafür von ki helfen , weil ich kein plan habe wo was liegen soll .. 
+
+ ich muss schauen das der strom haushalt passt .. 
+
+ bedeutet auch , alles was extra watt kostet nicht anzusteuern ... 
+
+ wlan wahrscheinlich auch haus zu meinem hotspot ... 
+
+ wenn ich so kjetzt weiter arbeite kann ich wenigstens bis neujahr 
+ extrem weit kommen und dann mit neuen geld eventuell den roller 
+ flott bekommen ... 
+
+ steckdose wachsen schließlich nicht an der baumrinde .... 
+
+ solange ich dafür keine lösung habe , muss ich durchhalten ... 
+
+ und ich darf mich nicht durch diese missstände aufhalten lassen ... 
+
+ das ist das was sie wollen .... aufgeben ..... nein ! 
+
+ ich hab so oder so einen riesen sprung hingelegt und ich muss ihn nur noch 
+ gescheit angeordnet aufschreiben ... 
+
+ der entsport läuft auf die 00-84 und wahrscheinlich 00-85 hin ... 
+
+ ab da kann mir keiner mehr irgendwas unterstellen ! 
+
+ da leute wie ich keine nachweise führ irgendwas haben 
+ kann ich mich staatliche gelder sonnst wo hin schmieren ... 
+
+ und da meine arbeit 90% der branche obsolet machen wird , wird 
+ mir auch keiner investoren zu spielen ... 
+
+ soviel realismus muss ich aktzeptieren ... 
+
+ also .... sauber die combinationen durch gehen , das hab ich mir 
+ durch saubere entwicklung selbst aufgebürgt ... und jetzt gibts kein zzurück mehr ! 
+
+ ich kann nicht alles was gut ist jedes mal vergessen weil meine lage scheiße ist .. 
+
+ das spielt denen nur in die karten und ich hab die schnauze voll 
+ denen mein eigentum durch stillstand zu geben , weil sie geld haben 
+ und ich nicht ... 
+
+ antrophic übertreib auch seine sachlage , sonderschüler klingen sich 
+ als ki entwickler ein , ziehen wissen von anderen ab , bauen sogar 
+ eine ki programmiersprache , die sie selbst nicht bewerkstelligt haben .. 
+
+ und machen dann auc klugscheißer ..... piss köpfe .. 
+
+ wie gut das ich die firma nicht unterstütze ! 
+
+ claude kann einem nur leid tun .... 
+
+
+ gut .... dann los diggah .... zerreiss dein innerer schweine hund ... 
+
+ trink einenm kaffe ... du hast jetzt genug geschlafen ... 
+
+
+
+ an die arbeit und ich will bis nach weinachten ergebnis von mir sehen ... 
+
+ sonnst gibts ohrfeigen ! 
+
+
+
+
+
+
+
+
 
 
 ################################################################################
 
 #### PRIO 
-
- ungerade MPROTEINE <--- nächster punkt 
-
- !!! - erst die gerade einheiten BZW EINHEITM ARRAYS , WEGEN DEM ZEILEN BRUCH 
-
- dann implementier die ungerade die sinn ergeben , gerade wegen den pontis 
-
- den punkt hier : 
-
- # EINHEITSBAUM | EINHEITSM-VERKNÜPFUNG | ARRAY
- EINHEITM ⠆⡐⠑⠉ EINHEITM
-
- # AXIOM | EINHEITSBAUM-VERKNÜPFUNG <-- und typo fehler 
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠅ 𓁉
- # GLEICH DANN 
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉 ⟲⥛𓊧
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉 ⟲⥛𓊧
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉 ⟲⥛𓊧
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉 ⟲⥛𓊧
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉 ⟲⥛𓊧 
-
-
- ich muss das regelt bevor ich weiter schreibe ... 
-
- also ..... was tu ich ...... 
-
- das ist wichtig .... 
-
- und das ist so dermaßen wichtig , das 
- ich dazu gebnötigt bin das erst durch zu gehen .. 
-
- dann alles geschriebene zu aktualisieren im kernel 
- und dem tws lexikon ... 
-
- und dann weiter vor zu arbeiten ... 
-
- ich kann höchstens noch die ungerade mprotein 
- zwischen rein schieben .... 
-
- das sind ein paar zeilen stumpf runter buckeln 
-
- aber dann muss ich die axiomatische programmierung 
- vorziehen .... 
-
- das schlimme ist wenn man was entdeckt das sein muss 
- das man an dem punkt nicht mit gutem gewissen weiter 
- arbeiten kann ohne den fehler zu beheben ... 
-
- außerdem härtet es den aspekt ... und die restfehler 
- toleranz aufgrund der ensteheung wäre dann minimaler 
- als vorher ... 
-
-
- also was mach ich jetzt ? 
-
- soll ich die nach nujtzen um die operatoren regel 
- zu härten ? 
-
- würde heute und morgen in anspruch nehmen ... 
-
- danach weiter schreiben ... *hmm* 
-
- ich brauch dringend einen zweiten mitarbeiter ... 
- wären ich die fehler raus arbeite , brauch ich zumindest 
- eine menschliche hand die das runter tipp das hin muss .. 
-
- und ich bin immer noch müde .... grmpf .... 
-
- gut .... ich arbeite rekrusive .... 
-
-
- erst seite ... dann general waben ... 
- dann tws punkte ergänzen ... 
- dann mprotein runter ... 
-
- aber die ungerade sollten noch geschrieben sein ... 
- das sind ärgerliche zeilen .... die sein müssen ... 
-
- ich bräuchte eine gehirn haube mit einem innerlichen 
- augen monitor .... schreiben per gedanken ... copie paste etc .. 
-
- das wäre hilfreich .... aber gut piensen bringt nix ... 
-
-
- los gehts 
-
-
-
- ########################################### 
- #### AXIOMPROGRAMMIERUNG 
-
- OPERATOR REGEL
-
- 1- 1 FUNKTION 
- 2- 2 OPERATOREN GEPAART ZUSAMMEN  
- 3- UND ODER REGELUNG ZEIGT NÄCHSTEN OPERATOR ODER S-ID    
- 4- ALLES MIT ÄGYPTISCHEN ZEICHEN 
- 5- VERBINDUNGS OPERATOREN REGEL AUFBAUEN . 
- 6- MATHEMATISCHE 
-
- 
- 1. ALLE OPERATOREN NUR EINE AUFGABE 
- GRUNDSATZ BEDIENUNG ! 
-
- 2. PAARUNGEN  
- WENN 2 OPERATOREN VERBUNDEN , EIN OPERATIOR MIT 2 ABFOLGEN 
- UND ZÄHLT ALS EINER ! OPEREATOREN TRENNUNGEN PUNKT 3 
-
-
- 3. BAUE VOLLSTÄNDIGE : 
- UND ODER FÜR WENN KANN TUE ISTGLEICH 
- - NAMENSGEBUNG FÜR DIE OPERATOREN KETTE 
-
- 4. OPTISCHER AUSTAUSCH 
- - BAUE GLEICH ALLE ÄGYPTISCHEN ZEICHEN EIN , EIN ABWISCH .. 
-
- 5. LOGIK VERBINDUNG 
- - ALLE VERBINDUNGS OPERATOREN, IN DER COMBINATIONSLOGIK 
-   TESTEN. SPRACHLICHER NATUR ... 
-
- 6. MATHEMATISCHE OPERATOREN ÜBERARBEITEN 
- - EXPERIMENTIELLER BREICH AUFBAUEN UND DIE GESAMTE 
- MATHEMATIK IN FRAGE STELLEN ! MATHE OPERATOREN NICHT VERBAUEN 
- UND ERSTMAL FÜR ARBEITER BIENEN UND NOCH ASSEMBLY VOR BEHALTEN 
- IN DER ALTEN VARIANTE DER ALTEN LEHRE . 
-
- SO ... dann suchen wir als aller erste erstmal die zeichen 
- heraus die für die jeweilige sache passen ... 
-
- ich sortiere sie noch nicht 
-
- sondern schaue das ich von oben nach unten durch arbeite 
-
- erst die kopfwaben 
-
-
- also die waben header axiom programmierungen und 
-
- food bereiche ... 
-
- wenn ich alle zusammen habe ... 
-
- tausche ich sie aus ... 
-
- ich schreibe gleichermaßen auch die regelwerke 
- sofort mit rein , damit die satbilität funktionieren kann .. 
-
- das wird auch für mich eine umgewöhnung ... 
-
- ich hock da im gleichen boot ... aber das ist die sinnvollste 
- entscheidung bevor ich bis neujahr dann durch arbeite ... 
-
- ich werde so gut wie möglich versuchen das zu bewerstelligen .. 
-
- der strom ist nur mein gegner ... 
-
- im garten arbeite ich quasi auf akku ... 
-
- hab zwar zwei grße akkus dabei ....die halten in der regel 
- pro aparad cirka ein tag mit cirka 18 stunden laufzeit .... 
-
- aber bei dem umfang und bei der entfernung zur steckdose 
- zum wieder aufladen plus kaputter benzin roller und quasi 
- handicaps ... ist das alles nicht so dolle ... 
-
- 
- ich muss darauf achten das ich keine doppelten 
- deutungen zulassen .... erst kurz die bestehenden durch gehen 
-
- das konzept macht auf jedenfall sinn 
- aber ich sehe doppelte operatoren , die 
- ich im laufe der schreibarbeiten stehen gelassen habe ... 
-
-
- die frage ist natürlich erstmal generell 
- ob das bare metal durch geht ... 
-
- die operatoren logiken müsste ich dann selbst bei 
- der findung der zusammenhängen erstmal setzen ... 
-
- und dazu brauch dann eindeutige benennungen .. 
-
- der weg ist richtig .... aber aufpassen ... 
-
- es muss smarter gehen als vorher ... 
-
- wichtig ! 
-
- in mcs wird programmiert , der tws muss 
- die schaltung verstehen ... 
- die abfolge .... 
-
- der twas selbst rechnet nicht ... 
-
- rechnen tut mcs in der alu .. 
-
- ob protein oder m protein später ist 
- egal ,.... aber ich muss die dinge auseinander halten ... 
-
-
- von einem protein mit boxi inhalt ... 
- muss es in die nächsten protein ebene gehen wo 
- die daten liegen ... 
-
-  sonnst verzettel ich mich ... 
-
-  aber einiges ist richtig ... 
-
-  erstmal ausmistebn was doppelt vorliegt ... 
-
-  aber ich werde müde .... warum ? ... 
-
-  ich gehe nochmal kurz durch was gebraucht wird .. 
-
-  danach setze ich sie auf neue blatt darunter 
-
-  danach gehe ich durch aber erst nach dem schlafen 
-
-
-  nach dem durch gehen setze ich erst alles neu um .. 
-
-  wenn das dann steht kann ich bereinigen ... 
-
-  nach dem bereinigen dann alle möglichkeiten die 
-  benötigt werden gleich mit aufschreiben ... 
-
-  berücksichtigung der bestehenden waben ... 
-
-  da ist sehr viel richtig ... 
-
-  was gerade noch schwankt sind die neuen punkte 
-
-  und die regel ... aber aus dem  kopf heraus viel richtig ... 
-
-  ich werde das gefühl nicht los das ich nochmal die utf tabelle 
-  durch gehen sollte und die bitbreite prüfen sollte ,.... 
-
-  die 32 bit breite pro zeichen machen mir kopf schmerzen ,,, 
-
-  ich brauch symbole die das besser abbilden ... 
-
-  aber gleichbleibend sind ... 
-
-
-   ICH HAB ZWEI MÖGLICHKEITEN 
-
-
- entwdere ich verwerfe den plan und 
- reduziere die verdoppelungen in bestehenden axiomprogrammierung 
- und gehe alle waben durch ... 
-
- oder ich ziehe es eiskalt durch und bau es 
- nach dem prinzip auf ... 
-
- mir wäre das besser prinzip lieber .. 
-
- es wäre einfach soviel richtig daran 
- das so hoch zu ziehen ... 
-
- ich denke ich mach die augen zu ... 
-
- ich sollte schnell schlafen können das ich schnell wach werde 
- irgendwann gegen 18 19 uhr rum ... 
-
- dann nochmal beim kaffe trinken das ganze durch gehe 
-
- ich kann bei dem keinen selbst eingebauten fehler 
- brauchen ... das kostet dann nur rückläufige rück implementierungen 
- die nerven ,.... 
-
- und die schreib arbeit unter den vorraus setzung vor allem .. 
-
- was ich brauche sind ein bit zeichen mit wenigstens 
- guten zeichen ketten ... 
-
- aber das kann ich mir abschminken ... 
-
- ich besten falle 8  und das nicht konstant ... 
-
- dazu haben die viel zu schlampig in utf gebaut .. 
-
- ich muss mir das raus picken was passt .. 
-
- dieses dilemma .... gut .... lass es mal so stehen 
-
- geh das im traum durch ... 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ ↑↑↑!- DANACH VERBESSERN 
-                             ↓
- abgleich mit der logik :    ↓
-                             ↓
- # AXIOMBAUM | MASTERWORT    ↓
- AXIOMBAUM ⠆⡐⠌⢐ AXIOMBAUM    ↓
-                             ↓
- # AXIOM | AXIOMBAUM-VERKNÜPFUNG 
- AXIOM ¡ ⠆⡐⠌⢐ ⌬ ⥛ 𓀨 #### 𓁉  ⟲⥛𓊧 
-
- ODER 
-
- AXIOM ¡ ⠆⡐⠌⢐ ⌬ ⟲ ⥛ 𓀨 #### 𓁉 ⥛ 𓊧 
-
- VERMERK : DURCHLAUF PRÜFEN | LOGISCHE ABFOLGE 
-           VOR ALLEM DIE UND LOGIK ... ENTWEDER GENERELL 
-           ODER GARNICHT ... GEH DAS SEGMENT SPRACHLICH DURCH 
-           DEN NUR SO BEKOMMSTE SAUBERE OPERATOREN LOGIKEN FÜR 
-           DIE 00-84 
-
-
- SPEZIELL ZEILENBRUCH : ENTWEDER GRUNDOPERATOR 
-                        OHNE UND LOGIK , ODER NUR MIT 
-                        MUSS GENERELL GEREGELT SEIN 
-                        UND DARF KEINE ABWEICHUNG HABEN ! 
-                        BESSERES LERNEN OHNE ZWEITDEUTUNG
-
- VERMERK .... [] <-- MCS TECHNISCH FREIGELSCHAUFELT 
-                     ENTWDERE FÜR ALS KOORDINATEN KLAMMER 
-                     ODER ALS FARBSPEKTRUM KLAMMER .. 
-                     ÜBERNAHME ALS ÜBERLEGUNG FÜR DAS 
-                     LOCALE GENERAL ARBEITSBLATT 
-                     !- NEIN ... LIEBER BOXIS DAFÜR 
-                     LASS DIE KLAMMERN FREI ...
-                     KLAMMERN SIND AUF DER NEANDERTALER 
-                     TASTATUR GOLDWERT ... 
-                     VIELEICHT AUCH DAS PRINT AUS DEM 
-                     MCD AUSLAGERN UND AUF DIE KLAMMERN 
-                     MIT ALLEN MÖGLICHEN SCHNITTSTELLEN 
-                     ÜBERTRAGEN ... MAL SEHEN ... 
-                     GERADE BEI OBEJEKT PROGRAMMIERUNGEN 
-                     SPÄTER VIELLEICHT DAS BESTE BINDE GLIED 
-                     ODER ALS WARP KASTEN FÜR FREMDEN CODE 
-                     WENN FREMDE COMPILER IN MCS MIT GESCHALTEN 
-                     WERDEN , UM DARIN SAUBER DIESE VERKITZELTEN 
-                     PROGRAMMIERSPRACHE MIT ZU TRAGEN ... 
-                     !- SETZ DAS AUF EINE JANUAR KIFFER SESSION 
-                     WENN DU WIEDER WIE EIN WAHNSINNIGER DEINE 
-                     EIGENEN ARGUMENTE VERSUCHST ZU WIEDERLEGEN .. 
-                     BESSER !( UND VERGISS DEINEN ABGEFUCKTEN HUMOR NICHT)
-
-
- MASTERWORT S-ID MASTERWORT 
-
- S-ID KETTE UND EINLESEN S-ID SPEICHERBEHALTEN ZEILENWECHSEL 
-
-
-
-
-
- DER PUNKT HIER SOLLTE ICH NOCH AUSEINANDER HALTEN 
-
- 𓁉 SPEICHERBEHALTEN ZEILENBRUCH 
-
- sind zwar nur zwei aufgaben für einen operator aber 
- ich denke der zeilebruch sollte ich extra machen 
-
- was kommt da in frage ? 
-
-
-
-
-
-
-
-
- vergleich das dringend mit der einheitm logik .. 
-
- , bau erst fertig ... 
-
- dann den punkt ... 
-
- wichtig weil , brauch tws-lexikon eintrag und zwar 
- wie immer genau , wegen den generalplatzhalter 
-
-
- das wird arbeit ... alleine nur in der mol 1 variante .. 
-
- hochskalieren gesehen 
-
- 2 x 2 | 4 × 1 = 4 + schnitt = 5
- 3 x 3 | 5 × 1 = 5 + schnitt = 6
- 4 × 4 | 8 × 2 = 16 + schnitt = 17 
- 
- hmm ... klingt nach arbeit ... 
-
-
- hab ich ein argument für eine ausrede ? 
- hmm .... nicht wirklich .. 
-
- vermerk : keine ideen mehr für die 00-83 ! 
-
- notiz : verschieb den salat auf später ... erst nach hause ... 
- ... bist ab dienstag so oder so im garten gefangen ... 
-
- anschiss an mich selbst : 
-
- da siehste mal wo deine gloreichen ideen enden du depp ! 
-
- gedanklicher nachtrag : 
-
- die : 
-
- —||— 
- @ 
- —||— 
-
- variante wäre stressfreie gewesen , wollst aber umbedingt 
- eine kompakte nachvollziehbare und gut ausgearbeitete version davon 
- haben ... hättest mal auf die eine leerzeile geschissen , dann 
- wärste jetzt nicht so am drann .... 
-
- fazit : Qualität hat seinen Preis . 
-
-
 
 --------------------------------------------------------------------------------
 
@@ -633,9 +291,6 @@
  @|1212121|— 4
 
 -------------------------------------------------------------------------------
-
-########## OPTISCHE RÜCKLAGE ↓↓↓ 
-
 
 #### merken wegen später 
 
