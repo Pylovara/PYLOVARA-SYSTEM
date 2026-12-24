@@ -835,6 +835,12 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
+ # MAXIMUM 2 BOXIS + 1 PONTIFEX | U 1212
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+
  # MAXIMUM 2 BOXIS + 1 PONTIFEX | U 2221
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -861,7 +867,6 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  B2M3 MAXIMUM HIER UNGERADE
 
-
  —|121|@ 2
  @|1|@ 1
  @|1|@ 1
@@ -891,8 +896,10 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  @|1|@ 1
  @|1|@ 1
  @|121|— 2
+
 ----
 ----
+
  —|121|@ 2
  @|121|@ 2
  @|1|@ 1
@@ -935,10 +942,23 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  @|121|@ 2
  @|121|— 2
 
+ —|1|@ 1
+ @|1|@ 1
+ @|121|@ 2
+ @|121|@ 2
+ @|1|— 1
 
+ —|1|@ 1
+ @|121|@ 2
+ @|121|@ 2
+ @|1|@ 1
+ @|1|— 1
 
-
-
+ —|1|@ 1
+ @|121|@ 2
+ @|1|@ 1
+ @|121|@ 2
+ @|1|— 1
 
 
 
