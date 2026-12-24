@@ -712,7 +712,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # AXIOMBAUM | PLATZIERUNGS-LOGIK | MOL MAXIMUM 4
  # ALLE BOXIS + PONTIFEX
 
- # MAXIMUM 1 BOXIS
+ # MAXIMUM 1 BOXIS | GERADE
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠌⢠
@@ -757,7 +757,25 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠌⠔
+--------------------------------------------------------------------------------
 
+ ungerade 2 maximum hier 
+
+ # MAXIMUM 2 BOXIS | UNGERADE
+ AXIOMBAUM ¡
+ AXIOMBAUM ¡
+ AXIOMBAUM ¡
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------
  # MAXIMUM 3 BOXIS + 2 PONTIFEX
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -780,7 +798,17 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠊⠑
+--------------------------------------------------------------------------------
 
+ ungerade maximum 3 hier 
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------
  # MAXIMUM 4 BOXIS + 3 PONTIFEX
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -803,6 +831,14 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠉⠅
+--------------------------------------------------------------------------------
+
+ ungerade 4 maximum hier 
+
+
+
+
+
 --------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
  PRÄFIX ⠆⡐⠌⣀ MPROTEIN11
