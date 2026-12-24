@@ -761,10 +761,46 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  ungerade 2 maximum hier 
 
- # MAXIMUM 2 BOXIS | UNGERADE
- AXIOMBAUM ¡
- AXIOMBAUM ¡
- AXIOMBAUM ¡
+ # MAXIMUM 2 BOXIS + 1 PONTIFEX | UNGERADE
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+
+ AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+
+ —|121|@ 2
+ @|1|@ 1
+ @|1|— 1
+
+ —|121|@ 2
+ @|121|@ 2
+ @|1|— 1
+
+ —|121|@ 2
+ @|1|@ 1
+ @|121|— 2
+
+ —|1|@ 1
+ @|121|@ 2
+ @|121|— 2
+
+ —|1|@ 1
+ @|1|@ 1
+ @|121|— 2
 
 
 
