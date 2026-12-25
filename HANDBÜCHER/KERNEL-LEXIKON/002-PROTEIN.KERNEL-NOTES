@@ -714,7 +714,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # MAXIMUM 1 BOXIS 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠉⠑
 
  # MAXIMUM 1 BOXIS 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -1536,7 +1536,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
 --------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
- PRÄFIX PR #
+ PRÄFIX ⠆⡐⠉⠌ MPROTEIN12
  PRÄFIX ⠆⡐⠌⣀ MPROTEIN13
  PRÄFIX ⠆⡐⠑⠌ MPROTEIN14
  PRÄFIX ⠆⡐⠌⠤ MPROTEIN15
@@ -1569,32 +1569,32 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
 --------------------------------------------------------------------------------
  # AXIOM | BSK-PF
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⠌ Ξ ⠆⡐⠉⠒
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⣀ Ξ ⠆⡐⠑⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠑⠌ Ξ ⠆⡐⠑⠒
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠤ Ξ ⠆⡐⠌⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⡂ Ξ ⠆⡐⠌⡈
 
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⢁ Ξ ⠆⡐⠌⢂
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⣀ Ξ ⠆⡐⠌⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠑ Ξ ⠆⡐⠌⠊
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠢ Ξ ⠆⡐⠌⠘
 
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠤ Ξ ⠆⡐⠊⡁
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⡠ Ξ ⠆⡐⠉⢐
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠉ Ξ ⠆⡐⠉⣀
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠔ Ξ ⠆⡐⠊⠒
 
- AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⠤ Ξ ⠆⡐⠉⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⡠ Ξ ⠆⡐⠉⡄
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⢁ Ξ ⠆⡐⠉⢂
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠅⢠ Ξ ⠆⡐⠅⣀
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG
- BSK-PF BSFX #
+ BSK-PF ⠆⡐⠉⠒ PIMP-MPROTEIN12
  BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN13
  BSK-PF ⠆⡐⠑⠒ PIMP-MPROTEIN14
  BSK-PF ⠆⡐⠌⠨ PIMP-MPROTEIN15
@@ -1619,7 +1619,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  BSK-PF ⠆⡐⠅⣀ PIMP-MPROTEIN46
 --------------------------------------------------------------------------------
  # AXIOM | RAM KENNUNG ERNEUERN  
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ⠆⡐⠉⠑ ⥓ ⠆⡐⠉⠒ ⍠ ⠆⡐⠉⠔
  AXIOM ¡ ⠆⡐⠌⢠ ⥓ ⠆⡐⠑⠃ ⍠ ⠆⡐⠑⠅
  AXIOM ¡ ⠆⡐⠑⠊ ⥓ ⠆⡐⠑⠒ ⍠ ⠆⡐⠑⠔
  AXIOM ¡ ⠆⡐⠌⠰ ⥓ ⠆⡐⠌⠨ ⍠ ⠆⡐⠌⠡
@@ -1647,7 +1647,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEITM ⠆⡐⠑⠉ EINHEITM
 
  # AXIOM | EINHEITM-VERKNÜPFUNG 
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 RA 𓁉 !!!! MPROTEIN12
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⠔ 𓁉 !!!! MPROTEIN12
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠅ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠔ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠡ 𓁉
@@ -1685,14 +1685,10 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
 --------------------------------------
  # EINHEIT | RAM 
---------------------------------------------------------------------------------
 
- !!!!!! MPROTEIN12
+ EINHEITM ⠆⡐⠉⠔ —|{BXMK}|@
+ EINHEITM ⠆⡐⠉⠔ @|{BXMK}|— PIMP-MPROTEIN12
 
- EINHEITM RA 
- EINHEITM RA
-
---------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠑⠅ —|{BXMK}|@
  EINHEITM ⠆⡐⠑⠅ @|{BXMK}|@
  EINHEITM ⠆⡐⠑⠅ @|{BXMK}|— PIMP-MPROTEIN13
