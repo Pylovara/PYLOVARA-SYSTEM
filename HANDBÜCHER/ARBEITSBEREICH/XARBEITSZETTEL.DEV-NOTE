@@ -1445,9 +1445,9 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
 3232+
 3223+
 
-3332
-3323
-3233
+3332+
+3323+
+3233+
 
 ----
 
@@ -1535,6 +1535,20 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
  @|12121|— 3
 
 
+ —|12121|@ 3 +
+ @|12121|@ 3
+ @|12121|@ 3
+ @|121|— 2
+
+ —|12121|@ 3 +
+ @|12121|@ 3
+ @|121|@ 2
+ @|12121|— 3
+
+ —|12121|@ 3 +
+ @|121|@ 2
+ @|12121|@ 3
+ @|12121|— 3
 
 
 
@@ -1549,11 +1563,11 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
 
 
 
+ DAS WIRD ECHT NERVIG .... ABER ICH GEH DAS JETZT STUR DURCH .. 
 
+ DANACH KANN ICH IMMER NOCH EINE SCHNELLE NACHKONTROLLE DURCH GEHEN .. 
 
-
-
-
+ 
 
 
 
