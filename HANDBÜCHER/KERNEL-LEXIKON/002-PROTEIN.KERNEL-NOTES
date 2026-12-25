@@ -760,7 +760,19 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 --------------------------------------------------------------------------------
 --------------------------------------------------------------------------------
 
- B2M1 MAXIMUM HIER UNGERADE
+ B2M2 MAXIMUM HIER UNGERADE
+
+
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ —|121|@ 2
+ @|1|– 1
+
+ —|1|@ 1
+ @|121|– 2
+
+
+ B2M3 MAXIMUM HIER UNGERADE
 
  # MAXIMUM 2 BOXIS + 1 PONTIFEX | U 211
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -792,7 +804,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
- B2M2 MAXIMUM HIER UNGERADE
+ B2M4 MAXIMUM HIER UNGERADE
 
  # MAXIMUM 2 BOXIS + 1 PONTIFEX | U 2111
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -866,7 +878,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
- B2M3 MAXIMUM HIER UNGERADE
+ B2M5 MAXIMUM HIER UNGERADE
 
  # MAXIMUM 2 BOXIS + 1 PONTIFEX | U 21111
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -1022,7 +1034,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
 
- B2M4 MAXIMUM HIER UNGERADE
+ B2M6 MAXIMUM HIER UNGERADE
 
  # MAXIMUM 2 BOXIS + 1 PONTIFEX | U 211111
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -1595,25 +1607,25 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠅⢠ Ξ ⠆⡐⠅⣀
 
  # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
- BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN11
- BSK-PF ⠆⡐⠑⠒ PIMP-MPROTEIN12
- BSK-PF ⠆⡐⠌⠨ PIMP-MPROTEIN13
- BSK-PF ⠆⡐⠌⡈ PIMP-MPROTEIN14
+ BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN13
+ BSK-PF ⠆⡐⠑⠒ PIMP-MPROTEIN14
+ BSK-PF ⠆⡐⠌⠨ PIMP-MPROTEIN15
+ BSK-PF ⠆⡐⠌⡈ PIMP-MPROTEIN16
 
- BSK-PF ⠆⡐⠌⢂ PIMP-MPROTEIN21
- BSK-PF ⠆⡐⠌⠃ PIMP-MPROTEIN22
- BSK-PF ⠆⡐⠌⠊ PIMP-MPROTEIN23
- BSK-PF ⠆⡐⠌⠘ PIMP-MPROTEIN24
+ BSK-PF ⠆⡐⠌⢂ PIMP-MPROTEIN23
+ BSK-PF ⠆⡐⠌⠃ PIMP-MPROTEIN24
+ BSK-PF ⠆⡐⠌⠊ PIMP-MPROTEIN25
+ BSK-PF ⠆⡐⠌⠘ PIMP-MPROTEIN26
 
- BSK-PF ⠆⡐⠊⡁ PIMP-MPROTEIN31
- BSK-PF ⠆⡐⠉⢐ PIMP-MPROTEIN32
- BSK-PF ⠆⡐⠉⣀ PIMP-MPROTEIN33
- BSK-PF ⠆⡐⠊⠒ PIMP-MPROTEIN34
+ BSK-PF ⠆⡐⠊⡁ PIMP-MPROTEIN33
+ BSK-PF ⠆⡐⠉⢐ PIMP-MPROTEIN34
+ BSK-PF ⠆⡐⠉⣀ PIMP-MPROTEIN35
+ BSK-PF ⠆⡐⠊⠒ PIMP-MPROTEIN36
 
- BSK-PF ⠆⡐⠉⠨ PIMP-MPROTEIN41
- BSK-PF ⠆⡐⠉⡄ PIMP-MPROTEIN42
- BSK-PF ⠆⡐⠉⢂ PIMP-MPROTEIN43
- BSK-PF ⠆⡐⠅⣀ PIMP-MPROTEIN44
+ BSK-PF ⠆⡐⠉⠨ PIMP-MPROTEIN43
+ BSK-PF ⠆⡐⠉⡄ PIMP-MPROTEIN44
+ BSK-PF ⠆⡐⠉⢂ PIMP-MPROTEIN45
+ BSK-PF ⠆⡐⠅⣀ PIMP-MPROTEIN46
 --------------------------------------------------------------------------------
  # AXIOM | RAM KENNUNG ERNEUERN  
  AXIOM ¡ ⠆⡐⠌⢠ ⥓ ⠆⡐⠑⠃ ⍠ ⠆⡐⠑⠅
@@ -1674,93 +1686,118 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 #### 𓁉
 --------------------------------------
  # EINHEIT | RAM 
+--------------------------------------------------------------------------------
+
+ !!!!!! MPROTEIN12
+
+
+
+--------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠑⠅ —|{BXMK}|@
  EINHEITM ⠆⡐⠑⠅ @|{BXMK}|@
- EINHEITM ⠆⡐⠑⠅ @|{BXMK}|— PIMP-MPROTEIN11
+ EINHEITM ⠆⡐⠑⠅ @|{BXMK}|— PIMP-MPROTEIN13
 
  EINHEITM ⠆⡐⠑⠔ —|{BXMK}|@
  EINHEITM ⠆⡐⠑⠔ @|{BXMK}|@
  EINHEITM ⠆⡐⠑⠔ @|{BXMK}|@
- EINHEITM ⠆⡐⠑⠔ @|{BXMK}|— PIMP-MPROTEIN12
+ EINHEITM ⠆⡐⠑⠔ @|{BXMK}|— PIMP-MPROTEIN14
 
  EINHEITM ⠆⡐⠌⠡ —|{BXMK}|@
  EINHEITM ⠆⡐⠌⠡ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠡ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠡ @|{BXMK}|@
- EINHEITM ⠆⡐⠌⠡ @|{BXMK}|— PIMP-MPROTEIN13
+ EINHEITM ⠆⡐⠌⠡ @|{BXMK}|— PIMP-MPROTEIN15
 
  EINHEITM ⠆⡐⠌⠢ —|{BXMK}|@
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
- EINHEITM ⠆⡐⠌⠢ @|{BXMK}|— PIMP-MPROTEIN14
+ EINHEITM ⠆⡐⠌⠢ @|{BXMK}|— PIMP-MPROTEIN16
+--------------------------------------------------------------------------------
 
+ !!!!!! MPROTEIN22
+
+
+
+--------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠊⢈ —|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⢈ @|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠊⢈ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN21
+ EINHEITM ⠆⡐⠊⢈ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN23
 
  EINHEITM ⠆⡐⠌⠅ —|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠌⠅ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠌⠅ @|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠌⠅ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN22
+ EINHEITM ⠆⡐⠌⠅ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN24
 
  EINHEITM ⠆⡐⠌⠒ —|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠌⠒ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠌⠒ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠌⠒ @|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠌⠒ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN23
+ EINHEITM ⠆⡐⠌⠒ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN25
 
  EINHEITM ⠆⡐⠊⠰ —|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠰ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠰ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠰ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠰ @|{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠊⠰ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN24
+ EINHEITM ⠆⡐⠊⠰ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN26
+--------------------------------------------------------------------------------
 
+ !!!!!! MPROTEIN32
+
+
+
+--------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠊⡈ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠊⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN31
+ EINHEITM ⠆⡐⠊⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN33
 
  EINHEITM ⠆⡐⠊⢂ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⢂ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⢂ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠊⢂ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN32
+ EINHEITM ⠆⡐⠊⢂ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN34
 
  EINHEITM ⠆⡐⠊⠅ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠅ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠅ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠅ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠊⠅ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN33
+ EINHEITM ⠆⡐⠊⠅ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN35
 
  EINHEITM ⠆⡐⠊⠘ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN34
+ EINHEITM ⠆⡐⠊⠘ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN36
+--------------------------------------------------------------------------------
 
+ !!!!!! MPROTEIN42
+
+
+
+--------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠉⠰ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⠰ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠉⠰ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN41
+ EINHEITM ⠆⡐⠉⠰ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN43
 
  EINHEITM ⠆⡐⠉⡈ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠉⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN42
+ EINHEITM ⠆⡐⠉⡈ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN44
 
  EINHEITM ⠆⡐⠉⢄ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⢄ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⢄ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⢄ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠉⢄ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN43
+ EINHEITM ⠆⡐⠉⢄ @|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN45
 
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
- EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN44
+ EINHEITM ⠆⡐⠉⠃ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN46
 
 --------------------------------------------------------------------------------
 
