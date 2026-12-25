@@ -350,6 +350,270 @@
 
  vom schreiben selbst her sehr bequem .... nichts was schlimm wäre .. 
 
+ wenn ich dann später das dachzeichen im tws als mitte ausrichtung 
+ vollständig eingepflegt habe ^ <-- courser punkt 
+
+ dann kann ich im nativen system beim schreiben mit dem eigenen mcs layer 
+ für alle boxis und proteine etc .. 
+
+ dann die sache sogar noch verbessern ... 
+
+ besonders wenn es um dinge geht die aus dem ram ( nitrox feed system)
+ dann weiter übernommen werden müssen oder beim schreiben selbst ... 
+
+ IDE technisch sollte aber das halten der rechten maus taste das blatt ziehen 
+ können und die blocks in der zeile 
+
+ b = block 
+
+ das ist die zeile = bbbbbbbbbbbbbbbbbbbbb 
+
+ dann ansich gleich in die pmma aufnehmen ... 
+
+
+
+ ich denke mein schlüssel im system wird , wird der block finder werden ... 
+
+ ich denke das kein funktions name größer sein sollte als 40~60 blocks 
+
+ das müsste locker reichen um gute namen und geschwindigkeit im einklang zu bringen .. 
+
+
+
+ ich werde mich in dem bezug mcs technisch an dem prototypen selbst orientieren : 
+
+
+
+
+ datei    : BIT-RASTER.TWS-CORE
+ laufzeit : IMMER
+
+ In der Datei : 
+
+¢!
+»—|¥: BIT-SCAN :¥|—«««~: BAUMODUS FUNKTION SPEICHER EINGANG :~«
+ >· »—|~: BIT-SCAN-RASTER :~|—«
+     >·¤ »—|{^}|—«
+
+          Ω >· »—| ***** |—«
+                >·¤ »—| ***** |—«
+                     ÷ Ø—(5): ***** :Ø
+
+          Ω >· »—| ********** |—«
+                >·¤ »—| ********** |—«
+                     ÷ Ø—(10): ********** :Ø
+
+          Ω >· »—| *************** |—«
+                >·¤ »—| *************** |—«
+                     ÷ Ø—(15): *************** :Ø
+
+          Ω >· »—| ******************** |—«
+                >·¤ »—| ******************** |—«
+                     ÷ Ø—(20): ******************** :Ø
+
+          Ω >· »—| ************************* |—«
+                >·¤ »—| ************************* |—«
+                     ÷ Ø—(25): ************************* :Ø
+
+          Ω >· »—| ****************************** |—«
+                >·¤ »—| ****************************** |—«
+                     ÷ Ø—(30): ****************************** :Ø
+
+          Ω >· »—| *********************************** |—«
+                >·¤ »—| *********************************** |—«
+                     ÷ Ø—(35): *********************************** :Ø
+
+          Ω >· »—| **************************************** |—«
+                >·¤ »—| !  Dieser Satz dient nur zum abgleich  ! |—«
+                     ÷ Ø—(40): !  Dieser Satz dient nur zum abgleich  ! :Ø
+
+         £‹1
+     >· »—|¥: BIT-SCAN-ANGABE :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+         >· »—|Æ: PAMK :Æ|—«
+             >· »—[{^}]—«
+                 ÷ Ø—(12): {^} :Ø
+
+         >· »—|¥: 0 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—[ * ]—«
+                 ÷ Ø—(00): * :Ø
+
+         >· »—|¥: 1 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—[ * ]—«
+                 ÷ Ø—(01): * :Ø
+
+         >· »—|¥: 2 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(02): * :Ø
+
+         >· »—|¥: 3 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(03): * :Ø
+
+         >· »—|¥: 4 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(04): * :Ø
+
+         >· »—|¥: 5 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(05): * :Ø
+
+         >· »—|¥: 6 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(06): * :Ø
+
+         >· »—|¥: 7 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(07): * :Ø
+
+         >· »—|¥: 8 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(08): * :Ø
+
+         >· »—|¥: 9 :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(09): * :Ø
+
+         >· »—|¥: | :¥|—«««~: BAUMODUS FUNKTION SPEICHER ABRUF :~«
+             >· »—| * |—«
+                 ÷ Ø—(11): * :Ø
+
+               ± Ø: 5 :(05)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: ***** :(5)—Ø
+         Ω >· »—| (12(05)|(05)) (5) |—«
+               >·¤ »—| {05|05} ***** |—«
+                    ÷ Ø—(81): {05|05} ***** :Ø
+
+               ± Ø: 1 :(01)—Ø
+               ± Ø: 0 :(00)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: ********** :(10)—Ø
+         Ω >· »—| (12(01(00))|(01(00))) (10) |—«
+               >·¤ »—| {10|10} ********** |—«
+                    ÷ Ø—(82): {10|10} ********** :Ø
+
+               ± Ø: 1 :(01)—Ø
+               ± Ø: 5 :(05)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: *************** :(15)—Ø
+         Ω >· »—| (12(01(05))|(01(05))) (15) |—«
+               >·¤ »—| {15|15} *************** |—«
+                    ÷ Ø—(83): {15|15} *************** :Ø
+
+               ± Ø: 2 :(02)—Ø
+               ± Ø: 0 :(00)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: ******************** :(20)—Ø
+         Ω >· »—| (12(02(00))|(02(00))) (20) |—«
+               >·¤ »—| {20|20} ******************** |—«
+                    ÷ Ø—(84): {20|20} ******************** :Ø
+
+               ± Ø: 2 :(02)—Ø
+               ± Ø: 5 :(05)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: ************************* :(25)—Ø
+         Ω >· »—| (12(02(05))|(02(05))) (25) |—«
+               >·¤ »—| {25|25} ************************* |—«
+                    ÷ Ø—(85): {25|25} ************************* :Ø
+
+               ± Ø: 3 :(03)—Ø
+               ± Ø: 0 :(00)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: ****************************** :(30)—Ø
+         Ω >· »—| (12(03(00))|(03(00))) (30) |—«
+               >·¤ »—| {30|30} ****************************** |—«
+                    ÷ Ø—(86): {30|30} ****************************** :Ø
+
+               ± Ø: 3 :(03)—Ø
+               ± Ø: 5 :(05)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: *********************************** :(35)—Ø
+         Ω >· »—| (12(03(05))|(03(05))) (35) |—«
+               >·¤ »—| {35|35} *********************************** |—«
+                    ÷ Ø—(87): {35|35} *********************************** :Ø
+
+               ± Ø: 4 :(04)—Ø
+               ± Ø: 0 :(00)—Ø
+               ± Ø: {^} :(12)—Ø
+               ± Ø: !  Dieser Satz dient nur zum abgleich  ! :(40)—Ø
+         Ω >· »—| (12(04(00))|(04(00))) (40) |—«
+               >·¤ »—| {40|40} !  Dieser Satz dient nur zum abgleich  ! |—«
+                    ÷ Ø—(88): {40|40} !  Dieser Satz dient nur zum abgleich  ! :Ø
+
+
+ ¶¶ >· »—|": ES WURDE KEIN WORT ERKANNT :"|—«««~: BAUMODUS FUNKTION SPEICHER AUSGANG :~«
+        
+
+ !! VORMERKEN : 
+
+ ICH BAU FÜR JEDE BITKLASSE IHR BIT RASTER ! 
+ BRAUCHE DANN 1 BIT BIS MÖGLICHE BITBREITE EINES KERNS PRO ICTUS ... 
+ BAU DEN RAHMEN OBEN RICHTIG AUS , SOBALD DIE MCD-BIBLIOTHEK ERSTELLT HAST ... 
+ DIE FRAGE KLÄRT SICH AUS DER ANTWORT DESSEN ... EIN FALL FÜR SPÄTER ... 
+
+ BAUE SPÄTER DARAUS EINEN PROTOTYPEN UND SPEICHER DEN MAL WEG .. 
+
+                ABTASTRATE                  |  FIX     | RASTERFIXPUNKT
+
+  !  Dieser Satz dient nur zum abgleich  !
+  ****************************************     00            40|40 
+  !***************************************     01            39|40
+  * **************************************     02            38|40
+  ** *************************************     03            37|40
+  ***D************************************     04            36|40
+  ****i***********************************     05            35|40
+  *****e**********************************     06            34|40
+  ******s*********************************     07            33|40
+  *******e********************************     08            32|40
+  ********r*******************************     09            31|40
+  ********* ******************************     10            30|40
+  **********S*****************************     11            29|40
+  ***********a****************************     12            28|40
+  ************t***************************     13            27|40
+  *************z**************************     14            26|40
+  ************** *************************     15            25|40
+  ***************d************************     16            24|40
+  ****************i***********************     17            23|40
+  *****************e**********************     18            22|40
+  ******************n*********************     19            21|40
+  *******************t********************     20            20|40
+  ******************** *******************     21            19|40
+  *********************n******************     22            18|40
+  **********************u*****************     23            17|40
+  ***********************r****************     24            16|40
+  ************************ ***************     25            15|40
+  *************************z**************     26            14|40
+  **************************u*************     27            13|40
+  ***************************m************     28            12|40
+  **************************** ***********     29            11|40
+  *****************************a**********     30            10|40
+  ******************************b*********     31            09|40
+  *******************************g********     32            08|40
+  ********************************l*******     33            07|40
+  *********************************e******     34            06|40
+  **********************************i*****     35            05|40
+  ***********************************c****     36            04|40
+  ************************************h***     37            03|40
+  ************************************* **     38            02|40
+  ************************************** *     39            01|40
+  ***************************************!     40            00|40
+
+und ich denke das ist der sweetspot .... mal schauen ... 
+
+aber jetzt kaffe klo zigarette ... los gehts ... 
+
+hab noch was vor mir .... 
+
+
+ ich denke ich werde mal bei zeit alle mcs codes  die im laufe der 
+ arbeit entstanden sind mal auf einem einizgen blatt zusammen fassen 
+ ohne text ... als entwicklungs werdegang quasi ... 
+
+ und das blatt in bereich visionen .... als datenblatt führen .. das 
+ zeigt ... wo die reise mal gestartet ist und wo sie sich hinbewegt .. 
+
+
+ rein informell natürlich .... ohne semantik .... nur codes 
 
 
 
