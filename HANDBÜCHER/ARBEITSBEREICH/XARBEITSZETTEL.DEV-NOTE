@@ -1434,8 +1434,8 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
  CHECK BEREICH 
 
 3211+
-3121
-3112
+3121+
+3112+
 
 3221
 3212
@@ -1490,8 +1490,16 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
  @|1|@ 1
  @|1|— 1
 
+ —|12121|@ 3 +
+ @|1|@ 1
+ @|121|@ 2
+ @|1|— 1
 
 
+ —|12121|@ 3 +
+ @|1|@ 1
+ @|1|@ 1
+ @|121|— 2
 
 
 
