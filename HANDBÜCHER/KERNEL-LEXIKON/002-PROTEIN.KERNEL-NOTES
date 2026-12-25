@@ -712,7 +712,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  # AXIOMBAUM | PLATZIERUNGS-LOGIK | MOL MAXIMUM 4
  # ALLE BOXIS + PONTIFEX
 
- # MAXIMUM 1 BOXIS | GERADE
+ # MAXIMUM 1 BOXIS 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠌⢠
@@ -1485,36 +1485,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠊⠑
 --------------------------------------------------------------------------------
 
- B3M1 MAXIMUM HIER UNGERADE
-
- # MAXIMUM 3 BOXIS + 2 PONTIFEX | U 
-
- ! WEITER 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ UNGERADE
 
 
 
@@ -1543,106 +1514,114 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠉⠅
 --------------------------------------------------------------------------------
 
- ungerade 4 maximum hier 
-
-
+ UNGERADE
 
 
 
 --------------------------------------------------------------------------------
  # PRÄFIX | EINZELSTÜCK
- PRÄFIX ⠆⡐⠌⣀ MPROTEIN11
- PRÄFIX ⠆⡐⠑⠌ MPROTEIN12
- PRÄFIX ⠆⡐⠌⠤ MPROTEIN13
- PRÄFIX ⠆⡐⠌⡂ MPROTEIN14
+ PRÄFIX PR #
+ PRÄFIX ⠆⡐⠌⣀ MPROTEIN13
+ PRÄFIX ⠆⡐⠑⠌ MPROTEIN14
+ PRÄFIX ⠆⡐⠌⠤ MPROTEIN15
+ PRÄFIX ⠆⡐⠌⡂ MPROTEIN16
 
- PRÄFIX ⠆⡐⠌⢁ MPROTEIN21
- PRÄFIX ⠆⡐⠊⣀ MPROTEIN22
- PRÄFIX ⠆⡐⠌⠑ MPROTEIN23
- PRÄFIX ⠆⡐⠊⠢ MPROTEIN24
+ PRÄFIX PR #
+ PRÄFIX ⠆⡐⠌⢁ MPROTEIN23
+ PRÄFIX ⠆⡐⠊⣀ MPROTEIN24
+ PRÄFIX ⠆⡐⠌⠑ MPROTEIN25
+ PRÄFIX ⠆⡐⠊⠢ MPROTEIN26
+
+ PRÄFIX PR #
+ PRÄFIX ⠆⡐⠊⠤ MPROTEIN33
+ PRÄFIX ⠆⡐⠊⡠ MPROTEIN34
+ PRÄFIX ⠆⡐⠊⠉ MPROTEIN35
+ PRÄFIX ⠆⡐⠊⠔ MPROTEIN36
+
+ PRÄFIX PR #
+ PRÄFIX ⠆⡐⠉⠤ MPROTEIN43
+ PRÄFIX ⠆⡐⠉⡠ MPROTEIN44
+ PRÄFIX ⠆⡐⠉⢁ MPROTEIN45
+ PRÄFIX ⠆⡐⠅⢠ MPROTEIN46
 --------------------------------------------------------------------------------
 
- PRÄFIX PF MPROTEIN21U211
+ UNGERADE PRÄFIX
 
 
- PRÄFIX PF
- PRÄFIX PF
- PRÄFIX PF
- PRÄFIX PF
-
-
-
+ PRÄFIX PR #
 
 
 --------------------------------------------------------------------------------
- PRÄFIX ⠆⡐⠊⠤ MPROTEIN31
- PRÄFIX ⠆⡐⠊⡠ MPROTEIN32
- PRÄFIX ⠆⡐⠊⠉ MPROTEIN33
- PRÄFIX ⠆⡐⠊⠔ MPROTEIN34
-
- PRÄFIX ⠆⡐⠉⠤ MPROTEIN41
- PRÄFIX ⠆⡐⠉⡠ MPROTEIN42
- PRÄFIX ⠆⡐⠉⢁ MPROTEIN43
- PRÄFIX ⠆⡐⠅⢠ MPROTEIN44
-
  # AXIOM | BSK-PF
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⣀ Ξ ⠆⡐⠑⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠑⠌ Ξ ⠆⡐⠑⠒
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠤ Ξ ⠆⡐⠌⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⡂ Ξ ⠆⡐⠌⡈
 
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⢁ Ξ ⠆⡐⠌⢂
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⣀ Ξ ⠆⡐⠌⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠑ Ξ ⠆⡐⠌⠊
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠢ Ξ ⠆⡐⠌⠘
 
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠤ Ξ ⠆⡐⠊⡁
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⡠ Ξ ⠆⡐⠉⢐
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠉ Ξ ⠆⡐⠉⣀
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⠔ Ξ ⠆⡐⠊⠒
 
+ AXIOM ¡ KEID ⧓ WAID ⫯ PR Ξ BSFX
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⠤ Ξ ⠆⡐⠉⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⡠ Ξ ⠆⡐⠉⡄
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⢁ Ξ ⠆⡐⠉⢂
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠅⢠ Ξ ⠆⡐⠅⣀
 
- # BSK-PRÄFIX | KENNUNGSERWEITERUNG 
+ # BSK-PRÄFIX | KENNUNGSERWEITERUNG
+ BSK-PF BSFX #
  BSK-PF ⠆⡐⠑⠃ PIMP-MPROTEIN13
  BSK-PF ⠆⡐⠑⠒ PIMP-MPROTEIN14
  BSK-PF ⠆⡐⠌⠨ PIMP-MPROTEIN15
  BSK-PF ⠆⡐⠌⡈ PIMP-MPROTEIN16
 
+ BSK-PF BSFX #
  BSK-PF ⠆⡐⠌⢂ PIMP-MPROTEIN23
  BSK-PF ⠆⡐⠌⠃ PIMP-MPROTEIN24
  BSK-PF ⠆⡐⠌⠊ PIMP-MPROTEIN25
  BSK-PF ⠆⡐⠌⠘ PIMP-MPROTEIN26
 
+ BSK-PF BSFX #
  BSK-PF ⠆⡐⠊⡁ PIMP-MPROTEIN33
  BSK-PF ⠆⡐⠉⢐ PIMP-MPROTEIN34
  BSK-PF ⠆⡐⠉⣀ PIMP-MPROTEIN35
  BSK-PF ⠆⡐⠊⠒ PIMP-MPROTEIN36
 
+ BSK-PF BSFX #
  BSK-PF ⠆⡐⠉⠨ PIMP-MPROTEIN43
  BSK-PF ⠆⡐⠉⡄ PIMP-MPROTEIN44
  BSK-PF ⠆⡐⠉⢂ PIMP-MPROTEIN45
  BSK-PF ⠆⡐⠅⣀ PIMP-MPROTEIN46
 --------------------------------------------------------------------------------
  # AXIOM | RAM KENNUNG ERNEUERN  
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ⠆⡐⠌⢠ ⥓ ⠆⡐⠑⠃ ⍠ ⠆⡐⠑⠅
  AXIOM ¡ ⠆⡐⠑⠊ ⥓ ⠆⡐⠑⠒ ⍠ ⠆⡐⠑⠔
  AXIOM ¡ ⠆⡐⠌⠰ ⥓ ⠆⡐⠌⠨ ⍠ ⠆⡐⠌⠡
  AXIOM ¡ ⠆⡐⠌⡁ ⥓ ⠆⡐⠌⡈ ⍠ ⠆⡐⠌⠢
 
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ⠆⡐⠊⢠ ⥓ ⠆⡐⠌⢂ ⍠ ⠆⡐⠊⢈
  AXIOM ¡ ⠆⡐⠊⢐ ⥓ ⠆⡐⠌⠃ ⍠ ⠆⡐⠌⠅
  AXIOM ¡ ⠆⡐⠌⠉ ⥓ ⠆⡐⠌⠊ ⍠ ⠆⡐⠌⠒
  AXIOM ¡ ⠆⡐⠌⠔ ⥓ ⠆⡐⠌⠘ ⍠ ⠆⡐⠊⠰
 
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ⠆⡐⠊⡂ ⥓ ⠆⡐⠊⡁ ⍠ ⠆⡐⠊⡈
  AXIOM ¡ ⠆⡐⠊⢄ ⥓ ⠆⡐⠊⢁ ⍠ ⠆⡐⠊⢂
  AXIOM ¡ ⠆⡐⠉⢠ ⥓ ⠆⡐⠉⣀ ⍠ ⠆⡐⠊⠅
  AXIOM ¡ ⠆⡐⠊⠑ ⥓ ⠆⡐⠊⠒ ⍠ ⠆⡐⠊⠘
 
+ AXIOM ¡ ZW ⥓ BSFX ⍠ RA
  AXIOM ¡ ⠆⡐⠊⠡ ⥓ ⠆⡐⠉⠨ ⍠ ⠆⡐⠉⠰
  AXIOM ¡ ⠆⡐⠉⡂ ⥓ ⠆⡐⠉⡄ ⍠ ⠆⡐⠉⡈
  AXIOM ¡ ⠆⡐⠉⢈ ⥓ ⠆⡐⠉⢂ ⍠ ⠆⡐⠉⢄
@@ -1652,21 +1631,25 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEITM ⠆⡐⠑⠉ EINHEITM
 
  # AXIOM | EINHEITM-VERKNÜPFUNG 
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 RA 𓁉 !!!! MPROTEIN12
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠅ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠔ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠡ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠢ 𓁉
 
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 RA 𓁉 !!!! MPROTEIN22
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⢈ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠅ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠒ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⠰ 𓁉
 
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 RA 𓁉 !!!! MPROTEIN32
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⡈ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⢂ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⠅ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⠘ 𓁉
 
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 RA 𓁉 !!!! MPROTEIN42
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⠰ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⡈ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⢄ 𓁉
@@ -1690,7 +1673,8 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  !!!!!! MPROTEIN12
 
-
+ EINHEITM RA 
+ EINHEITM RA
 
 --------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠑⠅ —|{BXMK}|@
@@ -1718,7 +1702,8 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  !!!!!! MPROTEIN22
 
-
+ EINHEITM RA 
+ EINHEITM RA
 
 --------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠊⢈ —|{BXMK}{POMK}{BXMK}|@
@@ -1746,7 +1731,8 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  !!!!!! MPROTEIN32
 
-
+ EINHEITM RA 
+ EINHEITM RA
 
 --------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠊⡈ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
@@ -1774,7 +1760,8 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  !!!!!! MPROTEIN42
 
-
+ EINHEITM RA 
+ EINHEITM RA
 
 --------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠉⠰ —|{BXMK}{POMK}{BXMK}{POMK}{BXMK}{POMK}{BXMK}|@
