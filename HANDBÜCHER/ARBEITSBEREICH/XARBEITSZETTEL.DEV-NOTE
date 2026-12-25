@@ -1038,7 +1038,7 @@ ICH MUSS ES DURCHZIEHEN .... DANN JETZT DIE DREIER BOXIS ...
  ich hab den tws soweit flottbekommen mit vielen problemen und damaligen anderen 
  unterbau system aller klassen scheiß ... 
 
- und mich durch gebrügelt bis zum tws 0-03 den ich sogar abgebrochen habe weil 
+ und  durch gebrügelt bis zum tws 0-03 den ich sogar abgebrochen habe weil 
  mir es in der seele wetat, bei gefühlten 30 verbesserung notizen ...in fertig zu schreiben .. 
 
  das war als ich die 7.5 dann einfaqch mal von grund auf aufgebaut habe bis 
@@ -1219,8 +1219,6 @@ ICH MUSS ES DURCHZIEHEN .... DANN JETZT DIE DREIER BOXIS ...
  @|12121|@ 2
  @|1212121|— 3
 
-
-
  —|121|@ 1
  @|121|@ 1
  @|1212121|— 3
@@ -1237,24 +1235,15 @@ ICH MUSS ES DURCHZIEHEN .... DANN JETZT DIE DREIER BOXIS ...
  @|12121|@ 2
  @|1212121|— 3
 
-
-
  —|12121|@ 2
+ @|1212121|@ 3
+ @|1212121|— 3
+
+ —|1212121|@ 3
  @|12121|@ 2
  @|1212121|— 3
-
-
-
-
- —|12121|@ 2
- @|12121|@ 2
- @|1212121|— 3
-
-
- —|1221|@ 2
- @|1212121|@ 2
- @|1212121|— 3
-
+---
+---
 
 
 
