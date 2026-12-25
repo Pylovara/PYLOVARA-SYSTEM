@@ -677,7 +677,9 @@ hab noch was vor mir ....
  NOTIZ : BUCHSTABEN CODES NATÜRLICH VORHER ZIEHEN | SETZEN 
          UND DANN ERST DIE WÖRTER FÜR DIE WEITERE VERARBEITUNG 
          EINORDNEN ... WICHTIG FÜR DAS HALLO WELT FÜR 7.5 FINAL 
-
+         DENK AUCH AN BOXIS UND DIE VERSCHACHTELUNG .. 
+         ALLES AUS DER BETA ... DIE LOGIK BLEIBT DIE GLEICHE 
+         ABER GRANULARER ... 
 
 DANN WÄRE DAS BESSER ALS SPÄTER MIT DEN RAM BOXIS DIE SETZUNG 
 ZU MACHEN ... 
@@ -1351,11 +1353,11 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
 323+
 313+
 131+
-213
-123
-223
-233
-323
+213+
+123+
+223+
+233+
+323+
 133
 113
 ---------------------
@@ -1394,47 +1396,54 @@ ich behalte das mal im hinterkopf .... den das mach sinn ...
  @|12121|@ 3
  @|1|— 1
 
-
- —|12121|@ 3
- @|12121|@ 3
- @|121|— 2
-
-
-
- —|12121|@ 3
- @|12121|@ 1
+ —|121|@ 2   +
+ @|1|@ 1
  @|12121|— 3
 
- —|121|@ 1
- @|121|@ 1
- @|12121|— 3
-
- —|121|@ 2
- @|121|@ 1
- @|12121|— 3
-
- —|1|@ 1
+ —|1|@ 1     +
  @|121|@ 2
  @|12121|— 3
 
- —|121|@ 2
+ —|121|@ 2   +
  @|121|@ 2
  @|12121|— 3
 
- —|121|@ 2
+ —|121|@ 2   +
  @|12121|@ 3
  @|12121|— 3
 
- —|12121|@ 3
+ —|12121|@ 3 +
  @|121|@ 2
  @|12121|— 3
+
+ —|1|@ 1     +
+ @|12121|@ 3
+ @|12121|— 3
+
+ —|1|@ 1     +
+ @|1|@ 1
+ @|12121|— 3
+
+
+ !-NACHKONTROLLE SPÄTER 
+
 
 ---
 ---
 
+ CHECK BEREICH 
+
+ 3111
 
 
+----------------------------------------
 
+ # BOXIS 3 + 2 PONTIFEX | MPROTEIN 32U
+
+ —|12121|@ 3 
+ @|1|@ 1
+ @|1|@ 1
+ @|1|— 1
 
 
 
