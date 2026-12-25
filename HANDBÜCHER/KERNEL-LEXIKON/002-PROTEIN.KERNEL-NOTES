@@ -741,7 +741,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
 
  # MAXIMUM 2 BOXIS + 1 PONTIFEX 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
- AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ZW
+ AXIOMBAUM ¡ 𓀨⠆⡐⠔⠌𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓁜⠆⡐⠔⠊𓀢 Ξ ⠆⡐⠅⠨
 
  # MAXIMUM 2 BOXIS + 1 PONTIFEX 
  AXIOMBAUM ¡ 𓀣⠆⡐⠔⠉𓁝⠆⡐⠒⠢𓀦⠆⡐⠒⠡𓀦⠆⡐⠒⠢𓀦⠆⡐⠒⠔𓁉
@@ -1542,7 +1542,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  PRÄFIX ⠆⡐⠌⠤ MPROTEIN15
  PRÄFIX ⠆⡐⠌⡂ MPROTEIN16
 
- PRÄFIX PR #
+ PRÄFIX ⠆⡐⠉⠡ MPROTEIN22
  PRÄFIX ⠆⡐⠌⢁ MPROTEIN23
  PRÄFIX ⠆⡐⠊⣀ MPROTEIN24
  PRÄFIX ⠆⡐⠌⠑ MPROTEIN25
@@ -1575,7 +1575,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠤ Ξ ⠆⡐⠌⠨
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⡂ Ξ ⠆⡐⠌⡈
 
- AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ PR Ξ BSFX
+ AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠉⠡ Ξ ⠆⡐⠉⠢
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⢁ Ξ ⠆⡐⠌⢂
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠊⣀ Ξ ⠆⡐⠌⠃
  AXIOM ¡ ⠆⢄⢁⡠ ⧓ ⠆⡐⠘⠰ ⫯ ⠆⡐⠌⠑ Ξ ⠆⡐⠌⠊
@@ -1600,7 +1600,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  BSK-PF ⠆⡐⠌⠨ PIMP-MPROTEIN15
  BSK-PF ⠆⡐⠌⡈ PIMP-MPROTEIN16
 
- BSK-PF BSFX #
+ BSK-PF ⠆⡐⠉⠢ PIMP-MPROTEIN22
  BSK-PF ⠆⡐⠌⢂ PIMP-MPROTEIN23
  BSK-PF ⠆⡐⠌⠃ PIMP-MPROTEIN24
  BSK-PF ⠆⡐⠌⠊ PIMP-MPROTEIN25
@@ -1625,7 +1625,7 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  AXIOM ¡ ⠆⡐⠌⠰ ⥓ ⠆⡐⠌⠨ ⍠ ⠆⡐⠌⠡
  AXIOM ¡ ⠆⡐⠌⡁ ⥓ ⠆⡐⠌⡈ ⍠ ⠆⡐⠌⠢
 
- AXIOM ¡ ZW ⥓ BSFX ⍠ RA
+ AXIOM ¡ ⠆⡐⠅⠨ ⥓ ⠆⡐⠉⠢ ⍠ ⠆⡐⠅⠰
  AXIOM ¡ ⠆⡐⠊⢠ ⥓ ⠆⡐⠌⢂ ⍠ ⠆⡐⠊⢈
  AXIOM ¡ ⠆⡐⠊⢐ ⥓ ⠆⡐⠌⠃ ⍠ ⠆⡐⠌⠅
  AXIOM ¡ ⠆⡐⠌⠉ ⥓ ⠆⡐⠌⠊ ⍠ ⠆⡐⠌⠒
@@ -1647,13 +1647,13 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEITM ⠆⡐⠑⠉ EINHEITM
 
  # AXIOM | EINHEITM-VERKNÜPFUNG 
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⠔ 𓁉 !!!! MPROTEIN12
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠉⠔ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠅ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠑⠔ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠡ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠢ 𓁉
 
- AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 RA 𓁉 !!!! MPROTEIN22
+ AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠅⠰ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠊⢈ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠅ 𓁉
  AXIOM ¡ ⠆⡐⠑⠉ ⌬ ⥛ 𓀨 ⠆⡐⠌⠒ 𓁉
@@ -1710,14 +1710,10 @@ TOCHTERWABEN-KATEGORIE ⠆⡐⠔⢄ MOLEKULARPLUSWABE
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|@
  EINHEITM ⠆⡐⠌⠢ @|{BXMK}|— PIMP-MPROTEIN16
---------------------------------------------------------------------------------
 
- !!!!!! MPROTEIN22
+ EINHEITM ⠆⡐⠅⠰ —|{BXMK}{POMK}{BXMK}|@
+ EINHEITM ⠆⡐⠅⠰ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN22
 
- EINHEITM RA 
- EINHEITM RA
-
---------------------------------------------------------------------------------
  EINHEITM ⠆⡐⠊⢈ —|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⢈ @|{BXMK}{POMK}{BXMK}|@
  EINHEITM ⠆⡐⠊⢈ @|{BXMK}{POMK}{BXMK}|— PIMP-MPROTEIN23
