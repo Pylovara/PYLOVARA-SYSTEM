@@ -9,7 +9,6 @@
 
  BSK KENNUNG     ¡ PA
 
- 
  PLASK HÜLLE     ¡ {}
 
  BSK-ID BINDUNG  ¡ :
@@ -20,8 +19,8 @@
 
  VERMERK 
 
- PROGRAMM NAMEN ÄNDERN ZU PLASK NICHT ASK 
+ !- PROGRAMM NAMEN ÄNDERN ZU PLASK NICHT ASK 
 
- KOMPIONENTEN RENAME ZU AUSGESCHRIEBEN.
+ !- KOMPONENTEN RENAME ZU AUSGESCHRIEBEN.
 
 ================================================================================
