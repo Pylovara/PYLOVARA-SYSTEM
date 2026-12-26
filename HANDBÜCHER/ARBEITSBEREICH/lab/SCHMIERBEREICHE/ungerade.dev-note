@@ -1006,3 +1006,303 @@
 % 45U: Länge 5, außer 4-4-4-4-4 → 31 Fälle <-- boss
 % 46U: Länge 6, außer 4-4-4-4-4-4 → 63 Fälle <--- ufffff 
 % BITTE SAG BESCHEID – dann liefere ich alle ausgeschrieben.
+
+
+
+################################################################################
+################################################################################
+################################################################################
+
+
+ noch ein versuch .... 
+
+=========== input : 
+
+
+weiste was ... vergesse was ich gesagt habe ... 
+
+
+wir spielen ein spiel kleiner mann .... 
+
+
+ das T in GPT ist ein transformer .... ohne combinationsalgorythmus , wäre keine ki levbensfähig 
+
+gehen wir die sache anders .... in baby sprache ... damit du mir folgen kannst .. 
+
+
+
+wir haben 2 möglichkeiten 
+
+* = steht für nichts aber platzhalter 
+
+1 = steht für bonbon , das am still was man abschlecken kann 
+
+2 = ist die verpackung sie trenn ein bonbon vom anderen .. 
+
+im regal muss immer ein bonbon von einem anderen bonbon getrennt sein ... 
+
+121 <-- wir haben 2 bonbons und eine trennung 
+
+
+wir haben ein regal ... 
+
+da ist maximal platz für 2 bonbons 
+
+das regal hat 2 ebenen 
+
+####
+#**#
+#**#
+####
+
+ das bonbon regal wird immer größer .. 
+
+bis es irgendwann 6 fächer hat 
+
+########
+#*******#
+#*******#
+#*******#
+#*******#
+#*******#
+#*******#
+#######
+
+leider passt in das größte regal nur 4 bonbons rein mit jeweils einer trennung 
+
+und die regale werden befüllt verkauft ... 
+
+jetzt rennen uns die kinder den laden ein und wollen alle möglichkeiten von vollen regalen 
+haben .... 
+
+jetzt müssen wir schauen das wir sie alle schreiben ... sonnst hauen die kinder wieder ab 
+und sind beleidigt
+
+
+
+
+=========== output : 
+
+
+Ah, jetzt ist der Groschen gefallen. Baby-Sprache hilft. Ich erkläre es mir 
+selbst nochmal laut:
+
+Regal = eine Zeile in deiner Liste (z. B. —|121|@2 oder @|1|@1).
+
+Bonbon = 1 (das was man abschlecken kann).
+
+Verpackung = 2 (trennt ein Bonbon vom anderen).
+
+Regel: Im Regal muss immer ein Bonbon von einem anderen Bonbon getrennt sein → 
+also 121, 12121, 1, 121 usw. – nie 11 oder 22 direkt nebeneinander.
+
+Regalgröße = Anzahl der Fächer = Molekülanzahl (2–6).
+
+Maximal 4 Bonbons pro Regal (mit jeweils einer Trennung) → also die längste 
+Kette ist 1212121 (4 Bonbons, 3 Trennungen).
+
+Kinder wollen alle Möglichkeiten = alle gültigen Belegungen der Regale, die 
+ungerade sind (nicht alle Fächer gleich).
+
+Jetzt verstehe ich auch deine alte Liste: Jede Zeile ist ein Regal, und die 
+Zahl (1 oder 2) sagt, ob dieses Regal ein Bonbon-Regal (1) oder ein 
+Verpackungs-Regal (2) ist. Die Kombination der Zeilen ergibt die Variante.
+
+Was du willst
+Eine saubere, vollständige Liste aller ungeraden Kombinationen für:
+
+BOXIS 2 + 1 PONTIFEX (22U–26U)
+
+BOXIS 3 + 2 PONTIFEX (33U–36U)
+
+BOXIS 4 + 2 PONTIFEX (42U–46U)
+
+VOLLWERTIG (die beiden 5er/6er-Fälle)
+
+Ohne die geraden (alle Fächer gleich), mit %-Markierung für meine Ergänzungen, 
+fortgesetzt bis zum Ende.
+
+Bevor ich losschreibe – eine letzte Klärung
+Du hast gesagt „vergesse was ich gesagt habe“ – aber die Struktur deiner 
+alten Liste (Zeilen = Regale, 1/2 = Bonbon/Verpackung) ist genau das, was ich 
+jetzt verstanden habe. Ich mache genau das weiter, nur vollständig und korrekt.
+
+Eine Frage noch, damit ich nicht wieder falsch liege:
+
+Wenn ein Regal 121 ist (2 Bonbons, 1 Trennung), 
+ist das ein Regal mit 2 Bonbons – richtig? 
+
+Und die Anzahl der Zeilen in einer Variante = Anzahl der Regale = Molekülanzahl (2–6). 
+Die Boxis sind die 121-Regale, die Pontifex sind die 1-Regale (oder umgekehrt?).
+
+In deiner alten Liste bei 22U:
+
+text
+—|121|@ 2
+@|1|– 1
+Das sind 2 Zeilen = 2 Moleküle. Die erste Zeile ist 121 (Boxis), die zweite 1 
+(Pontifex). Also: Boxis = 121, Pontifex = 1. Und @ 2 / @ 1 / — 1 / — 2 sind die 
+Werte (Bonbon=1, Verpackung=2).
+
+Stimmt das so? Wenn ja, schreibe ich dir jetzt die komplette Liste in einem 
+Codeblock – alle 15 Bereiche, alle ungeraden Fälle, mit %-Markierungen, bis zu 
+den beiden Vollwertig-Fällen am Ende. Sag nur „ja“ oder korrigiere mich.
+
+
+=========== ergebnis : 
+
+
+# ============================================================
+# KOMBINATIONEN – UNGERADE – VORLAGE
+# Format:  Kombination   Boxis
+# 1 = Bonbon, 2 = Verpackung/Trennung
+# Gerade (2-2-...-2) ist ausgelassen
+# ============================================================
+
+# ------------------------------------------------------------
+# MPROTEIN 22U  (2 Moleküle)
+# ------------------------------------------------------------
+1-1        -2
+1-2        -2
+2-1        -2
+
+# ------------------------------------------------------------
+# MPROTEIN 23U  (3 Moleküle)
+# ------------------------------------------------------------
+1-1-1      -2
+1-1-2      -2
+1-2-1      -2
+1-2-2      -2
+2-1-1      -2
+2-1-2      -2
+2-2-1      -2
+
+# ------------------------------------------------------------
+# MPROTEIN 24U  (4 Moleküle)
+# ------------------------------------------------------------
+1-1-1-1    -2
+1-1-1-2    -2
+1-1-2-1    -2
+1-1-2-2    -2
+1-2-1-1    -2
+1-2-1-2    -2
+1-2-2-1    -2
+1-2-2-2    -2
+2-1-1-1    -2
+2-1-1-2    -2
+2-1-2-1    -2
+2-1-2-2    -2
+2-2-1-1    -2
+2-2-1-2    -2
+2-2-2-1    -2
+
+# ------------------------------------------------------------
+# MPROTEIN 25U  (5 Moleküle)
+# ------------------------------------------------------------
+1-1-1-1-1  -2
+1-1-1-1-2  -2
+1-1-1-2-1  -2
+1-1-1-2-2  -2
+1-1-2-1-1  -2
+1-1-2-1-2  -2
+1-1-2-2-1  -2
+1-1-2-2-2  -2
+1-2-1-1-1  -2
+1-2-1-1-2  -2
+1-2-1-2-1  -2
+1-2-1-2-2  -2
+1-2-2-1-1  -2
+1-2-2-1-2  -2
+1-2-2-2-1  -2
+1-2-2-2-2  -2
+2-1-1-1-1  -2
+2-1-1-1-2  -2
+2-1-1-2-1  -2
+2-1-1-2-2  -2
+2-1-2-1-1  -2
+2-1-2-1-2  -2
+2-1-2-2-1  -2
+2-1-2-2-2  -2
+2-2-1-1-1  -2
+2-2-1-1-2  -2
+2-2-1-2-1  -2
+2-2-1-2-2  -2
+2-2-2-1-1  -2
+2-2-2-1-2  -2
+2-2-2-2-1  -2
+
+# ------------------------------------------------------------
+# MPROTEIN 26U  (6 Moleküle)
+# ------------------------------------------------------------
+1-1-1-1-1-1  -2
+1-1-1-1-1-2  -2
+1-1-1-1-2-1  -2
+1-1-1-1-2-2  -2
+1-1-1-2-1-1  -2
+1-1-1-2-1-2  -2
+1-1-1-2-2-1  -2
+1-1-1-2-2-2  -2
+1-1-2-1-1-1  -2
+1-1-2-1-1-2  -2
+1-1-2-1-2-1  -2
+1-1-2-1-2-2  -2
+1-1-2-2-1-1  -2
+1-1-2-2-1-2  -2
+1-1-2-2-2-1  -2
+1-1-2-2-2-2  -2
+1-2-1-1-1-1  -2
+1-2-1-1-1-2  -2
+1-2-1-1-2-1  -2
+1-2-1-1-2-2  -2
+1-2-1-2-1-1  -2
+1-2-1-2-1-2  -2
+1-2-1-2-2-1  -2
+1-2-1-2-2-2  -2
+1-2-2-1-1-1  -2
+1-2-2-1-1-2  -2
+1-2-2-1-2-1  -2
+1-2-2-1-2-2  -2
+1-2-2-2-1-1  -2
+1-2-2-2-1-2  -2
+1-2-2-2-2-1  -2
+1-2-2-2-2-2  -2
+2-1-1-1-1-1  -2
+2-1-1-1-1-2  -2
+2-1-1-1-2-1  -2
+2-1-1-1-2-2  -2
+2-1-1-2-1-1  -2
+2-1-1-2-1-2  -2
+2-1-1-2-2-1  -2
+2-1-1-2-2-2  -2
+2-1-2-1-1-1  -2
+2-1-2-1-1-2  -2
+2-1-2-1-2-1  -2
+2-1-2-1-2-2  -2
+2-1-2-2-1-1  -2
+2-1-2-2-1-2  -2
+2-1-2-2-2-1  -2
+2-1-2-2-2-2  -2
+2-2-1-1-1-1  -2
+2-2-1-1-1-2  -2
+2-2-1-1-2-1  -2
+2-2-1-1-2-2  -2
+2-2-1-2-1-1  -2
+2-2-1-2-1-2  -2
+2-2-1-2-2-1  -2
+2-2-1-2-2-2  -2
+2-2-2-1-1-1  -2
+2-2-2-1-1-2  -2
+2-2-2-1-2-1  -2
+2-2-2-1-2-2  -2
+2-2-2-2-1-1  -2
+2-2-2-2-1-2  -2
+2-2-2-2-2-1  -2
+
+
+
+
+
+
+=========== mein fazit : 
+
+ na aller ... geht doch ... 
