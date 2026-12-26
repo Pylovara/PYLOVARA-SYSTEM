@@ -53,7 +53,8 @@
  SCHRIFTLICHE LESART : 
 
  VON LINKS NACH RECHTS IN EINER ZEILE 
- AB NÄCHSTE ZEILE, NÄCHSTE MPROTEIN COMBINATIONS MÖGLICHKEIT 
+ AB NÄCHSTE ZEILE, NÄCHSTE MPROTEIN COMBINATIONSMÖGLICHKEIT BEI 
+ GLEICHER ANZAHL VON A
 
 ================================================================================
 
@@ -72,7 +73,7 @@
 
  CHECK BEREICH 
 
-
+ 211
 
 
 
@@ -83,6 +84,7 @@
 
  CHECK BEREICH 
 
+ 2111
 
 
 ================================================================================
@@ -91,6 +93,8 @@
 
 
  CHECK BEREICH 
+
+ 21111
 
 
 
@@ -101,7 +105,7 @@
 
  CHECK BEREICH 
 
-
+ 211111
 
 
 ================================================================================
