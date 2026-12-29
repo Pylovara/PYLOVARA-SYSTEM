@@ -1,0 +1,13 @@
+AUFGABE: Einrichtung und gegenseitige Verlinkung des reinen C-Stacks (Wayland + wlroots) unter /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C.
+
+ZIELSTRUKTUR:
+- /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WAYLAND (Ziel-Prefix für Installation: .../WAYLAND/install)
+- /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WLROOTS (Ziel-Prefix für Installation: .../WLROOTS/install)
+
+
+Komponente
+wayland  1.26.0  /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WAYLAND/install
+wayland-protocols 1.50 /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WAYLAND/install
+wlroots 0.20.3 (Branch 0.20) /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WLROOTS/install
+tinywl  0.20.3 /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WLROOTS/install/bin/tinywl
+wayland-scanner 1.26.0 /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/WAYLAND/install/bin/wayland-scanner

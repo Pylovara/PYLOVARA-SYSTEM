@@ -79,3 +79,16 @@ if [ -n "${MASTER_DIR:-}" ]; then
 fi
 
 ###====================================|====================================###
+### CONTROL-C | WAYLAND + WLROOTS | SOURCE-BINDUNG
+### Eigener C-Stack (Wayland, wayland-protocols, wlroots, tinywl) + VARA-Pakete.
+### Quelle : /PYLOVARA-SYSTEM/ARBEITERBIENEN/CONTROL-C/CONTROL.CV-CONF
+
+#if [ -n "${MASTER_DIR:-}" ]; then
+#    CONTROL_C_SOURCE="${MASTER_DIR%/}/../CONTROL-C/CONTROL.CV-CONF"
+#    if [ -r "$CONTROL_C_SOURCE" ]; then
+#        . "$CONTROL_C_SOURCE"
+#    fi
+#    unset CONTROL_C_SOURCE
+#fi
+
+###====================================|====================================###
