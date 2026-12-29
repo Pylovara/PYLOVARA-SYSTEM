@@ -1354,7 +1354,7 @@ e = Lineare Exzentrizität (Abstand vom Mittelpunkt zu einem Brennpunkt)
    Formel: U ≈ π * (a + b) * [ 1 + (3 * λ²) / (10 + √(4 - 3 * λ²)) ]
    wobei   λ = (a - b) / (a + b)
    
-   Einfache grobe Näherung: U ≈ π * √(2 * (a² + b²))
+   Einfache grobe Näherung: U ≈ π * √(2 * (a² + b²)) <--- aha 
 
 3. BRENNPUNKTE (F1, F2) & EXZENTRIZITÄT (e)
    Postulat: Die Summe der Abstände von jedem Punkt auf dem Rand zu den 
