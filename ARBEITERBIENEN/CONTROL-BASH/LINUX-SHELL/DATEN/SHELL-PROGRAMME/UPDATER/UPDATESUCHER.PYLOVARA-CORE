@@ -37,6 +37,8 @@ fi
 
 PV_LOCAL=$(git -C "$PV_REPO" rev-parse HEAD 2>/dev/null)
 PV_REMOTE_SHA=$(git ls-remote "$PV_REMOTE" HEAD 2>/dev/null | awk '{print $1}')
+# SHA BEWUSST LEER ! USER VS DEV USW .... FREILASSEN.
+
 
 echo "$PV_NOW" > "$PV_CHECK"
 
