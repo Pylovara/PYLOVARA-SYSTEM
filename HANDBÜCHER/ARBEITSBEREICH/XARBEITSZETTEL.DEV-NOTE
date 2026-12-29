@@ -42,9 +42,77 @@
 
  bringt alles nichts ... mach weiter ... 
 
+ ich sollte demnächst mal im arch forum 
+ das hyrpland problem mitteilen .. 
+
+ der nutzt jetzt auch noch eine direkte 
+ schnittstelle die er sich wahrscheins
+ über die live wallpaper heraus genommen hat 
+ und stress einen mit text im food auf 
+ dem desktop ... 
+
+ wer weis was er da tut ... 
+
+ ich muss sobald ich ruhe finde , 
+ auf sway wechseln erstmal ... 
+
+ ich schieb das ganze zwischen 
+ 00-83 und 00-84 rein ... 
+
+ sauber aufbauen ab kernel hochzu's 
+ damit meine shell user nicht dauernt 
+ auf probleme stoßen ... 
+
+ in der zeit bau ich die bash shell aus 
+ und nutze nur programme für den 
+ aufbau die vollständig ohne diesen stress 
+ funktionieren ... 
+
+ dann kann ich auch mcs direkt für configs 
+ freigeben und dann sieht das ganze auch schon 
+ ganz anders aus ... 
+
+ da ich keine abhängikeiten aus dem home verzeichnis 
+ dulden will die ich nicht selbst bei control-pv-conf 
+ eintragen kann und keine fremden rein funken lassen
+
+
+ werde ich da nicht drum herum kommen ... 
+
+ ich stell das im laufe der arbeit auf ... 
+
+ erst den motor ... 
+ dann programme ... 
+
+ dann lohnt sich auch eine bash mcs config 
+ version ... 
+
+ da muss ich aber darauf achten das 
+ es nicht für fremdsysteme genutzt werden 
+ darf , weil die leute dann glauben ich hätte 
+ mcs außerhalb des tws systems freigegeben .. 
+
+ für mich sind das alles unmögliche zustände .. 
+
+
+ ich muss aber da nochmal gucken was bash 
+ diktiert ... steht auch nur ein satz drinne 
+ das ich es dann für drittanbieter freigeben 
+ muss unter bash, stampf ich das wieder ein .. 
+
+ aber ich könnte den desktop unter bash aufbauen .. 
+
+ wäre sinnvoll ... dann explodieren die sprachen nicht 
+ und da bash so oder so eine art schield ist und 
+ es sich lediglich nur auf den desktop bezieht ... 
+
+ wäre das aktzeptabel ... die geschwindigkeit ist 
+ bei configs etc nicht wirklich der nennwert .. 
+
+ eher beim compositor selbst ... also dann sway etc .. 
+
+ der rest betrifft eher grafik karte und cpu leistung .. 
  
-
-
 
 
 
