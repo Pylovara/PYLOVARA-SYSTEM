@@ -1326,4 +1326,72 @@ DANN BAUEN ICH EINE EINHEIT
 
  leibnitz : dein auftritt XD 
 
+ und da ich selbst , wie gesagt noch bei version 0.2 der dpa bin .. 
+
+ müssen wir da noch warten ... aber keine angst mein freund ... 
+
+ wenn überhaupt ... aber in der ausführung !!!! 
+
+
+mal kurz die postulate bei gezogen 
+
+--------------------------------------------------------------------------------
+
+ki output , ging schneller 
+
+GRUNDGRÖSSEN EINER ELLIPSE:
+a = Große Halbachse (Abstand vom Mittelpunkt bis zum weitesten Rand)
+b = Kleine Halbachse (Abstand vom Mittelpunkt bis zum schmalsten Rand)
+e = Lineare Exzentrizität (Abstand vom Mittelpunkt zu einem Brennpunkt)
+π = Pi (ca. 3,14159)
+
+--------------------------------------------------------------------------------
+1. FLÄCHENINHALT (A)
+   Formel: A = π * a * b
+
+2. UMFANG (U) - Näherungsformel nach Ramanujan (extrem genau!)
+   Hinweis: Für den Umfang einer Ellipse gibt es keine einfache exakte Formel.
+   Formel: U ≈ π * (a + b) * [ 1 + (3 * λ²) / (10 + √(4 - 3 * λ²)) ]
+   wobei   λ = (a - b) / (a + b)
+   
+   Einfache grobe Näherung: U ≈ π * √(2 * (a² + b²))
+
+3. BRENNPUNKTE (F1, F2) & EXZENTRIZITÄT (e)
+   Postulat: Die Summe der Abstände von jedem Punkt auf dem Rand zu den 
+             beiden Brennpunkten ist immer gleich (2 * a).
+   Formel:   e = √(a² - b²)
+
+4. ELLIPSENGLEICHUNG (im Koordinatensystem, Mittelpunkt bei 0/0)
+   Formel:   (x² / a²) + (y² / b²) = 1
+
+
+ informeller bereich : 
+
+Die wichtigsten Meilensteine und ihre Entdecker sind:
+1. Menaichmos (ca. 350 v. Chr.) – Der erste Entdecker
+Der antike griechische Mathematiker und Schüler Platons entdeckte 
+die Ellipse (zusammen mit der Parabel und Hyperbel) beim Versuch, 
+das berühmte Problem der Würfelverdopplung zu lösen. 
+Er beschrieb sie als Schnitt eines Kegels.
+
+2. Apollonios von Perge (ca. 200 v. Chr.) – Der Namensgeber
+Er schrieb das epochale Werk Konika (Kegelschnitte) und gab 
+der Ellipse ihren heutigen Namen 
+(vom griechischen élleipsis = „das Zurückbleiben“ / „Fehlen“, 
+bezogen auf ein geometrisches Flächenverhältnis).
+
+3. Johannes Kepler (1609) – Der Durchbruch in der Physik
+Kepler entdeckte, dass sich Planeten nicht auf perfekten Kreisbahnen, 
+sondern auf Ellipsen um die Sonne bewegen (1. Keplersches Gesetz). 
+Dadurch wurde die Berechnung von Ellipsen für die Astronomie 
+plötzlich überlebenswichtig.
+
+4. Srinivasa Ramanujan (1914) – Die berühmte Umfangsformel
+Das indische Mathematik-Genie entwickelte die extrem genauen 
+Näherungsformeln für den Umfang einer Ellipse, die bis heute 
+in der Technik und Wissenschaft verwendet werden 
+(da es keine einfache exakte Formel dafür gibt).
+
+--------------------------------------------------------------------------------
+
 
