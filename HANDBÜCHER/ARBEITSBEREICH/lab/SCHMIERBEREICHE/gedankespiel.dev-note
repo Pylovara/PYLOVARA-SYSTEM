@@ -1350,7 +1350,7 @@ e = Lineare Exzentrizität (Abstand vom Mittelpunkt zu einem Brennpunkt)
    Formel: A = π * a * b
 
 2. UMFANG (U) - Näherungsformel nach Ramanujan (extrem genau!)
-   Hinweis: Für den Umfang einer Ellipse gibt es keine einfache exakte Formel.
+   Hinweis: Für den Umfang einer Ellipse gibt es keine einfache exakte Formel. <--- aha 
    Formel: U ≈ π * (a + b) * [ 1 + (3 * λ²) / (10 + √(4 - 3 * λ²)) ]
    wobei   λ = (a - b) / (a + b)
    
