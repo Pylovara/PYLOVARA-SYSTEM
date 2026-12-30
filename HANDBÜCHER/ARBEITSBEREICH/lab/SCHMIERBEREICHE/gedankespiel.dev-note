@@ -1885,10 +1885,13 @@ VERSION 0.3
 --------------------------------------------------------------------------------
 
 
- A | A<ZUSATZ> = ACHSE  | ACHSE<KOORDINATE>
- Z | Z<NR>     = ZEIT   | ZEIT<NR>
- K | K<ANZAHL> = KÖRPER | KÖRPER<ANZAHL>
+ A   | A<ZUSATZ> = ACHSE    | ACHSE<KOORDINATE>
+ Z   | Z<NR>     = ZEIT     | ZEIT<NR>
+ K   | K<ANZAHL> = KÖRPER   | KÖRPER<ANZAHL>
+ 
+ SCHMIERBREICH : 
 
+ N P NP PN K ANZAHL 
 
 
 
