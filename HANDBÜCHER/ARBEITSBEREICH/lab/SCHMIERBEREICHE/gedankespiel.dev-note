@@ -1884,16 +1884,66 @@ in der Technik und Wissenschaft verwendet werden
 VERSION 0.3 
 --------------------------------------------------------------------------------
 
-
+ KENNUNGEN 
+ ¯¯¯¯¯¯¯¯¯
  A   | A<ZUSATZ> = ACHSE    | ACHSE<KOORDINATE>
  Z   | Z<NR>     = ZEIT     | ZEIT<NR>
  K   | K<ANZAHL> = KÖRPER   | KÖRPER<ANZAHL>
- 
+ ———————————————————————————————————————————————
+ N   | -
+ P   | +
+ NP  | ÷
+ PN  | ±
+
+-------------------------------
  SCHMIERBREICH : 
 
  N P NP PN K ANZAHL 
 
+ ———————————————————————————————————————————————
+     MINUS    M       ACHSE       M     PLUS
+ N   ---------|---------|+++++++++|+++++++++ P 
+     987654321?987654321A123456789?123456789
+ ———————————————————————————————————————————————
+     MINUS    M       ACHSE       M     PLUS
+ NP  ÷÷÷÷÷÷÷÷÷|÷÷÷÷÷÷÷÷÷|±±±±±±±±±|±±±±±±±±±  PN
+     987654321?987654321A123456789?123456789
+ ———————————————————————————————————————————————
+                        NP
+ 
+                        |
+                        ÷
+                        ÷
+                        ÷
+                        ÷
+                        ÷
+                        ÷
+                        ÷
+                        ÷
+                      22÷22
+                      21÷12
+  N  ---------|---------|+++++++++|+++++++++  P
+                      21±12
+                      22±22
+                        ±
+                        ±
+                        ±
+                        ±
+                        ±
+                        ±
+                        ±
+                        |
 
+                        PN
+ ———————————————————————————————————————————————
+
+ NOTIZ : 
+
+ NP UND PD WÄREN EXOTEN FÜR ACHSEN BERECHNUNGEN 
+ IN DER SENKRECHTEN 
+
+ DAS HEIẞT ES BENÖTIG NOCH EINEN ZUSATZ FÜR 
+ DIE DIFFERENZ DES FELDES .. 
 
 
 
