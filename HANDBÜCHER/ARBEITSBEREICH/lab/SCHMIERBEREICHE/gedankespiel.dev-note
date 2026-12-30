@@ -1909,7 +1909,7 @@ VERSION 0.3
  NP  ÷÷÷÷÷÷÷÷÷|÷÷÷÷÷÷÷÷÷|±±±±±±±±±|±±±±±±±±±  PN
      987654321?987654321A123456789?123456789
  ———————————————————————————————————————————————
-                        NP
+ DIMENSION 1            NP
  
                         |
                         ÷
@@ -1922,7 +1922,7 @@ VERSION 0.3
                         ÷
                       22÷22
                       21÷12
-  N  ---------|---------|+++++++++|+++++++++  P
+  N  ---------|---------A+++++++++|+++++++++  P
                       21±12
                       22±22
                         ±
@@ -1949,7 +1949,16 @@ VERSION 0.3
 
  -÷ +÷ -± +±
 
+ VERMERK : 
 
+ FÜR DDEN NÄCHSTEN KÖRPER UM DIMENSION 1 ZU 
+ DIMENSION 2 WERDEN ZU LASSEN .. 
+
+ BENÖTIGTE ES EIGENTLICH ÷ <-- DAS EINMAL GEDREHT 
+                         ± <-- DAS EINMAL GEDREHT 
+
+ LÖSUNG : SUCH ANDERE ZEICHEN DAFÜR ... ARBEITE MIT 
+ DER NEANDERTALER TASTATUR , SO GUT WIE ES GEHT ... 
 
 
 
