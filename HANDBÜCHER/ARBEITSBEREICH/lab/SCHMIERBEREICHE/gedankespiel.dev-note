@@ -1886,14 +1886,24 @@ VERSION 0.3
 
  KENNUNGEN 
  ¯¯¯¯¯¯¯¯¯
- A   | A<ZUSATZ> = ACHSE    | ACHSE<KOORDINATE>
- Z   | Z<NR>     = ZEIT     | ZEIT<NR>
- K   | K<ANZAHL> = KÖRPER   | KÖRPER<ANZAHL>
+ A   | A<ZUSATZ>  = ACHSE     | ACHSE<KOORDINATE>
+ Z   | Z<ANGABE>  = ZEIT      | ZEIT<ANGABE>
+ K   | K<ANZAHL>  = KÖRPER    | KÖRPER<ANZAHL>
+ D   | D<KENNUNG> = DIMENSION | DIMENSION<KENNUNG>
  ———————————————————————————————————————————————
  N   | -
  P   | +
  NP  | ÷
  PN  | ±
+ ———————————————————————————————————————————————
+
+ DIMENSION | ANGABE DER DIMENSIONSBERECHNUNG
+ KÖPRER    | ANGABE DES UMFANGES DES OBJEKTES 
+
+
+
+
+
 
 -------------------------------
  SCHMIERBREICH : 
