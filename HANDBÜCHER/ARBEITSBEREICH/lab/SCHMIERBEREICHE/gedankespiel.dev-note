@@ -1892,10 +1892,10 @@ VERSION 0.3
  D   | D<KENNUNG> = DIMENSION | DIMENSION<KENNUNG>
  M   | M<ANZAHL>  = MEHR      | MEHR<ANZAHL>
  ———————————————————————————————————————————————
- N   | -
- P   | +
- NP  | ÷
- PN  | ±
+ N   | - | GRUNDBAUSTEIN | NEGATIV
+ P   | + | GRUNDBAUSTEIN | PROSITIV
+ NP  | ÷ | - UND + = ÷   | NEGATIVPROSITIV
+ PN  | ± | + UND - = ±   | PROSITIVNEGATIV
  ———————————————————————————————————————————————
 
 
