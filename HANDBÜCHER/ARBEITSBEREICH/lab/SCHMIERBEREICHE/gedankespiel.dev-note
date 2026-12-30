@@ -1890,6 +1890,7 @@ VERSION 0.3
  Z   | Z<ANGABE>  = ZEIT      | ZEIT<ANGABE>
  K   | K<ANZAHL>  = KÖRPER    | KÖRPER<ANZAHL>
  D   | D<KENNUNG> = DIMENSION | DIMENSION<KENNUNG>
+ M   | M<ANZAHL>  = MEHR      | MEHR<ANZAHL>
  ———————————————————————————————————————————————
  N   | -
  P   | +
@@ -1897,11 +1898,18 @@ VERSION 0.3
  PN  | ±
  ———————————————————————————————————————————————
 
+
+
+
+ ———————————————————————————————————————————————
+
+
+
  DIMENSION | ANGABE DER DIMENSIONSBERECHNUNG
  KÖPRER    | HÜLLEN ANGABE DES UMFANGES DES OBJEKTES 
  ZEIT      | ANGABE FÜR DIE ZEIT ZWISCHEN DEN PUNKT
-
-
+ ACHSE     | URSPRUNGSPUNKT
+ MEHR      | ZEHNER HUNDERTER TAUSENDER - ERSETZT 0
 
 
 
