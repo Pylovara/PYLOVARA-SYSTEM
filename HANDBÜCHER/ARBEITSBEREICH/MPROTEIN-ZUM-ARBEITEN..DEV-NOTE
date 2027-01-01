@@ -955,6 +955,38 @@
 323333+
 233333+
 ---
+ 
+ 
+
+ RESULTAT = 
+
+⚠️ MPROTEIN34U - DOPPELUNGEN GEFUNDEN! 
+
+1. MPROTEIN34U1132 (kommt 2x vor)
+2. MPROTEIN34U1213 (kommt 2x vor)
+
+⚠️ MPROTEIN35U - DOPPELUNGEN GEFUNDEN!
+Ich habe mehrere Doppelungen entdeckt:
+1. MPROTEIN35U11132 (kommt 2x vor)
+2. MPROTEIN35U11133 (kommt 2x vor)
+3. MPROTEIN35U11233 (kommt 2x vor)
+
+⚠️ MPROTEIN36U - DOPPELUNGEN UND FEHLER GEFUNDEN!
+Hier ist es komplexer. Ich habe folgende Probleme gefunden:
+DOPPELUNGEN:
+MPROTEIN36U231132 (kommt 2x vor - identisch)
+MPROTEIN36U311313 (kommt 2x vor - identisch)
+MPROTEIN36U311133 (kommt 2x vor - identisch)
+MPROTEIN36U332123 (kommt 2x vor - identisch)
+FEHLENDE VARIANTEN:
+Nach meinem Abgleich mit deiner Liste fehlen diese Varianten komplett:
+MPROTEIN36U213112
+MPROTEIN36U312132
+MPROTEIN36U312123
+SYNTAX-FEHLER:
+MPROTEIN36U3133333 - Hat 5 Stellen statt 4! (sollte 3133 sein)
+MPROTEIN36U1333333 - Hat 7 Stellen statt 4! (sollte 1333 sein)
+
 
 ================================================================================
 
