@@ -348,7 +348,7 @@
 12331+
 12313+
 12133+
-11233+
+11233+-
 ---
 32211+
 32121+
@@ -423,7 +423,6 @@
 12332+
 12323+
 12233+
-11233+F
 ---
 33321+
 33312+
@@ -966,7 +965,7 @@
 Ich habe mehrere Doppelungen entdeckt:
 1. MPROTEIN35U11132 (kommt 2x vor)OK
 2. MPROTEIN35U11133 (kommt 2x vor)OK
-3. MPROTEIN35U11233 (kommt 2x vor)
+3. MPROTEIN35U11233 (kommt 2x vor)OK
 
 ⚠️ MPROTEIN36U - DOPPELUNGEN UND FEHLER GEFUNDEN!
 Hier ist es komplexer. Ich habe folgende Probleme gefunden:
@@ -1011,6 +1010,13 @@ Das sind 12 Stellen insgesamt
 1213+-
 
 11133+--
+
+11233+-
+
+
+
+
+
 
 ================================================================================
 
