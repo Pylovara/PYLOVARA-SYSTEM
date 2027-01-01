@@ -97,6 +97,66 @@
 
 
 
+ das schöne daran ist es ist extrem einfach 
+
+ wenn jemmand dann per plask zb 
+
+ in einem transaktionsrahmen 
+
+ eine u variante vorbauen lassen will 
+ oder aus der damit verbundenen mcs-bibliothek 
+ dann eine u variante als funktion einfügen will 
+ um sie dann für einen abruf zu verbauen 
+
+ wäre das eine punktgenau angabe wie 
+
+ {PIMP-MPROTEIN=MPROTEIN44U1314}
+                 ↑↑↑↑↑↑↑↑↑↑↑↑↑↑
+                    punktlandung präfix zur zeilen setzungs prüfung 
+  ↑↑↑↑↑↑↑↑↑↑↑  ↑
+     wabe      einheitssuche (ram)
+
+
+ durch plask {:=} 
+
+ da die wabe und einheit nur angegeben werden muss 
+ und sie nicht in die nächste wabe führen muss . 
+
+
+ präzision 
+
+ also nur wieviele boxis willste ? 1 2 3 4 ? 
+
+ SAGEN WIR 3 BOXIS 
+ also MPROTEIN3
+
+ wieviele molekar ebenen willste ? 123456 ? 
+
+ SAGEN WIR 3
+ also MPROTEIN33 
+
+ reicht dir die GERADEN oder willste eine 
+ UNGERADE VARIANTE ? 
+
+ SAGEN WIR U 
+ also MPROTEIN33U 
+
+ wo genau was ? 
+
+ SAGEN WIR 331 also von mol 1 bis 2 JEWEILS 3 und letzte 1 
+
+ also MPROTEIN33U331 
+
+ DANN WÄREN WIR HIER : 
+
+ —|{}||*|{}||*|{}||@
+ @|{}||*|{}||*|{}||@
+ @|{}||—
+
+ UND SCHON HASTE DEIN UNGERADE MPROTEIN 
+
+ das ist kinderleicht zu erklären später 
+
 -------------------------------------------------------------------------------
 
 #### merken wegen später 
