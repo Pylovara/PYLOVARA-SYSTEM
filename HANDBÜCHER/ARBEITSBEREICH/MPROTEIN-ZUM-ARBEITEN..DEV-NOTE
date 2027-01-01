@@ -644,8 +644,8 @@
 313131+
 313113+
 311331+
-311313+
-311133+
+311313+-
+311133+-
 ---
 133311+
 133131+
@@ -971,8 +971,8 @@ Ich habe mehrere Doppelungen entdeckt:
 Hier ist es komplexer. Ich habe folgende Probleme gefunden:
 DOPPELUNGEN:
 MPROTEIN36U231132 (kommt 2x vor - identisch)OK
-MPROTEIN36U311313 (kommt 2x vor - identisch)
-MPROTEIN36U311133 (kommt 2x vor - identisch)
+MPROTEIN36U311313 (kommt 2x vor - identisch)OK
+MPROTEIN36U311133 (kommt 2x vor - identisch)OK
 MPROTEIN36U332123 (kommt 2x vor - identisch)
 FEHLENDE VARIANTEN:
 Nach meinem Abgleich mit deiner Liste fehlen diese Varianten komplett:
@@ -1015,7 +1015,8 @@ Das sind 12 Stellen insgesamt
 
 231132+-
 
-
+311313+-
+311133+-
 
 
 ================================================================================
