@@ -831,7 +831,7 @@
 332312+
 332132+
 332123+
-331322+
+331322++
 331232+
 331223+
 ---
@@ -973,10 +973,10 @@ DOPPELUNGEN:
 MPROTEIN36U231132 (kommt 2x vor - identisch)OK
 MPROTEIN36U311313 (kommt 2x vor - identisch)OK
 MPROTEIN36U311133 (kommt 2x vor - identisch)OK
-MPROTEIN36U332123 (kommt 2x vor - identisch)
+MPROTEIN36U332123 (kommt 2x vor - identisch)OK
 FEHLENDE VARIANTEN:
 Nach meinem Abgleich mit deiner Liste fehlen diese Varianten komplett:
-MPROTEIN36U213112
+MPROTEIN36U213112 | ZEILE 607 EXISTIERT | TWS ZEILE 4318 EXISTIERT
 MPROTEIN36U312132
 MPROTEIN36U312123
 SYNTAX-FEHLER:
@@ -1002,7 +1002,7 @@ MPROTEIN36U:
 Das sind 12 Stellen insgesamt
 
 
- NACHARBEIT (ALLES NACH DEM ZWEITEN PLUS ENTFERNT ODER HINZUGEFÜGT)=
+ NACHARABEIT (ALLES NACH DEM ZWEITEN PLUS ENTFERNT ODER HINZUGEFÜGT)=
 
 1312++
 1132+-
@@ -1017,6 +1017,10 @@ Das sind 12 Stellen insgesamt
 
 311313+-
 311133+-
+
+331322++
+
+
 
 
 ================================================================================
