@@ -304,14 +304,13 @@
 13112+
 11321+
 11312+
-11132+
+11132+!
 11123+
 12311+
 12131+
 12113+
 11231+
 11213+
-11132+
 ---
 33111+
 31311+
@@ -322,7 +321,7 @@
 13113+
 11331+
 11313+
-11133+
+11133+!
 ---
 33211+
 33121+
@@ -967,7 +966,7 @@
 
 ⚠️ MPROTEIN35U - DOPPELUNGEN GEFUNDEN!
 Ich habe mehrere Doppelungen entdeckt:
-1. MPROTEIN35U11132 (kommt 2x vor)
+1. MPROTEIN35U11132 (kommt 2x vor)OK
 2. MPROTEIN35U11133 (kommt 2x vor)
 3. MPROTEIN35U11233 (kommt 2x vor)
 
@@ -1013,6 +1012,7 @@ Das sind 12 Stellen insgesamt
 1231++
 1213+-
 
+11132+!
 
 ================================================================================
 
