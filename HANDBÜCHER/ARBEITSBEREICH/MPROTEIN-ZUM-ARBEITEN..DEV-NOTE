@@ -656,7 +656,7 @@
 113331+
 113313+
 113133+
-111333+
+111333+-
 ---
 332211+
 332121+
@@ -739,9 +739,8 @@
 112332+
 112323+
 112233+
-111333+
 ---
-333211+
+333211++
 333121+
 333112+
 332311+
@@ -984,26 +983,8 @@ MPROTEIN36U312123 | ZEILE 685 EXISTIERT | TWS ZEILE 4902 EXISTIERT
 =======================================================================
 
 SYNTAX-FEHLER:
-MPROTEIN36U3133333 - Hat 5 Stellen statt 4! (sollte 3133 sein)RICHTIG | OK 
-MPROTEIN36U1333333 - Hat 7 Stellen statt 4! (sollte 1333 sein)NUR EINE MEHR ABER RICHTIG | OK 
-
-
-Kurze Zusammenfassung zum Bereinigen:
-MPROTEIN34U:
-1132 (Doppelung)OK
-1213 (Doppelung)OK
-MPROTEIN35U:
-11132 (Doppelung)NEIN , FALSCH | ABER OK 
-11133 (Doppelung)NEIN FALSCH | ABER ANDERE FEHLER GEFUNDEN  # MPROTEIN36U111333
-11233 (Doppelung)
-MPROTEIN36U:
-231132 (Doppelung)
-311313 (Doppelung)
-311133 (Doppelung)
-332123 (Doppelung)
-313333 → sollte 3133 sein (Syntax-Fehler)
-133333 → sollte 1333 sein (Syntax-Fehler)
-Das sind 12 Stellen insgesamt
+MPROTEIN36U3133333 - Hat 5 Stellen statt 4! (sollte 3133 sein)RICHTIG ABER 7 STATT 6 | OK 
+MPROTEIN36U1333333 - Hat 7 Stellen statt 4! (sollte 1333 sein)RICHTIG ABER 7 STATT 6| OK 
 
 
  NACHARABEIT (ALLES NACH DEM ZWEITEN PLUS ENTFERNT ODER HINZUGEFÜGT)=
@@ -1023,8 +1004,8 @@ Das sind 12 Stellen insgesamt
 311133+-
 
 331322++
-
-
+333211++
+111333+-
 
 
 ================================================================================
