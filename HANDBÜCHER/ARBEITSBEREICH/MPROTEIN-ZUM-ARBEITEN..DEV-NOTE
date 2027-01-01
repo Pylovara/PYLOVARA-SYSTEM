@@ -695,7 +695,7 @@
 232113+
 231321+
 231312+
-231132+
+231132+-
 231123+
 223311+
 223131+
@@ -970,7 +970,7 @@ Ich habe mehrere Doppelungen entdeckt:
 ⚠️ MPROTEIN36U - DOPPELUNGEN UND FEHLER GEFUNDEN!
 Hier ist es komplexer. Ich habe folgende Probleme gefunden:
 DOPPELUNGEN:
-MPROTEIN36U231132 (kommt 2x vor - identisch)
+MPROTEIN36U231132 (kommt 2x vor - identisch)OK
 MPROTEIN36U311313 (kommt 2x vor - identisch)
 MPROTEIN36U311133 (kommt 2x vor - identisch)
 MPROTEIN36U332123 (kommt 2x vor - identisch)
@@ -1002,7 +1002,7 @@ MPROTEIN36U:
 Das sind 12 Stellen insgesamt
 
 
- NACHARBEIT =
+ NACHARBEIT (ALLES NACH DEM ZWEITEN PLUS ENTFERNT ODER HINZUGEFÜGT)=
 
 1312++
 1132+-
@@ -1013,7 +1013,7 @@ Das sind 12 Stellen insgesamt
 
 11233+-
 
-
+231132+-
 
 
 
