@@ -1334,6 +1334,16 @@ neue saubere liste | danach sortieren
 44311 44312 44313 44314 44321 44322 44323 44324 44331 44332 44333 44334 44341 44342 44343 44344
 44411 44412 44413 44414 44421 44422 44423 44424 44431 44432 44433 44434 44441 44442 44443
 
+Zur Sicherheit hier die Prüfsumme für deine Kontrolle:
+
+Block	Soll	Deine Liste	Fehlend
+1xxxx	175	139	36
+2xxxx	175	85	90
+3xxxx	175	85	90
+4xxxx	255	255	0
+Gesamt	780	564	216
+Formel zur Gegenprüfung: 4⁵ − 3⁵ − 1 = 1024 − 243 − 1 = 780 ✓
+
 
 
 
