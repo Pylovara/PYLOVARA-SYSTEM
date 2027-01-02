@@ -1,3 +1,27 @@
+BENÖTIGTE S-ID ADRESSEN : 
+
+| Variante | Anzahl |
+| --- | --- |
+| 22U | 2 |
+| 23U | 6 |
+| 24U | 14 |
+| 25U | 30 |
+| 26U | 62 |
+| Summe | 114 |
+
+| Variante | Anzahl |
+| --- | --- |
+| 32U | 4 |
+| 33U | 18 |
+| 34U | 64 |
+| 35U | 210 |
+| 36U | 664 |
+| Summe | 960 |
+
+Gesamt 22U–26U + 32U–36U = 1074 Kombinationen
+
+================================================================================
+
 VERBESSERTES ERGEBNIS :
 
 #### PRIO | VERMERK : 
