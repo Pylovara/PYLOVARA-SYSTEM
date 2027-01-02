@@ -165,7 +165,37 @@
 
  immerhin hat er mich dazu inspiriert .... ehrenmann 
 
+ vor allem aber auch , kann das nahtlos für die objekt 
+ erstellung für die koordinaten boxis dann verwendung finden 
+ und somit kann ich die alten daten heraus kramen , die 
+ unmittelbar mit dem baumodus zusammen hängen 
 
+ der baumodus ist ja nur der trigger für die unter menüs .. 
+
+ in erster linie hab ich erst den funktion speicher ein und ausgang 
+ damit vorgemerkt ... das kann ab BAUMODUS * * * 
+ dann granular für den objekt zweck erweitert werden ... 
+
+ die bit raster sache hab ich auch schon vor liegen .. 
+
+ das einzige was mich vor dem aufbau trennt ist der tws kernel 
+ und der wird gerade gebaut .. 
+
+ ich denke wenn ich die luft zwischen der jetzigen und nächsten version 
+ nutze , für gerade die ungeklärten bis noch in den labs hängenden 
+ imlementierungen , wird das später keine große sache mehr ... 
+
+ ich stehe eins zwei versionen vor der vollen lauffähigkeit .. 
+
+ und da ist es jetzt nur um so wichtiger , alles penibel genau aufzuschreiben .. 
+
+
+ deswegen kann ich mir kein raster demux muster erkennungs tool leisten 
+ das ich statts den abgleich für die u varianten verwende .. 
+
+ es wäre schlicht und ergreifend die falsche reihenfolge .. 
+ außerdem ist abgleich könig ... kein berechnenungs code 
+ fickt abgleich ... das ist fast schon natur gesetzt .. 
 
 
 
