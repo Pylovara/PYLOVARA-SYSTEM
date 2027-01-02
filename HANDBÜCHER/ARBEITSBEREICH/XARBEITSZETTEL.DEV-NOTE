@@ -394,6 +394,72 @@
 
 
 
+—|": ᴹᶜˢ ˢʰᵉˡˡ :"|—
+<· —|$: ~/Downloads :$|—
+   <· —|&: ./46u.py
+Generiere MPROTEIN46U Varianten...
+A=4 (maximale Boxis), B=6 (Molekül-Ebene)
+Regel: Mindestens eine 4, aber nicht alle 4
+
+✓ 3366 Varianten gespeichert in: MPROTEIN46U_variants.txt
+
+Erste 10 Varianten:
+  111114+
+  111124+
+  111134+
+  111141+
+  111142+
+  111143+
+  111144+
+  111214+
+  111224+
+  111234+
+
+Letzte 10 Varianten:
+  444422+
+  444423+
+  444424+
+  444431+
+  444432+
+  444433+
+  444434+
+  444441+
+  444442+
+  444443+
+
+✓ Fertig! 3366 Varianten generiert.
+
+—|": ᴹᶜˢ ˢʰᵉˡˡ :"|—
+<· —|$: ~/Downloads :$|—
+   <· —|&: 
+
+dann hoffen wa mal das python korrekt durchgelaufen ist .. 
+
+omg .... 
+
+das sieht danach aus als ob ich 
+noch ein daten blatt s-id generieren muss 
+
+alleine die präfix anker setzung wird 
+das bestehende daten blatt vollständig auffressen .. 
+
+aber da muss ich jetzt durch ... 
+
+es ist extrem wichtig das die daten vollständig vorliegen .. 
+
+ ich lass mir unter keinem stern des universum 
+ auch nur einmal mehr pseudo code vorwerfen ! 
+
+ das einzige denuzanten werkzeug das man mir noch 
+ rein drücken könnte , sind alles punkte die ab 
+ der nächsten version endgültig verschwinden . 
+
+ aber die arbeit zeigt klipp und klar : kein pseudocode 
+
+ und das ich jetzt nicht die axiomprogrammierung in 
+ assembler code direkt auf dem silber tablett mit rein 
+ lege , sollte selbst verständlich sein .. 
+
 -------------------------------------------------------------------------------
 
 #### merken wegen später 
