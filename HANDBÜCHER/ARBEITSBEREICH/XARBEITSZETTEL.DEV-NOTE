@@ -41,7 +41,7 @@
  https://www.youtube.com/watch?v=FwZEpowG-F4
 
 ###====================================|====================================###
-#==================# TAGES NARICHT SEKTION 
+#==================# TAGES NARICHT SEKTION | IRRENHAUS ABTEILUNG | ÖFFENTLICH
 
  dann mal endlich wach werden .... und ran an den urwald ... 
 
@@ -66,28 +66,13 @@
    den weg zu ebnen “
 
 
--------------------------------------------------------------------------------
-
-#### merken wegen später 
-
-Wichtiger Hinweis für C: 
-Da du Sonderzeichen wie », —, Ø, Ω oder ¢ nutzt, 
-sind das in UTF-8 Mehrbyte-Zeichen 
-(ein Zeichen belegt 2 bis 3 Bytes im Speicher). 
-Du solltest sie in C daher als Zeichenketten 
-(const char*, z. B. "»—|") vergleichen, nicht 
-als einzelne char-Buchstaben.
-
- lösung suchen , das ist zu inkompetent .. 
- ich dulde maximal 2 byte .. 
-
- auslagern und verilog vergleiche analysieren .. 
+###====================================|====================================###
+#==================# merken wegen später 
 
  LIZENZ ANPASSUNG NACH BEENDIGUNG : 
 
-  „ private vorarbeit für sich selbst , darf mit fremden sprachen stattfinden 
-   um einen test kernel für mcs zu bauen , der aber local gehalten werden muss 
-   und nirgends hochgeladen werden darf  “
+  „ FREIGABE DER LEHRUNGS PUNKTE UND EINEN VON MIR GEBAUTEN SPIELZEUG KERNEL 
+    FÜR LEHRZWECKE - KLEIN ABER LEHRREICH “
 
 ###====================================|====================================###
 ###====================================|====================================###
