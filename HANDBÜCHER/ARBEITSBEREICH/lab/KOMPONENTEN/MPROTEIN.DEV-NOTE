@@ -20,7 +20,27 @@ BENÖTIGTE S-ID ADRESSEN :
 
 Gesamt 22U–26U + 32U–36U = 1074 Kombinationen
 
-1074 TWS-ID | SYSTEM-ID | S-ID
+| Variante | Anzahl |
+| --- | --- |
+| 42U | 6 |
+| 43U | 36 |
+| 44U | 174 |
+| 45U | 780 |
+| 46U | 3366 Varianten |
+| Summe | 4362 |
+
+ GESAMMT 42U-46U = 4362 + 1074  = 4436
+
+ BENÖTIGTE = 4436 TWS-ID | SYSTEM-ID | S-ID
+
+ 11 S-ID IN DER REIHE | 3903 ZEILEN = 
+
+Anzahl der Braille-Zeichen: 187348
+Anzahl der freien S-IDs: 46837
+
+46.837 (frei) - 4.436 (benötigt) = 42.401 Restbestand
+
+ RESTBESTAND = 42.401 TWS-ID | SYSTEM-ID | S-ID
 
 ================================================================================
 
@@ -5205,7 +5225,7 @@ CHECK BEREICH
 
 
 
-
+ 3366 Varianten
 
 
  ENDE 
